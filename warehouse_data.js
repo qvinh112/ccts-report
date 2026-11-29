@@ -1,53 +1,53 @@
 const WAREHOUSE_DATA = {
- "ts": "2026-11-28T10:05:29",
- "snapshots": 117,
+ "ts": "2026-11-29T05:53:56",
+ "snapshots": 118,
  "total": {
-  "units": 498790,
-  "good": 455189,
-  "faulty": 43601,
-  "rate": 0.0874,
+  "units": 500603,
+  "good": 456756,
+  "faulty": 43847,
+  "rate": 0.0876,
   "groups": 17,
-  "warehouses": 676,
-  "codes": 447
+  "warehouses": 694,
+  "codes": 449
  },
  "groups": [
   {
    "group": "CCVN_DuyNam EW",
    "kind": "Kho trung tâm",
-   "total": 186790,
-   "good": 172892,
+   "total": 186670,
+   "good": 172772,
    "faulty": 13898,
-   "rate": 0.0744,
+   "rate": 0.0745,
    "warehouses": 5,
    "acct": 3
   },
   {
    "group": "VN_EC",
    "kind": "ASP",
-   "total": 81618,
-   "good": 69412,
-   "faulty": 12206,
-   "rate": 0.1496,
+   "total": 81634,
+   "good": 69410,
+   "faulty": 12224,
+   "rate": 0.1497,
    "warehouses": 145,
-   "acct": 81
+   "acct": 84
   },
   {
    "group": "VN_ES",
    "kind": "ASP",
-   "total": 75588,
-   "good": 70921,
-   "faulty": 4667,
-   "rate": 0.0617,
-   "warehouses": 103,
-   "acct": 65
+   "total": 75590,
+   "good": 70906,
+   "faulty": 4684,
+   "rate": 0.062,
+   "warehouses": 121,
+   "acct": 67
   },
   {
    "group": "VN_CCHCM Site Engineer",
    "kind": "Site Engineer (Nam)",
-   "total": 39064,
-   "good": 35805,
-   "faulty": 3259,
-   "rate": 0.0834,
+   "total": 40974,
+   "good": 37673,
+   "faulty": 3301,
+   "rate": 0.0806,
    "warehouses": 58,
    "acct": 45
   },
@@ -64,10 +64,10 @@ const WAREHOUSE_DATA = {
   {
    "group": "VN_ITS",
    "kind": "ASP",
-   "total": 35827,
-   "good": 32983,
-   "faulty": 2844,
-   "rate": 0.0794,
+   "total": 35829,
+   "good": 32972,
+   "faulty": 2857,
+   "rate": 0.0797,
    "warehouses": 64,
    "acct": 47
   },
@@ -84,20 +84,20 @@ const WAREHOUSE_DATA = {
   {
    "group": "VN_CCHNO Site Engineer",
    "kind": "Khác",
-   "total": 9453,
-   "good": 6723,
-   "faulty": 2730,
-   "rate": 0.2888,
+   "total": 9451,
+   "good": 6551,
+   "faulty": 2900,
+   "rate": 0.3068,
    "warehouses": 39,
    "acct": 33
   },
   {
    "group": "VN_HTE",
    "kind": "Khác",
-   "total": 8816,
-   "good": 8323,
-   "faulty": 493,
-   "rate": 0.0559,
+   "total": 8821,
+   "good": 8342,
+   "faulty": 479,
+   "rate": 0.0543,
    "warehouses": 231,
    "acct": 96
   },
@@ -185,29 +185,29 @@ const WAREHOUSE_DATA = {
  "region": {
   "south": {
    "group": "VN_CCHCM Site Engineer",
-   "total": 39064,
-   "faulty": 3259,
-   "rate": 0.0834,
+   "total": 40974,
+   "faulty": 3301,
+   "rate": 0.0806,
    "acct": 45,
-   "acctTotal": 5496,
-   "acctFaulty": 1053
+   "acctTotal": 5417,
+   "acctFaulty": 1095
   }
  },
  "acctTotal": {
-  "n": 373,
-  "total": 304045,
-  "good": 273299,
-  "faulty": 30746,
-  "rate": 0.1011
+  "n": 378,
+  "total": 283921,
+  "good": 253279,
+  "faulty": 30642,
+  "rate": 0.1079
  },
  "accts": [
   {
    "name": "cc_phuongtri warehouse",
    "group": "CCVN_DuyNam EW",
-   "total": 9927,
-   "good": 1126,
+   "total": 9807,
+   "good": 1006,
    "faulty": 8801,
-   "rate": 0.8866,
+   "rate": 0.8974,
    "codes": 173
   },
   {
@@ -231,37 +231,28 @@ const WAREHOUSE_DATA = {
   {
    "name": "nguyentruonggiang",
    "group": "VN_EC",
-   "total": 1363,
-   "good": 110,
-   "faulty": 1253,
-   "rate": 0.9193,
-   "codes": 64
+   "total": 1407,
+   "good": 127,
+   "faulty": 1280,
+   "rate": 0.9097,
+   "codes": 67
   },
   {
    "name": "levantoan",
    "group": "VN_EC",
-   "total": 997,
-   "good": 242,
-   "faulty": 755,
-   "rate": 0.7573,
-   "codes": 91
-  },
-  {
-   "name": "buiquanglong",
-   "group": "VN_EC",
-   "total": 20285,
-   "good": 19664,
-   "faulty": 621,
-   "rate": 0.0306,
-   "codes": 66
+   "total": 1039,
+   "good": 247,
+   "faulty": 792,
+   "rate": 0.7623,
+   "codes": 94
   },
   {
    "name": "its_hcm warehouse",
    "group": "VN_ITS",
-   "total": 2994,
-   "good": 2384,
-   "faulty": 610,
-   "rate": 0.2037,
+   "total": 2995,
+   "good": 2381,
+   "faulty": 614,
+   "rate": 0.205,
    "codes": 117
   },
   {
@@ -286,9 +277,9 @@ const WAREHOUSE_DATA = {
    "name": "ec_phambienthuy",
    "group": "VN_EC",
    "total": 385,
-   "good": 53,
-   "faulty": 332,
-   "rate": 0.8623,
+   "good": 50,
+   "faulty": 335,
+   "rate": 0.8701,
    "codes": 29
   },
   {
@@ -312,11 +303,20 @@ const WAREHOUSE_DATA = {
   {
    "name": "nguyenmanhhung",
    "group": "VN_EC",
-   "total": 307,
-   "good": 45,
-   "faulty": 262,
-   "rate": 0.8534,
-   "codes": 22
+   "total": 305,
+   "good": 42,
+   "faulty": 263,
+   "rate": 0.8623,
+   "codes": 23
+  },
+  {
+   "name": "huynguyen",
+   "group": "VN_CCHNO Site Engineer",
+   "total": 510,
+   "good": 272,
+   "faulty": 238,
+   "rate": 0.4667,
+   "codes": 48
   },
   {
    "name": "daovanhien17041985dd",
@@ -337,22 +337,13 @@ const WAREHOUSE_DATA = {
    "codes": 59
   },
   {
-   "name": "huynguyen",
-   "group": "VN_CCHNO Site Engineer",
-   "total": 486,
-   "good": 296,
-   "faulty": 190,
-   "rate": 0.3909,
-   "codes": 48
-  },
-  {
    "name": "dongldbka",
    "group": "VN_EC",
-   "total": 261,
-   "good": 73,
+   "total": 189,
+   "good": 1,
    "faulty": 188,
-   "rate": 0.7203,
-   "codes": 3
+   "rate": 0.9947,
+   "codes": 2
   },
   {
    "name": "nhatle",
@@ -373,22 +364,40 @@ const WAREHOUSE_DATA = {
    "codes": 30
   },
   {
+   "name": "quangdoan",
+   "group": "VN_CCHNO Site Engineer",
+   "total": 226,
+   "good": 55,
+   "faulty": 171,
+   "rate": 0.7566,
+   "codes": 35
+  },
+  {
    "name": "caovanloc",
    "group": "VN_ES",
-   "total": 571,
-   "good": 415,
-   "faulty": 156,
-   "rate": 0.2732,
+   "total": 573,
+   "good": 413,
+   "faulty": 160,
+   "rate": 0.2792,
    "codes": 55
+  },
+  {
+   "name": "minhmai",
+   "group": "VN_CCHNO Site Engineer",
+   "total": 395,
+   "good": 236,
+   "faulty": 159,
+   "rate": 0.4025,
+   "codes": 40
   },
   {
    "name": "miennam",
    "group": "VN_EC",
-   "total": 1254,
-   "good": 1102,
-   "faulty": 152,
-   "rate": 0.1212,
-   "codes": 115
+   "total": 1264,
+   "good": 1107,
+   "faulty": 157,
+   "rate": 0.1242,
+   "codes": 116
   },
   {
    "name": "nguyenquach",
@@ -397,24 +406,6 @@ const WAREHOUSE_DATA = {
    "good": 253,
    "faulty": 152,
    "rate": 0.3753,
-   "codes": 35
-  },
-  {
-   "name": "minhmai",
-   "group": "VN_CCHNO Site Engineer",
-   "total": 392,
-   "good": 244,
-   "faulty": 148,
-   "rate": 0.3776,
-   "codes": 40
-  },
-  {
-   "name": "quangdoan",
-   "group": "VN_CCHNO Site Engineer",
-   "total": 226,
-   "good": 79,
-   "faulty": 147,
-   "rate": 0.6504,
    "codes": 35
   },
   {
@@ -429,11 +420,11 @@ const WAREHOUSE_DATA = {
   {
    "name": "llcdn",
    "group": "VN_HTE",
-   "total": 1312,
-   "good": 1171,
+   "total": 1307,
+   "good": 1166,
    "faulty": 141,
-   "rate": 0.1075,
-   "codes": 123
+   "rate": 0.1079,
+   "codes": 124
   },
   {
    "name": "tamcvsla",
@@ -472,6 +463,24 @@ const WAREHOUSE_DATA = {
    "codes": 38
   },
   {
+   "name": "hoangxuanthang",
+   "group": "VN_EC",
+   "total": 460,
+   "good": 334,
+   "faulty": 126,
+   "rate": 0.2739,
+   "codes": 57
+  },
+  {
+   "name": "its_engineer 24",
+   "group": "VN_ITS",
+   "total": 932,
+   "good": 810,
+   "faulty": 122,
+   "rate": 0.1309,
+   "codes": 27
+  },
+  {
    "name": "thangtran",
    "group": "VN_CCHNO Site Engineer",
    "total": 167,
@@ -481,21 +490,21 @@ const WAREHOUSE_DATA = {
    "codes": 25
   },
   {
-   "name": "its_engineer 24",
-   "group": "VN_ITS",
-   "total": 931,
-   "good": 812,
-   "faulty": 119,
-   "rate": 0.1278,
-   "codes": 26
-  },
-  {
    "name": "tuandam",
    "group": "VN_CCHNO Site Engineer",
    "total": 512,
    "good": 393,
    "faulty": 119,
    "rate": 0.2324,
+   "codes": 31
+  },
+  {
+   "name": "phucnguyen",
+   "group": "VN_CCHNO Site Engineer",
+   "total": 447,
+   "good": 333,
+   "faulty": 114,
+   "rate": 0.255,
    "codes": 31
   },
   {
@@ -519,47 +528,38 @@ const WAREHOUSE_DATA = {
   {
    "name": "huyle",
    "group": "VN_CCHNO Site Engineer",
-   "total": 290,
-   "good": 189,
-   "faulty": 101,
-   "rate": 0.3483,
+   "total": 284,
+   "good": 182,
+   "faulty": 102,
+   "rate": 0.3592,
    "codes": 34
   },
   {
    "name": "toannguyen",
    "group": "VN_CCHNO Site Engineer",
-   "total": 225,
-   "good": 125,
-   "faulty": 100,
-   "rate": 0.4444,
-   "codes": 45
+   "total": 223,
+   "good": 121,
+   "faulty": 102,
+   "rate": 0.4574,
+   "codes": 44
   },
   {
    "name": "its_engineer 18",
    "group": "VN_ITS",
    "total": 2453,
-   "good": 2354,
-   "faulty": 99,
-   "rate": 0.0404,
-   "codes": 60
+   "good": 2352,
+   "faulty": 101,
+   "rate": 0.0412,
+   "codes": 59
   },
   {
    "name": "ec_site engineer 5",
    "group": "VN_EC",
    "total": 235,
-   "good": 137,
-   "faulty": 98,
-   "rate": 0.417,
+   "good": 136,
+   "faulty": 99,
+   "rate": 0.4213,
    "codes": 46
-  },
-  {
-   "name": "huynhdangtukha",
-   "group": "VN_ES",
-   "total": 423,
-   "good": 326,
-   "faulty": 97,
-   "rate": 0.2293,
-   "codes": 47
   }
  ],
  "shortage": [
@@ -569,10 +569,10 @@ const WAREHOUSE_DATA = {
    "month": 365,
    "week": 53,
    "good": 1,
-   "faulty": 732,
+   "faulty": 734,
    "inTransit": 5,
    "acct": 1,
-   "holders": 112,
+   "holders": 111,
    "cover": 0.1,
    "price": 541.81
   },
@@ -582,7 +582,7 @@ const WAREHOUSE_DATA = {
    "month": 134,
    "week": 31,
    "good": 34,
-   "faulty": 507,
+   "faulty": 506,
    "inTransit": 0,
    "acct": 21,
    "holders": 93,
@@ -595,10 +595,10 @@ const WAREHOUSE_DATA = {
    "month": 33,
    "week": 6,
    "good": 15,
-   "faulty": 220,
+   "faulty": 221,
    "inTransit": 1,
    "acct": 13,
-   "holders": 38,
+   "holders": 39,
    "cover": 13.6,
    "price": 291.43
   },
@@ -623,8 +623,8 @@ const WAREHOUSE_DATA = {
    "good": 78,
    "faulty": 234,
    "inTransit": 0,
-   "acct": 33,
-   "holders": 85,
+   "acct": 34,
+   "holders": 86,
    "cover": 17.9,
    "price": 150.43
   },
@@ -636,7 +636,7 @@ const WAREHOUSE_DATA = {
    "good": 16,
    "faulty": 242,
    "inTransit": 0,
-   "acct": 9,
+   "acct": 10,
    "holders": 28,
    "cover": 21.8,
    "price": 985.88
@@ -647,10 +647,10 @@ const WAREHOUSE_DATA = {
    "month": 57,
    "week": 4,
    "good": 42,
-   "faulty": 398,
+   "faulty": 399,
    "inTransit": 0,
-   "acct": 23,
-   "holders": 64,
+   "acct": 24,
+   "holders": 65,
    "cover": 22.1,
    "price": 30.84
   },
@@ -673,10 +673,10 @@ const WAREHOUSE_DATA = {
    "month": 9,
    "week": 0,
    "good": 9,
-   "faulty": 33,
+   "faulty": 34,
    "inTransit": 0,
    "acct": 7,
-   "holders": 26,
+   "holders": 27,
    "cover": 30.0,
    "price": 150.44
   },
@@ -702,7 +702,7 @@ const WAREHOUSE_DATA = {
    "faulty": 1049,
    "inTransit": 0,
    "acct": 128,
-   "holders": 137,
+   "holders": 136,
    "cover": 46.4,
    "price": 33.1
   },
@@ -712,10 +712,10 @@ const WAREHOUSE_DATA = {
    "month": 37,
    "week": 12,
    "good": 69,
-   "faulty": 119,
+   "faulty": 121,
    "inTransit": 1,
    "acct": 44,
-   "holders": 71,
+   "holders": 73,
    "cover": 55.9,
    "price": 55.71
   },
@@ -724,12 +724,12 @@ const WAREHOUSE_DATA = {
    "name": "SECC Core V1.8 - Core 60/80/120/150 Kw",
    "month": 30,
    "week": 7,
-   "good": 76,
+   "good": 75,
    "faulty": 257,
    "inTransit": 0,
-   "acct": 42,
-   "holders": 61,
-   "cover": 76.0,
+   "acct": 41,
+   "holders": 64,
+   "cover": 75.0,
    "price": 52.49
   },
   {
@@ -738,10 +738,10 @@ const WAREHOUSE_DATA = {
    "month": 292,
    "week": 31,
    "good": 768,
-   "faulty": 11728,
+   "faulty": 11791,
    "inTransit": 0,
-   "acct": 502,
-   "holders": 173,
+   "acct": 487,
+   "holders": 171,
    "cover": 78.9,
    "price": 9.57
   },
@@ -763,12 +763,12 @@ const WAREHOUSE_DATA = {
    "name": "OCPP AC 7kw and AC 22Kw (New Version)",
    "month": 82,
    "week": 11,
-   "good": 257,
-   "faulty": 804,
+   "good": 256,
+   "faulty": 805,
    "inTransit": 0,
-   "acct": 237,
-   "holders": 163,
-   "cover": 94.0,
+   "acct": 236,
+   "holders": 164,
+   "cover": 93.7,
    "price": 18.01
   },
   {
@@ -780,7 +780,7 @@ const WAREHOUSE_DATA = {
    "faulty": 550,
    "inTransit": 1,
    "acct": 574,
-   "holders": 76,
+   "holders": 79,
    "cover": 104.2,
    "price": 4
   },
@@ -793,7 +793,7 @@ const WAREHOUSE_DATA = {
    "faulty": 87,
    "inTransit": 0,
    "acct": 23,
-   "holders": 47,
+   "holders": 46,
    "cover": 120.0,
    "price": 22.06
   },
@@ -811,30 +811,30 @@ const WAREHOUSE_DATA = {
    "price": 26.9
   },
   {
-   "code": "11020700192",
-   "name": "QT Display Screen (include PCBA) - BSS 6 Slot",
-   "month": 4,
-   "week": 2,
-   "good": 27,
-   "faulty": 77,
-   "inTransit": 1,
-   "acct": 23,
-   "holders": 50,
-   "cover": 202.5,
-   "price": 110
-  },
-  {
    "code": "13030000370",
    "name": "DC Charging Cable - Core mini 60/80Kw",
    "month": 14,
    "week": 9,
    "good": 98,
    "faulty": 100,
-   "inTransit": 3,
+   "inTransit": 2,
    "acct": 57,
-   "holders": 70,
+   "holders": 69,
    "cover": 210.0,
    "price": 221.43
+  },
+  {
+   "code": "11020700192",
+   "name": "QT Display Screen (include PCBA) - BSS 6 Slot",
+   "month": 4,
+   "week": 2,
+   "good": 28,
+   "faulty": 79,
+   "inTransit": 0,
+   "acct": 24,
+   "holders": 52,
+   "cover": 210.0,
+   "price": 110
   },
   {
    "code": "13010001238",
@@ -871,7 +871,7 @@ const WAREHOUSE_DATA = {
    "faulty": 1193,
    "inTransit": 0,
    "acct": 430,
-   "holders": 142,
+   "holders": 143,
    "cover": 366.5,
    "price": 25.63
   },
@@ -894,10 +894,10 @@ const WAREHOUSE_DATA = {
    "month": 3,
    "week": 1,
    "good": 52,
-   "faulty": 43,
+   "faulty": 42,
    "inTransit": 0,
    "acct": 41,
-   "holders": 47,
+   "holders": 46,
    "cover": 520.0,
    "price": 111.43
   },
@@ -910,7 +910,7 @@ const WAREHOUSE_DATA = {
    "faulty": 30,
    "inTransit": 0,
    "acct": 75,
-   "holders": 45,
+   "holders": 44,
    "cover": 2385.0,
    "price": 8.72
   },
@@ -919,12 +919,12 @@ const WAREHOUSE_DATA = {
    "name": "BSS-SPD",
    "month": 2,
    "week": 0,
-   "good": 179,
-   "faulty": 9,
-   "inTransit": 3,
-   "acct": 61,
-   "holders": 31,
-   "cover": 2685.0,
+   "good": 181,
+   "faulty": 10,
+   "inTransit": 0,
+   "acct": 63,
+   "holders": 30,
+   "cover": 2715.0,
    "price": 6.9
   },
   {
@@ -932,12 +932,12 @@ const WAREHOUSE_DATA = {
    "name": "BSS-Power Supply Module",
    "month": 1,
    "week": 2,
-   "good": 96,
-   "faulty": 51,
+   "good": 95,
+   "faulty": 52,
    "inTransit": 20,
-   "acct": 91,
-   "holders": 62,
-   "cover": 2880.0,
+   "acct": 90,
+   "holders": 61,
+   "cover": 2850.0,
    "price": 42.57
   },
   {
@@ -945,12 +945,12 @@ const WAREHOUSE_DATA = {
    "name": "Slot Control Board - BSS 6/12 Slot",
    "month": 9,
    "week": 5,
-   "good": 1378,
-   "faulty": 280,
-   "inTransit": 16,
-   "acct": 629,
-   "holders": 159,
-   "cover": 4593.3,
+   "good": 1376,
+   "faulty": 284,
+   "inTransit": 14,
+   "acct": 633,
+   "holders": 162,
+   "cover": 4586.7,
    "price": 11.27
   },
   {
@@ -974,8 +974,8 @@ const WAREHOUSE_DATA = {
    "good": 178734,
    "faulty": 225,
    "inTransit": 0,
-   "acct": 112145,
-   "holders": 89,
+   "acct": 95474,
+   "holders": 88,
    "cover": 9929.7,
    "price": 0.5
   },
@@ -988,7 +988,7 @@ const WAREHOUSE_DATA = {
    "faulty": 38,
    "inTransit": 6,
    "acct": 426,
-   "holders": 83,
+   "holders": 82,
    "cover": 18855.0,
    "price": 2.57
   },
@@ -997,12 +997,12 @@ const WAREHOUSE_DATA = {
    "name": "Degson connector",
    "month": 2,
    "week": 1,
-   "good": 1328,
-   "faulty": 192,
+   "good": 1324,
+   "faulty": 196,
    "inTransit": 0,
-   "acct": 855,
+   "acct": 851,
    "holders": 120,
-   "cover": 19920.0,
+   "cover": 19860.0,
    "price": 10.82
   },
   {
@@ -1011,10 +1011,10 @@ const WAREHOUSE_DATA = {
    "month": 47,
    "week": 20,
    "good": 48859,
-   "faulty": 44,
+   "faulty": 45,
    "inTransit": 0,
-   "acct": 26712,
-   "holders": 34,
+   "acct": 23899,
+   "holders": 33,
    "cover": 31186.6,
    "price": 0.5
   },
@@ -1026,8 +1026,8 @@ const WAREHOUSE_DATA = {
    "good": 1153,
    "faulty": 81,
    "inTransit": 0,
-   "acct": 1107,
-   "holders": 15,
+   "acct": 1101,
+   "holders": 11,
    "cover": 34590.0,
    "price": 0
   }
@@ -1036,37 +1036,37 @@ const WAREHOUSE_DATA = {
   {
    "code": "14020100103",
    "name": "Battery Compartment Lock - SJ gen3 | BSS",
-   "total": 12496,
+   "total": 12559,
    "good": 768,
-   "faulty": 11728,
-   "rate": 0.9385,
-   "value": 112253.72
+   "faulty": 11791,
+   "rate": 0.9388,
+   "value": 112856.72
   },
   {
    "code": "14020100114",
    "name": "SK-Lock",
-   "total": 6451,
+   "total": 6518,
    "good": 0,
-   "faulty": 6451,
+   "faulty": 6518,
    "rate": 1.0,
    "value": null
   },
   {
    "code": "14060701674",
    "name": "Back plate - Shengjiu lock",
-   "total": 7448,
+   "total": 7508,
    "good": 2159,
-   "faulty": 5289,
-   "rate": 0.7101,
+   "faulty": 5349,
+   "rate": 0.7124,
    "value": null
   },
   {
    "code": "19140000023",
    "name": "BSS E Lock Module ZZ - BSS Gen 1",
-   "total": 4053,
-   "good": 2743,
-   "faulty": 1310,
-   "rate": 0.3232,
+   "total": 4041,
+   "good": 2720,
+   "faulty": 1321,
+   "rate": 0.3269,
    "value": null
   },
   {
@@ -1091,19 +1091,19 @@ const WAREHOUSE_DATA = {
    "code": "12010000086",
    "name": "OCPP AC 7kw and AC 22Kw (New Version)",
    "total": 1061,
-   "good": 257,
-   "faulty": 804,
-   "rate": 0.7578,
-   "value": 14480.04
+   "good": 256,
+   "faulty": 805,
+   "rate": 0.7587,
+   "value": 14498.05
   },
   {
    "code": "13010000793",
    "name": "AD-DC Power Module - Core 60/120/150 Kw",
-   "total": 733,
+   "total": 735,
    "good": 1,
-   "faulty": 732,
+   "faulty": 734,
    "rate": 0.9986,
-   "value": 396608.06
+   "value": 397691.69
   },
   {
    "code": "13010001192",
@@ -1117,9 +1117,9 @@ const WAREHOUSE_DATA = {
   {
    "code": "12010000066",
    "name": "AC PCBA - AC 22Kw (Old Version)",
-   "total": 574,
+   "total": 572,
    "good": 1,
-   "faulty": 573,
+   "faulty": 571,
    "rate": 0.9983,
    "value": null
   },
@@ -1135,37 +1135,37 @@ const WAREHOUSE_DATA = {
   {
    "code": "12070000153",
    "name": "HV Core V2.8 - Core 60/80/120/150Kw",
-   "total": 541,
+   "total": 540,
    "good": 34,
-   "faulty": 507,
-   "rate": 0.9372,
-   "value": 19773.72
+   "faulty": 506,
+   "rate": 0.937,
+   "value": 19734.72
   },
   {
    "code": "12030000025",
    "name": "HV Core V2.7 - Core 60/80/120/150Kw",
-   "total": 417,
+   "total": 422,
    "good": 4,
-   "faulty": 413,
-   "rate": 0.9904,
+   "faulty": 418,
+   "rate": 0.9905,
    "value": null
   },
   {
    "code": "12010000076",
    "name": "AC PCBA - AC 7Kw",
-   "total": 440,
+   "total": 441,
    "good": 42,
-   "faulty": 398,
-   "rate": 0.9045,
-   "value": 12274.32
+   "faulty": 399,
+   "rate": 0.9048,
+   "value": 12305.16
   },
   {
    "code": "10010400458",
    "name": "AC006 Charger-22KW",
-   "total": 435,
+   "total": 434,
    "good": 45,
-   "faulty": 390,
-   "rate": 0.8966,
+   "faulty": 389,
+   "rate": 0.8963,
    "value": null
   },
   {
@@ -1198,10 +1198,10 @@ const WAREHOUSE_DATA = {
   {
    "code": "13010001423",
    "name": "AD-DC Power Module - Core 60/120/150 Kw",
-   "total": 345,
+   "total": 343,
    "good": 6,
-   "faulty": 339,
-   "rate": 0.9826,
+   "faulty": 337,
+   "rate": 0.9825,
    "value": null
   },
   {
@@ -1216,11 +1216,11 @@ const WAREHOUSE_DATA = {
   {
    "code": "12070000231",
    "name": "Slot Control Board - BSS 6/12 Slot",
-   "total": 1658,
-   "good": 1378,
-   "faulty": 280,
-   "rate": 0.1689,
-   "value": 3155.6
+   "total": 1660,
+   "good": 1376,
+   "faulty": 284,
+   "rate": 0.1711,
+   "value": 3200.68
   },
   {
    "code": "13010000941",
@@ -1243,10 +1243,10 @@ const WAREHOUSE_DATA = {
   {
    "code": "12030000054",
    "name": "SECC Core V1.8 - Core 60/80/120/150 Kw",
-   "total": 333,
-   "good": 76,
+   "total": 332,
+   "good": 75,
    "faulty": 257,
-   "rate": 0.7718,
+   "rate": 0.7741,
    "value": 13489.93
   },
   {
@@ -1260,9 +1260,9 @@ const WAREHOUSE_DATA = {
   }
  ],
  "faultyValue": {
-  "all": 1078446,
-  "acct": 843873,
-  "units": 20617,
+  "all": 1081205,
+  "acct": 843243,
+  "units": 20701,
   "codes": 41
  },
  "errParts": [
@@ -1858,7 +1858,7 @@ const WAREHOUSE_DATA = {
   }
  ],
  "meta": {
-  "stockCodes": 447,
+  "stockCodes": 449,
   "consumptionCodes": 44,
   "covered": 36,
   "coverDays": 30,
