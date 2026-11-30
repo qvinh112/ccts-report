@@ -1,11 +1,11 @@
 const WAREHOUSE_DATA = {
- "ts": "2026-11-29T05:53:56",
- "snapshots": 118,
+ "ts": "2026-11-30T05:53:56",
+ "snapshots": 119,
  "total": {
-  "units": 500603,
-  "good": 456756,
-  "faulty": 43847,
-  "rate": 0.0876,
+  "units": 504713,
+  "good": 460755,
+  "faulty": 43958,
+  "rate": 0.0871,
   "groups": 17,
   "warehouses": 694,
   "codes": 449
@@ -24,30 +24,30 @@ const WAREHOUSE_DATA = {
   {
    "group": "VN_EC",
    "kind": "ASP",
-   "total": 81634,
-   "good": 69410,
-   "faulty": 12224,
-   "rate": 0.1497,
+   "total": 81633,
+   "good": 69403,
+   "faulty": 12230,
+   "rate": 0.1498,
    "warehouses": 145,
    "acct": 84
   },
   {
    "group": "VN_ES",
    "kind": "ASP",
-   "total": 75590,
-   "good": 70906,
-   "faulty": 4684,
-   "rate": 0.062,
+   "total": 77930,
+   "good": 73239,
+   "faulty": 4691,
+   "rate": 0.0602,
    "warehouses": 121,
    "acct": 67
   },
   {
    "group": "VN_CCHCM Site Engineer",
    "kind": "Site Engineer (Nam)",
-   "total": 40974,
-   "good": 37673,
-   "faulty": 3301,
-   "rate": 0.0806,
+   "total": 42718,
+   "good": 39404,
+   "faulty": 3314,
+   "rate": 0.0776,
    "warehouses": 58,
    "acct": 45
   },
@@ -64,10 +64,10 @@ const WAREHOUSE_DATA = {
   {
    "group": "VN_ITS",
    "kind": "ASP",
-   "total": 35829,
-   "good": 32972,
-   "faulty": 2857,
-   "rate": 0.0797,
+   "total": 35830,
+   "good": 32954,
+   "faulty": 2876,
+   "rate": 0.0803,
    "warehouses": 64,
    "acct": 47
   },
@@ -84,20 +84,20 @@ const WAREHOUSE_DATA = {
   {
    "group": "VN_CCHNO Site Engineer",
    "kind": "Khác",
-   "total": 9451,
-   "good": 6551,
-   "faulty": 2900,
-   "rate": 0.3068,
+   "total": 9449,
+   "good": 6500,
+   "faulty": 2949,
+   "rate": 0.3121,
    "warehouses": 39,
    "acct": 33
   },
   {
    "group": "VN_HTE",
    "kind": "Khác",
-   "total": 8821,
-   "good": 8342,
-   "faulty": 479,
-   "rate": 0.0543,
+   "total": 8849,
+   "good": 8353,
+   "faulty": 496,
+   "rate": 0.0561,
    "warehouses": 231,
    "acct": 96
   },
@@ -185,20 +185,20 @@ const WAREHOUSE_DATA = {
  "region": {
   "south": {
    "group": "VN_CCHCM Site Engineer",
-   "total": 40974,
-   "faulty": 3301,
-   "rate": 0.0806,
+   "total": 42718,
+   "faulty": 3314,
+   "rate": 0.0776,
    "acct": 45,
-   "acctTotal": 5417,
-   "acctFaulty": 1095
+   "acctTotal": 7161,
+   "acctFaulty": 1108
   }
  },
  "acctTotal": {
   "n": 378,
-  "total": 283921,
-  "good": 253279,
-  "faulty": 30642,
-  "rate": 0.1079
+  "total": 285689,
+  "good": 254936,
+  "faulty": 30753,
+  "rate": 0.1076
  },
  "accts": [
   {
@@ -222,10 +222,10 @@ const WAREHOUSE_DATA = {
   {
    "name": "es-khomientrung",
    "group": "VN_ES",
-   "total": 16045,
-   "good": 14636,
-   "faulty": 1409,
-   "rate": 0.0878,
+   "total": 16043,
+   "good": 14633,
+   "faulty": 1410,
+   "rate": 0.0879,
    "codes": 131
   },
   {
@@ -250,9 +250,9 @@ const WAREHOUSE_DATA = {
    "name": "its_hcm warehouse",
    "group": "VN_ITS",
    "total": 2995,
-   "good": 2381,
-   "faulty": 614,
-   "rate": 0.205,
+   "good": 2380,
+   "faulty": 615,
+   "rate": 0.2053,
    "codes": 117
   },
   {
@@ -277,18 +277,18 @@ const WAREHOUSE_DATA = {
    "name": "ec_phambienthuy",
    "group": "VN_EC",
    "total": 385,
-   "good": 50,
-   "faulty": 335,
-   "rate": 0.8701,
+   "good": 47,
+   "faulty": 338,
+   "rate": 0.8779,
    "codes": 29
   },
   {
    "name": "nguyenquoccuong",
    "group": "VN_ES",
    "total": 461,
-   "good": 156,
-   "faulty": 305,
-   "rate": 0.6616,
+   "good": 154,
+   "faulty": 307,
+   "rate": 0.6659,
    "codes": 57
   },
   {
@@ -310,6 +310,15 @@ const WAREHOUSE_DATA = {
    "codes": 23
   },
   {
+   "name": "its_engineer 30",
+   "group": "VN_ITS",
+   "total": 1837,
+   "good": 1598,
+   "faulty": 239,
+   "rate": 0.1301,
+   "codes": 59
+  },
+  {
    "name": "huynguyen",
    "group": "VN_CCHNO Site Engineer",
    "total": 510,
@@ -326,15 +335,6 @@ const WAREHOUSE_DATA = {
    "faulty": 237,
    "rate": 0.9875,
    "codes": 2
-  },
-  {
-   "name": "its_engineer 30",
-   "group": "VN_ITS",
-   "total": 1836,
-   "good": 1599,
-   "faulty": 237,
-   "rate": 0.1291,
-   "codes": 59
   },
   {
    "name": "dongldbka",
@@ -382,6 +382,15 @@ const WAREHOUSE_DATA = {
    "codes": 55
   },
   {
+   "name": "miennam",
+   "group": "VN_EC",
+   "total": 1259,
+   "good": 1100,
+   "faulty": 159,
+   "rate": 0.1263,
+   "codes": 115
+  },
+  {
    "name": "minhmai",
    "group": "VN_CCHNO Site Engineer",
    "total": 395,
@@ -389,15 +398,6 @@ const WAREHOUSE_DATA = {
    "faulty": 159,
    "rate": 0.4025,
    "codes": 40
-  },
-  {
-   "name": "miennam",
-   "group": "VN_EC",
-   "total": 1264,
-   "good": 1107,
-   "faulty": 157,
-   "rate": 0.1242,
-   "codes": 116
   },
   {
    "name": "nguyenquach",
@@ -439,9 +439,9 @@ const WAREHOUSE_DATA = {
    "name": "phuocpham",
    "group": "VN_CCHCM Site Engineer",
    "total": 164,
-   "good": 36,
-   "faulty": 128,
-   "rate": 0.7805,
+   "good": 35,
+   "faulty": 129,
+   "rate": 0.7866,
    "codes": 21
   },
   {
@@ -492,10 +492,10 @@ const WAREHOUSE_DATA = {
   {
    "name": "tuandam",
    "group": "VN_CCHNO Site Engineer",
-   "total": 512,
-   "good": 393,
+   "total": 488,
+   "good": 369,
    "faulty": 119,
-   "rate": 0.2324,
+   "rate": 0.2439,
    "codes": 31
   },
   {
@@ -517,6 +517,15 @@ const WAREHOUSE_DATA = {
    "codes": 29
   },
   {
+   "name": "huyle",
+   "group": "VN_CCHNO Site Engineer",
+   "total": 284,
+   "good": 180,
+   "faulty": 104,
+   "rate": 0.3662,
+   "codes": 34
+  },
+  {
    "name": "longle",
    "group": "VN_CCHNO Site Engineer",
    "total": 925,
@@ -526,21 +535,12 @@ const WAREHOUSE_DATA = {
    "codes": 27
   },
   {
-   "name": "huyle",
-   "group": "VN_CCHNO Site Engineer",
-   "total": 284,
-   "good": 182,
-   "faulty": 102,
-   "rate": 0.3592,
-   "codes": 34
-  },
-  {
    "name": "toannguyen",
    "group": "VN_CCHNO Site Engineer",
    "total": 223,
-   "good": 121,
-   "faulty": 102,
-   "rate": 0.4574,
+   "good": 120,
+   "faulty": 103,
+   "rate": 0.4619,
    "codes": 44
   },
   {
@@ -569,10 +569,10 @@ const WAREHOUSE_DATA = {
    "month": 365,
    "week": 53,
    "good": 1,
-   "faulty": 734,
+   "faulty": 737,
    "inTransit": 5,
    "acct": 1,
-   "holders": 111,
+   "holders": 114,
    "cover": 0.1,
    "price": 541.81
   },
@@ -582,7 +582,7 @@ const WAREHOUSE_DATA = {
    "month": 134,
    "week": 31,
    "good": 34,
-   "faulty": 506,
+   "faulty": 504,
    "inTransit": 0,
    "acct": 21,
    "holders": 93,
@@ -620,12 +620,12 @@ const WAREHOUSE_DATA = {
    "name": "COREmini QT Screen (Excluded PCBA)",
    "month": 131,
    "week": 26,
-   "good": 78,
-   "faulty": 234,
+   "good": 77,
+   "faulty": 236,
    "inTransit": 0,
-   "acct": 34,
-   "holders": 86,
-   "cover": 17.9,
+   "acct": 33,
+   "holders": 87,
+   "cover": 17.6,
    "price": 150.43
   },
   {
@@ -634,10 +634,10 @@ const WAREHOUSE_DATA = {
    "month": 22,
    "week": 4,
    "good": 16,
-   "faulty": 242,
+   "faulty": 243,
    "inTransit": 0,
    "acct": 10,
-   "holders": 28,
+   "holders": 29,
    "cover": 21.8,
    "price": 985.88
   },
@@ -672,12 +672,12 @@ const WAREHOUSE_DATA = {
    "name": "CORE120 only QT screen",
    "month": 9,
    "week": 0,
-   "good": 9,
-   "faulty": 34,
+   "good": 8,
+   "faulty": 35,
    "inTransit": 0,
-   "acct": 7,
+   "acct": 6,
    "holders": 27,
-   "cover": 30.0,
+   "cover": 26.7,
    "price": 150.44
   },
   {
@@ -712,10 +712,10 @@ const WAREHOUSE_DATA = {
    "month": 37,
    "week": 12,
    "good": 69,
-   "faulty": 121,
+   "faulty": 122,
    "inTransit": 1,
    "acct": 44,
-   "holders": 73,
+   "holders": 74,
    "cover": 55.9,
    "price": 55.71
   },
@@ -738,10 +738,10 @@ const WAREHOUSE_DATA = {
    "month": 292,
    "week": 31,
    "good": 768,
-   "faulty": 11791,
+   "faulty": 11824,
    "inTransit": 0,
    "acct": 487,
-   "holders": 171,
+   "holders": 172,
    "cover": 78.9,
    "price": 9.57
   },
@@ -811,19 +811,6 @@ const WAREHOUSE_DATA = {
    "price": 26.9
   },
   {
-   "code": "13030000370",
-   "name": "DC Charging Cable - Core mini 60/80Kw",
-   "month": 14,
-   "week": 9,
-   "good": 98,
-   "faulty": 100,
-   "inTransit": 2,
-   "acct": 57,
-   "holders": 69,
-   "cover": 210.0,
-   "price": 221.43
-  },
-  {
    "code": "11020700192",
    "name": "QT Display Screen (include PCBA) - BSS 6 Slot",
    "month": 4,
@@ -831,10 +818,23 @@ const WAREHOUSE_DATA = {
    "good": 28,
    "faulty": 79,
    "inTransit": 0,
-   "acct": 24,
+   "acct": 22,
    "holders": 52,
    "cover": 210.0,
    "price": 110
+  },
+  {
+   "code": "13030000370",
+   "name": "DC Charging Cable - Core mini 60/80Kw",
+   "month": 14,
+   "week": 9,
+   "good": 99,
+   "faulty": 100,
+   "inTransit": 1,
+   "acct": 58,
+   "holders": 69,
+   "cover": 212.1,
+   "price": 221.43
   },
   {
    "code": "13010001238",
@@ -854,12 +854,12 @@ const WAREHOUSE_DATA = {
    "name": "DCMeter",
    "month": 26,
    "week": 0,
-   "good": 236,
-   "faulty": 350,
+   "good": 235,
+   "faulty": 351,
    "inTransit": 2,
-   "acct": 141,
+   "acct": 140,
    "holders": 114,
-   "cover": 272.3,
+   "cover": 271.2,
    "price": 30.39
   },
   {
@@ -945,12 +945,12 @@ const WAREHOUSE_DATA = {
    "name": "Slot Control Board - BSS 6/12 Slot",
    "month": 9,
    "week": 5,
-   "good": 1376,
-   "faulty": 284,
-   "inTransit": 14,
-   "acct": 633,
-   "holders": 162,
-   "cover": 4586.7,
+   "good": 1374,
+   "faulty": 287,
+   "inTransit": 12,
+   "acct": 631,
+   "holders": 161,
+   "cover": 4580.0,
    "price": 11.27
   },
   {
@@ -997,12 +997,12 @@ const WAREHOUSE_DATA = {
    "name": "Degson connector",
    "month": 2,
    "week": 1,
-   "good": 1324,
-   "faulty": 196,
+   "good": 1322,
+   "faulty": 198,
    "inTransit": 0,
-   "acct": 851,
+   "acct": 849,
    "holders": 120,
-   "cover": 19860.0,
+   "cover": 19830.0,
    "price": 10.82
   },
   {
@@ -1011,7 +1011,7 @@ const WAREHOUSE_DATA = {
    "month": 47,
    "week": 20,
    "good": 48859,
-   "faulty": 45,
+   "faulty": 44,
    "inTransit": 0,
    "acct": 23899,
    "holders": 33,
@@ -1036,37 +1036,37 @@ const WAREHOUSE_DATA = {
   {
    "code": "14020100103",
    "name": "Battery Compartment Lock - SJ gen3 | BSS",
-   "total": 12559,
+   "total": 12592,
    "good": 768,
-   "faulty": 11791,
-   "rate": 0.9388,
-   "value": 112856.72
+   "faulty": 11824,
+   "rate": 0.939,
+   "value": 113172.58
   },
   {
    "code": "14020100114",
    "name": "SK-Lock",
-   "total": 6518,
+   "total": 6531,
    "good": 0,
-   "faulty": 6518,
+   "faulty": 6531,
    "rate": 1.0,
    "value": null
   },
   {
    "code": "14060701674",
    "name": "Back plate - Shengjiu lock",
-   "total": 7508,
+   "total": 7538,
    "good": 2159,
-   "faulty": 5349,
-   "rate": 0.7124,
+   "faulty": 5379,
+   "rate": 0.7136,
    "value": null
   },
   {
    "code": "19140000023",
    "name": "BSS E Lock Module ZZ - BSS Gen 1",
-   "total": 4041,
-   "good": 2720,
-   "faulty": 1321,
-   "rate": 0.3269,
+   "total": 4008,
+   "good": 2678,
+   "faulty": 1330,
+   "rate": 0.3318,
    "value": null
   },
   {
@@ -1099,19 +1099,19 @@ const WAREHOUSE_DATA = {
   {
    "code": "13010000793",
    "name": "AD-DC Power Module - Core 60/120/150 Kw",
-   "total": 735,
+   "total": 738,
    "good": 1,
-   "faulty": 734,
+   "faulty": 737,
    "rate": 0.9986,
-   "value": 397691.69
+   "value": 399317.13
   },
   {
    "code": "13010001192",
    "name": "Estop Button - AC 7-22Kw",
-   "total": 854,
+   "total": 855,
    "good": 268,
-   "faulty": 586,
-   "rate": 0.6862,
+   "faulty": 587,
+   "rate": 0.6865,
    "value": null
   },
   {
@@ -1135,19 +1135,19 @@ const WAREHOUSE_DATA = {
   {
    "code": "12070000153",
    "name": "HV Core V2.8 - Core 60/80/120/150Kw",
-   "total": 540,
+   "total": 538,
    "good": 34,
-   "faulty": 506,
-   "rate": 0.937,
-   "value": 19734.72
+   "faulty": 504,
+   "rate": 0.9368,
+   "value": 19656.72
   },
   {
    "code": "12030000025",
    "name": "HV Core V2.7 - Core 60/80/120/150Kw",
-   "total": 422,
+   "total": 426,
    "good": 4,
-   "faulty": 418,
-   "rate": 0.9905,
+   "faulty": 422,
+   "rate": 0.9906,
    "value": null
   },
   {
@@ -1171,10 +1171,10 @@ const WAREHOUSE_DATA = {
   {
    "code": "13030000342",
    "name": "DC Charging Cable - 120 Kw",
-   "total": 391,
+   "total": 392,
    "good": 10,
-   "faulty": 381,
-   "rate": 0.9744,
+   "faulty": 382,
+   "rate": 0.9745,
    "value": null
   },
   {
@@ -1190,10 +1190,10 @@ const WAREHOUSE_DATA = {
    "code": "13010000357",
    "name": "DCMeter",
    "total": 586,
-   "good": 236,
-   "faulty": 350,
-   "rate": 0.5973,
-   "value": 10637.5
+   "good": 235,
+   "faulty": 351,
+   "rate": 0.599,
+   "value": 10667.89
   },
   {
    "code": "13010001423",
@@ -1205,6 +1205,15 @@ const WAREHOUSE_DATA = {
    "value": null
   },
   {
+   "code": "12070000231",
+   "name": "Slot Control Board - BSS 6/12 Slot",
+   "total": 1661,
+   "good": 1374,
+   "faulty": 287,
+   "rate": 0.1728,
+   "value": 3234.49
+  },
+  {
    "code": "12050000012",
    "name": "WIFI ETH V1.0",
    "total": 462,
@@ -1212,15 +1221,6 @@ const WAREHOUSE_DATA = {
    "faulty": 285,
    "rate": 0.6169,
    "value": null
-  },
-  {
-   "code": "12070000231",
-   "name": "Slot Control Board - BSS 6/12 Slot",
-   "total": 1660,
-   "good": 1376,
-   "faulty": 284,
-   "rate": 0.1711,
-   "value": 3200.68
   },
   {
    "code": "13010000941",
@@ -1260,9 +1260,9 @@ const WAREHOUSE_DATA = {
   }
  ],
  "faultyValue": {
-  "all": 1081205,
-  "acct": 843243,
-  "units": 20701,
+  "all": 1084647,
+  "acct": 846685,
+  "units": 20745,
   "codes": 41
  },
  "errParts": [
