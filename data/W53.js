@@ -28,33 +28,33 @@ const REPORT_DATA = {
  "clsEvcsW": [
   {
    "name": "Disclaim",
-   "qty": 136,
-   "share": 0.150442,
-   "rate": 0.004982
+   "qty": 141,
+   "share": 0.155973,
+   "rate": 0.005165
   },
   {
    "name": "HW",
-   "qty": 418,
-   "share": 0.462389,
-   "rate": 0.015312
+   "qty": 434,
+   "share": 0.480088,
+   "rate": 0.015898
   },
   {
    "name": "FW",
-   "qty": 180,
-   "share": 0.199115,
-   "rate": 0.006594
+   "qty": 185,
+   "share": 0.204646,
+   "rate": 0.006777
   },
   {
    "name": "Không tồn lỗi",
-   "qty": 90,
-   "share": 0.099558,
-   "rate": 0.003297
+   "qty": 97,
+   "share": 0.107301,
+   "rate": 0.003553
   },
   {
    "name": "Chưa phân loại",
-   "qty": 80,
-   "share": 0.088496,
-   "rate": 0.002931
+   "qty": 47,
+   "share": 0.051991,
+   "rate": 0.001722
   }
  ],
  "clsEvcsW_total": {
@@ -64,21 +64,21 @@ const REPORT_DATA = {
  "clsEvcsM": [
   {
    "name": "Disclaim",
-   "qty": 889,
-   "share": 0.154474,
-   "rate": 0.032565
+   "qty": 890,
+   "share": 0.154648,
+   "rate": 0.032602
   },
   {
    "name": "HW",
-   "qty": 2436,
-   "share": 0.423284,
-   "rate": 0.089234
+   "qty": 2438,
+   "share": 0.423632,
+   "rate": 0.089307
   },
   {
    "name": "FW",
-   "qty": 1274,
-   "share": 0.221373,
-   "rate": 0.046668
+   "qty": 1279,
+   "share": 0.222242,
+   "rate": 0.046852
   },
   {
    "name": "Không tồn lỗi",
@@ -88,9 +88,9 @@ const REPORT_DATA = {
   },
   {
    "name": "Chưa phân loại",
-   "qty": 267,
-   "share": 0.046394,
-   "rate": 0.009781
+   "qty": 259,
+   "share": 0.045004,
+   "rate": 0.009488
   }
  ],
  "clsEvcsM_total": {
@@ -100,33 +100,33 @@ const REPORT_DATA = {
  "clsBssW": [
   {
    "name": "Disclaim",
-   "qty": 344,
-   "share": 0.061715,
-   "rate": 0.010456
+   "qty": 351,
+   "share": 0.062971,
+   "rate": 0.010669
   },
   {
    "name": "HW",
-   "qty": 2678,
-   "share": 0.480445,
-   "rate": 0.081398
+   "qty": 2733,
+   "share": 0.490312,
+   "rate": 0.08307
   },
   {
    "name": "FW",
-   "qty": 1654,
-   "share": 0.296735,
-   "rate": 0.050274
+   "qty": 1704,
+   "share": 0.305705,
+   "rate": 0.051793
   },
   {
    "name": "Không tồn lỗi",
-   "qty": 299,
-   "share": 0.053642,
-   "rate": 0.009088
+   "qty": 325,
+   "share": 0.058306,
+   "rate": 0.009878
   },
   {
    "name": "Chưa phân loại",
-   "qty": 599,
-   "share": 0.107463,
-   "rate": 0.018207
+   "qty": 461,
+   "share": 0.082705,
+   "rate": 0.014012
   }
  ],
  "clsBssW_total": {
@@ -136,33 +136,33 @@ const REPORT_DATA = {
  "clsBssM": [
   {
    "name": "Disclaim",
-   "qty": 1498,
-   "share": 0.069707,
-   "rate": 0.045532
+   "qty": 1497,
+   "share": 0.06966,
+   "rate": 0.045502
   },
   {
    "name": "HW",
-   "qty": 11247,
-   "share": 0.52336,
-   "rate": 0.341854
+   "qty": 11251,
+   "share": 0.523546,
+   "rate": 0.341976
   },
   {
    "name": "FW",
-   "qty": 6074,
-   "share": 0.282643,
-   "rate": 0.18462
+   "qty": 6082,
+   "share": 0.283015,
+   "rate": 0.184863
   },
   {
    "name": "Không tồn lỗi",
-   "qty": 1741,
-   "share": 0.081014,
-   "rate": 0.052918
+   "qty": 1749,
+   "share": 0.081387,
+   "rate": 0.053161
   },
   {
    "name": "Chưa phân loại",
-   "qty": 930,
-   "share": 0.043276,
-   "rate": 0.028267
+   "qty": 911,
+   "share": 0.042392,
+   "rate": 0.02769
   }
  ],
  "clsBssM_total": {
@@ -172,18 +172,18 @@ const REPORT_DATA = {
  "disEvcsW": [
   {
    "name": "Hạ tầng điện/mạng internet",
-   "qty": 107,
-   "share": 0.786765
+   "qty": 110,
+   "share": 0.780142
   },
   {
    "name": "Vệ sinh/bảo dưỡng",
    "qty": 5,
-   "share": 0.036765
+   "share": 0.035461
   },
   {
    "name": "Nhả nút dừng khẩn cấp",
    "qty": 3,
-   "share": 0.022059
+   "share": 0.021277
   },
   {
    "name": "Chưa lắp đặt/nghiệm thu",
@@ -198,44 +198,44 @@ const REPORT_DATA = {
   {
    "name": "Lỗi thao tác người dùng",
    "qty": 6,
-   "share": 0.044118
+   "share": 0.042553
   },
   {
    "name": "Móp, vỡ, trày xước, đâm đụng",
-   "qty": 3,
-   "share": 0.022059
+   "qty": 4,
+   "share": 0.028369
   },
   {
    "name": "Không phát hiện lỗi",
    "qty": 2,
-   "share": 0.014706
+   "share": 0.014184
   },
   {
    "name": "Trùng lặp/sai thông tin",
-   "qty": 8,
-   "share": 0.058824
+   "qty": 9,
+   "share": 0.06383
   },
   {
    "name": "Lý do khác",
    "qty": 2,
-   "share": 0.014706
+   "share": 0.014184
   }
  ],
  "disEvcsM": [
   {
    "name": "Hạ tầng điện/mạng internet",
-   "qty": 699,
-   "share": 0.786277
+   "qty": 700,
+   "share": 0.786517
   },
   {
    "name": "Vệ sinh/bảo dưỡng",
    "qty": 15,
-   "share": 0.016873
+   "share": 0.016854
   },
   {
    "name": "Nhả nút dừng khẩn cấp",
    "qty": 29,
-   "share": 0.032621
+   "share": 0.032584
   },
   {
    "name": "Chưa lắp đặt/nghiệm thu",
@@ -250,39 +250,39 @@ const REPORT_DATA = {
   {
    "name": "Lỗi thao tác người dùng",
    "qty": 31,
-   "share": 0.034871
+   "share": 0.034831
   },
   {
    "name": "Móp, vỡ, trày xước, đâm đụng",
    "qty": 14,
-   "share": 0.015748
+   "share": 0.01573
   },
   {
    "name": "Không phát hiện lỗi",
    "qty": 14,
-   "share": 0.015748
+   "share": 0.01573
   },
   {
    "name": "Trùng lặp/sai thông tin",
    "qty": 77,
-   "share": 0.086614
+   "share": 0.086517
   },
   {
    "name": "Lý do khác",
    "qty": 10,
-   "share": 0.011249
+   "share": 0.011236
   }
  ],
  "disBssW": [
   {
    "name": "Hạ tầng điện/mạng internet",
    "qty": 290,
-   "share": 0.843023
+   "share": 0.826211
   },
   {
    "name": "Vệ sinh/bảo dưỡng",
    "qty": 12,
-   "share": 0.034884
+   "share": 0.034188
   },
   {
    "name": "Nhả nút dừng khẩn cấp",
@@ -301,40 +301,40 @@ const REPORT_DATA = {
   },
   {
    "name": "Lỗi thao tác người dùng",
-   "qty": 22,
-   "share": 0.063953
+   "qty": 28,
+   "share": 0.079772
   },
   {
    "name": "Móp, vỡ, trày xước, đâm đụng",
    "qty": 2,
-   "share": 0.005814
+   "share": 0.005698
   },
   {
    "name": "Không phát hiện lỗi",
    "qty": 2,
-   "share": 0.005814
+   "share": 0.005698
   },
   {
    "name": "Trùng lặp/sai thông tin",
-   "qty": 12,
-   "share": 0.034884
+   "qty": 13,
+   "share": 0.037037
   },
   {
    "name": "Lý do khác",
    "qty": 4,
-   "share": 0.011628
+   "share": 0.011396
   }
  ],
  "disBssM": [
   {
    "name": "Hạ tầng điện/mạng internet",
-   "qty": 1188,
-   "share": 0.793057
+   "qty": 1187,
+   "share": 0.792919
   },
   {
    "name": "Vệ sinh/bảo dưỡng",
    "qty": 76,
-   "share": 0.050734
+   "share": 0.050768
   },
   {
    "name": "Nhả nút dừng khẩn cấp",
@@ -344,57 +344,57 @@ const REPORT_DATA = {
   {
    "name": "Chưa lắp đặt/nghiệm thu",
    "qty": 3,
-   "share": 0.002003
+   "share": 0.002004
   },
   {
    "name": "Tắt nguồn/ngắt CB",
    "qty": 3,
-   "share": 0.002003
+   "share": 0.002004
   },
   {
    "name": "Lỗi thao tác người dùng",
    "qty": 89,
-   "share": 0.059413
+   "share": 0.059452
   },
   {
    "name": "Móp, vỡ, trày xước, đâm đụng",
    "qty": 22,
-   "share": 0.014686
+   "share": 0.014696
   },
   {
    "name": "Không phát hiện lỗi",
    "qty": 24,
-   "share": 0.016021
+   "share": 0.016032
   },
   {
    "name": "Trùng lặp/sai thông tin",
    "qty": 81,
-   "share": 0.054072
+   "share": 0.054108
   },
   {
    "name": "Lý do khác",
    "qty": 12,
-   "share": 0.008011
+   "share": 0.008016
   }
  ],
  "failEvcsW": [
   {
    "model": "AC",
    "onService": 8051,
-   "failed": 106,
-   "failRate": 0.013166,
-   "tickets": 109,
-   "ticketsPerUnit": 0.013539,
-   "freq": 1.028302
+   "failed": 105,
+   "failRate": 0.013042,
+   "tickets": 107,
+   "ticketsPerUnit": 0.01329,
+   "freq": 1.019048
   },
   {
    "model": "Core",
    "onService": 3791,
-   "failed": 163,
-   "failRate": 0.042997,
-   "tickets": 178,
-   "ticketsPerUnit": 0.046953,
-   "freq": 1.092025
+   "failed": 160,
+   "failRate": 0.042205,
+   "tickets": 175,
+   "ticketsPerUnit": 0.046162,
+   "freq": 1.09375
   },
   {
    "model": "Coremini",
@@ -426,11 +426,11 @@ const REPORT_DATA = {
   {
    "model": "Total",
    "onService": 27299,
-   "failed": 700,
-   "failRate": 0.025642,
-   "tickets": 768,
-   "ticketsPerUnit": 0.028133,
-   "freq": 1.097143
+   "failed": 696,
+   "failRate": 0.025495,
+   "tickets": 763,
+   "ticketsPerUnit": 0.02795,
+   "freq": 1.096264
   }
  ],
  "failEvcsM": [
@@ -439,9 +439,9 @@ const REPORT_DATA = {
    "onService": 8051,
    "failed": 539,
    "failRate": 0.066948,
-   "tickets": 643,
-   "ticketsPerUnit": 0.079866,
-   "freq": 1.19295
+   "tickets": 642,
+   "ticketsPerUnit": 0.079742,
+   "freq": 1.191095
   },
   {
    "model": "Core",
@@ -484,20 +484,20 @@ const REPORT_DATA = {
    "onService": 27299,
    "failed": 3418,
    "failRate": 0.125206,
-   "tickets": 4866,
-   "ticketsPerUnit": 0.178248,
-   "freq": 1.42364
+   "tickets": 4865,
+   "ticketsPerUnit": 0.178212,
+   "freq": 1.423347
   }
  ],
  "failBssW": [
   {
    "model": "BSS-06",
    "onService": 23316,
-   "failed": 2904,
-   "failRate": 0.12455,
-   "tickets": 3469,
-   "ticketsPerUnit": 0.148782,
-   "freq": 1.194559
+   "failed": 2896,
+   "failRate": 0.124207,
+   "tickets": 3462,
+   "ticketsPerUnit": 0.148482,
+   "freq": 1.195442
   },
   {
    "model": "BSS-12",
@@ -511,40 +511,40 @@ const REPORT_DATA = {
   {
    "model": "Total",
    "onService": 32900,
-   "failed": 4394,
-   "failRate": 0.133556,
-   "tickets": 5230,
-   "ticketsPerUnit": 0.158967,
-   "freq": 1.190259
+   "failed": 4386,
+   "failRate": 0.133313,
+   "tickets": 5223,
+   "ticketsPerUnit": 0.158754,
+   "freq": 1.190834
   }
  ],
  "failBssM": [
   {
    "model": "BSS-06",
    "onService": 23316,
-   "failed": 9434,
-   "failRate": 0.404615,
-   "tickets": 13637,
-   "ticketsPerUnit": 0.584877,
-   "freq": 1.445516
+   "failed": 9437,
+   "failRate": 0.404744,
+   "tickets": 13640,
+   "ticketsPerUnit": 0.585006,
+   "freq": 1.445375
   },
   {
    "model": "BSS-12",
    "onService": 9584,
-   "failed": 4136,
-   "failRate": 0.431553,
-   "tickets": 6355,
-   "ticketsPerUnit": 0.663084,
-   "freq": 1.536509
+   "failed": 4135,
+   "failRate": 0.431448,
+   "tickets": 6353,
+   "ticketsPerUnit": 0.662876,
+   "freq": 1.536397
   },
   {
    "model": "Total",
    "onService": 32900,
-   "failed": 13570,
-   "failRate": 0.412462,
-   "tickets": 19992,
-   "ticketsPerUnit": 0.60766,
-   "freq": 1.47325
+   "failed": 13572,
+   "failRate": 0.412523,
+   "tickets": 19993,
+   "ticketsPerUnit": 0.60769,
+   "freq": 1.473106
   }
  ],
  "trendEvcs": {
@@ -562,8 +562,8 @@ const REPORT_DATA = {
     139,
     184,
     149,
-    142,
-    109
+    141,
+    107
    ],
    [
     228,
@@ -572,7 +572,7 @@ const REPORT_DATA = {
     282,
     236,
     169,
-    178
+    175
    ],
    [
     435,
@@ -609,8 +609,8 @@ const REPORT_DATA = {
     0.01652,
     0.021488,
     0.018259,
-    0.017265,
-    0.013166
+    0.017141,
+    0.013042
    ],
    [
     0.052493,
@@ -619,7 +619,7 @@ const REPORT_DATA = {
     0.061725,
     0.053548,
     0.040623,
-    0.042997
+    0.042205
    ],
    [
     0.082676,
@@ -656,8 +656,8 @@ const REPORT_DATA = {
     133,
     173,
     147,
-    139,
-    106
+    138,
+    105
    ],
    [
     199,
@@ -666,7 +666,7 @@ const REPORT_DATA = {
     234,
     203,
     154,
-    163
+    160
    ],
    [
     367,
@@ -703,8 +703,8 @@ const REPORT_DATA = {
     1.045113,
     1.063584,
     1.013605,
-    1.021583,
-    1.028302
+    1.021739,
+    1.019048
    ],
    [
     1.145729,
@@ -713,7 +713,7 @@ const REPORT_DATA = {
     1.205128,
     1.162562,
     1.097403,
-    1.092025
+    1.09375
    ],
    [
     1.185286,
@@ -750,8 +750,8 @@ const REPORT_DATA = {
     0.017265,
     0.022854,
     0.018507,
-    0.017638,
-    0.013539
+    0.017513,
+    0.01329
    ],
    [
     0.060142,
@@ -760,7 +760,7 @@ const REPORT_DATA = {
     0.074387,
     0.062253,
     0.044579,
-    0.046953
+    0.046162
    ],
    [
     0.097995,
@@ -802,16 +802,16 @@ const REPORT_DATA = {
     3152,
     2571,
     3370,
-    3549,
-    3307,
-    3469
+    3550,
+    3308,
+    3462
    ],
    [
     1320,
     1277,
     1152,
     1597,
-    1598,
+    1596,
     1543,
     1761
    ]
@@ -822,17 +822,17 @@ const REPORT_DATA = {
     0.111168,
     0.094442,
     0.122963,
-    0.135229,
-    0.127723,
-    0.12455
+    0.135272,
+    0.127766,
+    0.124207
    ],
    [
     0.118635,
     0.110392,
     0.100376,
     0.143781,
-    0.147329,
-    0.143677,
+    0.14712,
+    0.143573,
     0.155467
    ]
   ],
@@ -842,17 +842,17 @@ const REPORT_DATA = {
     2592,
     2202,
     2867,
-    3153,
-    2978,
-    2904
+    3154,
+    2979,
+    2896
    ],
    [
     1137,
     1058,
     962,
     1378,
-    1412,
-    1377,
+    1410,
+    1376,
     1490
    ]
   ],
@@ -862,17 +862,17 @@ const REPORT_DATA = {
     1.216049,
     1.167575,
     1.175445,
-    1.125595,
-    1.110477,
-    1.194559
+    1.125555,
+    1.11044,
+    1.195442
    ],
    [
     1.16095,
     1.206994,
     1.197505,
     1.158926,
-    1.131728,
-    1.120552,
+    1.131915,
+    1.121366,
     1.181879
    ]
   ],
@@ -882,16 +882,16 @@ const REPORT_DATA = {
     0.135186,
     0.110268,
     0.144536,
-    0.152213,
-    0.141834,
-    0.148782
+    0.152256,
+    0.141877,
+    0.148482
    ],
    [
     0.13773,
     0.133243,
     0.1202,
     0.166632,
-    0.166736,
+    0.166528,
     0.160997,
     0.183744
    ]
@@ -1326,10 +1326,10 @@ const REPORT_DATA = {
  "slaEvcsW": [
   {
    "status": "Appointment",
-   "total": 79,
-   "ontime": 35,
-   "overdue": 44,
-   "share": 0.063492
+   "total": 60,
+   "ontime": 21,
+   "overdue": 39,
+   "share": 0.055398
   },
   {
    "status": "Close rejected",
@@ -1347,22 +1347,22 @@ const REPORT_DATA = {
   },
   {
    "status": "Open",
-   "total": 85,
-   "ontime": 65,
-   "overdue": 20,
-   "share": 0.02886
+   "total": 43,
+   "ontime": 30,
+   "overdue": 13,
+   "share": 0.018466
   },
   {
    "status": "Pending closure",
-   "total": 66,
-   "ontime": 64,
-   "overdue": 2,
-   "share": 0.002886
+   "total": 100,
+   "ontime": 96,
+   "overdue": 4,
+   "share": 0.005682
   },
   {
    "status": "Pending for ASP close",
-   "total": 3,
-   "ontime": 3,
+   "total": 4,
+   "ontime": 4,
    "overdue": 0,
    "share": 0.0
   },
@@ -1382,17 +1382,17 @@ const REPORT_DATA = {
   },
   {
    "status": "Pending for local team close",
-   "total": 450,
-   "ontime": 410,
-   "overdue": 40,
-   "share": 0.05772
+   "total": 480,
+   "ontime": 426,
+   "overdue": 54,
+   "share": 0.076705
   },
   {
    "status": "Pending for others",
-   "total": 4,
-   "ontime": 2,
-   "overdue": 2,
-   "share": 0.002886
+   "total": 8,
+   "ontime": 5,
+   "overdue": 3,
+   "share": 0.004261
   },
   {
    "status": "Pending for RCA report",
@@ -1410,61 +1410,61 @@ const REPORT_DATA = {
   },
   {
    "status": "Pending for spare parts",
-   "total": 6,
+   "total": 9,
    "ontime": 6,
-   "overdue": 0,
-   "share": 0.0
+   "overdue": 3,
+   "share": 0.004261
   },
   {
    "status": "Grand total",
-   "total": 693,
-   "ontime": 585,
-   "overdue": 108,
-   "share": 0.155844
+   "total": 704,
+   "ontime": 588,
+   "overdue": 116,
+   "share": 0.164773
   }
  ],
  "slaEvcsM": [
   {
    "status": "Appointment",
-   "total": 60,
-   "ontime": 22,
-   "overdue": 38,
-   "share": 0.007965
+   "total": 51,
+   "ontime": 19,
+   "overdue": 32,
+   "share": 0.006663
   },
   {
    "status": "Close rejected",
    "total": 4,
    "ontime": 2,
    "overdue": 2,
-   "share": 0.000419
+   "share": 0.000416
   },
   {
    "status": "Closed",
    "total": 182,
    "ontime": 179,
    "overdue": 3,
-   "share": 0.000629
+   "share": 0.000625
   },
   {
    "status": "Open",
-   "total": 47,
-   "ontime": 30,
-   "overdue": 17,
-   "share": 0.003563
+   "total": 49,
+   "ontime": 28,
+   "overdue": 21,
+   "share": 0.004372
   },
   {
    "status": "Pending closure",
-   "total": 3485,
-   "ontime": 3164,
-   "overdue": 321,
-   "share": 0.067281
+   "total": 3490,
+   "ontime": 3168,
+   "overdue": 322,
+   "share": 0.067041
   },
   {
    "status": "Pending for ASP close",
    "total": 6,
-   "ontime": 4,
-   "overdue": 2,
-   "share": 0.000419
+   "ontime": 5,
+   "overdue": 1,
+   "share": 0.000208
   },
   {
    "status": "Pending for client verification",
@@ -1482,17 +1482,17 @@ const REPORT_DATA = {
   },
   {
    "status": "Pending for local team close",
-   "total": 957,
-   "ontime": 776,
-   "overdue": 181,
-   "share": 0.037938
+   "total": 988,
+   "ontime": 782,
+   "overdue": 206,
+   "share": 0.04289
   },
   {
    "status": "Pending for others",
-   "total": 3,
-   "ontime": 1,
-   "overdue": 2,
-   "share": 0.000419
+   "total": 6,
+   "ontime": 5,
+   "overdue": 1,
+   "share": 0.000208
   },
   {
    "status": "Pending for RCA report",
@@ -1511,25 +1511,25 @@ const REPORT_DATA = {
   {
    "status": "Pending for spare parts",
    "total": 26,
-   "ontime": 11,
-   "overdue": 15,
-   "share": 0.003144
+   "ontime": 10,
+   "overdue": 16,
+   "share": 0.003331
   },
   {
    "status": "Grand total",
-   "total": 4771,
-   "ontime": 4190,
-   "overdue": 581,
-   "share": 0.121777
+   "total": 4803,
+   "ontime": 4199,
+   "overdue": 604,
+   "share": 0.125755
   }
  ],
  "slaBssW": [
   {
    "status": "Appointment",
-   "total": 134,
-   "ontime": 39,
-   "overdue": 95,
-   "share": 0.117866
+   "total": 118,
+   "ontime": 34,
+   "overdue": 84,
+   "share": 0.136808
   },
   {
    "status": "Close rejected",
@@ -1547,24 +1547,24 @@ const REPORT_DATA = {
   },
   {
    "status": "Open",
-   "total": 539,
-   "ontime": 378,
-   "overdue": 161,
-   "share": 0.199752
+   "total": 345,
+   "ontime": 198,
+   "overdue": 147,
+   "share": 0.239414
   },
   {
    "status": "Pending closure",
-   "total": 47,
-   "ontime": 46,
-   "overdue": 1,
-   "share": 0.001241
+   "total": 53,
+   "ontime": 51,
+   "overdue": 2,
+   "share": 0.003257
   },
   {
    "status": "Pending for ASP close",
-   "total": 10,
-   "ontime": 6,
-   "overdue": 4,
-   "share": 0.004963
+   "total": 11,
+   "ontime": 10,
+   "overdue": 1,
+   "share": 0.001629
   },
   {
    "status": "Pending for client verification",
@@ -1582,17 +1582,17 @@ const REPORT_DATA = {
   },
   {
    "status": "Pending for local team close",
-   "total": 36,
-   "ontime": 31,
-   "overdue": 5,
-   "share": 0.006203
+   "total": 42,
+   "ontime": 36,
+   "overdue": 6,
+   "share": 0.009772
   },
   {
    "status": "Pending for others",
-   "total": 32,
-   "ontime": 26,
-   "overdue": 6,
-   "share": 0.007444
+   "total": 36,
+   "ontime": 29,
+   "overdue": 7,
+   "share": 0.011401
   },
   {
    "status": "Pending for RCA report",
@@ -1610,26 +1610,26 @@ const REPORT_DATA = {
   },
   {
    "status": "Pending for spare parts",
-   "total": 8,
+   "total": 9,
    "ontime": 2,
-   "overdue": 6,
-   "share": 0.007444
+   "overdue": 7,
+   "share": 0.011401
   },
   {
    "status": "Grand total",
-   "total": 806,
-   "ontime": 528,
-   "overdue": 278,
-   "share": 0.344913
+   "total": 614,
+   "ontime": 360,
+   "overdue": 254,
+   "share": 0.413681
   }
  ],
  "slaBssM": [
   {
    "status": "Appointment",
-   "total": 131,
-   "ontime": 43,
-   "overdue": 88,
-   "share": 0.02847
+   "total": 111,
+   "ontime": 37,
+   "overdue": 74,
+   "share": 0.024774
   },
   {
    "status": "Close rejected",
@@ -1647,24 +1647,24 @@ const REPORT_DATA = {
   },
   {
    "status": "Open",
-   "total": 463,
-   "ontime": 272,
-   "overdue": 191,
-   "share": 0.061792
+   "total": 363,
+   "ontime": 190,
+   "overdue": 173,
+   "share": 0.057918
   },
   {
    "status": "Pending closure",
-   "total": 2228,
-   "ontime": 2137,
+   "total": 2231,
+   "ontime": 2140,
    "overdue": 91,
-   "share": 0.02944
+   "share": 0.030465
   },
   {
    "status": "Pending for ASP close",
-   "total": 47,
-   "ontime": 40,
+   "total": 45,
+   "ontime": 38,
    "overdue": 7,
-   "share": 0.002265
+   "share": 0.002343
   },
   {
    "status": "Pending for client verification",
@@ -1682,17 +1682,17 @@ const REPORT_DATA = {
   },
   {
    "status": "Pending for local team close",
-   "total": 156,
-   "ontime": 132,
-   "overdue": 24,
-   "share": 0.007764
+   "total": 173,
+   "ontime": 144,
+   "overdue": 29,
+   "share": 0.009709
   },
   {
    "status": "Pending for others",
-   "total": 27,
+   "total": 28,
    "ontime": 18,
-   "overdue": 9,
-   "share": 0.002912
+   "overdue": 10,
+   "share": 0.003348
   },
   {
    "status": "Pending for RCA report",
@@ -1710,43 +1710,43 @@ const REPORT_DATA = {
   },
   {
    "status": "Pending for spare parts",
-   "total": 33,
-   "ontime": 5,
-   "overdue": 28,
-   "share": 0.009059
+   "total": 30,
+   "ontime": 4,
+   "overdue": 26,
+   "share": 0.008704
   },
   {
    "status": "Grand total",
-   "total": 3091,
-   "ontime": 2653,
-   "overdue": 438,
-   "share": 0.141702
+   "total": 2987,
+   "ontime": 2577,
+   "overdue": 410,
+   "share": 0.137261
   }
  ],
  "resEvcsW": [
   {
    "res": "At ASP resource",
-   "total": 617,
-   "ontime": 513,
-   "overdue": 104,
-   "rate": 0.168558,
-   "share": 0.150072
+   "total": 587,
+   "ontime": 481,
+   "overdue": 106,
+   "rate": 0.180579,
+   "share": 0.150568
   },
   {
    "res": "At CCVN resource",
-   "total": 66,
-   "ontime": 64,
-   "overdue": 2,
-   "rate": 0.030303,
-   "share": 0.002886
+   "total": 100,
+   "ontime": 96,
+   "overdue": 4,
+   "rate": 0.04,
+   "share": 0.005682
   },
   {
    "res": "At sparepart resource",
-   "total": 6,
+   "total": 9,
    "ontime": 6,
-   "overdue": 0,
-   "rate": 0.0,
-   "share": 0.0
+   "overdue": 3,
+   "rate": 0.333333,
+   "share": 0.004261
   },
   {
    "res": "At firmware resource",
@@ -1758,45 +1758,45 @@ const REPORT_DATA = {
   },
   {
    "res": "At VOMS system",
-   "total": 4,
-   "ontime": 2,
-   "overdue": 2,
-   "rate": 0.5,
-   "share": 0.002886
+   "total": 8,
+   "ontime": 5,
+   "overdue": 3,
+   "rate": 0.375,
+   "share": 0.004261
   },
   {
    "res": "Grand total",
-   "total": 693,
-   "ontime": 585,
-   "overdue": 108,
-   "rate": 0.155844,
-   "share": 0.155844
+   "total": 704,
+   "ontime": 588,
+   "overdue": 116,
+   "rate": 0.164773,
+   "share": 0.164773
   }
  ],
  "resEvcsM": [
   {
    "res": "At ASP resource",
-   "total": 1074,
-   "ontime": 834,
-   "overdue": 240,
-   "rate": 0.223464,
-   "share": 0.050304
+   "total": 1098,
+   "ontime": 836,
+   "overdue": 262,
+   "rate": 0.238616,
+   "share": 0.054549
   },
   {
    "res": "At CCVN resource",
-   "total": 3668,
-   "ontime": 3344,
-   "overdue": 324,
-   "rate": 0.088332,
-   "share": 0.06791
+   "total": 3673,
+   "ontime": 3348,
+   "overdue": 325,
+   "rate": 0.088484,
+   "share": 0.067666
   },
   {
    "res": "At sparepart resource",
    "total": 26,
-   "ontime": 11,
-   "overdue": 15,
-   "rate": 0.576923,
-   "share": 0.003144
+   "ontime": 10,
+   "overdue": 16,
+   "rate": 0.615385,
+   "share": 0.003331
   },
   {
    "res": "At firmware resource",
@@ -1808,45 +1808,45 @@ const REPORT_DATA = {
   },
   {
    "res": "At VOMS system",
-   "total": 3,
-   "ontime": 1,
-   "overdue": 2,
-   "rate": 0.666667,
-   "share": 0.000419
+   "total": 6,
+   "ontime": 5,
+   "overdue": 1,
+   "rate": 0.166667,
+   "share": 0.000208
   },
   {
    "res": "Grand total",
-   "total": 4771,
-   "ontime": 4190,
-   "overdue": 581,
-   "rate": 0.121777,
-   "share": 0.121777
+   "total": 4803,
+   "ontime": 4199,
+   "overdue": 604,
+   "rate": 0.125755,
+   "share": 0.125755
   }
  ],
  "resBssW": [
   {
    "res": "At ASP resource",
-   "total": 719,
-   "ontime": 454,
-   "overdue": 265,
-   "rate": 0.368567,
-   "share": 0.328784
+   "total": 516,
+   "ontime": 278,
+   "overdue": 238,
+   "rate": 0.46124,
+   "share": 0.387622
   },
   {
    "res": "At CCVN resource",
-   "total": 47,
-   "ontime": 46,
-   "overdue": 1,
-   "rate": 0.021277,
-   "share": 0.001241
+   "total": 53,
+   "ontime": 51,
+   "overdue": 2,
+   "rate": 0.037736,
+   "share": 0.003257
   },
   {
    "res": "At sparepart resource",
-   "total": 8,
+   "total": 9,
    "ontime": 2,
-   "overdue": 6,
-   "rate": 0.75,
-   "share": 0.007444
+   "overdue": 7,
+   "rate": 0.777778,
+   "share": 0.011401
   },
   {
    "res": "At firmware resource",
@@ -1858,45 +1858,45 @@ const REPORT_DATA = {
   },
   {
    "res": "At VOMS system",
-   "total": 32,
-   "ontime": 26,
-   "overdue": 6,
-   "rate": 0.1875,
-   "share": 0.007444
+   "total": 36,
+   "ontime": 29,
+   "overdue": 7,
+   "rate": 0.194444,
+   "share": 0.011401
   },
   {
    "res": "Grand total",
-   "total": 806,
-   "ontime": 528,
-   "overdue": 278,
-   "rate": 0.344913,
-   "share": 0.344913
+   "total": 614,
+   "ontime": 360,
+   "overdue": 254,
+   "rate": 0.413681,
+   "share": 0.413681
   }
  ],
  "resBssM": [
   {
    "res": "At ASP resource",
-   "total": 797,
-   "ontime": 487,
-   "overdue": 310,
-   "rate": 0.388959,
-   "share": 0.100291
+   "total": 692,
+   "ontime": 409,
+   "overdue": 283,
+   "rate": 0.40896,
+   "share": 0.094744
   },
   {
    "res": "At CCVN resource",
-   "total": 2234,
-   "ontime": 2143,
+   "total": 2237,
+   "ontime": 2146,
    "overdue": 91,
-   "rate": 0.040734,
-   "share": 0.02944
+   "rate": 0.040679,
+   "share": 0.030465
   },
   {
    "res": "At sparepart resource",
-   "total": 33,
-   "ontime": 5,
-   "overdue": 28,
-   "rate": 0.848485,
-   "share": 0.009059
+   "total": 30,
+   "ontime": 4,
+   "overdue": 26,
+   "rate": 0.866667,
+   "share": 0.008704
   },
   {
    "res": "At firmware resource",
@@ -1908,19 +1908,19 @@ const REPORT_DATA = {
   },
   {
    "res": "At VOMS system",
-   "total": 27,
+   "total": 28,
    "ontime": 18,
-   "overdue": 9,
-   "rate": 0.333333,
-   "share": 0.002912
+   "overdue": 10,
+   "rate": 0.357143,
+   "share": 0.003348
   },
   {
    "res": "Grand total",
-   "total": 3091,
-   "ontime": 2653,
-   "overdue": 438,
-   "rate": 0.141702,
-   "share": 0.141702
+   "total": 2987,
+   "ontime": 2577,
+   "overdue": 410,
+   "rate": 0.137261,
+   "share": 0.137261
   }
  ],
  "aspEvcs": {
@@ -1993,10 +1993,10 @@ const REPORT_DATA = {
     31,
     53,
     32,
-    28,
-    29,
-    38,
-    40
+    32,
+    32,
+    40,
+    48
    ],
    [
     14,
@@ -2004,25 +2004,25 @@ const REPORT_DATA = {
     15,
     12,
     15,
-    21,
-    22
+    23,
+    25
    ],
    [
     21,
     30,
     33,
-    15,
-    4,
+    17,
+    5,
     7,
-    12
+    13
    ],
    [
     65,
     96,
     87,
     91,
-    77,
-    68,
+    76,
+    69,
     43
    ],
    [
@@ -2032,7 +2032,7 @@ const REPORT_DATA = {
     13,
     14,
     20,
-    15
+    16
    ],
    [
     0,
@@ -2049,10 +2049,10 @@ const REPORT_DATA = {
     0.088825,
     0.126492,
     0.086721,
-    0.070352,
-    0.105839,
-    0.14786,
-    0.196078
+    0.080402,
+    0.116788,
+    0.155642,
+    0.235294
    ],
    [
     0.043344,
@@ -2060,25 +2060,25 @@ const REPORT_DATA = {
     0.058594,
     0.034884,
     0.051546,
-    0.074468,
-    0.095652
+    0.08156,
+    0.108696
    ],
    [
     0.107692,
     0.120482,
     0.152778,
-    0.068807,
-    0.02381,
+    0.077982,
+    0.029762,
     0.045455,
-    0.102564
+    0.111111
    ],
    [
     0.153302,
     0.2,
     0.25,
     0.212617,
-    0.231231,
-    0.243728,
+    0.228228,
+    0.247312,
     0.218274
    ],
    [
@@ -2088,7 +2088,7 @@ const REPORT_DATA = {
     0.051793,
     0.065116,
     0.101523,
-    0.096154
+    0.102564
    ],
    [
     0,
@@ -2171,46 +2171,46 @@ const REPORT_DATA = {
     66,
     38,
     33,
-    38,
-    45,
-    56,
-    88
+    54,
+    54,
+    60,
+    112
    ],
    [
     144,
     83,
     57,
-    82,
+    83,
     81,
-    72,
-    99
+    76,
+    97
    ],
    [
     165,
-    72,
+    73,
     91,
-    46,
-    26,
+    73,
+    34,
     37,
-    56
+    47
    ],
    [
     62,
     66,
     72,
-    62,
+    61,
     90,
     60,
-    50
+    53
    ],
    [
     252,
     179,
     168,
-    192,
     197,
-    218,
-    161
+    198,
+    219,
+    174
    ],
    [
     0,
@@ -2227,46 +2227,46 @@ const REPORT_DATA = {
     0.077374,
     0.046173,
     0.041353,
-    0.035782,
-    0.043062,
-    0.055281,
-    0.068376
+    0.050847,
+    0.051675,
+    0.05923,
+    0.087024
    ],
    [
     0.154011,
     0.081373,
     0.072983,
-    0.077213,
+    0.078154,
     0.082907,
-    0.070936,
-    0.088
+    0.074877,
+    0.086222
    ],
    [
     0.255023,
-    0.118616,
+    0.120264,
     0.164855,
-    0.055489,
-    0.032995,
+    0.088058,
+    0.043147,
     0.059486,
-    0.076712
+    0.064384
    ],
    [
     0.07888,
     0.065411,
     0.076514,
-    0.054054,
+    0.053182,
     0.074074,
     0.058766,
-    0.049456
+    0.052423
    ],
    [
     0.167331,
     0.12887,
     0.164384,
-    0.151181,
-    0.133741,
-    0.146407,
-    0.1133
+    0.155118,
+    0.13442,
+    0.147079,
+    0.122449
    ],
    [
     0,
@@ -2420,18 +2420,18 @@ const REPORT_DATA = {
     76,
     64,
     83,
-    74,
+    73,
     66,
-    32
+    33
    ],
    [
     4,
     15,
     18,
-    7,
+    8,
     10,
     6,
-    13
+    17
    ],
    [
     23,
@@ -2439,8 +2439,8 @@ const REPORT_DATA = {
     21,
     22,
     13,
-    19,
-    18
+    20,
+    21
    ],
    [
     19,
@@ -2449,16 +2449,16 @@ const REPORT_DATA = {
     8,
     2,
     4,
-    8
+    10
    ],
    [
     15,
     18,
     6,
-    1,
-    4,
-    13,
-    10
+    6,
+    8,
+    15,
+    13
    ],
    [
     9,
@@ -2467,7 +2467,7 @@ const REPORT_DATA = {
     5,
     3,
     3,
-    13
+    9
    ],
    [
     0,
@@ -2475,8 +2475,8 @@ const REPORT_DATA = {
     3,
     1,
     4,
-    3,
-    13
+    2,
+    15
    ],
    [
     4,
@@ -2485,7 +2485,7 @@ const REPORT_DATA = {
     1,
     5,
     9,
-    7
+    8
    ],
    [
     0,
@@ -2529,8 +2529,8 @@ const REPORT_DATA = {
     11,
     14,
     6,
-    11,
-    8
+    12,
+    9
    ]
   ],
   "monthly": {
@@ -2580,19 +2580,19 @@ const REPORT_DATA = {
     66
    ],
    "m6ovd": [
-    299,
-    47,
-    78,
+    298,
+    48,
+    79,
+    39,
     39,
     26,
-    26,
-    14,
+    12,
     26,
     13,
     6,
     9,
     26,
-    43
+    44
    ]
   },
   "canhBao": [
@@ -2605,9 +2605,9 @@ const REPORT_DATA = {
      "W53"
     ],
     "tiLe": [
-     0.3756,
+     0.3706,
      0.4258,
-     0.3232
+     0.3333
     ]
    }
   ]
@@ -2752,19 +2752,19 @@ const REPORT_DATA = {
     19,
     15,
     60,
-    45,
+    44,
     68,
     31,
-    24
+    27
    ],
    [
     17,
     23,
     33,
-    26,
+    30,
     19,
-    28,
-    32
+    31,
+    38
    ],
    [
     9,
@@ -2772,44 +2772,44 @@ const REPORT_DATA = {
     17,
     13,
     11,
-    12,
-    15
+    14,
+    19
    ],
    [
     72,
     32,
     28,
-    10,
-    7,
+    25,
+    13,
     18,
-    56
+    54
    ],
    [
     62,
     22,
     20,
-    16,
-    12,
-    21,
-    32
+    40,
+    24,
+    19,
+    38
    ],
    [
     45,
     29,
     11,
     22,
-    26,
-    34,
-    19
+    25,
+    35,
+    21
    ],
    [
     11,
     29,
     2,
     5,
-    13,
+    14,
     12,
-    26
+    15
    ],
    [
     46,
@@ -2817,17 +2817,17 @@ const REPORT_DATA = {
     63,
     63,
     55,
-    66,
-    56
+    65,
+    58
    ],
    [
     18,
     18,
     16,
-    25,
+    30,
     41,
-    62,
-    44
+    63,
+    46
    ],
    [
     61,
@@ -2836,15 +2836,15 @@ const REPORT_DATA = {
     22,
     20,
     11,
-    8
+    7
    ],
    [
     28,
     30,
     15,
     9,
-    15,
-    13,
+    16,
+    14,
     5
    ],
    [
@@ -2852,18 +2852,18 @@ const REPORT_DATA = {
     105,
     85,
     118,
-    106,
-    108,
-    101
+    105,
+    112,
+    115
    ],
    [
     115,
-    47,
+    48,
     44,
-    43,
+    44,
     45,
     27,
-    35
+    39
    ]
   ],
   "monthly": {
@@ -2910,22 +2910,22 @@ const REPORT_DATA = {
     234,
     222,
     1008,
-    753
+    754
    ],
    "m6ovd": [
-    206,
-    112,
-    56,
-    74,
-    76,
+    205,
+    119,
+    59,
+    93,
+    111,
     97,
     35,
-    268,
-    165,
+    267,
+    171,
     78,
-    54,
-    450,
-    163
+    57,
+    453,
+    164
    ]
   },
   "canhBao": [
@@ -2939,8 +2939,8 @@ const REPORT_DATA = {
     ],
     "tiLe": [
      0.1713,
-     0.1719,
-     0.1522
+     0.1693,
+     0.1576
     ]
    },
    {
@@ -2953,8 +2953,8 @@ const REPORT_DATA = {
     ],
     "tiLe": [
      0.1302,
-     0.2033,
-     0.1507
+     0.2066,
+     0.1575
     ]
    },
    {
@@ -2966,9 +2966,9 @@ const REPORT_DATA = {
      "W53"
     ],
     "tiLe": [
-     0.1462,
-     0.1479,
-     0.1305
+     0.1448,
+     0.1534,
+     0.1486
     ]
    }
   ]
@@ -3572,28 +3572,28 @@ const REPORT_DATA = {
   "rows": [
    {
     "name": "AI (DeepSeek)",
-    "qty": 4,
-    "share": 0.004425
+    "qty": 3,
+    "share": 0.003319
    },
    {
     "name": "Nhóm nguyên nhân",
-    "qty": 791,
-    "share": 0.875
+    "qty": 829,
+    "share": 0.917035
    },
    {
     "name": "Có thay vật tư",
-    "qty": 15,
-    "share": 0.016593
+    "qty": 16,
+    "share": 0.017699
    },
    {
     "name": "Mã lỗi",
-    "qty": 18,
-    "share": 0.019912
+    "qty": 12,
+    "share": 0.013274
    },
    {
     "name": "Chưa xác định",
-    "qty": 76,
-    "share": 0.084071
+    "qty": 44,
+    "share": 0.048673
    }
   ]
  },
@@ -3602,18 +3602,18 @@ const REPORT_DATA = {
   "rows": [
    {
     "name": "AI (DeepSeek)",
-    "qty": 9,
-    "share": 0.001564
+    "qty": 7,
+    "share": 0.001216
    },
    {
     "name": "Nhóm nguyên nhân",
-    "qty": 5223,
-    "share": 0.907559
+    "qty": 5229,
+    "share": 0.908601
    },
    {
     "name": "Có thay vật tư",
-    "qty": 76,
-    "share": 0.013206
+    "qty": 78,
+    "share": 0.013553
    },
    {
     "name": "Mã lỗi",
@@ -3622,8 +3622,8 @@ const REPORT_DATA = {
    },
    {
     "name": "Chưa xác định",
-    "qty": 261,
-    "share": 0.045352
+    "qty": 255,
+    "share": 0.044309
    }
   ]
  },
@@ -3632,28 +3632,28 @@ const REPORT_DATA = {
   "rows": [
    {
     "name": "AI (DeepSeek)",
-    "qty": 34,
-    "share": 0.0061
+    "qty": 19,
+    "share": 0.003409
    },
    {
     "name": "Nhóm nguyên nhân",
-    "qty": 4871,
-    "share": 0.873879
+    "qty": 5048,
+    "share": 0.905633
    },
    {
     "name": "Có thay vật tư",
-    "qty": 0,
-    "share": 0.0
+    "qty": 1,
+    "share": 0.000179
    },
    {
     "name": "Mã lỗi",
-    "qty": 104,
-    "share": 0.018658
+    "qty": 64,
+    "share": 0.011482
    },
    {
     "name": "Chưa xác định",
-    "qty": 565,
-    "share": 0.101363
+    "qty": 442,
+    "share": 0.079297
    }
   ]
  },
@@ -3662,13 +3662,13 @@ const REPORT_DATA = {
   "rows": [
    {
     "name": "AI (DeepSeek)",
-    "qty": 27,
-    "share": 0.001256
+    "qty": 21,
+    "share": 0.000977
    },
    {
     "name": "Nhóm nguyên nhân",
-    "qty": 20409,
-    "share": 0.949698
+    "qty": 20437,
+    "share": 0.951
    },
    {
     "name": "Có thay vật tư",
@@ -3677,158 +3677,158 @@ const REPORT_DATA = {
    },
    {
     "name": "Mã lỗi",
-    "qty": 114,
-    "share": 0.005305
+    "qty": 105,
+    "share": 0.004886
    },
    {
     "name": "Chưa xác định",
-    "qty": 903,
-    "share": 0.04202
+    "qty": 890,
+    "share": 0.041415
    }
   ]
  },
  "undefEvcsW": {
-  "total": 80,
+  "total": 47,
   "rows": [
    {
     "name": "Truyền thông/Kết nối",
-    "qty": 14,
-    "share": 0.175
+    "qty": 11,
+    "share": 0.234043
    },
    {
     "name": "Điện lưới/Cách điện/Khói",
-    "qty": 15,
-    "share": 0.1875
+    "qty": 10,
+    "share": 0.212766
    },
    {
     "name": "Mã lỗi khác",
-    "qty": 51,
-    "share": 0.6375
+    "qty": 26,
+    "share": 0.553191
    }
   ]
  },
  "undefEvcsM": {
-  "total": 267,
+  "total": 259,
   "rows": [
    {
     "name": "Truyền thông/Kết nối",
-    "qty": 138,
-    "share": 0.516854
+    "qty": 137,
+    "share": 0.528958
    },
    {
     "name": "Door Access (mở cửa)",
     "qty": 30,
-    "share": 0.11236
+    "share": 0.11583
    },
    {
     "name": "Điện lưới/Cách điện/Khói",
-    "qty": 35,
-    "share": 0.131086
+    "qty": 34,
+    "share": 0.131274
    },
    {
     "name": "Mã lỗi khác",
-    "qty": 64,
-    "share": 0.2397
+    "qty": 58,
+    "share": 0.223938
    }
   ]
  },
  "undefBssW": {
-  "total": 599,
+  "total": 461,
   "rows": [
    {
     "name": "Truyền thông/Kết nối",
-    "qty": 63,
-    "share": 0.105175
+    "qty": 51,
+    "share": 0.110629
    },
    {
     "name": "Door Access (mở cửa)",
-    "qty": 174,
-    "share": 0.290484
+    "qty": 154,
+    "share": 0.334056
    },
    {
     "name": "Điện lưới/Cách điện/Khói",
-    "qty": 60,
-    "share": 0.100167
+    "qty": 44,
+    "share": 0.095445
    },
    {
     "name": "Mã lỗi khác",
-    "qty": 302,
-    "share": 0.504174
+    "qty": 212,
+    "share": 0.45987
    }
   ]
  },
  "undefBssM": {
-  "total": 930,
+  "total": 911,
   "rows": [
    {
     "name": "Truyền thông/Kết nối",
-    "qty": 155,
-    "share": 0.166667
+    "qty": 150,
+    "share": 0.164654
    },
    {
     "name": "Door Access (mở cửa)",
     "qty": 56,
-    "share": 0.060215
+    "share": 0.061471
    },
    {
     "name": "Điện lưới/Cách điện/Khói",
-    "qty": 90,
-    "share": 0.096774
+    "qty": 87,
+    "share": 0.095499
    },
    {
     "name": "Mã lỗi khác",
-    "qty": 629,
-    "share": 0.676344
+    "qty": 618,
+    "share": 0.678375
    }
   ]
  },
  "rcEvcsW": [
   {
    "name": "Không tồn lỗi/Trụ bình thường",
-   "qty": 244,
-   "share": 0.269912,
+   "qty": 257,
+   "share": 0.284292,
    "cls": "HW / Không tồn lỗi (tùy vật tư)"
   },
   {
    "name": "Module sạc/Rectifier",
-   "qty": 170,
-   "share": 0.188053,
+   "qty": 175,
+   "share": 0.193584,
    "cls": "HW"
   },
   {
    "name": "Mạng/Kết nối",
-   "qty": 101,
-   "share": 0.111726,
+   "qty": 105,
+   "share": 0.11615,
    "cls": "HW / Disclaim (tùy vật tư)"
   },
   {
-   "name": "Chưa xác định",
-   "qty": 101,
-   "share": 0.111726,
-   "cls": ""
-  },
-  {
    "name": "Cảm biến/Đo lường/Camera",
-   "qty": 69,
-   "share": 0.076327,
+   "qty": 72,
+   "share": 0.079646,
    "cls": "HW"
   },
   {
+   "name": "Chưa xác định",
+   "qty": 59,
+   "share": 0.065265,
+   "cls": ""
+  },
+  {
    "name": "SECC/Bộ điều khiển sạc",
-   "qty": 44,
-   "share": 0.048673,
+   "qty": 45,
+   "share": 0.049779,
    "cls": "HW"
   },
   {
    "name": "Súng/Cáp sạc",
-   "qty": 39,
-   "share": 0.043142,
+   "qty": 41,
+   "share": 0.045354,
    "cls": "HW"
   },
   {
    "name": "Firmware/Phần mềm",
-   "qty": 26,
-   "share": 0.028761,
+   "qty": 30,
+   "share": 0.033186,
    "cls": "FW"
   },
   {
@@ -3838,19 +3838,19 @@ const REPORT_DATA = {
    "cls": "HW"
   },
   {
+   "name": "Màn hình/HMI",
+   "qty": 21,
+   "share": 0.02323,
+   "cls": "HW"
+  },
+  {
    "name": "Thao tác người dùng/CCS",
-   "qty": 19,
-   "share": 0.021018,
+   "qty": 21,
+   "share": 0.02323,
    "cls": "Disclaim"
   },
   {
    "name": "Contactor/CB/Đóng cắt",
-   "qty": 16,
-   "share": 0.017699,
-   "cls": "HW"
-  },
-  {
-   "name": "Màn hình/HMI",
    "qty": 15,
    "share": 0.016593,
    "cls": "HW"
@@ -3863,8 +3863,8 @@ const REPORT_DATA = {
   },
   {
    "name": "Bo mạch/PCBA",
-   "qty": 8,
-   "share": 0.00885,
+   "qty": 10,
+   "share": 0.011062,
    "cls": "HW"
   },
   {
@@ -3880,13 +3880,13 @@ const REPORT_DATA = {
    "cls": "HW"
   },
   {
-   "name": "Trùng ticket/Trụ khác",
-   "qty": 2,
-   "share": 0.002212,
+   "name": "Sai thông tin/Không liên hệ",
+   "qty": 3,
+   "share": 0.003319,
    "cls": "Disclaim"
   },
   {
-   "name": "Sai thông tin/Không liên hệ",
+   "name": "Trùng ticket/Trụ khác",
    "qty": 2,
    "share": 0.002212,
    "cls": "Disclaim"
@@ -3913,8 +3913,8 @@ const REPORT_DATA = {
  "rcEvcsM": [
   {
    "name": "Không tồn lỗi/Trụ bình thường",
-   "qty": 2011,
-   "share": 0.349435,
+   "qty": 2017,
+   "share": 0.350478,
    "cls": "HW / Không tồn lỗi (tùy vật tư)"
   },
   {
@@ -3931,32 +3931,32 @@ const REPORT_DATA = {
   },
   {
    "name": "Cảm biến/Đo lường/Camera",
-   "qty": 508,
-   "share": 0.088271,
+   "qty": 507,
+   "share": 0.088097,
    "cls": "HW"
   },
   {
    "name": "Chưa xác định",
-   "qty": 455,
-   "share": 0.079062,
+   "qty": 447,
+   "share": 0.077672,
    "cls": ""
   },
   {
    "name": "Súng/Cáp sạc",
-   "qty": 223,
-   "share": 0.038749,
+   "qty": 224,
+   "share": 0.038923,
    "cls": "HW"
   },
   {
    "name": "SECC/Bộ điều khiển sạc",
-   "qty": 216,
-   "share": 0.037533,
+   "qty": 217,
+   "share": 0.037706,
    "cls": "HW"
   },
   {
    "name": "Firmware/Phần mềm",
-   "qty": 148,
-   "share": 0.025717,
+   "qty": 149,
+   "share": 0.025891,
    "cls": "FW"
   },
   {
@@ -3966,21 +3966,21 @@ const REPORT_DATA = {
    "cls": "HW"
   },
   {
-   "name": "Cơ cấu/Khóa slot BSS",
-   "qty": 99,
-   "share": 0.017202,
-   "cls": "HW"
-  },
-  {
    "name": "Màn hình/HMI",
    "qty": 98,
    "share": 0.017029,
    "cls": "HW"
   },
   {
+   "name": "Cơ cấu/Khóa slot BSS",
+   "qty": 98,
+   "share": 0.017029,
+   "cls": "HW"
+  },
+  {
    "name": "Thao tác người dùng/CCS",
-   "qty": 88,
-   "share": 0.015291,
+   "qty": 89,
+   "share": 0.015465,
    "cls": "Disclaim"
   },
   {
@@ -4041,26 +4041,26 @@ const REPORT_DATA = {
  "rcBssW": [
   {
    "name": "Không tồn lỗi/Trụ bình thường",
-   "qty": 1889,
-   "share": 0.338895,
+   "qty": 1966,
+   "share": 0.352709,
    "cls": "HW / Không tồn lỗi (tùy vật tư)"
   },
   {
    "name": "Cơ cấu/Khóa slot BSS",
-   "qty": 1798,
-   "share": 0.322569,
+   "qty": 1871,
+   "share": 0.335666,
    "cls": "HW"
   },
   {
    "name": "Chưa xác định",
-   "qty": 703,
-   "share": 0.126121,
+   "qty": 525,
+   "share": 0.094187,
    "cls": ""
   },
   {
    "name": "Pin/BMS",
-   "qty": 355,
-   "share": 0.063689,
+   "qty": 365,
+   "share": 0.065483,
    "cls": "HW"
   },
   {
@@ -4071,8 +4071,8 @@ const REPORT_DATA = {
   },
   {
    "name": "Cảm biến/Đo lường/Camera",
-   "qty": 178,
-   "share": 0.031934,
+   "qty": 186,
+   "share": 0.033369,
    "cls": "HW"
   },
   {
@@ -4083,8 +4083,8 @@ const REPORT_DATA = {
   },
   {
    "name": "Module sạc/Rectifier",
-   "qty": 85,
-   "share": 0.015249,
+   "qty": 88,
+   "share": 0.015788,
    "cls": "HW"
   },
   {
@@ -4106,27 +4106,33 @@ const REPORT_DATA = {
    "cls": "HW"
   },
   {
+   "name": "Thao tác người dùng/CCS",
+   "qty": 32,
+   "share": 0.005741,
+   "cls": "Disclaim"
+  },
+  {
    "name": "Quạt/Tản nhiệt",
-   "qty": 30,
-   "share": 0.005382,
+   "qty": 31,
+   "share": 0.005562,
    "cls": "HW"
   },
   {
-   "name": "Thao tác người dùng/CCS",
-   "qty": 29,
-   "share": 0.005203,
+   "name": "Ngoại cảnh/Tác động vật lý",
+   "qty": 11,
+   "share": 0.001973,
    "cls": "Disclaim"
   },
   {
    "name": "Trùng ticket/Trụ khác",
-   "qty": 13,
-   "share": 0.002332,
+   "qty": 11,
+   "share": 0.001973,
    "cls": "Disclaim"
   },
   {
-   "name": "Ngoại cảnh/Tác động vật lý",
-   "qty": 9,
-   "share": 0.001615,
+   "name": "Sai thông tin/Không liên hệ",
+   "qty": 10,
+   "share": 0.001794,
    "cls": "Disclaim"
   },
   {
@@ -4136,22 +4142,16 @@ const REPORT_DATA = {
    "cls": "HW"
   },
   {
-   "name": "Sai thông tin/Không liên hệ",
-   "qty": 6,
-   "share": 0.001076,
-   "cls": "Disclaim"
-  },
-  {
-   "name": "Súng/Cáp sạc",
-   "qty": 4,
-   "share": 0.000718,
-   "cls": "HW"
-  },
-  {
    "name": "Vệ sinh/Bảo dưỡng",
    "qty": 4,
    "share": 0.000718,
    "cls": "Disclaim"
+  },
+  {
+   "name": "Súng/Cáp sạc",
+   "qty": 3,
+   "share": 0.000538,
+   "cls": "HW"
   },
   {
    "name": "SECC/Bộ điều khiển sạc",
@@ -4169,38 +4169,38 @@ const REPORT_DATA = {
  "rcBssM": [
   {
    "name": "Không tồn lỗi/Trụ bình thường",
-   "qty": 7627,
-   "share": 0.354909,
+   "qty": 7639,
+   "share": 0.355468,
    "cls": "HW / Không tồn lỗi (tùy vật tư)"
   },
   {
    "name": "Cơ cấu/Khóa slot BSS",
-   "qty": 7549,
-   "share": 0.35128,
+   "qty": 7557,
+   "share": 0.351652,
    "cls": "HW"
   },
   {
    "name": "Pin/BMS",
-   "qty": 1582,
-   "share": 0.073616,
+   "qty": 1583,
+   "share": 0.073662,
    "cls": "HW"
   },
   {
    "name": "Chưa xác định",
-   "qty": 1050,
-   "share": 0.04886,
+   "qty": 1022,
+   "share": 0.047557,
    "cls": ""
   },
   {
    "name": "Cảm biến/Đo lường/Camera",
-   "qty": 772,
-   "share": 0.035924,
+   "qty": 771,
+   "share": 0.035877,
    "cls": "HW"
   },
   {
    "name": "Nguồn/Điện lưới",
-   "qty": 757,
-   "share": 0.035226,
+   "qty": 756,
+   "share": 0.035179,
    "cls": "Disclaim"
   },
   {
@@ -4211,26 +4211,26 @@ const REPORT_DATA = {
   },
   {
    "name": "Mạng/Kết nối",
-   "qty": 359,
-   "share": 0.016705,
+   "qty": 358,
+   "share": 0.016659,
    "cls": "HW / Disclaim (tùy vật tư)"
   },
   {
    "name": "Module sạc/Rectifier",
-   "qty": 320,
-   "share": 0.014891,
+   "qty": 321,
+   "share": 0.014937,
    "cls": "HW"
   },
   {
    "name": "Contactor/CB/Đóng cắt",
-   "qty": 240,
-   "share": 0.011168,
+   "qty": 241,
+   "share": 0.011215,
    "cls": "HW"
   },
   {
    "name": "Firmware/Phần mềm",
-   "qty": 216,
-   "share": 0.010051,
+   "qty": 220,
+   "share": 0.010237,
    "cls": "FW"
   },
   {
@@ -4241,14 +4241,14 @@ const REPORT_DATA = {
   },
   {
    "name": "Quạt/Tản nhiệt",
-   "qty": 118,
-   "share": 0.005491,
+   "qty": 120,
+   "share": 0.005584,
    "cls": "HW"
   },
   {
    "name": "Ngoại cảnh/Tác động vật lý",
-   "qty": 89,
-   "share": 0.004141,
+   "qty": 90,
+   "share": 0.004188,
    "cls": "Disclaim"
   },
   {
@@ -4265,8 +4265,8 @@ const REPORT_DATA = {
   },
   {
    "name": "Súng/Cáp sạc",
-   "qty": 52,
-   "share": 0.00242,
+   "qty": 53,
+   "share": 0.002466,
    "cls": "HW"
   },
   {
@@ -4297,73 +4297,73 @@ const REPORT_DATA = {
  "rcXclsEvcsW": [
   {
    "name": "Không tồn lỗi/Trụ bình thường",
-   "qty": 244,
+   "qty": 257,
    "Disclaim": 0,
-   "HW": 3,
-   "FW": 151,
-   "Không tồn lỗi": 90,
+   "HW": 5,
+   "FW": 155,
+   "Không tồn lỗi": 97,
    "Chưa phân loại": 0
   },
   {
    "name": "Module sạc/Rectifier",
-   "qty": 170,
+   "qty": 175,
    "Disclaim": 0,
-   "HW": 170,
+   "HW": 175,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Mạng/Kết nối",
-   "qty": 101,
-   "Disclaim": 92,
-   "HW": 9,
+   "qty": 105,
+   "Disclaim": 94,
+   "HW": 11,
+   "FW": 0,
+   "Không tồn lỗi": 0,
+   "Chưa phân loại": 0
+  },
+  {
+   "name": "Cảm biến/Đo lường/Camera",
+   "qty": 72,
+   "Disclaim": 0,
+   "HW": 72,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Chưa xác định",
-   "qty": 101,
+   "qty": 59,
    "Disclaim": 0,
-   "HW": 18,
-   "FW": 3,
-   "Không tồn lỗi": 0,
-   "Chưa phân loại": 80
-  },
-  {
-   "name": "Cảm biến/Đo lường/Camera",
-   "qty": 69,
-   "Disclaim": 0,
-   "HW": 69,
+   "HW": 12,
    "FW": 0,
    "Không tồn lỗi": 0,
-   "Chưa phân loại": 0
+   "Chưa phân loại": 47
   },
   {
    "name": "SECC/Bộ điều khiển sạc",
-   "qty": 44,
+   "qty": 45,
    "Disclaim": 0,
-   "HW": 44,
+   "HW": 45,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Súng/Cáp sạc",
-   "qty": 39,
+   "qty": 41,
    "Disclaim": 0,
-   "HW": 39,
+   "HW": 41,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Firmware/Phần mềm",
-   "qty": 26,
+   "qty": 30,
    "Disclaim": 0,
    "HW": 0,
-   "FW": 26,
+   "FW": 30,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
@@ -4377,9 +4377,18 @@ const REPORT_DATA = {
    "Chưa phân loại": 0
   },
   {
+   "name": "Màn hình/HMI",
+   "qty": 21,
+   "Disclaim": 0,
+   "HW": 21,
+   "FW": 0,
+   "Không tồn lỗi": 0,
+   "Chưa phân loại": 0
+  },
+  {
    "name": "Thao tác người dùng/CCS",
-   "qty": 19,
-   "Disclaim": 19,
+   "qty": 21,
+   "Disclaim": 21,
    "HW": 0,
    "FW": 0,
    "Không tồn lỗi": 0,
@@ -4387,15 +4396,6 @@ const REPORT_DATA = {
   },
   {
    "name": "Contactor/CB/Đóng cắt",
-   "qty": 16,
-   "Disclaim": 0,
-   "HW": 16,
-   "FW": 0,
-   "Không tồn lỗi": 0,
-   "Chưa phân loại": 0
-  },
-  {
-   "name": "Màn hình/HMI",
    "qty": 15,
    "Disclaim": 0,
    "HW": 15,
@@ -4414,9 +4414,9 @@ const REPORT_DATA = {
   },
   {
    "name": "Bo mạch/PCBA",
-   "qty": 8,
+   "qty": 10,
    "Disclaim": 0,
-   "HW": 8,
+   "HW": 10,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
@@ -4440,16 +4440,16 @@ const REPORT_DATA = {
    "Chưa phân loại": 0
   },
   {
-   "name": "Trùng ticket/Trụ khác",
-   "qty": 2,
-   "Disclaim": 2,
+   "name": "Sai thông tin/Không liên hệ",
+   "qty": 3,
+   "Disclaim": 3,
    "HW": 0,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
-   "name": "Sai thông tin/Không liên hệ",
+   "name": "Trùng ticket/Trụ khác",
    "qty": 2,
    "Disclaim": 2,
    "HW": 0,
@@ -4470,36 +4470,36 @@ const REPORT_DATA = {
  "rcXclsBssW": [
   {
    "name": "Không tồn lỗi/Trụ bình thường",
-   "qty": 1889,
+   "qty": 1966,
    "Disclaim": 0,
-   "HW": 0,
-   "FW": 1590,
-   "Không tồn lỗi": 299,
+   "HW": 1,
+   "FW": 1640,
+   "Không tồn lỗi": 325,
    "Chưa phân loại": 0
   },
   {
    "name": "Cơ cấu/Khóa slot BSS",
-   "qty": 1798,
+   "qty": 1871,
    "Disclaim": 0,
-   "HW": 1798,
+   "HW": 1871,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Chưa xác định",
-   "qty": 703,
+   "qty": 525,
    "Disclaim": 0,
-   "HW": 104,
+   "HW": 64,
    "FW": 0,
    "Không tồn lỗi": 0,
-   "Chưa phân loại": 599
+   "Chưa phân loại": 461
   },
   {
    "name": "Pin/BMS",
-   "qty": 355,
+   "qty": 365,
    "Disclaim": 0,
-   "HW": 355,
+   "HW": 365,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
@@ -4515,9 +4515,9 @@ const REPORT_DATA = {
   },
   {
    "name": "Cảm biến/Đo lường/Camera",
-   "qty": 178,
+   "qty": 186,
    "Disclaim": 0,
-   "HW": 178,
+   "HW": 186,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
@@ -4533,9 +4533,9 @@ const REPORT_DATA = {
   },
   {
    "name": "Module sạc/Rectifier",
-   "qty": 85,
+   "qty": 88,
    "Disclaim": 0,
-   "HW": 85,
+   "HW": 88,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
@@ -4568,18 +4568,27 @@ const REPORT_DATA = {
    "Chưa phân loại": 0
   },
   {
-   "name": "Quạt/Tản nhiệt",
-   "qty": 30,
-   "Disclaim": 0,
-   "HW": 30,
+   "name": "Thao tác người dùng/CCS",
+   "qty": 32,
+   "Disclaim": 32,
+   "HW": 0,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
-   "name": "Thao tác người dùng/CCS",
-   "qty": 29,
-   "Disclaim": 29,
+   "name": "Quạt/Tản nhiệt",
+   "qty": 31,
+   "Disclaim": 0,
+   "HW": 31,
+   "FW": 0,
+   "Không tồn lỗi": 0,
+   "Chưa phân loại": 0
+  },
+  {
+   "name": "Ngoại cảnh/Tác động vật lý",
+   "qty": 11,
+   "Disclaim": 11,
    "HW": 0,
    "FW": 0,
    "Không tồn lỗi": 0,
@@ -4587,17 +4596,17 @@ const REPORT_DATA = {
   },
   {
    "name": "Trùng ticket/Trụ khác",
-   "qty": 13,
-   "Disclaim": 13,
+   "qty": 11,
+   "Disclaim": 11,
    "HW": 0,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
-   "name": "Ngoại cảnh/Tác động vật lý",
-   "qty": 9,
-   "Disclaim": 9,
+   "name": "Sai thông tin/Không liên hệ",
+   "qty": 10,
+   "Disclaim": 10,
    "HW": 0,
    "FW": 0,
    "Không tồn lỗi": 0,
@@ -4613,9 +4622,9 @@ const REPORT_DATA = {
    "Chưa phân loại": 0
   },
   {
-   "name": "Sai thông tin/Không liên hệ",
-   "qty": 6,
-   "Disclaim": 6,
+   "name": "Vệ sinh/Bảo dưỡng",
+   "qty": 4,
+   "Disclaim": 4,
    "HW": 0,
    "FW": 0,
    "Không tồn lỗi": 0,
@@ -4623,18 +4632,9 @@ const REPORT_DATA = {
   },
   {
    "name": "Súng/Cáp sạc",
-   "qty": 4,
+   "qty": 3,
    "Disclaim": 0,
-   "HW": 4,
-   "FW": 0,
-   "Không tồn lỗi": 0,
-   "Chưa phân loại": 0
-  },
-  {
-   "name": "Vệ sinh/Bảo dưỡng",
-   "qty": 4,
-   "Disclaim": 4,
-   "HW": 0,
+   "HW": 3,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
@@ -4661,10 +4661,10 @@ const REPORT_DATA = {
  "rcXclsEvcsM": [
   {
    "name": "Không tồn lỗi/Trụ bình thường",
-   "qty": 2011,
+   "qty": 2017,
    "Disclaim": 0,
-   "HW": 27,
-   "FW": 1095,
+   "HW": 29,
+   "FW": 1099,
    "Không tồn lỗi": 889,
    "Chưa phân loại": 0
   },
@@ -4688,46 +4688,46 @@ const REPORT_DATA = {
   },
   {
    "name": "Cảm biến/Đo lường/Camera",
-   "qty": 508,
+   "qty": 507,
    "Disclaim": 0,
-   "HW": 508,
+   "HW": 507,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Chưa xác định",
-   "qty": 455,
+   "qty": 447,
    "Disclaim": 1,
    "HW": 156,
    "FW": 31,
    "Không tồn lỗi": 0,
-   "Chưa phân loại": 267
+   "Chưa phân loại": 259
   },
   {
    "name": "Súng/Cáp sạc",
-   "qty": 223,
+   "qty": 224,
    "Disclaim": 0,
-   "HW": 223,
+   "HW": 224,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "SECC/Bộ điều khiển sạc",
-   "qty": 216,
+   "qty": 217,
    "Disclaim": 0,
-   "HW": 216,
+   "HW": 217,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Firmware/Phần mềm",
-   "qty": 148,
+   "qty": 149,
    "Disclaim": 0,
    "HW": 0,
-   "FW": 148,
+   "FW": 149,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
@@ -4736,15 +4736,6 @@ const REPORT_DATA = {
    "qty": 131,
    "Disclaim": 0,
    "HW": 131,
-   "FW": 0,
-   "Không tồn lỗi": 0,
-   "Chưa phân loại": 0
-  },
-  {
-   "name": "Cơ cấu/Khóa slot BSS",
-   "qty": 99,
-   "Disclaim": 0,
-   "HW": 99,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
@@ -4759,9 +4750,18 @@ const REPORT_DATA = {
    "Chưa phân loại": 0
   },
   {
+   "name": "Cơ cấu/Khóa slot BSS",
+   "qty": 98,
+   "Disclaim": 0,
+   "HW": 98,
+   "FW": 0,
+   "Không tồn lỗi": 0,
+   "Chưa phân loại": 0
+  },
+  {
    "name": "Thao tác người dùng/CCS",
-   "qty": 88,
-   "Disclaim": 88,
+   "qty": 89,
+   "Disclaim": 89,
    "HW": 0,
    "FW": 0,
    "Không tồn lỗi": 0,
@@ -4843,53 +4843,53 @@ const REPORT_DATA = {
  "rcXclsBssM": [
   {
    "name": "Không tồn lỗi/Trụ bình thường",
-   "qty": 7627,
+   "qty": 7639,
    "Disclaim": 0,
    "HW": 28,
-   "FW": 5858,
-   "Không tồn lỗi": 1741,
+   "FW": 5862,
+   "Không tồn lỗi": 1749,
    "Chưa phân loại": 0
   },
   {
    "name": "Cơ cấu/Khóa slot BSS",
-   "qty": 7549,
+   "qty": 7557,
    "Disclaim": 0,
-   "HW": 7549,
+   "HW": 7557,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Pin/BMS",
-   "qty": 1582,
+   "qty": 1583,
    "Disclaim": 0,
-   "HW": 1582,
+   "HW": 1583,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Chưa xác định",
-   "qty": 1050,
+   "qty": 1022,
    "Disclaim": 2,
-   "HW": 118,
+   "HW": 109,
    "FW": 0,
    "Không tồn lỗi": 0,
-   "Chưa phân loại": 930
+   "Chưa phân loại": 911
   },
   {
    "name": "Cảm biến/Đo lường/Camera",
-   "qty": 772,
+   "qty": 771,
    "Disclaim": 0,
-   "HW": 772,
+   "HW": 771,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Nguồn/Điện lưới",
-   "qty": 757,
-   "Disclaim": 757,
+   "qty": 756,
+   "Disclaim": 756,
    "HW": 0,
    "FW": 0,
    "Không tồn lỗi": 0,
@@ -4906,8 +4906,8 @@ const REPORT_DATA = {
   },
   {
    "name": "Mạng/Kết nối",
-   "qty": 359,
-   "Disclaim": 356,
+   "qty": 358,
+   "Disclaim": 355,
    "HW": 3,
    "FW": 0,
    "Không tồn lỗi": 0,
@@ -4915,28 +4915,28 @@ const REPORT_DATA = {
   },
   {
    "name": "Module sạc/Rectifier",
-   "qty": 320,
+   "qty": 321,
    "Disclaim": 0,
-   "HW": 320,
+   "HW": 321,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Contactor/CB/Đóng cắt",
-   "qty": 240,
+   "qty": 241,
    "Disclaim": 0,
-   "HW": 240,
+   "HW": 241,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Firmware/Phần mềm",
-   "qty": 216,
+   "qty": 220,
    "Disclaim": 0,
    "HW": 0,
-   "FW": 216,
+   "FW": 220,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
@@ -4951,17 +4951,17 @@ const REPORT_DATA = {
   },
   {
    "name": "Quạt/Tản nhiệt",
-   "qty": 118,
+   "qty": 120,
    "Disclaim": 0,
-   "HW": 118,
+   "HW": 120,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
   },
   {
    "name": "Ngoại cảnh/Tác động vật lý",
-   "qty": 89,
-   "Disclaim": 89,
+   "qty": 90,
+   "Disclaim": 90,
    "HW": 0,
    "FW": 0,
    "Không tồn lỗi": 0,
@@ -4987,9 +4987,9 @@ const REPORT_DATA = {
   },
   {
    "name": "Súng/Cáp sạc",
-   "qty": 52,
+   "qty": 53,
    "Disclaim": 0,
-   "HW": 52,
+   "HW": 53,
    "FW": 0,
    "Không tồn lỗi": 0,
    "Chưa phân loại": 0
@@ -5035,58 +5035,63 @@ const REPORT_DATA = {
   {
    "code": "CONNECTION_LOST",
    "qty": 110,
-   "withText": 101,
+   "withText": 103,
    "thin": false,
    "reasons": [
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 40,
-     "share": 0.39604
+     "qty": 39,
+     "share": 0.378641
     },
     {
      "name": "Mạng/Kết nối",
      "qty": 38,
-     "share": 0.376238
+     "share": 0.368932
     },
     {
      "name": "Súng/Cáp sạc",
      "qty": 12,
-     "share": 0.118812
+     "share": 0.116505
     },
     {
      "name": "Bo mạch/PCBA",
-     "qty": 3,
-     "share": 0.029703
+     "qty": 4,
+     "share": 0.038835
     },
     {
      "name": "Module sạc/Rectifier",
      "qty": 3,
-     "share": 0.029703
+     "share": 0.029126
+    },
+    {
+     "name": "Màn hình/HMI",
+     "qty": 2,
+     "share": 0.019417
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
      "qty": 1,
-     "share": 0.009901
+     "share": 0.009709
     },
     {
-     "name": "Màn hình/HMI",
+     "name": "Firmware/Phần mềm",
      "qty": 1,
-     "share": 0.009901
+     "share": 0.009709
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 1,
-     "share": 0.009901
+     "share": 0.009709
     },
     {
      "name": "SECC/Bộ điều khiển sạc",
      "qty": 1,
-     "share": 0.009901
+     "share": 0.009709
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 1,
-     "share": 0.009901
+     "share": 0.009709
     }
    ]
   },
@@ -5136,13 +5141,13 @@ const REPORT_DATA = {
    "reasons": [
     {
      "name": "Cảm biến/Đo lường/Camera",
-     "qty": 30,
-     "share": 0.833333
+     "qty": 29,
+     "share": 0.805556
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 4,
-     "share": 0.111111
+     "qty": 5,
+     "share": 0.138889
     },
     {
      "name": "Mạng/Kết nối",
@@ -5164,13 +5169,13 @@ const REPORT_DATA = {
    "reasons": [
     {
      "name": "Module sạc/Rectifier",
-     "qty": 29,
-     "share": 0.763158
+     "qty": 30,
+     "share": 0.789474
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 8,
-     "share": 0.210526
+     "qty": 7,
+     "share": 0.184211
     },
     {
      "name": "Vệ sinh/Bảo dưỡng",
@@ -5210,38 +5215,38 @@ const REPORT_DATA = {
   {
    "code": "A0110",
    "qty": 35,
-   "withText": 33,
+   "withText": 35,
    "thin": false,
    "reasons": [
     {
      "name": "Cảm biến/Đo lường/Camera",
-     "qty": 17,
-     "share": 0.515152
+     "qty": 19,
+     "share": 0.542857
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
      "qty": 12,
-     "share": 0.363636
+     "share": 0.342857
     },
     {
      "name": "Firmware/Phần mềm",
      "qty": 1,
-     "share": 0.030303
+     "share": 0.028571
     },
     {
      "name": "Module sạc/Rectifier",
      "qty": 1,
-     "share": 0.030303
+     "share": 0.028571
     },
     {
      "name": "Ngoại cảnh/Tác động vật lý",
      "qty": 1,
-     "share": 0.030303
+     "share": 0.028571
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 1,
-     "share": 0.030303
+     "share": 0.028571
     }
    ]
   },
@@ -5271,38 +5276,38 @@ const REPORT_DATA = {
   {
    "code": "B0207",
    "qty": 33,
-   "withText": 32,
+   "withText": 33,
    "thin": false,
    "reasons": [
     {
      "name": "Mạng/Kết nối",
      "qty": 16,
-     "share": 0.5
+     "share": 0.484848
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
      "qty": 7,
-     "share": 0.21875
+     "share": 0.212121
     },
     {
      "name": "Firmware/Phần mềm",
      "qty": 4,
-     "share": 0.125
+     "share": 0.121212
     },
     {
      "name": "Súng/Cáp sạc",
-     "qty": 3,
-     "share": 0.09375
+     "qty": 4,
+     "share": 0.121212
     },
     {
      "name": "Bo mạch/PCBA",
      "qty": 1,
-     "share": 0.03125
+     "share": 0.030303
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 1,
-     "share": 0.03125
+     "share": 0.030303
     }
    ]
   }
@@ -5311,434 +5316,429 @@ const REPORT_DATA = {
   {
    "code": "C6100",
    "qty": 1473,
-   "withText": 1387,
+   "withText": 1434,
    "thin": false,
    "reasons": [
     {
      "name": "Cơ cấu/Khóa slot BSS",
-     "qty": 772,
-     "share": 0.556597
+     "qty": 805,
+     "share": 0.561367
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 500,
-     "share": 0.36049
+     "qty": 510,
+     "share": 0.355649
     },
     {
      "name": "Pin/BMS",
-     "qty": 80,
-     "share": 0.057678
+     "qty": 81,
+     "share": 0.056485
     },
     {
      "name": "Thao tác người dùng/CCS",
-     "qty": 12,
-     "share": 0.008652
+     "qty": 13,
+     "share": 0.009066
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 7,
-     "share": 0.005047
+     "share": 0.004881
+    },
+    {
+     "name": "Sai thông tin/Không liên hệ",
+     "qty": 5,
+     "share": 0.003487
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
-     "qty": 3,
-     "share": 0.002163
-    },
-    {
-     "name": "Contactor/CB/Đóng cắt",
-     "qty": 2,
-     "share": 0.001442
-    },
-    {
-     "name": "Firmware/Phần mềm",
-     "qty": 2,
-     "share": 0.001442
+     "qty": 4,
+     "share": 0.002789
     },
     {
      "name": "Màn hình/HMI",
      "qty": 2,
-     "share": 0.001442
+     "share": 0.001395
     },
     {
-     "name": "Sai thông tin/Không liên hệ",
+     "name": "Ngoại cảnh/Tác động vật lý",
      "qty": 2,
-     "share": 0.001442
+     "share": 0.001395
     },
     {
      "name": "Bo mạch/PCBA",
      "qty": 1,
-     "share": 0.000721
+     "share": 0.000697
+    },
+    {
+     "name": "Contactor/CB/Đóng cắt",
+     "qty": 1,
+     "share": 0.000697
+    },
+    {
+     "name": "Firmware/Phần mềm",
+     "qty": 1,
+     "share": 0.000697
     },
     {
      "name": "Module sạc/Rectifier",
      "qty": 1,
-     "share": 0.000721
-    },
-    {
-     "name": "Ngoại cảnh/Tác động vật lý",
-     "qty": 1,
-     "share": 0.000721
-    },
-    {
-     "name": "Súng/Cáp sạc",
-     "qty": 1,
-     "share": 0.000721
+     "share": 0.000697
     },
     {
      "name": "Vệ sinh/Bảo dưỡng",
      "qty": 1,
-     "share": 0.000721
+     "share": 0.000697
     }
    ]
   },
   {
    "code": "A0112",
    "qty": 632,
-   "withText": 458,
+   "withText": 478,
    "thin": false,
    "reasons": [
     {
      "name": "Cơ cấu/Khóa slot BSS",
-     "qty": 289,
-     "share": 0.631004
+     "qty": 298,
+     "share": 0.623431
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 148,
-     "share": 0.323144
+     "qty": 156,
+     "share": 0.32636
     },
     {
      "name": "Pin/BMS",
-     "qty": 7,
-     "share": 0.015284
+     "qty": 6,
+     "share": 0.012552
+    },
+    {
+     "name": "Cảm biến/Đo lường/Camera",
+     "qty": 4,
+     "share": 0.008368
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 4,
-     "share": 0.008734
+     "share": 0.008368
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 3,
-     "share": 0.00655
-    },
-    {
-     "name": "Cảm biến/Đo lường/Camera",
-     "qty": 2,
-     "share": 0.004367
+     "share": 0.006276
     },
     {
      "name": "Màn hình/HMI",
      "qty": 2,
-     "share": 0.004367
+     "share": 0.004184
+    },
+    {
+     "name": "Ngoại cảnh/Tác động vật lý",
+     "qty": 2,
+     "share": 0.004184
     },
     {
      "name": "Contactor/CB/Đóng cắt",
      "qty": 1,
-     "share": 0.002183
+     "share": 0.002092
     },
     {
      "name": "Firmware/Phần mềm",
      "qty": 1,
-     "share": 0.002183
+     "share": 0.002092
     },
     {
-     "name": "Ngoại cảnh/Tác động vật lý",
+     "name": "Module sạc/Rectifier",
      "qty": 1,
-     "share": 0.002183
+     "share": 0.002092
     }
    ]
   },
   {
    "code": "B6000",
    "qty": 460,
-   "withText": 421,
+   "withText": 446,
    "thin": false,
    "reasons": [
     {
      "name": "Cơ cấu/Khóa slot BSS",
-     "qty": 239,
-     "share": 0.567696
+     "qty": 246,
+     "share": 0.55157
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 174,
-     "share": 0.413302
+     "qty": 192,
+     "share": 0.430493
     },
     {
      "name": "Pin/BMS",
      "qty": 3,
-     "share": 0.007126
+     "share": 0.006726
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 2,
-     "share": 0.004751
+     "share": 0.004484
     },
     {
      "name": "Contactor/CB/Đóng cắt",
      "qty": 1,
-     "share": 0.002375
+     "share": 0.002242
     },
     {
      "name": "Module sạc/Rectifier",
      "qty": 1,
-     "share": 0.002375
+     "share": 0.002242
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 1,
-     "share": 0.002375
+     "share": 0.002242
     }
    ]
   },
   {
    "code": "B6003",
    "qty": 358,
-   "withText": 328,
+   "withText": 345,
    "thin": false,
    "reasons": [
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 153,
-     "share": 0.466463
+     "qty": 163,
+     "share": 0.472464
     },
     {
      "name": "Cơ cấu/Khóa slot BSS",
-     "qty": 83,
-     "share": 0.253049
+     "qty": 86,
+     "share": 0.249275
     },
     {
      "name": "Pin/BMS",
-     "qty": 75,
-     "share": 0.228659
+     "qty": 81,
+     "share": 0.234783
     },
     {
      "name": "Bo mạch/PCBA",
      "qty": 11,
-     "share": 0.033537
+     "share": 0.031884
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 2,
-     "share": 0.006098
-    },
-    {
-     "name": "Trùng ticket/Trụ khác",
-     "qty": 2,
-     "share": 0.006098
+     "share": 0.005797
     },
     {
      "name": "Firmware/Phần mềm",
      "qty": 1,
-     "share": 0.003049
+     "share": 0.002899
     },
     {
      "name": "Sai thông tin/Không liên hệ",
      "qty": 1,
-     "share": 0.003049
+     "share": 0.002899
     }
    ]
   },
   {
    "code": "A0106",
    "qty": 349,
-   "withText": 332,
+   "withText": 336,
    "thin": false,
    "reasons": [
     {
      "name": "Nguồn/Điện lưới",
-     "qty": 151,
-     "share": 0.454819
+     "qty": 149,
+     "share": 0.443452
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 142,
-     "share": 0.427711
+     "qty": 147,
+     "share": 0.4375
     },
     {
      "name": "Module sạc/Rectifier",
-     "qty": 14,
-     "share": 0.042169
+     "qty": 15,
+     "share": 0.044643
     },
     {
      "name": "Mạng/Kết nối",
      "qty": 7,
-     "share": 0.021084
+     "share": 0.020833
     },
     {
      "name": "Firmware/Phần mềm",
      "qty": 5,
-     "share": 0.01506
+     "share": 0.014881
     },
     {
      "name": "Contactor/CB/Đóng cắt",
      "qty": 4,
-     "share": 0.012048
+     "share": 0.011905
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
      "qty": 4,
-     "share": 0.012048
+     "share": 0.011905
     },
     {
      "name": "Trùng ticket/Trụ khác",
      "qty": 2,
-     "share": 0.006024
+     "share": 0.005952
     },
     {
      "name": "Bo mạch/PCBA",
      "qty": 1,
-     "share": 0.003012
+     "share": 0.002976
     },
     {
      "name": "Cơ cấu/Khóa slot BSS",
      "qty": 1,
-     "share": 0.003012
+     "share": 0.002976
     },
     {
      "name": "Pin/BMS",
      "qty": 1,
-     "share": 0.003012
+     "share": 0.002976
     }
    ]
   },
   {
    "code": "B6029",
    "qty": 323,
-   "withText": 261,
+   "withText": 273,
    "thin": false,
    "reasons": [
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 138,
-     "share": 0.528736
+     "qty": 141,
+     "share": 0.516484
     },
     {
      "name": "Cơ cấu/Khóa slot BSS",
-     "qty": 103,
-     "share": 0.394636
-    },
-    {
-     "name": "Pin/BMS",
-     "qty": 6,
-     "share": 0.022989
+     "qty": 111,
+     "share": 0.406593
     },
     {
      "name": "Thao tác người dùng/CCS",
-     "qty": 6,
-     "share": 0.022989
+     "qty": 7,
+     "share": 0.025641
+    },
+    {
+     "name": "Pin/BMS",
+     "qty": 5,
+     "share": 0.018315
     },
     {
      "name": "Module sạc/Rectifier",
-     "qty": 2,
-     "share": 0.007663
+     "qty": 3,
+     "share": 0.010989
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 2,
-     "share": 0.007663
+     "share": 0.007326
     },
     {
      "name": "Bo mạch/PCBA",
      "qty": 1,
-     "share": 0.003831
+     "share": 0.003663
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
      "qty": 1,
-     "share": 0.003831
+     "share": 0.003663
     },
     {
      "name": "Firmware/Phần mềm",
      "qty": 1,
-     "share": 0.003831
+     "share": 0.003663
     },
     {
      "name": "Ngoại cảnh/Tác động vật lý",
      "qty": 1,
-     "share": 0.003831
+     "share": 0.003663
     }
    ]
   },
   {
    "code": "B6111",
    "qty": 223,
-   "withText": 196,
+   "withText": 203,
    "thin": false,
    "reasons": [
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 92,
-     "share": 0.469388
+     "qty": 97,
+     "share": 0.477833
     },
     {
      "name": "Cơ cấu/Khóa slot BSS",
-     "qty": 77,
-     "share": 0.392857
+     "qty": 79,
+     "share": 0.389163
     },
     {
      "name": "Pin/BMS",
      "qty": 21,
-     "share": 0.107143
+     "share": 0.103448
     },
     {
      "name": "Mạng/Kết nối",
      "qty": 4,
-     "share": 0.020408
+     "share": 0.019704
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 2,
-     "share": 0.010204
+     "share": 0.009852
     }
    ]
   },
   {
    "code": "B6022",
    "qty": 211,
-   "withText": 202,
+   "withText": 206,
    "thin": false,
    "reasons": [
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 82,
-     "share": 0.405941
+     "qty": 84,
+     "share": 0.407767
     },
     {
      "name": "Pin/BMS",
-     "qty": 49,
-     "share": 0.242574
+     "qty": 51,
+     "share": 0.247573
     },
     {
      "name": "Bo mạch/PCBA",
-     "qty": 41,
-     "share": 0.20297
+     "qty": 40,
+     "share": 0.194175
     },
     {
      "name": "Cơ cấu/Khóa slot BSS",
-     "qty": 24,
-     "share": 0.118812
+     "qty": 25,
+     "share": 0.121359
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 3,
-     "share": 0.014851
+     "share": 0.014563
     },
     {
      "name": "Ngoại cảnh/Tác động vật lý",
      "qty": 1,
-     "share": 0.00495
+     "share": 0.004854
     },
     {
      "name": "Súng/Cáp sạc",
      "qty": 1,
-     "share": 0.00495
+     "share": 0.004854
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 1,
-     "share": 0.00495
+     "share": 0.004854
     }
    ]
   }
@@ -5747,83 +5747,83 @@ const REPORT_DATA = {
   {
    "code": "CONNECTION_LOST",
    "qty": 669,
-   "withText": 659,
+   "withText": 660,
    "thin": false,
    "reasons": [
     {
      "name": "Mạng/Kết nối",
      "qty": 283,
-     "share": 0.429439
+     "share": 0.428788
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 225,
-     "share": 0.341426
+     "qty": 226,
+     "share": 0.342424
     },
     {
      "name": "Súng/Cáp sạc",
-     "qty": 57,
-     "share": 0.086495
+     "qty": 58,
+     "share": 0.087879
     },
     {
      "name": "Firmware/Phần mềm",
      "qty": 29,
-     "share": 0.044006
+     "share": 0.043939
     },
     {
      "name": "Bo mạch/PCBA",
      "qty": 19,
-     "share": 0.028832
+     "share": 0.028788
     },
     {
      "name": "Ngoại cảnh/Tác động vật lý",
      "qty": 10,
-     "share": 0.015175
+     "share": 0.015152
     },
     {
      "name": "Màn hình/HMI",
      "qty": 8,
-     "share": 0.01214
+     "share": 0.012121
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 7,
-     "share": 0.010622
-    },
-    {
-     "name": "Module sạc/Rectifier",
-     "qty": 6,
-     "share": 0.009105
+     "share": 0.010606
     },
     {
      "name": "Contactor/CB/Đóng cắt",
      "qty": 5,
-     "share": 0.007587
+     "share": 0.007576
+    },
+    {
+     "name": "Module sạc/Rectifier",
+     "qty": 5,
+     "share": 0.007576
     },
     {
      "name": "SECC/Bộ điều khiển sạc",
      "qty": 4,
-     "share": 0.00607
+     "share": 0.006061
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 2,
-     "share": 0.003035
+     "share": 0.00303
     },
     {
      "name": "Sai thông tin/Không liên hệ",
      "qty": 2,
-     "share": 0.003035
+     "share": 0.00303
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
      "qty": 1,
-     "share": 0.001517
+     "share": 0.001515
     },
     {
      "name": "Vệ sinh/Bảo dưỡng",
      "qty": 1,
-     "share": 0.001517
+     "share": 0.001515
     }
    ]
   },
@@ -5835,13 +5835,13 @@ const REPORT_DATA = {
    "reasons": [
     {
      "name": "Cảm biến/Đo lường/Camera",
-     "qty": 270,
-     "share": 0.56962
+     "qty": 269,
+     "share": 0.567511
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 181,
-     "share": 0.381857
+     "qty": 182,
+     "share": 0.383966
     },
     {
      "name": "Súng/Cáp sạc",
@@ -5936,63 +5936,63 @@ const REPORT_DATA = {
   {
    "code": "A0112",
    "qty": 278,
-   "withText": 223,
+   "withText": 224,
    "thin": false,
    "reasons": [
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 104,
-     "share": 0.466368
+     "qty": 105,
+     "share": 0.46875
     },
     {
      "name": "Cơ cấu/Khóa slot BSS",
-     "qty": 90,
-     "share": 0.403587
+     "qty": 89,
+     "share": 0.397321
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 10,
-     "share": 0.044843
+     "share": 0.044643
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
      "qty": 4,
-     "share": 0.017937
+     "share": 0.017857
+    },
+    {
+     "name": "Firmware/Phần mềm",
+     "qty": 3,
+     "share": 0.013393
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 3,
-     "share": 0.013453
+     "share": 0.013393
     },
     {
      "name": "Súng/Cáp sạc",
      "qty": 3,
-     "share": 0.013453
+     "share": 0.013393
     },
     {
      "name": "Vệ sinh/Bảo dưỡng",
      "qty": 3,
-     "share": 0.013453
-    },
-    {
-     "name": "Firmware/Phần mềm",
-     "qty": 2,
-     "share": 0.008969
+     "share": 0.013393
     },
     {
      "name": "SECC/Bộ điều khiển sạc",
      "qty": 2,
-     "share": 0.008969
+     "share": 0.008929
     },
     {
      "name": "Contactor/CB/Đóng cắt",
      "qty": 1,
-     "share": 0.004484
+     "share": 0.004464
     },
     {
      "name": "Màn hình/HMI",
      "qty": 1,
-     "share": 0.004484
+     "share": 0.004464
     }
    ]
   },
@@ -6004,13 +6004,13 @@ const REPORT_DATA = {
    "reasons": [
     {
      "name": "SECC/Bộ điều khiển sạc",
-     "qty": 123,
-     "share": 0.580189
+     "qty": 122,
+     "share": 0.575472
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 74,
-     "share": 0.349057
+     "qty": 75,
+     "share": 0.353774
     },
     {
      "name": "Bo mạch/PCBA",
@@ -6212,49 +6212,49 @@ const REPORT_DATA = {
  "alarmRcaBssM": [
   {
    "code": "C6100",
-   "qty": 5633,
-   "withText": 5592,
+   "qty": 5632,
+   "withText": 5593,
    "thin": false,
    "reasons": [
     {
      "name": "Cơ cấu/Khóa slot BSS",
-     "qty": 3479,
-     "share": 0.622139
+     "qty": 3483,
+     "share": 0.622743
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 1571,
-     "share": 0.280937
+     "qty": 1568,
+     "share": 0.28035
     },
     {
      "name": "Pin/BMS",
-     "qty": 321,
-     "share": 0.057403
+     "qty": 323,
+     "share": 0.057751
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 48,
-     "share": 0.008584
+     "share": 0.008582
     },
     {
      "name": "Firmware/Phần mềm",
-     "qty": 41,
-     "share": 0.007332
+     "qty": 42,
+     "share": 0.007509
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
-     "qty": 31,
-     "share": 0.005544
-    },
-    {
-     "name": "Nguồn/Điện lưới",
-     "qty": 18,
-     "share": 0.003219
+     "qty": 30,
+     "share": 0.005364
     },
     {
      "name": "Vệ sinh/Bảo dưỡng",
      "qty": 18,
-     "share": 0.003219
+     "share": 0.003218
+    },
+    {
+     "name": "Nguồn/Điện lưới",
+     "qty": 17,
+     "share": 0.00304
     },
     {
      "name": "Súng/Cáp sạc",
@@ -6269,7 +6269,7 @@ const REPORT_DATA = {
     {
      "name": "Ngoại cảnh/Tác động vật lý",
      "qty": 8,
-     "share": 0.001431
+     "share": 0.00143
     },
     {
      "name": "Module sạc/Rectifier",
@@ -6283,8 +6283,8 @@ const REPORT_DATA = {
     },
     {
      "name": "Bo mạch/PCBA",
-     "qty": 4,
-     "share": 0.000715
+     "qty": 3,
+     "share": 0.000536
     },
     {
      "name": "Contactor/CB/Đóng cắt",
@@ -6321,88 +6321,88 @@ const REPORT_DATA = {
   {
    "code": "B6000",
    "qty": 2118,
-   "withText": 2094,
+   "withText": 2096,
    "thin": false,
    "reasons": [
     {
      "name": "Cơ cấu/Khóa slot BSS",
      "qty": 1005,
-     "share": 0.479943
+     "share": 0.479485
     },
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 995,
-     "share": 0.475167
+     "qty": 996,
+     "share": 0.475191
     },
     {
      "name": "Pin/BMS",
-     "qty": 28,
-     "share": 0.013372
+     "qty": 29,
+     "share": 0.013836
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 13,
-     "share": 0.006208
+     "share": 0.006202
     },
     {
      "name": "Ngoại cảnh/Tác động vật lý",
      "qty": 11,
-     "share": 0.005253
+     "share": 0.005248
     },
     {
      "name": "Firmware/Phần mềm",
      "qty": 9,
-     "share": 0.004298
+     "share": 0.004294
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 9,
-     "share": 0.004298
+     "share": 0.004294
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
      "qty": 5,
-     "share": 0.002388
+     "share": 0.002385
     },
     {
      "name": "Sai thông tin/Không liên hệ",
      "qty": 5,
-     "share": 0.002388
+     "share": 0.002385
     },
     {
      "name": "Bo mạch/PCBA",
      "qty": 4,
-     "share": 0.00191
+     "share": 0.001908
     },
     {
      "name": "Mạng/Kết nối",
      "qty": 3,
-     "share": 0.001433
+     "share": 0.001431
     },
     {
      "name": "Contactor/CB/Đóng cắt",
      "qty": 2,
-     "share": 0.000955
+     "share": 0.000954
     },
     {
      "name": "Trùng ticket/Trụ khác",
      "qty": 2,
-     "share": 0.000955
+     "share": 0.000954
     },
     {
      "name": "Chưa nghiệm thu/Chưa vận hành",
      "qty": 1,
-     "share": 0.000478
+     "share": 0.000477
     },
     {
      "name": "Module sạc/Rectifier",
      "qty": 1,
-     "share": 0.000478
+     "share": 0.000477
     },
     {
      "name": "Vệ sinh/Bảo dưỡng",
      "qty": 1,
-     "share": 0.000478
+     "share": 0.000477
     }
    ]
   },
@@ -6512,176 +6512,176 @@ const REPORT_DATA = {
   {
    "code": "B6029",
    "qty": 1622,
-   "withText": 1526,
+   "withText": 1532,
    "thin": false,
    "reasons": [
     {
      "name": "Không tồn lỗi/Trụ bình thường",
-     "qty": 735,
-     "share": 0.481651
+     "qty": 736,
+     "share": 0.480418
     },
     {
      "name": "Cơ cấu/Khóa slot BSS",
-     "qty": 662,
-     "share": 0.433814
+     "qty": 665,
+     "share": 0.434073
     },
     {
      "name": "Pin/BMS",
      "qty": 29,
-     "share": 0.019004
+     "share": 0.01893
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 15,
-     "share": 0.00983
+     "share": 0.009791
     },
     {
      "name": "Firmware/Phần mềm",
-     "qty": 13,
-     "share": 0.008519
+     "qty": 14,
+     "share": 0.009138
+    },
+    {
+     "name": "Module sạc/Rectifier",
+     "qty": 11,
+     "share": 0.00718
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 11,
-     "share": 0.007208
-    },
-    {
-     "name": "Module sạc/Rectifier",
-     "qty": 10,
-     "share": 0.006553
+     "share": 0.00718
     },
     {
      "name": "Súng/Cáp sạc",
      "qty": 9,
-     "share": 0.005898
+     "share": 0.005875
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
      "qty": 8,
-     "share": 0.005242
+     "share": 0.005222
     },
     {
      "name": "Ngoại cảnh/Tác động vật lý",
      "qty": 8,
-     "share": 0.005242
+     "share": 0.005222
     },
     {
      "name": "Sai thông tin/Không liên hệ",
      "qty": 8,
-     "share": 0.005242
+     "share": 0.005222
     },
     {
      "name": "Bo mạch/PCBA",
      "qty": 7,
-     "share": 0.004587
+     "share": 0.004569
     },
     {
      "name": "Quạt/Tản nhiệt",
      "qty": 3,
-     "share": 0.001966
+     "share": 0.001958
     },
     {
      "name": "Contactor/CB/Đóng cắt",
      "qty": 2,
-     "share": 0.001311
+     "share": 0.001305
     },
     {
      "name": "Màn hình/HMI",
      "qty": 2,
-     "share": 0.001311
+     "share": 0.001305
     },
     {
      "name": "Trùng ticket/Trụ khác",
      "qty": 2,
-     "share": 0.001311
+     "share": 0.001305
     },
     {
      "name": "Mạng/Kết nối",
      "qty": 1,
-     "share": 0.000655
+     "share": 0.000653
     },
     {
      "name": "Vệ sinh/Bảo dưỡng",
      "qty": 1,
-     "share": 0.000655
+     "share": 0.000653
     }
    ]
   },
   {
    "code": "B6003",
    "qty": 1186,
-   "withText": 1163,
+   "withText": 1164,
    "thin": false,
    "reasons": [
     {
      "name": "Không tồn lỗi/Trụ bình thường",
      "qty": 534,
-     "share": 0.459157
+     "share": 0.458763
     },
     {
      "name": "Pin/BMS",
-     "qty": 287,
-     "share": 0.246776
+     "qty": 288,
+     "share": 0.247423
     },
     {
      "name": "Cơ cấu/Khóa slot BSS",
      "qty": 281,
-     "share": 0.241617
+     "share": 0.241409
     },
     {
      "name": "Bo mạch/PCBA",
      "qty": 34,
-     "share": 0.029235
+     "share": 0.02921
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 7,
-     "share": 0.006019
+     "share": 0.006014
     },
     {
      "name": "Ngoại cảnh/Tác động vật lý",
      "qty": 5,
-     "share": 0.004299
+     "share": 0.004296
     },
     {
      "name": "Sai thông tin/Không liên hệ",
      "qty": 4,
-     "share": 0.003439
+     "share": 0.003436
     },
     {
      "name": "Firmware/Phần mềm",
      "qty": 2,
-     "share": 0.00172
+     "share": 0.001718
     },
     {
      "name": "Module sạc/Rectifier",
      "qty": 2,
-     "share": 0.00172
+     "share": 0.001718
     },
     {
      "name": "Súng/Cáp sạc",
      "qty": 2,
-     "share": 0.00172
+     "share": 0.001718
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 2,
-     "share": 0.00172
+     "share": 0.001718
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
      "qty": 1,
-     "share": 0.00086
+     "share": 0.000859
     },
     {
      "name": "Mạng/Kết nối",
      "qty": 1,
-     "share": 0.00086
+     "share": 0.000859
     },
     {
      "name": "Trùng ticket/Trụ khác",
      "qty": 1,
-     "share": 0.00086
+     "share": 0.000859
     }
    ]
   },
@@ -6776,73 +6776,73 @@ const REPORT_DATA = {
   {
    "code": "A0605",
    "qty": 906,
-   "withText": 896,
+   "withText": 897,
    "thin": false,
    "reasons": [
     {
      "name": "Không tồn lỗi/Trụ bình thường",
      "qty": 385,
-     "share": 0.429688
+     "share": 0.429208
     },
     {
      "name": "Cảm biến/Đo lường/Camera",
      "qty": 285,
-     "share": 0.31808
+     "share": 0.317726
     },
     {
      "name": "Contactor/CB/Đóng cắt",
-     "qty": 182,
-     "share": 0.203125
+     "qty": 183,
+     "share": 0.204013
     },
     {
      "name": "Nguồn/Điện lưới",
      "qty": 12,
-     "share": 0.013393
+     "share": 0.013378
     },
     {
      "name": "Firmware/Phần mềm",
      "qty": 7,
-     "share": 0.007812
+     "share": 0.007804
     },
     {
      "name": "Trùng ticket/Trụ khác",
      "qty": 7,
-     "share": 0.007812
+     "share": 0.007804
     },
     {
      "name": "Ngoại cảnh/Tác động vật lý",
      "qty": 6,
-     "share": 0.006696
+     "share": 0.006689
     },
     {
      "name": "Bo mạch/PCBA",
      "qty": 3,
-     "share": 0.003348
+     "share": 0.003344
     },
     {
      "name": "Thao tác người dùng/CCS",
      "qty": 3,
-     "share": 0.003348
+     "share": 0.003344
     },
     {
      "name": "Module sạc/Rectifier",
      "qty": 2,
-     "share": 0.002232
+     "share": 0.00223
     },
     {
      "name": "Pin/BMS",
      "qty": 2,
-     "share": 0.002232
+     "share": 0.00223
     },
     {
      "name": "Quạt/Tản nhiệt",
      "qty": 1,
-     "share": 0.001116
+     "share": 0.001115
     },
     {
      "name": "SECC/Bộ điều khiển sạc",
      "qty": 1,
-     "share": 0.001116
+     "share": 0.001115
     }
    ]
   },
@@ -6930,20 +6930,20 @@ const REPORT_DATA = {
    [
     725,
     840,
-    606,
+    607,
     555,
-    384,
-    394,
-    244
+    385,
+    396,
+    257
    ],
    [
     154,
     180,
     190,
     219,
-    194,
+    195,
     148,
-    170
+    175
    ],
    [
     148,
@@ -6952,34 +6952,34 @@ const REPORT_DATA = {
     162,
     172,
     169,
-    101
+    105
    ],
    [
     71,
     129,
     117,
     136,
-    161,
+    160,
     79,
-    69
+    72
    ],
    [
     54,
     82,
     40,
-    51,
+    52,
     61,
     55,
-    39
+    41
    ],
    [
     74,
     67,
-    33,
+    34,
     39,
     33,
     34,
-    26
+    30
    ],
    [
     27,
@@ -6987,8 +6987,8 @@ const REPORT_DATA = {
     44,
     42,
     40,
-    78,
-    44
+    79,
+    45
    ],
    [
     37,
@@ -6997,7 +6997,7 @@ const REPORT_DATA = {
     18,
     18,
     24,
-    15
+    21
    ]
   ]
  },
@@ -7017,28 +7017,28 @@ const REPORT_DATA = {
     2541,
     2101,
     1670,
-    2046,
-    1681,
-    1706,
-    1889
+    2047,
+    1687,
+    1710,
+    1966
    ],
    [
     994,
     1378,
     1005,
-    1601,
-    2400,
-    2067,
-    1798
+    1604,
+    2399,
+    2069,
+    1871
    ],
    [
     283,
     309,
-    363,
-    458,
-    312,
-    359,
-    355
+    364,
+    456,
+    311,
+    360,
+    365
    ],
    [
     120,
@@ -7046,7 +7046,7 @@ const REPORT_DATA = {
     210,
     202,
     189,
-    131,
+    130,
     192
    ],
    [
@@ -7054,16 +7054,16 @@ const REPORT_DATA = {
     188,
     200,
     208,
-    179,
+    178,
     145,
-    178
+    186
    ],
    [
     79,
     96,
-    102,
+    101,
     93,
-    92,
+    93,
     91,
     79
    ],
@@ -7080,33 +7080,33 @@ const REPORT_DATA = {
     53,
     48,
     46,
-    107,
-    80,
-    69,
-    85
+    108,
+    81,
+    68,
+    88
    ]
   ]
  },
  "rcCoverage": {
   "evcsW": {
    "total": 904,
-   "withText": 803,
-   "rate": 0.888274
+   "withText": 845,
+   "rate": 0.934735
   },
   "evcsM": {
    "total": 5755,
-   "withText": 5298,
-   "rate": 0.920591
+   "withText": 5306,
+   "rate": 0.921981
   },
   "bssW": {
    "total": 5574,
-   "withText": 4871,
-   "rate": 0.873879
+   "withText": 5049,
+   "rate": 0.905813
   },
   "bssM": {
    "total": 21490,
-   "withText": 20440,
-   "rate": 0.95114
+   "withText": 20468,
+   "rate": 0.952443
   }
  },
  "trendEvcsM": {
@@ -7119,7 +7119,7 @@ const REPORT_DATA = {
   ],
   "tickets": [
    [
-    97,
+    115,
     198,
     1218,
     1363,
@@ -7130,10 +7130,10 @@ const REPORT_DATA = {
     1125,
     1232,
     966,
-    643
+    642
    ],
    [
-    171,
+    187,
     329,
     1565,
     1896,
@@ -7147,7 +7147,7 @@ const REPORT_DATA = {
     1008
    ],
    [
-    220,
+    260,
     355,
     1812,
     2004,
@@ -7161,7 +7161,7 @@ const REPORT_DATA = {
     1305
    ],
    [
-    143,
+    170,
     433,
     2191,
     2527,
@@ -7175,7 +7175,7 @@ const REPORT_DATA = {
     1260
    ],
    [
-    70,
+    79,
     59,
     410,
     816,
@@ -7191,7 +7191,7 @@ const REPORT_DATA = {
   ],
   "failRate": [
    [
-    0.0118,
+    0.01416,
     0.019252,
     0.110545,
     0.126071,
@@ -7205,7 +7205,7 @@ const REPORT_DATA = {
     0.066948
    ],
    [
-    0.041678,
+    0.045634,
     0.041414,
     0.179372,
     0.235822,
@@ -7219,7 +7219,7 @@ const REPORT_DATA = {
     0.174888
    ],
    [
-    0.04483,
+    0.052489,
     0.043929,
     0.239919,
     0.280919,
@@ -7233,7 +7233,7 @@ const REPORT_DATA = {
     0.214012
    ],
    [
-    0.031556,
+    0.037671,
     0.06091,
     0.303816,
     0.375734,
@@ -7247,7 +7247,7 @@ const REPORT_DATA = {
     0.212818
    ],
    [
-    0.009235,
+    0.009957,
     0.004618,
     0.037518,
     0.06811,
@@ -7263,7 +7263,7 @@ const REPORT_DATA = {
   ],
   "failed": [
    [
-    95,
+    114,
     155,
     890,
     1015,
@@ -7277,7 +7277,7 @@ const REPORT_DATA = {
     539
    ],
    [
-    158,
+    173,
     157,
     680,
     894,
@@ -7291,7 +7291,7 @@ const REPORT_DATA = {
     663
    ],
    [
-    199,
+    233,
     195,
     1065,
     1247,
@@ -7305,7 +7305,7 @@ const REPORT_DATA = {
     950
    ],
    [
-    129,
+    154,
     249,
     1242,
     1536,
@@ -7319,7 +7319,7 @@ const REPORT_DATA = {
     870
    ],
    [
-    64,
+    69,
     32,
     260,
     472,
@@ -7335,7 +7335,7 @@ const REPORT_DATA = {
   ],
   "freq": [
    [
-    1.021053,
+    1.008772,
     1.277419,
     1.368539,
     1.342857,
@@ -7346,10 +7346,10 @@ const REPORT_DATA = {
     1.431298,
     1.414466,
     1.3125,
-    1.19295
+    1.191095
    ],
    [
-    1.082278,
+    1.080925,
     2.095541,
     2.301471,
     2.120805,
@@ -7363,7 +7363,7 @@ const REPORT_DATA = {
     1.520362
    ],
    [
-    1.105528,
+    1.11588,
     1.820513,
     1.701408,
     1.607057,
@@ -7377,7 +7377,7 @@ const REPORT_DATA = {
     1.373684
    ],
    [
-    1.108527,
+    1.103896,
     1.738956,
     1.76409,
     1.645182,
@@ -7391,7 +7391,7 @@ const REPORT_DATA = {
     1.448276
    ],
    [
-    1.09375,
+    1.144928,
     1.84375,
     1.576923,
     1.728814,
@@ -7407,7 +7407,7 @@ const REPORT_DATA = {
   ],
   "ticketsPerUnit": [
    [
-    0.012048,
+    0.014284,
     0.024593,
     0.151286,
     0.169296,
@@ -7418,10 +7418,10 @@ const REPORT_DATA = {
     0.139734,
     0.153024,
     0.119985,
-    0.079866
+    0.079742
    ],
    [
-    0.045107,
+    0.049327,
     0.086784,
     0.41282,
     0.500132,
@@ -7435,7 +7435,7 @@ const REPORT_DATA = {
     0.265893
    ],
    [
-    0.049561,
+    0.058572,
     0.079973,
     0.4082,
     0.451453,
@@ -7449,7 +7449,7 @@ const REPORT_DATA = {
     0.293985
    ],
    [
-    0.03498,
+    0.041585,
     0.10592,
     0.535959,
     0.618151,
@@ -7463,7 +7463,7 @@ const REPORT_DATA = {
     0.308219
    ],
    [
-    0.010101,
+    0.0114,
     0.008514,
     0.059163,
     0.117749,
@@ -7485,7 +7485,7 @@ const REPORT_DATA = {
   ],
   "tickets": [
    [
-    3227,
+    3709,
     0,
     0,
     0,
@@ -7496,10 +7496,10 @@ const REPORT_DATA = {
     27262,
     36403,
     21411,
-    13637
+    13640
    ],
    [
-    1592,
+    1895,
     0,
     0,
     0,
@@ -7510,12 +7510,12 @@ const REPORT_DATA = {
     6870,
     11480,
     9316,
-    6355
+    6353
    ]
   ],
   "failRate": [
    [
-    0.114213,
+    0.129139,
     0.0,
     0.0,
     0.0,
@@ -7526,10 +7526,10 @@ const REPORT_DATA = {
     0.446732,
     0.58818,
     0.503989,
-    0.404615
+    0.404744
    ],
    [
-    0.141903,
+    0.165797,
     0.0,
     0.0,
     0.0,
@@ -7540,12 +7540,12 @@ const REPORT_DATA = {
     0.36394,
     0.596306,
     0.546014,
-    0.431553
+    0.431448
    ]
   ],
   "failed": [
    [
-    2663,
+    3011,
     0,
     0,
     0,
@@ -7556,10 +7556,10 @@ const REPORT_DATA = {
     10416,
     13714,
     11751,
-    9434
+    9437
    ],
    [
-    1360,
+    1589,
     0,
     0,
     0,
@@ -7570,12 +7570,12 @@ const REPORT_DATA = {
     3488,
     5715,
     5233,
-    4136
+    4135
    ]
   ],
   "freq": [
    [
-    1.211791,
+    1.231817,
     0,
     0,
     0,
@@ -7586,10 +7586,10 @@ const REPORT_DATA = {
     2.61732,
     2.654441,
     1.822058,
-    1.445516
+    1.445375
    ],
    [
-    1.170588,
+    1.192574,
     0,
     0,
     0,
@@ -7600,12 +7600,12 @@ const REPORT_DATA = {
     1.96961,
     2.008749,
     1.780241,
-    1.536509
+    1.536397
    ]
   ],
   "ticketsPerUnit": [
    [
-    0.138403,
+    0.159075,
     0.0,
     0.0,
     0.0,
@@ -7616,10 +7616,10 @@ const REPORT_DATA = {
     1.16924,
     1.561288,
     0.918296,
-    0.584877
+    0.585006
    ],
    [
-    0.16611,
+    0.197725,
     0.0,
     0.0,
     0.0,
@@ -7630,7 +7630,7 @@ const REPORT_DATA = {
     0.71682,
     1.19783,
     0.972037,
-    0.663084
+    0.662876
    ]
   ]
  },
@@ -7647,7 +7647,7 @@ const REPORT_DATA = {
   ],
   "series": [
    [
-    180,
+    227,
     1242,
     5616,
     6294,
@@ -7658,7 +7658,7 @@ const REPORT_DATA = {
     4452,
     4071,
     3513,
-    2011
+    2017
    ],
    [
     1,
@@ -7675,7 +7675,7 @@ const REPORT_DATA = {
     20
    ],
    [
-    17,
+    24,
     84,
     787,
     1484,
@@ -7686,10 +7686,10 @@ const REPORT_DATA = {
     1243,
     306,
     299,
-    148
+    149
    ],
    [
-    121,
+    146,
     23,
     226,
     258,
@@ -7703,7 +7703,7 @@ const REPORT_DATA = {
     807
    ],
    [
-    63,
+    85,
     26,
     536,
     386,
@@ -7717,7 +7717,7 @@ const REPORT_DATA = {
     711
    ],
    [
-    12,
+    16,
     67,
     771,
     944,
@@ -7728,10 +7728,10 @@ const REPORT_DATA = {
     88,
     90,
     105,
-    88
+    89
    ],
    [
-    12,
+    14,
     34,
     421,
     660,
@@ -7745,7 +7745,7 @@ const REPORT_DATA = {
     51
    ],
    [
-    7,
+    10,
     5,
     123,
     219,
@@ -7773,7 +7773,7 @@ const REPORT_DATA = {
   ],
   "series": [
    [
-    1438,
+    1767,
     0,
     0,
     0,
@@ -7784,10 +7784,10 @@ const REPORT_DATA = {
     19645,
     30563,
     19537,
-    7627
+    7639
    ],
    [
-    1406,
+    1682,
     0,
     0,
     0,
@@ -7798,10 +7798,10 @@ const REPORT_DATA = {
     4496,
     7246,
     6330,
-    7549
+    7557
    ],
    [
-    52,
+    55,
     0,
     0,
     0,
@@ -7812,10 +7812,10 @@ const REPORT_DATA = {
     5559,
     5545,
     596,
-    216
+    220
    ],
    [
-    171,
+    205,
     0,
     0,
     0,
@@ -7826,10 +7826,10 @@ const REPORT_DATA = {
     774,
     521,
     600,
-    757
+    756
    ],
    [
-    148,
+    183,
     0,
     0,
     0,
@@ -7840,10 +7840,10 @@ const REPORT_DATA = {
     874,
     931,
     801,
-    772
+    771
    ],
    [
-    284,
+    332,
     0,
     0,
     0,
@@ -7854,10 +7854,10 @@ const REPORT_DATA = {
     373,
     634,
     1142,
-    1582
+    1583
    ],
    [
-    14,
+    13,
     0,
     0,
     0,
@@ -7871,7 +7871,7 @@ const REPORT_DATA = {
     74
    ],
    [
-    48,
+    56,
     0,
     0,
     0,
@@ -7897,7 +7897,7 @@ const REPORT_DATA = {
   ],
   "total": [
    [
-    187,
+    230,
     956,
     4925,
     3234,
@@ -7911,7 +7911,7 @@ const REPORT_DATA = {
     1345
    ],
    [
-    188,
+    210,
     1408,
     9186,
     4122,
@@ -7925,7 +7925,7 @@ const REPORT_DATA = {
     1250
    ],
    [
-    96,
+    129,
     1074,
     3285,
     2410,
@@ -7939,7 +7939,7 @@ const REPORT_DATA = {
     798
    ],
    [
-    187,
+    214,
     0,
     2328,
     1814,
@@ -7953,7 +7953,7 @@ const REPORT_DATA = {
     1439
    ],
    [
-    132,
+    145,
     0,
     1,
     4,
@@ -7983,7 +7983,7 @@ const REPORT_DATA = {
   ],
   "overdue": [
    [
-    28,
+    36,
     5,
     219,
     175,
@@ -7994,10 +7994,10 @@ const REPORT_DATA = {
     271,
     94,
     172,
-    139
+    149
    ],
    [
-    18,
+    22,
     31,
     278,
     141,
@@ -8008,10 +8008,10 @@ const REPORT_DATA = {
     238,
     225,
     168,
-    67
+    68
    ],
    [
-    9,
+    11,
     54,
     68,
     29,
@@ -8022,10 +8022,10 @@ const REPORT_DATA = {
     119,
     70,
     113,
-    62
+    66
    ],
    [
-    29,
+    30,
     0,
     522,
     379,
@@ -8039,7 +8039,7 @@ const REPORT_DATA = {
     338
    ],
    [
-    7,
+    8,
     0,
     1,
     0,
@@ -8069,7 +8069,7 @@ const REPORT_DATA = {
   ],
   "rate": [
    [
-    0.149733,
+    0.156522,
     0.00523,
     0.044467,
     0.054113,
@@ -8080,10 +8080,10 @@ const REPORT_DATA = {
     0.103673,
     0.062252,
     0.101595,
-    0.103346
+    0.110781
    ],
    [
-    0.095745,
+    0.104762,
     0.022017,
     0.030263,
     0.034207,
@@ -8094,10 +8094,10 @@ const REPORT_DATA = {
     0.102763,
     0.149701,
     0.112979,
-    0.0536
+    0.0544
    ],
    [
-    0.09375,
+    0.085271,
     0.050279,
     0.0207,
     0.012033,
@@ -8108,10 +8108,10 @@ const REPORT_DATA = {
     0.072209,
     0.064935,
     0.111992,
-    0.077694
+    0.082707
    ],
    [
-    0.15508,
+    0.140187,
     0,
     0.224227,
     0.208931,
@@ -8125,7 +8125,7 @@ const REPORT_DATA = {
     0.234885
    ],
    [
-    0.05303,
+    0.055172,
     0,
     1.0,
     0.0,
@@ -8165,7 +8165,7 @@ const REPORT_DATA = {
   ],
   "total": [
    [
-    1142,
+    1320,
     0,
     0,
     0,
@@ -8179,7 +8179,7 @@ const REPORT_DATA = {
     4228
    ],
    [
-    1050,
+    1207,
     0,
     0,
     0,
@@ -8193,7 +8193,7 @@ const REPORT_DATA = {
     4093
    ],
    [
-    651,
+    763,
     0,
     0,
     0,
@@ -8207,7 +8207,7 @@ const REPORT_DATA = {
     2992
    ],
    [
-    956,
+    1131,
     0,
     0,
     0,
@@ -8221,7 +8221,7 @@ const REPORT_DATA = {
     4562
    ],
    [
-    1312,
+    1542,
     0,
     0,
     0,
@@ -8251,7 +8251,7 @@ const REPORT_DATA = {
   ],
   "overdue": [
    [
-    70,
+    94,
     0,
     0,
     0,
@@ -8262,10 +8262,10 @@ const REPORT_DATA = {
     437,
     255,
     450,
-    190
+    221
    ],
    [
-    75,
+    78,
     0,
     0,
     0,
@@ -8276,10 +8276,10 @@ const REPORT_DATA = {
     2119,
     1445,
     1013,
-    316
+    321
    ],
    [
-    45,
+    42,
     0,
     0,
     0,
@@ -8289,11 +8289,11 @@ const REPORT_DATA = {
     2197,
     1214,
     890,
-    771,
-    211
+    772,
+    244
    ],
    [
-    44,
+    49,
     0,
     0,
     0,
@@ -8304,10 +8304,10 @@ const REPORT_DATA = {
     452,
     834,
     689,
-    290
+    288
    ],
    [
-    101,
+    120,
     0,
     0,
     0,
@@ -8318,7 +8318,7 @@ const REPORT_DATA = {
     577,
     1204,
     1535,
-    835
+    843
    ],
    [
     0,
@@ -8337,7 +8337,7 @@ const REPORT_DATA = {
   ],
   "rate": [
    [
-    0.061296,
+    0.071212,
     0,
     0,
     0,
@@ -8348,10 +8348,10 @@ const REPORT_DATA = {
     0.084379,
     0.035764,
     0.072347,
-    0.044939
+    0.052271
    ],
    [
-    0.071429,
+    0.064623,
     0,
     0,
     0,
@@ -8362,10 +8362,10 @@ const REPORT_DATA = {
     0.24044,
     0.13711,
     0.144921,
-    0.077205
+    0.078427
    ],
    [
-    0.069124,
+    0.055046,
     0,
     0,
     0,
@@ -8375,11 +8375,11 @@ const REPORT_DATA = {
     0.334043,
     0.200761,
     0.156663,
-    0.180182,
-    0.070521
+    0.180416,
+    0.081551
    ],
    [
-    0.046025,
+    0.043324,
     0,
     0,
     0,
@@ -8390,10 +8390,10 @@ const REPORT_DATA = {
     0.118573,
     0.083375,
     0.111165,
-    0.063569
+    0.06313
    ],
    [
-    0.076982,
+    0.077821,
     0,
     0,
     0,
@@ -8404,7 +8404,7 @@ const REPORT_DATA = {
     0.04663,
     0.075109,
     0.168533,
-    0.148709
+    0.150134
    ],
    [
     0,
@@ -8534,7 +8534,7 @@ const REPORT_DATA = {
      0
     ],
     "natural": [
-     790,
+     928,
      3438,
      19725,
      11584,
@@ -8564,7 +8564,7 @@ const REPORT_DATA = {
      0
     ],
     "natural": [
-     5111,
+     5963,
      0,
      0,
      0,
@@ -8586,47 +8586,47 @@ const REPORT_DATA = {
    "med": [
     30.2,
     31.9,
-    35.9,
+    36.1,
     26.0,
     20.7,
     22.1,
-    21.2
+    21.9
    ],
    "p90": [
     758.5,
     663.0,
-    494.3,
+    494.6,
     313.3,
     74.6,
-    71.6,
-    49.5
+    74.8,
+    52.8
    ],
    "voms": [
     29.5,
     16.0,
     21.7,
-    18.3,
+    18.4,
     21.7,
-    25.6,
-    22.7
+    25.8,
+    24.5
    ],
    "slow": [
     464,
     678,
-    503,
+    505,
     317,
     188,
-    162,
-    85
+    165,
+    103
    ],
    "done": [
     1501,
     1769,
-    1382,
+    1383,
     1331,
     1168,
-    1092,
-    823
+    1095,
+    861
    ]
   },
   "BSS": {
@@ -8635,18 +8635,18 @@ const REPORT_DATA = {
     23.2,
     26.0,
     21.8,
-    19.2,
+    19.3,
     20.8,
-    19.2
+    19.6
    ],
    "p90": [
     305.8,
     610.1,
     446.6,
-    81.1,
-    64.4,
-    58.4,
-    44.7
+    82.4,
+    64.9,
+    59.0,
+    45.8
    ],
    "voms": [
     35.5,
@@ -8655,25 +8655,25 @@ const REPORT_DATA = {
     24.6,
     20.4,
     22.2,
-    19.6
+    20.1
    ],
    "slow": [
     1170,
     1298,
     1107,
-    800,
-    702,
-    622,
-    279
+    805,
+    711,
+    632,
+    368
    ],
    "done": [
     4711,
     4805,
     4016,
-    5086,
-    5306,
-    4874,
-    5177
+    5091,
+    5314,
+    4883,
+    5359
    ]
   },
   "all": {
@@ -8683,17 +8683,17 @@ const REPORT_DATA = {
     28.0,
     22.6,
     19.4,
-    21.0,
-    19.4
+    21.1,
+    20.0
    ],
    "p90": [
     674.7,
     636.3,
-    466.8,
-    106.0,
-    66.7,
-    61.8,
-    45.3
+    467.1,
+    107.6,
+    67.2,
+    62.6,
+    46.4
    ],
    "voms": [
     34.5,
@@ -8701,33 +8701,33 @@ const REPORT_DATA = {
     24.7,
     23.4,
     20.5,
-    22.6,
-    19.9
+    22.7,
+    20.6
    ],
    "slow": [
     1634,
     1976,
-    1610,
-    1117,
-    890,
-    784,
-    364
+    1612,
+    1122,
+    899,
+    797,
+    471
    ],
    "done": [
     6212,
     6574,
-    5398,
-    6417,
-    6474,
-    5966,
-    6000
+    5399,
+    6422,
+    6482,
+    5978,
+    6220
    ]
   }
  },
  "timeM": {
   "EVCS": {
    "med": [
-    20.1,
+    20.4,
     19.0,
     20.6,
     25.1,
@@ -8738,10 +8738,10 @@ const REPORT_DATA = {
     21.2,
     24.4,
     31.0,
-    24.8
+    24.9
    ],
    "p90": [
-    46.2,
+    46.7,
     42.9,
     46.0,
     47.3,
@@ -8752,10 +8752,10 @@ const REPORT_DATA = {
     50.0,
     73.3,
     600.2,
-    224.5
+    233.1
    ],
    "voms": [
-    21.6,
+    22.1,
     null,
     null,
     1185.2,
@@ -8769,7 +8769,7 @@ const REPORT_DATA = {
     21.9
    ],
    "slow": [
-    42,
+    58,
     66,
     1190,
     817,
@@ -8780,10 +8780,10 @@ const REPORT_DATA = {
     1022,
     1291,
     2175,
-    1213
+    1220
    ],
    "done": [
-    600,
+    740,
     3436,
     19616,
     11567,
@@ -8794,12 +8794,12 @@ const REPORT_DATA = {
     9415,
     7647,
     7263,
-    5226
+    5232
    ]
   },
   "BSS": {
    "med": [
-    18.1,
+    18.2,
     null,
     null,
     null,
@@ -8813,7 +8813,7 @@ const REPORT_DATA = {
     21.2
    ],
    "p90": [
-    43.7,
+    44.2,
     null,
     null,
     null,
@@ -8824,10 +8824,10 @@ const REPORT_DATA = {
     49.2,
     46.2,
     111.3,
-    85.7
+    86.9
    ],
    "voms": [
-    18.4,
+    18.5,
     null,
     null,
     null,
@@ -8841,7 +8841,7 @@ const REPORT_DATA = {
     22.6
    ],
    "slow": [
-    178,
+    259,
     0,
     0,
     0,
@@ -8852,10 +8852,10 @@ const REPORT_DATA = {
     3615,
     3819,
     6749,
-    3332
+    3364
    ],
    "done": [
-    4119,
+    4968,
     0,
     0,
     0,
@@ -8866,7 +8866,7 @@ const REPORT_DATA = {
     34362,
     48979,
     32367,
-    20570
+    20600
    ]
   },
   "all": {
@@ -8882,10 +8882,10 @@ const REPORT_DATA = {
     17.1,
     13.0,
     23.5,
-    21.7
+    21.8
    ],
    "p90": [
-    44.0,
+    44.7,
     42.9,
     46.0,
     47.3,
@@ -8896,10 +8896,10 @@ const REPORT_DATA = {
     49.4,
     47.6,
     141.9,
-    98.6
+    100.7
    ],
    "voms": [
-    18.7,
+    18.9,
     null,
     null,
     1185.2,
@@ -8913,7 +8913,7 @@ const REPORT_DATA = {
     22.5
    ],
    "slow": [
-    220,
+    317,
     66,
     1190,
     817,
@@ -8924,10 +8924,10 @@ const REPORT_DATA = {
     4637,
     5110,
     8924,
-    4545
+    4584
    ],
    "done": [
-    4719,
+    5708,
     3436,
     19616,
     11567,
@@ -8938,20 +8938,20 @@ const REPORT_DATA = {
     43777,
     56626,
     39630,
-    25796
+    25832
    ]
   }
  },
  "ovdByMonth": [
   {
    "week": "M1",
-   "total": 5901,
-   "sys": 426,
-   "breach": 155,
-   "open": 204,
-   "rate": 0.072191,
-   "breachRate": 0.026267,
-   "openRate": 0.03457
+   "total": 6891,
+   "sys": 490,
+   "breach": 235,
+   "open": 177,
+   "rate": 0.071107,
+   "breachRate": 0.034102,
+   "openRate": 0.025686
   },
   {
    "week": "M2",
@@ -9046,22 +9046,22 @@ const REPORT_DATA = {
   {
    "week": "M11",
    "total": 40224,
-   "sys": 5442,
+   "sys": 5443,
    "breach": 3503,
    "open": 185,
-   "rate": 0.135292,
+   "rate": 0.135317,
    "breachRate": 0.087087,
    "openRate": 0.004599
   },
   {
    "week": "M12",
    "total": 27245,
-   "sys": 2528,
-   "breach": 1907,
-   "open": 320,
-   "rate": 0.092788,
-   "breachRate": 0.069994,
-   "openRate": 0.011745
+   "sys": 2618,
+   "breach": 2014,
+   "open": 300,
+   "rate": 0.096091,
+   "breachRate": 0.073922,
+   "openRate": 0.011011
   }
  ],
  "sla48EvcsW": [
@@ -9091,12 +9091,12 @@ const REPORT_DATA = {
    "week": "W49",
    "total": 1208,
    "base": 1208,
-   "fail": 442,
-   "cover": 0.987583,
-   "ktv": 427,
+   "fail": 443,
+   "cover": 0.988411,
+   "ktv": 429,
    "qc": 0,
-   "pending": 15,
-   "ontime": 0.634106
+   "pending": 14,
+   "ontime": 0.633278
   },
   {
    "week": "W50",
@@ -9125,22 +9125,22 @@ const REPORT_DATA = {
    "total": 966,
    "base": 966,
    "fail": 138,
-   "cover": 0.943064,
-   "ktv": 83,
+   "cover": 0.945135,
+   "ktv": 85,
    "qc": 0,
-   "pending": 55,
+   "pending": 53,
    "ontime": 0.857143
   },
   {
    "week": "W53",
-   "total": 743,
-   "base": 743,
-   "fail": 59,
-   "cover": 0.938089,
-   "ktv": 37,
+   "total": 738,
+   "base": 738,
+   "fail": 65,
+   "cover": 0.974255,
+   "ktv": 46,
    "qc": 0,
-   "pending": 22,
-   "ontime": 0.920592
+   "pending": 19,
+   "ontime": 0.911924
   }
  ],
  "sla48BssW": [
@@ -9182,44 +9182,44 @@ const REPORT_DATA = {
    "total": 4766,
    "base": 4766,
    "fail": 726,
-   "cover": 0.951951,
-   "ktv": 497,
+   "cover": 0.952581,
+   "ktv": 500,
    "qc": 0,
-   "pending": 229,
+   "pending": 226,
    "ontime": 0.847671
   },
   {
    "week": "W51",
    "total": 5007,
    "base": 5007,
-   "fail": 632,
-   "cover": 0.973637,
-   "ktv": 500,
+   "fail": 633,
+   "cover": 0.973837,
+   "ktv": 502,
    "qc": 0,
-   "pending": 132,
-   "ontime": 0.873777
+   "pending": 131,
+   "ontime": 0.873577
   },
   {
    "week": "W52",
-   "total": 4622,
-   "base": 4622,
-   "fail": 602,
-   "cover": 0.952618,
-   "ktv": 383,
+   "total": 4621,
+   "base": 4621,
+   "fail": 603,
+   "cover": 0.95369,
+   "ktv": 389,
    "qc": 0,
-   "pending": 219,
-   "ontime": 0.869753
+   "pending": 214,
+   "ontime": 0.869509
   },
   {
    "week": "W53",
-   "total": 5253,
-   "base": 5253,
-   "fail": 377,
-   "cover": 0.939463,
-   "ktv": 187,
+   "total": 5228,
+   "base": 5228,
+   "fail": 395,
+   "cover": 0.971117,
+   "ktv": 244,
    "qc": 0,
-   "pending": 190,
-   "ontime": 0.928231
+   "pending": 151,
+   "ontime": 0.924445
   }
  ],
  "perf": {
@@ -9227,113 +9227,113 @@ const REPORT_DATA = {
    {
     "k": "duynguyen",
     "qty": 814,
-    "ovd": 106,
-    "open": 103,
-    "rate": 0.1302,
-    "med": 17.1,
-    "ontime": 0.9283,
-    "voms": 17.6,
+    "ovd": 120,
+    "open": 83,
+    "rate": 0.1474,
+    "med": 17.3,
+    "ontime": 0.9166,
+    "voms": 18.1,
     "series": [
      0.2214,
      0.1117,
      0.139,
      0.149,
-     0.1388,
-     0.1483,
-     0.1302
+     0.1375,
+     0.1535,
+     0.1474
     ]
    },
    {
     "k": "chuongpham",
     "qty": 747,
-    "ovd": 43,
-    "open": 58,
-    "rate": 0.0576,
-    "med": 17.9,
-    "ontime": 0.9594,
-    "voms": 19.0,
+    "ovd": 48,
+    "open": 29,
+    "rate": 0.0643,
+    "med": 18.4,
+    "ontime": 0.9429,
+    "voms": 19.5,
     "series": [
      0.1581,
-     0.0781,
+     0.0795,
      0.079,
-     0.0706,
+     0.0719,
      0.0762,
-     0.057,
-     0.0576
+     0.0585,
+     0.0643
     ]
    },
    {
     "k": "dinhnguyen",
     "qty": 649,
-    "ovd": 45,
-    "open": 46,
-    "rate": 0.0693,
-    "med": 23.0,
-    "ontime": 0.9585,
-    "voms": 23.4,
+    "ovd": 55,
+    "open": 19,
+    "rate": 0.0847,
+    "med": 23.4,
+    "ontime": 0.9397,
+    "voms": 24.1,
     "series": [
      0.039,
      0.07,
      0.1097,
-     0.0453,
+     0.0522,
      0.0552,
-     0.0545,
-     0.0693
+     0.0593,
+     0.0847
     ]
    },
    {
     "k": "hungvu",
     "qty": 593,
-    "ovd": 56,
-    "open": 30,
-    "rate": 0.0944,
-    "med": 15.6,
-    "ontime": 0.9272,
-    "voms": 15.9,
+    "ovd": 60,
+    "open": 14,
+    "rate": 0.1012,
+    "med": 16.0,
+    "ontime": 0.9171,
+    "voms": 16.2,
     "series": [
      0.0983,
      0.1162,
      0.1729,
-     0.1544,
-     0.1734,
+     0.1532,
+     0.1722,
      0.1552,
-     0.0944
+     0.1012
     ]
    },
    {
     "k": "khiemnguyen",
     "qty": 560,
-    "ovd": 33,
-    "open": 29,
-    "rate": 0.0589,
-    "med": 22.4,
-    "ontime": 0.9379,
-    "voms": 22.6,
+    "ovd": 40,
+    "open": 10,
+    "rate": 0.0714,
+    "med": 23.0,
+    "ontime": 0.9291,
+    "voms": 23.5,
     "series": [
      0.0804,
      0.0662,
      0.0739,
      0.0583,
      0.0475,
-     0.0703,
-     0.0589
+     0.0771,
+     0.0714
     ]
    },
    {
     "k": "daochu",
     "qty": 531,
     "ovd": 64,
-    "open": 45,
+    "open": 19,
     "rate": 0.1205,
-    "med": 22.8,
-    "ontime": 0.9156,
-    "voms": 23.2,
+    "med": 23.6,
+    "ontime": 0.9043,
+    "voms": 24.6,
     "series": [
      0.1957,
      0.1155,
      0.1008,
-     0.033,
-     0.0175,
+     0.0604,
+     0.0292,
      0.0458,
      0.1205
     ]
@@ -9341,107 +9341,107 @@ const REPORT_DATA = {
    {
     "k": "thailong",
     "qty": 439,
-    "ovd": 39,
-    "open": 23,
-    "rate": 0.0888,
-    "med": 19.2,
-    "ontime": 0.9495,
-    "voms": 19.5,
+    "ovd": 30,
+    "open": 12,
+    "rate": 0.0683,
+    "med": 19.5,
+    "ontime": 0.9438,
+    "voms": 20.3,
     "series": [
      0.0295,
      0.066,
      0.0168,
      0.0141,
-     0.0314,
-     0.0325,
-     0.0888
+     0.0333,
+     0.0304,
+     0.0683
     ]
    },
    {
     "k": "qtuan",
     "qty": 414,
-    "ovd": 32,
-    "open": 22,
-    "rate": 0.0773,
-    "med": 20.5,
-    "ontime": 0.9235,
-    "voms": 20.5,
+    "ovd": 30,
+    "open": 6,
+    "rate": 0.0725,
+    "med": 21.0,
+    "ontime": 0.8897,
+    "voms": 21.1,
     "series": [
      0.1333,
      0.0956,
      0.0645,
      0.0549,
-     0.0591,
-     0.0758,
-     0.0773
+     0.057,
+     0.0779,
+     0.0725
     ]
    },
    {
     "k": "lehieu",
     "qty": 412,
-    "ovd": 63,
-    "open": 29,
-    "rate": 0.1529,
-    "med": 19.6,
-    "ontime": 0.8773,
-    "voms": 19.9,
+    "ovd": 66,
+    "open": 12,
+    "rate": 0.1602,
+    "med": 20.1,
+    "ontime": 0.8525,
+    "voms": 21.1,
     "series": [
      0.1166,
      0.1722,
      0.2602,
      0.1922,
      0.1653,
-     0.1678,
-     0.1529
+     0.1655,
+     0.1602
     ]
    },
    {
     "k": "tienkieu",
     "qty": 406,
-    "ovd": 42,
-    "open": 43,
-    "rate": 0.1034,
-    "med": 22.6,
-    "ontime": 0.9174,
-    "voms": 23.0,
+    "ovd": 51,
+    "open": 20,
+    "rate": 0.1256,
+    "med": 23.5,
+    "ontime": 0.899,
+    "voms": 24.1,
     "series": [
      0.1892,
      0.1146,
      0.0945,
-     0.037,
-     0.0316,
+     0.1,
+     0.0632,
      0.1027,
-     0.1034
+     0.1256
     ]
    },
    {
     "k": "lamdam",
     "qty": 314,
-    "ovd": 46,
-    "open": 38,
-    "rate": 0.1465,
-    "med": 18.9,
-    "ontime": 0.9384,
-    "voms": 19.8,
+    "ovd": 48,
+    "open": 28,
+    "rate": 0.1529,
+    "med": 19.3,
+    "ontime": 0.9126,
+    "voms": 20.4,
     "series": [
      0.0811,
      0.0746,
      0.0918,
-     0.0966,
+     0.1121,
      0.1254,
-     0.1892,
-     0.1465
+     0.1922,
+     0.1529
     ]
    },
    {
     "k": "luanlu",
     "qty": 255,
-    "ovd": 8,
-    "open": 5,
-    "rate": 0.0314,
-    "med": 15.6,
-    "ontime": 0.98,
-    "voms": 16.3,
+    "ovd": 7,
+    "open": 1,
+    "rate": 0.0275,
+    "med": 15.9,
+    "ontime": 0.9724,
+    "voms": 16.4,
     "series": [
      0.1684,
      0.0818,
@@ -9449,25 +9449,25 @@ const REPORT_DATA = {
      0.0849,
      0.0745,
      0.0456,
-     0.0314
+     0.0275
     ]
    },
    {
     "k": "khaitran",
     "qty": 219,
     "ovd": 6,
-    "open": 2,
+    "open": 1,
     "rate": 0.0274,
     "med": 12.8,
-    "ontime": 0.9493,
+    "ontime": 0.9495,
     "voms": 13.0,
     "series": [
      0.1128,
      0.1341,
      0.1214,
      0.0558,
-     0.0611,
-     0.0566,
+     0.0649,
+     0.0604,
      0.0274
     ]
    },
@@ -9475,18 +9475,18 @@ const REPORT_DATA = {
     "k": "thuanlu",
     "qty": 124,
     "ovd": 3,
-    "open": 5,
+    "open": 4,
     "rate": 0.0242,
-    "med": 19.9,
-    "ontime": 0.9412,
-    "voms": 21.3,
+    "med": 20.0,
+    "ontime": 0.9333,
+    "voms": 21.8,
     "series": [
      0.1135,
      0.0722,
      0.087,
      0.0391,
      0.057,
-     0.0629,
+     0.0769,
      0.0242
     ]
    },
@@ -9514,96 +9514,96 @@ const REPORT_DATA = {
    {
     "k": "SE HCM",
     "qty": 1577,
-    "ovd": 176,
-    "open": 125,
-    "rate": 0.1116,
-    "med": 17.2,
-    "ontime": 0.9277,
-    "voms": 17.7,
+    "ovd": 190,
+    "open": 85,
+    "rate": 0.1205,
+    "med": 17.6,
+    "ontime": 0.9115,
+    "voms": 18.2,
     "series": [
      0.1515,
      0.1191,
      0.1565,
-     0.1348,
-     0.125,
-     0.1412,
-     0.1116
+     0.1381,
+     0.1256,
+     0.1418,
+     0.1205
     ]
    },
    {
     "k": "EC",
     "qty": 1491,
-    "ovd": 128,
-    "open": 110,
-    "rate": 0.0858,
-    "med": 22.5,
-    "ontime": 0.9305,
-    "voms": 22.9,
+    "ovd": 160,
+    "open": 50,
+    "rate": 0.1073,
+    "med": 23.2,
+    "ontime": 0.9174,
+    "voms": 23.4,
     "series": [
      0.0807,
      0.0733,
      0.0557,
-     0.0452,
-     0.0561,
-     0.074,
-     0.0858
+     0.0589,
+     0.0652,
+     0.0787,
+     0.1073
     ]
    },
    {
     "k": "ES",
     "qty": 1355,
-    "ovd": 121,
-    "open": 115,
-    "rate": 0.0893,
-    "med": 17.7,
-    "ontime": 0.9476,
-    "voms": 18.7,
+    "ovd": 122,
+    "open": 77,
+    "rate": 0.09,
+    "med": 18.3,
+    "ontime": 0.9335,
+    "voms": 19.3,
     "series": [
      0.1256,
      0.0708,
      0.0694,
-     0.0669,
+     0.0676,
      0.0757,
-     0.0717,
-     0.0893
+     0.0763,
+     0.09
     ]
    },
    {
     "k": "SE HN",
     "qty": 1208,
-    "ovd": 93,
-    "open": 54,
-    "rate": 0.077,
-    "med": 18.3,
-    "ontime": 0.9411,
-    "voms": 18.5,
+    "ovd": 96,
+    "open": 21,
+    "rate": 0.0795,
+    "med": 18.7,
+    "ontime": 0.9301,
+    "voms": 19.0,
     "series": [
      0.105,
      0.1088,
      0.1234,
-     0.0971,
-     0.1079,
-     0.0985,
-     0.077
+     0.0965,
+     0.1072,
+     0.0992,
+     0.0795
     ]
    },
    {
     "k": "ITS",
     "qty": 847,
-    "ovd": 68,
-    "open": 74,
-    "rate": 0.0803,
-    "med": 21.8,
-    "ontime": 0.9314,
-    "voms": 22.7,
+    "ovd": 60,
+    "open": 25,
+    "rate": 0.0708,
+    "med": 22.8,
+    "ontime": 0.9088,
+    "voms": 24.1,
     "series": [
      0.2209,
-     0.1192,
+     0.1203,
      0.1615,
-     0.0583,
-     0.0314,
+     0.086,
+     0.0408,
      0.0567,
-     0.0803
+     0.0708
     ]
    }
   ],
@@ -9611,164 +9611,164 @@ const REPORT_DATA = {
    {
     "k": "TP. Hồ Chí Minh",
     "qty": 1535,
-    "ovd": 171,
-    "open": 118,
-    "rate": 0.1114,
-    "med": 17.3,
-    "ontime": 0.9287,
-    "voms": 17.8,
+    "ovd": 183,
+    "open": 80,
+    "rate": 0.1192,
+    "med": 17.7,
+    "ontime": 0.9127,
+    "voms": 18.3,
     "series": [
      0.1525,
      0.1177,
      0.1579,
-     0.1356,
-     0.1246,
-     0.1403,
-     0.1114
+     0.139,
+     0.1252,
+     0.1409,
+     0.1192
     ]
    },
    {
     "k": "Hà Nội",
     "qty": 593,
-    "ovd": 56,
-    "open": 30,
-    "rate": 0.0944,
-    "med": 15.6,
-    "ontime": 0.9272,
-    "voms": 15.9,
+    "ovd": 60,
+    "open": 14,
+    "rate": 0.1012,
+    "med": 16.0,
+    "ontime": 0.9171,
+    "voms": 16.2,
     "series": [
      0.0983,
      0.1162,
      0.1729,
-     0.1544,
-     0.1734,
+     0.1532,
+     0.1722,
      0.1552,
-     0.0944
+     0.1012
     ]
    },
    {
     "k": "Thái Nguyên",
     "qty": 312,
-    "ovd": 5,
-    "open": 4,
-    "rate": 0.016,
-    "med": 21.8,
-    "ontime": 0.987,
-    "voms": 22.2,
+    "ovd": 9,
+    "open": 1,
+    "rate": 0.0288,
+    "med": 21.9,
+    "ontime": 0.9839,
+    "voms": 22.3,
     "series": [
      0.0316,
      0.0412,
      0.0352,
      0.0207,
      0.0437,
-     0.0239,
-     0.016
+     0.0319,
+     0.0288
     ]
    },
    {
     "k": "Đồng Nai",
     "qty": 294,
-    "ovd": 51,
-    "open": 46,
-    "rate": 0.1735,
-    "med": 16.3,
-    "ontime": 0.9113,
-    "voms": 16.4,
+    "ovd": 54,
+    "open": 39,
+    "rate": 0.1837,
+    "med": 16.4,
+    "ontime": 0.898,
+    "voms": 16.5,
     "series": [
      0.198,
      0.1003,
      0.1245,
      0.1278,
-     0.1298,
-     0.1158,
-     0.1735
+     0.1263,
+     0.1333,
+     0.1837
     ]
    },
    {
     "k": "Hưng Yên",
     "qty": 231,
-    "ovd": 16,
-    "open": 16,
-    "rate": 0.0693,
-    "med": 22.5,
-    "ontime": 0.893,
-    "voms": 23.5,
+    "ovd": 20,
+    "open": 7,
+    "rate": 0.0866,
+    "med": 23.4,
+    "ontime": 0.875,
+    "voms": 24.2,
     "series": [
      0.1143,
      0.125,
      0.049,
      0.0435,
      0.0481,
-     0.117,
-     0.0693
+     0.1287,
+     0.0866
     ]
    },
    {
     "k": "Lâm Đồng",
     "qty": 226,
-    "ovd": 4,
-    "open": 10,
-    "rate": 0.0177,
-    "med": 18.6,
-    "ontime": 0.9583,
-    "voms": 20.3,
+    "ovd": 5,
+    "open": 4,
+    "rate": 0.0221,
+    "med": 18.8,
+    "ontime": 0.9505,
+    "voms": 20.8,
     "series": [
      0.1717,
      0.0817,
      0.0563,
      0.0402,
      0.0376,
-     0.0829,
-     0.0177
+     0.0881,
+     0.0221
     ]
    },
    {
     "k": "Phú Thọ",
     "qty": 226,
-    "ovd": 15,
-    "open": 13,
-    "rate": 0.0664,
-    "med": 20.5,
-    "ontime": 0.9671,
-    "voms": 21.8,
+    "ovd": 12,
+    "open": 3,
+    "rate": 0.0531,
+    "med": 21.4,
+    "ontime": 0.9686,
+    "voms": 22.7,
     "series": [
      0.1075,
      0.0609,
      0.1136,
      0.0396,
-     0.0217,
-     0.0343,
-     0.0664
+     0.0326,
+     0.0229,
+     0.0531
     ]
    },
    {
     "k": "Đắk Lắk",
     "qty": 204,
-    "ovd": 20,
-    "open": 11,
-    "rate": 0.098,
-    "med": 18.8,
-    "ontime": 0.943,
-    "voms": 18.8,
+    "ovd": 12,
+    "open": 6,
+    "rate": 0.0588,
+    "med": 19.5,
+    "ontime": 0.9444,
+    "voms": 19.6,
     "series": [
      0.0305,
      0.0775,
      0.0132,
      0.0066,
-     0.0386,
-     0.0429,
-     0.098
+     0.0435,
+     0.0368,
+     0.0588
     ]
    },
    {
     "k": "Đà Nẵng",
     "qty": 182,
-    "ovd": 10,
-    "open": 4,
-    "rate": 0.0549,
-    "med": 22.3,
-    "ontime": 0.9663,
-    "voms": 22.3,
+    "ovd": 9,
+    "open": 2,
+    "rate": 0.0495,
+    "med": 22.4,
+    "ontime": 0.9444,
+    "voms": 22.4,
     "series": [
      0.1128,
      0.0633,
@@ -9776,37 +9776,37 @@ const REPORT_DATA = {
      0.0556,
      0.0443,
      0.0598,
-     0.0549
+     0.0495
     ]
    },
    {
     "k": "An Giang",
     "qty": 159,
-    "ovd": 3,
-    "open": 6,
-    "rate": 0.0189,
-    "med": 15.3,
-    "ontime": 0.9804,
-    "voms": 16.0,
+    "ovd": 2,
+    "open": 5,
+    "rate": 0.0126,
+    "med": 15.4,
+    "ontime": 0.9805,
+    "voms": 17.2,
     "series": [
      0.1357,
      0.0429,
      0.0488,
-     0.1192,
+     0.1258,
      0.1318,
-     0.0534,
-     0.0189
+     0.0611,
+     0.0126
     ]
    },
    {
     "k": "Bắc Ninh",
     "qty": 155,
-    "ovd": 11,
-    "open": 5,
-    "rate": 0.071,
-    "med": 21.3,
-    "ontime": 0.96,
-    "voms": 21.2,
+    "ovd": 14,
+    "open": 1,
+    "rate": 0.0903,
+    "med": 22.3,
+    "ontime": 0.9545,
+    "voms": 22.4,
     "series": [
      0.0412,
      0.0513,
@@ -9814,40 +9814,40 @@ const REPORT_DATA = {
      0.1133,
      0.0704,
      0.0636,
-     0.071
+     0.0903
     ]
    },
    {
     "k": "Thanh Hóa",
     "qty": 154,
-    "ovd": 12,
-    "open": 10,
-    "rate": 0.0779,
-    "med": 23.0,
-    "ontime": 0.9444,
-    "voms": 23.0,
+    "ovd": 15,
+    "open": 3,
+    "rate": 0.0974,
+    "med": 23.3,
+    "ontime": 0.947,
+    "voms": 23.3,
     "series": [
      0.011,
      0.0272,
      0.0088,
-     0.0183,
-     0.044,
+     0.0305,
+     0.0604,
      0.0543,
-     0.0779
+     0.0974
     ]
    },
    {
     "k": "Tây Ninh",
     "qty": 152,
     "ovd": 2,
-    "open": 8,
+    "open": 1,
     "rate": 0.0132,
-    "med": 20.4,
-    "ontime": 0.9861,
-    "voms": 21.4,
+    "med": 21.3,
+    "ontime": 0.9868,
+    "voms": 21.9,
     "series": [
      0.3209,
-     0.1497,
+     0.1551,
      0.1748,
      0.0452,
      0.0455,
@@ -9858,31 +9858,31 @@ const REPORT_DATA = {
    {
     "k": "Tuyên Quang",
     "qty": 146,
-    "ovd": 27,
-    "open": 21,
-    "rate": 0.1849,
-    "med": 29.2,
-    "ontime": 0.856,
-    "voms": 28.4,
+    "ovd": 29,
+    "open": 11,
+    "rate": 0.1986,
+    "med": 31.7,
+    "ontime": 0.8148,
+    "voms": 29.4,
     "series": [
      0.3232,
      0.1204,
      0.0085,
-     0.0137,
-     0.0172,
-     0.0794,
-     0.1849
+     0.1164,
+     0.0517,
+     0.0952,
+     0.1986
     ]
    },
    {
     "k": "Hải Phòng",
     "qty": 145,
-    "ovd": 14,
-    "open": 11,
-    "rate": 0.0966,
-    "med": 22.7,
-    "ontime": 0.9552,
-    "voms": 23.1,
+    "ovd": 16,
+    "open": 1,
+    "rate": 0.1103,
+    "med": 24.4,
+    "ontime": 0.9444,
+    "voms": 24.5,
     "series": [
      0.0199,
      0.0824,
@@ -9890,75 +9890,75 @@ const REPORT_DATA = {
      0.0721,
      0.0783,
      0.0825,
-     0.0966
+     0.1103
     ]
    },
    {
     "k": "Nghệ An",
     "qty": 128,
-    "ovd": 18,
-    "open": 19,
-    "rate": 0.1406,
-    "med": 21.7,
-    "ontime": 0.9083,
-    "voms": 22.0,
+    "ovd": 26,
+    "open": 11,
+    "rate": 0.2031,
+    "med": 23.1,
+    "ontime": 0.8718,
+    "voms": 23.5,
     "series": [
      0.1932,
      0.093,
      0.0494,
-     0.027,
-     0.0455,
-     0.2083,
-     0.1406
+     0.0541,
+     0.1023,
+     0.2222,
+     0.2031
     ]
    },
    {
     "k": "Ninh Bình",
     "qty": 120,
-    "ovd": 3,
-    "open": 6,
-    "rate": 0.025,
-    "med": 22.8,
-    "ontime": 0.9737,
-    "voms": 22.8,
+    "ovd": 2,
+    "open": 1,
+    "rate": 0.0167,
+    "med": 23.6,
+    "ontime": 0.9748,
+    "voms": 23.7,
     "series": [
      0.0855,
      0.032,
      0.0636,
      0.0198,
      0.0093,
-     0.0085,
-     0.025
+     0.0169,
+     0.0167
     ]
    },
    {
     "k": "Quảng Ninh",
     "qty": 119,
-    "ovd": 4,
-    "open": 9,
-    "rate": 0.0336,
-    "med": 27.4,
-    "ontime": 0.9455,
-    "voms": 30.7,
+    "ovd": 5,
+    "open": 5,
+    "rate": 0.042,
+    "med": 28.7,
+    "ontime": 0.9386,
+    "voms": 31.7,
     "series": [
      0.0759,
      0.0866,
      0.2347,
-     0.0549,
+     0.061,
      0.0252,
      0.0667,
-     0.0336
+     0.042
     ]
    },
    {
     "k": "Khánh Hòa",
     "qty": 116,
-    "ovd": 7,
-    "open": 4,
-    "rate": 0.0603,
-    "med": 20.5,
-    "ontime": 0.9821,
-    "voms": 20.8,
+    "ovd": 8,
+    "open": 2,
+    "rate": 0.069,
+    "med": 20.8,
+    "ontime": 0.9825,
+    "voms": 21.1,
     "series": [
      0.0157,
      0.0,
@@ -9966,37 +9966,37 @@ const REPORT_DATA = {
      0.0156,
      0.0075,
      0.0,
-     0.0603
+     0.069
     ]
    },
    {
     "k": "Hà Tĩnh",
     "qty": 109,
-    "ovd": 11,
-    "open": 14,
-    "rate": 0.1009,
-    "med": 24.2,
-    "ontime": 0.8737,
-    "voms": 24.8,
+    "ovd": 10,
+    "open": 6,
+    "rate": 0.0917,
+    "med": 25.0,
+    "ontime": 0.8447,
+    "voms": 25.5,
     "series": [
      0.4296,
      0.25,
      0.2532,
-     0.0611,
-     0.0178,
-     0.1017,
-     0.1009
+     0.1944,
+     0.0533,
+     0.0932,
+     0.0917
     ]
    },
    {
     "k": "Gia Lai",
     "qty": 101,
-    "ovd": 10,
-    "open": 6,
-    "rate": 0.099,
-    "med": 19.0,
-    "ontime": 0.9474,
-    "voms": 19.4,
+    "ovd": 8,
+    "open": 2,
+    "rate": 0.0792,
+    "med": 19.4,
+    "ontime": 0.9192,
+    "voms": 19.9,
     "series": [
      0.0526,
      0.1015,
@@ -10004,37 +10004,37 @@ const REPORT_DATA = {
      0.024,
      0.0389,
      0.0615,
-     0.099
+     0.0792
     ]
    },
    {
     "k": "Quảng Trị",
     "qty": 95,
     "ovd": 8,
-    "open": 6,
+    "open": 0,
     "rate": 0.0842,
-    "med": 18.7,
-    "ontime": 0.9326,
-    "voms": 18.8,
+    "med": 19.3,
+    "ontime": 0.8842,
+    "voms": 19.3,
     "series": [
      0.2055,
      0.0921,
      0.1148,
      0.0865,
-     0.066,
-     0.0652,
+     0.0566,
+     0.0761,
      0.0842
     ]
    },
    {
     "k": "Đồng Tháp",
     "qty": 88,
-    "ovd": 7,
-    "open": 9,
-    "rate": 0.0795,
-    "med": 14.3,
-    "ontime": 0.8987,
-    "voms": 12.1,
+    "ovd": 8,
+    "open": 4,
+    "rate": 0.0909,
+    "med": 17.2,
+    "ontime": 0.9048,
+    "voms": 13.7,
     "series": [
      0.0106,
      0.0545,
@@ -10042,18 +10042,18 @@ const REPORT_DATA = {
      0.0435,
      0.0556,
      0.0323,
-     0.0795
+     0.0909
     ]
    },
    {
     "k": "Cần Thơ",
     "qty": 85,
-    "ovd": 8,
-    "open": 10,
-    "rate": 0.0941,
+    "ovd": 12,
+    "open": 9,
+    "rate": 0.1412,
     "med": 13.1,
-    "ontime": 0.96,
-    "voms": 13.2,
+    "ontime": 0.9474,
+    "voms": 13.4,
     "series": [
      0.1311,
      0.0938,
@@ -10061,18 +10061,18 @@ const REPORT_DATA = {
      0.04,
      0.0494,
      0.0345,
-     0.0941
+     0.1412
     ]
    },
    {
     "k": "Vĩnh Long",
     "qty": 78,
-    "ovd": 12,
-    "open": 12,
-    "rate": 0.1538,
-    "med": 20.1,
-    "ontime": 0.9091,
-    "voms": 20.1,
+    "ovd": 13,
+    "open": 3,
+    "rate": 0.1667,
+    "med": 21.8,
+    "ontime": 0.8133,
+    "voms": 20.8,
     "series": [
      0.0921,
      0.026,
@@ -10080,18 +10080,18 @@ const REPORT_DATA = {
      0.0674,
      0.061,
      0.1354,
-     0.1538
+     0.1667
     ]
    },
    {
     "k": "Lào Cai",
     "qty": 73,
-    "ovd": 2,
-    "open": 2,
-    "rate": 0.0274,
-    "med": 22.1,
+    "ovd": 3,
+    "open": 0,
+    "rate": 0.0411,
+    "med": 22.4,
     "ontime": 1.0,
-    "voms": 22.4,
+    "voms": 22.6,
     "series": [
      0.2609,
      0.2143,
@@ -10099,17 +10099,17 @@ const REPORT_DATA = {
      0.0341,
      0.0,
      0.0317,
-     0.0274
+     0.0411
     ]
    },
    {
     "k": "Cà Mau",
     "qty": 66,
-    "ovd": 5,
-    "open": 3,
-    "rate": 0.0758,
-    "med": 17.5,
-    "ontime": 0.9365,
+    "ovd": 4,
+    "open": 2,
+    "rate": 0.0606,
+    "med": 17.9,
+    "ontime": 0.9219,
     "voms": 19.5,
     "series": [
      0.2364,
@@ -10118,18 +10118,18 @@ const REPORT_DATA = {
      0.0448,
      0.119,
      0.0769,
-     0.0758
+     0.0606
     ]
    },
    {
     "k": "Quảng Ngãi",
     "qty": 53,
-    "ovd": 1,
-    "open": 1,
-    "rate": 0.0189,
-    "med": 16.4,
-    "ontime": 0.9615,
-    "voms": 16.4,
+    "ovd": 3,
+    "open": 0,
+    "rate": 0.0566,
+    "med": 16.9,
+    "ontime": 0.9434,
+    "voms": 17.0,
     "series": [
      0.0213,
      0.1026,
@@ -10137,37 +10137,37 @@ const REPORT_DATA = {
      0.0323,
      0.0602,
      0.0928,
-     0.0189
+     0.0566
     ]
    },
    {
     "k": "Lạng Sơn",
     "qty": 47,
-    "ovd": 17,
-    "open": 18,
-    "rate": 0.3617,
-    "med": 23.9,
-    "ontime": 0.8276,
-    "voms": 25.3,
+    "ovd": 16,
+    "open": 9,
+    "rate": 0.3404,
+    "med": 28.6,
+    "ontime": 0.6579,
+    "voms": 36.7,
     "series": [
      0.027,
      0.0333,
      0.125,
-     0.0476,
+     0.1111,
      0.0,
-     0.05,
-     0.3617
+     0.15,
+     0.3404
     ]
    },
    {
     "k": "Sơn La",
     "qty": 39,
     "ovd": 9,
-    "open": 8,
+    "open": 5,
     "rate": 0.2308,
-    "med": 34.6,
-    "ontime": 0.7419,
-    "voms": 33.3,
+    "med": 34.8,
+    "ontime": 0.7353,
+    "voms": 35.3,
     "series": [
      0.2453,
      0.0952,
@@ -10181,12 +10181,12 @@ const REPORT_DATA = {
    {
     "k": "Thừa Thiên Huế",
     "qty": 32,
-    "ovd": 4,
-    "open": 3,
-    "rate": 0.125,
-    "med": 43.7,
-    "ontime": 0.5862,
-    "voms": 43.7,
+    "ovd": 3,
+    "open": 0,
+    "rate": 0.0938,
+    "med": 43.9,
+    "ontime": 0.5625,
+    "voms": 44.1,
     "series": [
      0.2826,
      0.2162,
@@ -10194,18 +10194,18 @@ const REPORT_DATA = {
      0.0571,
      0.0526,
      0.1702,
-     0.125
+     0.0938
     ]
    },
    {
     "k": "Bình Dương",
     "qty": 31,
-    "ovd": 5,
-    "open": 6,
-    "rate": 0.1613,
-    "med": 13.7,
-    "ontime": 0.84,
-    "voms": 13.7,
+    "ovd": 7,
+    "open": 4,
+    "rate": 0.2258,
+    "med": 15.2,
+    "ontime": 0.8148,
+    "voms": 15.3,
     "series": [
      0.1429,
      0.1525,
@@ -10213,7 +10213,7 @@ const REPORT_DATA = {
      0.0851,
      0.1633,
      0.2195,
-     0.1613
+     0.2258
     ]
    },
    {
@@ -10239,11 +10239,11 @@ const REPORT_DATA = {
     "k": "Điện Biên",
     "qty": 29,
     "ovd": 10,
-    "open": 1,
+    "open": 0,
     "rate": 0.3448,
-    "med": 28.5,
-    "ontime": 0.7143,
-    "voms": 28.5,
+    "med": 30.9,
+    "ontime": 0.7241,
+    "voms": 31.0,
     "series": [
      0.2667,
      0.1667,
@@ -10281,7 +10281,7 @@ const REPORT_DATA = {
     "rate": 0.0,
     "med": 20.3,
     "ontime": 0.9565,
-    "voms": 23.0,
+    "voms": 24.4,
     "series": [
      0.125,
      0.0556,
@@ -10314,9 +10314,9 @@ const REPORT_DATA = {
    {
     "k": "Vĩnh Phúc",
     "qty": 19,
-    "ovd": 1,
+    "ovd": 0,
     "open": 0,
-    "rate": 0.0526,
+    "rate": 0.0,
     "med": 21.4,
     "ontime": 1.0,
     "voms": 21.4,
@@ -10327,7 +10327,7 @@ const REPORT_DATA = {
      0.069,
      0.0,
      0.0,
-     0.0526
+     0.0
     ]
    },
    {
@@ -10390,12 +10390,12 @@ const REPORT_DATA = {
    {
     "k": "Kiên Giang",
     "qty": 15,
-    "ovd": 0,
-    "open": 2,
-    "rate": 0.0,
-    "med": 19.5,
-    "ontime": 1.0,
-    "voms": 29.8,
+    "ovd": 1,
+    "open": 0,
+    "rate": 0.0667,
+    "med": 23.6,
+    "ontime": 0.9333,
+    "voms": 37.7,
     "series": [
      0.0857,
      0.0333,
@@ -10403,18 +10403,18 @@ const REPORT_DATA = {
      0.2174,
      0.1429,
      0.0857,
-     0.0
+     0.0667
     ]
    },
    {
     "k": "Quảng Bình",
     "qty": 15,
-    "ovd": 6,
-    "open": 3,
-    "rate": 0.4,
-    "med": 18.3,
-    "ontime": 0.75,
-    "voms": 19.4,
+    "ovd": 4,
+    "open": 1,
+    "rate": 0.2667,
+    "med": 20.6,
+    "ontime": 0.6429,
+    "voms": 21.8,
     "series": [
      0.037,
      0.0,
@@ -10422,18 +10422,18 @@ const REPORT_DATA = {
      0.0,
      0.0385,
      0.0,
-     0.4
+     0.2667
     ]
    },
    {
     "k": "Quảng Nam",
     "qty": 14,
     "ovd": 0,
-    "open": 2,
+    "open": 1,
     "rate": 0.0,
-    "med": 37.3,
-    "ontime": 0.9167,
-    "voms": 44.4,
+    "med": 37.8,
+    "ontime": 0.9231,
+    "voms": 43.4,
     "series": [
      0.2368,
      0.2,
@@ -10448,11 +10448,11 @@ const REPORT_DATA = {
     "k": "Bến Tre",
     "qty": 13,
     "ovd": 2,
-    "open": 2,
+    "open": 0,
     "rate": 0.1538,
-    "med": 7.0,
-    "ontime": 1.0,
-    "voms": 7.0,
+    "med": 7.6,
+    "ontime": 0.8462,
+    "voms": 25.7,
     "series": [
      0.0,
      0.0,
@@ -10504,20 +10504,20 @@ const REPORT_DATA = {
    {
     "k": "Cao Bằng",
     "qty": 11,
-    "ovd": 2,
-    "open": 4,
-    "rate": 0.1818,
-    "med": 47.4,
-    "ontime": 0.5714,
-    "voms": 47.4,
+    "ovd": 6,
+    "open": 3,
+    "rate": 0.5455,
+    "med": 48.3,
+    "ontime": 0.5,
+    "voms": 48.3,
     "series": [
      0.0968,
      0.0625,
      0.0417,
      0.0,
      0.0,
-     0.0909,
-     0.1818
+     0.0,
+     0.5455
     ]
    },
    {
@@ -10543,11 +10543,11 @@ const REPORT_DATA = {
     "k": "Nam Định",
     "qty": 11,
     "ovd": 0,
-    "open": 1,
+    "open": 0,
     "rate": 0.0,
-    "med": 30.9,
+    "med": 31.9,
     "ontime": 1.0,
-    "voms": 30.9,
+    "voms": 31.9,
     "series": [
      0.0667,
      0.0,
@@ -10581,11 +10581,11 @@ const REPORT_DATA = {
     "k": "Sóc Trăng",
     "qty": 10,
     "ovd": 0,
-    "open": 1,
+    "open": 0,
     "rate": 0.0,
-    "med": 26.4,
+    "med": 30.7,
     "ontime": 1.0,
-    "voms": 35.1,
+    "voms": 35.7,
     "series": [
      0.0,
      0.0,
@@ -10599,12 +10599,12 @@ const REPORT_DATA = {
    {
     "k": "Thái Bình",
     "qty": 10,
-    "ovd": 2,
+    "ovd": 3,
     "open": 1,
-    "rate": 0.2,
+    "rate": 0.3,
     "med": 15.9,
     "ontime": 1.0,
-    "voms": 12.0,
+    "voms": 16.0,
     "series": [
      0.4,
      0.1667,
@@ -10612,7 +10612,7 @@ const REPORT_DATA = {
      0.1667,
      0.125,
      0.4286,
-     0.2
+     0.3
     ]
    },
    {
@@ -10714,11 +10714,11 @@ const REPORT_DATA = {
     "k": "—",
     "qty": 4,
     "ovd": 2,
-    "open": 2,
+    "open": 1,
     "rate": 0.5,
-    "med": 21.5,
-    "ontime": 1.0,
-    "voms": 21.5,
+    "med": 25.6,
+    "ontime": 0.6667,
+    "voms": 25.6,
     "series": [
      0.0,
      0.0,
@@ -10810,20 +10810,20 @@ const REPORT_DATA = {
    {
     "k": "Toàn quốc",
     "qty": 6478,
-    "ovd": 586,
-    "open": 478,
-    "rate": 0.0905,
-    "med": 19.4,
-    "ontime": 0.9355,
-    "voms": 19.9,
+    "ovd": 628,
+    "open": 258,
+    "rate": 0.0969,
+    "med": 20.0,
+    "ontime": 0.9206,
+    "voms": 20.6,
     "series": [
      0.133,
-     0.0982,
+     0.0984,
      0.1116,
-     0.0826,
-     0.0853,
-     0.0943,
-     0.0905
+     0.0903,
+     0.0884,
+     0.0965,
+     0.0969
     ]
    }
   ]
@@ -10849,26 +10849,26 @@ const REPORT_DATA = {
   ],
   "evcsOvdRate": [
    0.08977,
-   0.113218,
-   0.123887,
-   0.115869,
-   0.112254,
-   0.128286,
-   0.155844
+   0.113088,
+   0.122585,
+   0.119966,
+   0.112768,
+   0.142564,
+   0.164773
   ],
   "bssOvdRate": [
    0.114671,
-   0.065735,
-   0.069601,
-   0.097202,
-   0.128591,
-   0.271218,
-   0.344913
+   0.065021,
+   0.067554,
+   0.087879,
+   0.122563,
+   0.290722,
+   0.413681
   ]
  },
  "monthSeries": {
   "evcsQty": [
-   790,
+   928,
    3438,
    19725,
    11584,
@@ -10882,7 +10882,7 @@ const REPORT_DATA = {
    5755
   ],
   "bssQty": [
-   5111,
+   5963,
    0,
    0,
    0,
@@ -10896,7 +10896,7 @@ const REPORT_DATA = {
    21490
   ],
   "evcsOvdRate": [
-   0.12013,
+   0.119887,
    0.026178,
    0.055158,
    0.062338,
@@ -10906,11 +10906,11 @@ const REPORT_DATA = {
    0.060645,
    0.078801,
    0.068414,
-   0.120709,
-   0.121777
+   0.120671,
+   0.125755
   ],
   "bssOvdRate": [
-   0.159141,
+   0.149378,
    0,
    0,
    0,
@@ -10920,11 +10920,11 @@ const REPORT_DATA = {
    0.152062,
    0.124504,
    0.055241,
-   0.078492,
-   0.141702
+   0.078368,
+   0.137261
   ],
   "evcsTotal": [
-   616,
+   709,
    3438,
    19725,
    11582,
@@ -10934,11 +10934,11 @@ const REPORT_DATA = {
    10240,
    8642,
    6066,
-   6321,
-   4771
+   6323,
+   4803
   ],
   "bssTotal": [
-   1351,
+   1446,
    0,
    0,
    0,
@@ -10948,71 +10948,80 @@ const REPORT_DATA = {
    31211,
    33035,
    26629,
-   6816,
-   3091
+   6814,
+   2987
   ]
  },
  "watchlist": [
   {
    "kind": "Overdue rate tổng",
    "name": "BSS",
-   "cur": 0.344913,
-   "avg": 0.124503,
-   "mult": 2.770321,
+   "cur": 0.413681,
+   "avg": 0.124735,
+   "mult": 3.316483,
    "weeks": 6,
-   "vol": 806
-  },
-  {
-   "kind": "Overdue rate ASP · EVCS",
-   "name": "ES",
-   "cur": 0.095652,
-   "avg": 0.050655,
-   "mult": 1.888297,
-   "weeks": 6,
-   "vol": 230
+   "vol": 614
   },
   {
    "kind": "Overdue rate ASP · EVCS",
    "name": "EC",
-   "cur": 0.196078,
-   "avg": 0.104348,
-   "mult": 1.879079,
+   "cur": 0.235294,
+   "avg": 0.109145,
+   "mult": 2.155794,
    "weeks": 6,
    "vol": 204
   },
   {
+   "kind": "Overdue rate ASP · EVCS",
+   "name": "ES",
+   "cur": 0.108696,
+   "avg": 0.051837,
+   "mult": 2.096863,
+   "weeks": 6,
+   "vol": 230
+  },
+  {
    "kind": "Overdue rate ASP · BSS",
    "name": "EC",
-   "cur": 0.068376,
-   "avg": 0.049837,
-   "mult": 1.37198,
+   "cur": 0.087024,
+   "avg": 0.054442,
+   "mult": 1.598473,
    "weeks": 6,
    "vol": 1287
   },
   {
    "kind": "Overdue rate tổng",
    "name": "EVCS",
-   "cur": 0.155844,
-   "avg": 0.113881,
-   "mult": 1.368484,
+   "cur": 0.164773,
+   "avg": 0.11679,
+   "mult": 1.410841,
    "weeks": 6,
-   "vol": 693
+   "vol": 704
   },
   {
    "kind": "Overdue rate ASP · EVCS",
    "name": "SE HCM",
-   "cur": 0.096154,
+   "cur": 0.102564,
    "avg": 0.075931,
-   "mult": 1.266338,
+   "mult": 1.35076,
    "weeks": 6,
    "vol": 156
+  },
+  {
+   "kind": "Overdue rate ASP · EVCS",
+   "name": "ITS",
+   "cur": 0.111111,
+   "avg": 0.089025,
+   "mult": 1.248089,
+   "weeks": 6,
+   "vol": 117
   },
   {
    "kind": "Fail rate model · BSS",
    "name": "BSS-12",
    "cur": 0.155467,
-   "avg": 0.127365,
-   "mult": 1.220644,
+   "avg": 0.127313,
+   "mult": 1.221145,
    "weeks": 6,
    "vol": 1761
   }
@@ -11021,21 +11030,21 @@ const REPORT_DATA = {
   "clsEvcsM": [
    {
     "name": "Disclaim",
-    "qty": 964,
-    "share": 0.152822,
-    "rate": 0.035313
+    "qty": 965,
+    "share": 0.15298,
+    "rate": 0.035349
    },
    {
     "name": "HW",
-    "qty": 2659,
-    "share": 0.421528,
-    "rate": 0.097403
+    "qty": 2662,
+    "share": 0.422004,
+    "rate": 0.097513
    },
    {
     "name": "FW",
-    "qty": 1346,
-    "share": 0.21338,
-    "rate": 0.049306
+    "qty": 1351,
+    "share": 0.214172,
+    "rate": 0.049489
    },
    {
     "name": "Không tồn lỗi",
@@ -11045,9 +11054,9 @@ const REPORT_DATA = {
    },
    {
     "name": "Chưa phân loại",
-    "qty": 368,
-    "share": 0.058339,
-    "rate": 0.01348
+    "qty": 359,
+    "share": 0.056912,
+    "rate": 0.013151
    }
   ],
   "clsEvcsM_total": {
@@ -11057,33 +11066,33 @@ const REPORT_DATA = {
   "clsBssM": [
    {
     "name": "Disclaim",
-    "qty": 1668,
-    "share": 0.068923,
-    "rate": 0.050699
+    "qty": 1669,
+    "share": 0.068964,
+    "rate": 0.050729
    },
    {
     "name": "HW",
-    "qty": 12344,
-    "share": 0.510062,
-    "rate": 0.375198
+    "qty": 12347,
+    "share": 0.510186,
+    "rate": 0.375289
    },
    {
     "name": "FW",
-    "qty": 6726,
-    "share": 0.277922,
-    "rate": 0.204438
+    "qty": 6734,
+    "share": 0.278253,
+    "rate": 0.204681
    },
    {
     "name": "Không tồn lỗi",
-    "qty": 2287,
-    "share": 0.0945,
-    "rate": 0.069514
+    "qty": 2295,
+    "share": 0.094831,
+    "rate": 0.069757
    },
    {
     "name": "Chưa phân loại",
-    "qty": 1176,
-    "share": 0.048593,
-    "rate": 0.035745
+    "qty": 1156,
+    "share": 0.047767,
+    "rate": 0.035137
    }
   ],
   "clsBssM_total": {
@@ -11095,18 +11104,18 @@ const REPORT_DATA = {
    "rows": [
     {
      "name": "AI (DeepSeek)",
-     "qty": 9,
-     "share": 0.001427
+     "qty": 7,
+     "share": 0.00111
     },
     {
      "name": "Nhóm nguyên nhân",
-     "qty": 5659,
-     "share": 0.897115
+     "qty": 5666,
+     "share": 0.898224
     },
     {
      "name": "Có thay vật tư",
-     "qty": 92,
-     "share": 0.014585
+     "qty": 94,
+     "share": 0.014902
     },
     {
      "name": "Mã lỗi",
@@ -11115,8 +11124,8 @@ const REPORT_DATA = {
     },
     {
      "name": "Chưa xác định",
-     "qty": 362,
-     "share": 0.057387
+     "qty": 355,
+     "share": 0.056278
     }
    ]
   },
@@ -11125,13 +11134,13 @@ const REPORT_DATA = {
    "rows": [
     {
      "name": "AI (DeepSeek)",
-     "qty": 28,
-     "share": 0.001157
+     "qty": 22,
+     "share": 0.000909
     },
     {
      "name": "Nhóm nguyên nhân",
-     "qty": 22815,
-     "share": 0.94273
+     "qty": 22849,
+     "share": 0.944135
     },
     {
      "name": "Có thay vật tư",
@@ -11140,81 +11149,81 @@ const REPORT_DATA = {
     },
     {
      "name": "Mã lỗi",
-     "qty": 156,
-     "share": 0.006446
+     "qty": 142,
+     "share": 0.005868
     },
     {
      "name": "Chưa xác định",
-     "qty": 1148,
-     "share": 0.047436
+     "qty": 1134,
+     "share": 0.046858
     }
    ]
   },
   "undefEvcsM": {
-   "total": 368,
+   "total": 359,
    "rows": [
     {
      "name": "Truyền thông/Kết nối",
-     "qty": 140,
-     "share": 0.380435
+     "qty": 139,
+     "share": 0.387187
     },
     {
      "name": "Door Access (mở cửa)",
-     "qty": 34,
-     "share": 0.092391
+     "qty": 33,
+     "share": 0.091922
     },
     {
      "name": "Điện lưới/Cách điện/Khói",
-     "qty": 36,
-     "share": 0.097826
+     "qty": 35,
+     "share": 0.097493
     },
     {
      "name": "Mã lỗi khác",
-     "qty": 154,
-     "share": 0.418478
+     "qty": 148,
+     "share": 0.412256
     },
     {
      "name": "Chưa có mã lỗi",
      "qty": 4,
-     "share": 0.01087
+     "share": 0.011142
     }
    ]
   },
   "undefBssM": {
-   "total": 1176,
+   "total": 1156,
    "rows": [
     {
      "name": "Truyền thông/Kết nối",
-     "qty": 167,
-     "share": 0.142007
+     "qty": 162,
+     "share": 0.140138
     },
     {
      "name": "Door Access (mở cửa)",
      "qty": 67,
-     "share": 0.056973
+     "share": 0.057958
     },
     {
      "name": "Điện lưới/Cách điện/Khói",
-     "qty": 90,
-     "share": 0.076531
+     "qty": 87,
+     "share": 0.07526
     },
     {
      "name": "Mã lỗi khác",
-     "qty": 832,
-     "share": 0.707483
+     "qty": 820,
+     "share": 0.709343
     },
     {
      "name": "Chưa có mã lỗi",
      "qty": 20,
-     "share": 0.017007
+     "share": 0.017301
     }
    ]
   },
   "rcEvcsM": [
    {
     "name": "Không tồn lỗi/Trụ bình thường",
-    "qty": 2119,
-    "share": 0.335923,
+    "qty": 2125,
+    "share": 0.336874,
     "cls": "HW / Không tồn lỗi (tùy vật tư)"
    },
    {
@@ -11231,32 +11240,32 @@ const REPORT_DATA = {
    },
    {
     "name": "Chưa xác định",
-    "qty": 566,
-    "share": 0.089727,
+    "qty": 557,
+    "share": 0.088301,
     "cls": ""
    },
    {
     "name": "Cảm biến/Đo lường/Camera",
-    "qty": 513,
-    "share": 0.081325,
+    "qty": 512,
+    "share": 0.081167,
     "cls": "HW"
    },
    {
     "name": "Súng/Cáp sạc",
-    "qty": 254,
-    "share": 0.040266,
+    "qty": 255,
+    "share": 0.040425,
     "cls": "HW"
    },
    {
     "name": "SECC/Bộ điều khiển sạc",
-    "qty": 233,
-    "share": 0.036937,
+    "qty": 234,
+    "share": 0.037096,
     "cls": "HW"
    },
    {
     "name": "Firmware/Phần mềm",
-    "qty": 195,
-    "share": 0.030913,
+    "qty": 196,
+    "share": 0.031072,
     "cls": "FW"
    },
    {
@@ -11273,8 +11282,8 @@ const REPORT_DATA = {
    },
    {
     "name": "Thao tác người dùng/CCS",
-    "qty": 128,
-    "share": 0.020292,
+    "qty": 129,
+    "share": 0.02045,
     "cls": "Disclaim"
    },
    {
@@ -11341,45 +11350,45 @@ const REPORT_DATA = {
   "rcBssM": [
    {
     "name": "Không tồn lỗi/Trụ bình thường",
-    "qty": 8251,
-    "share": 0.340936,
+    "qty": 8263,
+    "share": 0.341432,
     "cls": "HW / Không tồn lỗi (tùy vật tư)"
    },
    {
     "name": "Cơ cấu/Khóa slot BSS",
-    "qty": 7988,
-    "share": 0.330069,
+    "qty": 7999,
+    "share": 0.330524,
     "cls": "HW"
    },
    {
     "name": "Pin/BMS",
-    "qty": 1883,
-    "share": 0.077807,
+    "qty": 1885,
+    "share": 0.077889,
     "cls": "HW"
    },
    {
     "name": "Chưa xác định",
-    "qty": 1351,
-    "share": 0.055824,
+    "qty": 1317,
+    "share": 0.054419,
     "cls": ""
    },
    {
     "name": "Cảm biến/Đo lường/Camera",
-    "qty": 825,
-    "share": 0.03409,
+    "qty": 824,
+    "share": 0.034048,
     "cls": "HW"
+   },
+   {
+    "name": "Firmware/Phần mềm",
+    "qty": 797,
+    "share": 0.032933,
+    "cls": "FW"
    },
    {
     "name": "Nguồn/Điện lưới",
     "qty": 794,
     "share": 0.032809,
     "cls": "Disclaim"
-   },
-   {
-    "name": "Firmware/Phần mềm",
-    "qty": 793,
-    "share": 0.032767,
-    "cls": "FW"
    },
    {
     "name": "Bo mạch/PCBA",
@@ -11389,20 +11398,20 @@ const REPORT_DATA = {
    },
    {
     "name": "Module sạc/Rectifier",
-    "qty": 444,
-    "share": 0.018346,
+    "qty": 445,
+    "share": 0.018388,
     "cls": "HW"
    },
    {
     "name": "Mạng/Kết nối",
-    "qty": 393,
-    "share": 0.016239,
+    "qty": 392,
+    "share": 0.016198,
     "cls": "HW / Disclaim (tùy vật tư)"
    },
    {
     "name": "Contactor/CB/Đóng cắt",
-    "qty": 245,
-    "share": 0.010124,
+    "qty": 246,
+    "share": 0.010165,
     "cls": "HW"
    },
    {
@@ -11412,27 +11421,27 @@ const REPORT_DATA = {
     "cls": "Disclaim"
    },
    {
-    "name": "Trùng ticket/Trụ khác",
-    "qty": 124,
-    "share": 0.005124,
-    "cls": "Disclaim"
-   },
-   {
     "name": "Quạt/Tản nhiệt",
-    "qty": 123,
-    "share": 0.005082,
+    "qty": 125,
+    "share": 0.005165,
     "cls": "HW"
    },
    {
+    "name": "Trùng ticket/Trụ khác",
+    "qty": 125,
+    "share": 0.005165,
+    "cls": "Disclaim"
+   },
+   {
     "name": "Ngoại cảnh/Tác động vật lý",
-    "qty": 111,
-    "share": 0.004587,
+    "qty": 112,
+    "share": 0.004628,
     "cls": "Disclaim"
    },
    {
     "name": "Súng/Cáp sạc",
-    "qty": 73,
-    "share": 0.003016,
+    "qty": 74,
+    "share": 0.003058,
     "cls": "HW"
    },
    {
@@ -11469,10 +11478,10 @@ const REPORT_DATA = {
   "rcXclsEvcsM": [
    {
     "name": "Không tồn lỗi/Trụ bình thường",
-    "qty": 2119,
+    "qty": 2125,
     "Disclaim": 0,
-    "HW": 28,
-    "FW": 1120,
+    "HW": 30,
+    "FW": 1124,
     "Không tồn lỗi": 971,
     "Chưa phân loại": 0
    },
@@ -11496,46 +11505,46 @@ const REPORT_DATA = {
    },
    {
     "name": "Chưa xác định",
-    "qty": 566,
+    "qty": 557,
     "Disclaim": 1,
     "HW": 166,
     "FW": 31,
     "Không tồn lỗi": 0,
-    "Chưa phân loại": 368
+    "Chưa phân loại": 359
    },
    {
     "name": "Cảm biến/Đo lường/Camera",
-    "qty": 513,
+    "qty": 512,
     "Disclaim": 0,
-    "HW": 513,
+    "HW": 512,
     "FW": 0,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
    },
    {
     "name": "Súng/Cáp sạc",
-    "qty": 254,
+    "qty": 255,
     "Disclaim": 0,
-    "HW": 254,
+    "HW": 255,
     "FW": 0,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
    },
    {
     "name": "SECC/Bộ điều khiển sạc",
-    "qty": 233,
+    "qty": 234,
     "Disclaim": 0,
-    "HW": 233,
+    "HW": 234,
     "FW": 0,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
    },
    {
     "name": "Firmware/Phần mềm",
-    "qty": 195,
+    "qty": 196,
     "Disclaim": 0,
     "HW": 0,
-    "FW": 195,
+    "FW": 196,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
    },
@@ -11559,8 +11568,8 @@ const REPORT_DATA = {
    },
    {
     "name": "Thao tác người dùng/CCS",
-    "qty": 128,
-    "Disclaim": 128,
+    "qty": 129,
+    "Disclaim": 129,
     "HW": 0,
     "FW": 0,
     "Không tồn lỗi": 0,
@@ -11651,46 +11660,55 @@ const REPORT_DATA = {
   "rcXclsBssM": [
    {
     "name": "Không tồn lỗi/Trụ bình thường",
-    "qty": 8251,
+    "qty": 8263,
     "Disclaim": 0,
     "HW": 31,
-    "FW": 5933,
-    "Không tồn lỗi": 2287,
+    "FW": 5937,
+    "Không tồn lỗi": 2295,
     "Chưa phân loại": 0
    },
    {
     "name": "Cơ cấu/Khóa slot BSS",
-    "qty": 7988,
+    "qty": 7999,
     "Disclaim": 0,
-    "HW": 7988,
+    "HW": 7999,
     "FW": 0,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
    },
    {
     "name": "Pin/BMS",
-    "qty": 1883,
+    "qty": 1885,
     "Disclaim": 0,
-    "HW": 1883,
+    "HW": 1885,
     "FW": 0,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
    },
    {
     "name": "Chưa xác định",
-    "qty": 1351,
+    "qty": 1317,
     "Disclaim": 3,
-    "HW": 172,
+    "HW": 158,
     "FW": 0,
     "Không tồn lỗi": 0,
-    "Chưa phân loại": 1176
+    "Chưa phân loại": 1156
    },
    {
     "name": "Cảm biến/Đo lường/Camera",
-    "qty": 825,
+    "qty": 824,
     "Disclaim": 0,
-    "HW": 825,
+    "HW": 824,
     "FW": 0,
+    "Không tồn lỗi": 0,
+    "Chưa phân loại": 0
+   },
+   {
+    "name": "Firmware/Phần mềm",
+    "qty": 797,
+    "Disclaim": 0,
+    "HW": 0,
+    "FW": 797,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
    },
@@ -11700,15 +11718,6 @@ const REPORT_DATA = {
     "Disclaim": 794,
     "HW": 0,
     "FW": 0,
-    "Không tồn lỗi": 0,
-    "Chưa phân loại": 0
-   },
-   {
-    "name": "Firmware/Phần mềm",
-    "qty": 793,
-    "Disclaim": 0,
-    "HW": 0,
-    "FW": 793,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
    },
@@ -11723,17 +11732,17 @@ const REPORT_DATA = {
    },
    {
     "name": "Module sạc/Rectifier",
-    "qty": 444,
+    "qty": 445,
     "Disclaim": 0,
-    "HW": 444,
+    "HW": 445,
     "FW": 0,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
    },
    {
     "name": "Mạng/Kết nối",
-    "qty": 393,
-    "Disclaim": 389,
+    "qty": 392,
+    "Disclaim": 388,
     "HW": 4,
     "FW": 0,
     "Không tồn lỗi": 0,
@@ -11741,9 +11750,9 @@ const REPORT_DATA = {
    },
    {
     "name": "Contactor/CB/Đóng cắt",
-    "qty": 245,
+    "qty": 246,
     "Disclaim": 0,
-    "HW": 245,
+    "HW": 246,
     "FW": 0,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
@@ -11758,27 +11767,27 @@ const REPORT_DATA = {
     "Chưa phân loại": 0
    },
    {
+    "name": "Quạt/Tản nhiệt",
+    "qty": 125,
+    "Disclaim": 0,
+    "HW": 125,
+    "FW": 0,
+    "Không tồn lỗi": 0,
+    "Chưa phân loại": 0
+   },
+   {
     "name": "Trùng ticket/Trụ khác",
-    "qty": 124,
-    "Disclaim": 124,
+    "qty": 125,
+    "Disclaim": 125,
     "HW": 0,
     "FW": 0,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
    },
    {
-    "name": "Quạt/Tản nhiệt",
-    "qty": 123,
-    "Disclaim": 0,
-    "HW": 123,
-    "FW": 0,
-    "Không tồn lỗi": 0,
-    "Chưa phân loại": 0
-   },
-   {
     "name": "Ngoại cảnh/Tác động vật lý",
-    "qty": 111,
-    "Disclaim": 111,
+    "qty": 112,
+    "Disclaim": 112,
     "HW": 0,
     "FW": 0,
     "Không tồn lỗi": 0,
@@ -11786,9 +11795,9 @@ const REPORT_DATA = {
    },
    {
     "name": "Súng/Cáp sạc",
-    "qty": 73,
+    "qty": 74,
     "Disclaim": 0,
-    "HW": 73,
+    "HW": 74,
     "FW": 0,
     "Không tồn lỗi": 0,
     "Chưa phân loại": 0
@@ -11843,83 +11852,83 @@ const REPORT_DATA = {
    {
     "code": "CONNECTION_LOST",
     "qty": 679,
-    "withText": 666,
+    "withText": 667,
     "thin": false,
     "reasons": [
      {
       "name": "Mạng/Kết nối",
       "qty": 283,
-      "share": 0.424925
+      "share": 0.424288
      },
      {
       "name": "Không tồn lỗi/Trụ bình thường",
-      "qty": 225,
-      "share": 0.337838
+      "qty": 226,
+      "share": 0.338831
      },
      {
       "name": "Súng/Cáp sạc",
-      "qty": 57,
-      "share": 0.085586
+      "qty": 58,
+      "share": 0.086957
      },
      {
       "name": "Firmware/Phần mềm",
       "qty": 29,
-      "share": 0.043544
+      "share": 0.043478
      },
      {
       "name": "Bo mạch/PCBA",
       "qty": 19,
-      "share": 0.028529
+      "share": 0.028486
      },
      {
       "name": "Thao tác người dùng/CCS",
       "qty": 14,
-      "share": 0.021021
+      "share": 0.02099
      },
      {
       "name": "Ngoại cảnh/Tác động vật lý",
       "qty": 10,
-      "share": 0.015015
+      "share": 0.014993
      },
      {
       "name": "Màn hình/HMI",
       "qty": 8,
-      "share": 0.012012
-     },
-     {
-      "name": "Module sạc/Rectifier",
-      "qty": 6,
-      "share": 0.009009
+      "share": 0.011994
      },
      {
       "name": "Contactor/CB/Đóng cắt",
       "qty": 5,
-      "share": 0.007508
+      "share": 0.007496
+     },
+     {
+      "name": "Module sạc/Rectifier",
+      "qty": 5,
+      "share": 0.007496
      },
      {
       "name": "SECC/Bộ điều khiển sạc",
       "qty": 4,
-      "share": 0.006006
+      "share": 0.005997
      },
      {
       "name": "Nguồn/Điện lưới",
       "qty": 2,
-      "share": 0.003003
+      "share": 0.002999
      },
      {
       "name": "Sai thông tin/Không liên hệ",
       "qty": 2,
-      "share": 0.003003
+      "share": 0.002999
      },
      {
       "name": "Cảm biến/Đo lường/Camera",
       "qty": 1,
-      "share": 0.001502
+      "share": 0.001499
      },
      {
       "name": "Vệ sinh/Bảo dưỡng",
       "qty": 1,
-      "share": 0.001502
+      "share": 0.001499
      }
     ]
    },
@@ -11931,13 +11940,13 @@ const REPORT_DATA = {
     "reasons": [
      {
       "name": "Cảm biến/Đo lường/Camera",
-      "qty": 270,
-      "share": 0.56962
+      "qty": 269,
+      "share": 0.567511
      },
      {
       "name": "Không tồn lỗi/Trụ bình thường",
-      "qty": 181,
-      "share": 0.381857
+      "qty": 182,
+      "share": 0.383966
      },
      {
       "name": "Súng/Cáp sạc",
@@ -12032,63 +12041,63 @@ const REPORT_DATA = {
    {
     "code": "A0112",
     "qty": 279,
-    "withText": 223,
+    "withText": 224,
     "thin": false,
     "reasons": [
      {
       "name": "Không tồn lỗi/Trụ bình thường",
-      "qty": 104,
-      "share": 0.466368
+      "qty": 105,
+      "share": 0.46875
      },
      {
       "name": "Cơ cấu/Khóa slot BSS",
-      "qty": 90,
-      "share": 0.403587
+      "qty": 89,
+      "share": 0.397321
      },
      {
       "name": "Thao tác người dùng/CCS",
       "qty": 10,
-      "share": 0.044843
+      "share": 0.044643
      },
      {
       "name": "Cảm biến/Đo lường/Camera",
       "qty": 4,
-      "share": 0.017937
+      "share": 0.017857
+     },
+     {
+      "name": "Firmware/Phần mềm",
+      "qty": 3,
+      "share": 0.013393
      },
      {
       "name": "Nguồn/Điện lưới",
       "qty": 3,
-      "share": 0.013453
+      "share": 0.013393
      },
      {
       "name": "Súng/Cáp sạc",
       "qty": 3,
-      "share": 0.013453
+      "share": 0.013393
      },
      {
       "name": "Vệ sinh/Bảo dưỡng",
       "qty": 3,
-      "share": 0.013453
-     },
-     {
-      "name": "Firmware/Phần mềm",
-      "qty": 2,
-      "share": 0.008969
+      "share": 0.013393
      },
      {
       "name": "SECC/Bộ điều khiển sạc",
       "qty": 2,
-      "share": 0.008969
+      "share": 0.008929
      },
      {
       "name": "Contactor/CB/Đóng cắt",
       "qty": 1,
-      "share": 0.004484
+      "share": 0.004464
      },
      {
       "name": "Màn hình/HMI",
       "qty": 1,
-      "share": 0.004484
+      "share": 0.004464
      }
     ]
    },
@@ -12100,13 +12109,13 @@ const REPORT_DATA = {
     "reasons": [
      {
       "name": "SECC/Bộ điều khiển sạc",
-      "qty": 125,
-      "share": 0.558036
+      "qty": 124,
+      "share": 0.553571
      },
      {
       "name": "Không tồn lỗi/Trụ bình thường",
-      "qty": 78,
-      "share": 0.348214
+      "qty": 79,
+      "share": 0.352679
      },
      {
       "name": "Module sạc/Rectifier",
@@ -12308,39 +12317,39 @@ const REPORT_DATA = {
   "alarmRcaBssM": [
    {
     "code": "C6100",
-    "qty": 6007,
-    "withText": 5938,
+    "qty": 6006,
+    "withText": 5939,
     "thin": false,
     "reasons": [
      {
       "name": "Cơ cấu/Khóa slot BSS",
-      "qty": 3495,
-      "share": 0.588582
+      "qty": 3499,
+      "share": 0.589156
      },
      {
       "name": "Không tồn lỗi/Trụ bình thường",
-      "qty": 1661,
-      "share": 0.279724
+      "qty": 1657,
+      "share": 0.279003
      },
      {
       "name": "Pin/BMS",
-      "qty": 503,
-      "share": 0.084709
+      "qty": 506,
+      "share": 0.0852
      },
      {
       "name": "Cảm biến/Đo lường/Camera",
-      "qty": 65,
-      "share": 0.010946
+      "qty": 64,
+      "share": 0.010776
      },
      {
       "name": "Thao tác người dùng/CCS",
       "qty": 50,
-      "share": 0.00842
+      "share": 0.008419
      },
      {
       "name": "Firmware/Phần mềm",
-      "qty": 44,
-      "share": 0.00741
+      "qty": 45,
+      "share": 0.007577
      },
      {
       "name": "Trùng ticket/Trụ khác",
@@ -12349,8 +12358,8 @@ const REPORT_DATA = {
      },
      {
       "name": "Nguồn/Điện lưới",
-      "qty": 19,
-      "share": 0.0032
+      "qty": 18,
+      "share": 0.003031
      },
      {
       "name": "Súng/Cáp sạc",
@@ -12384,8 +12393,8 @@ const REPORT_DATA = {
      },
      {
       "name": "Bo mạch/PCBA",
-      "qty": 4,
-      "share": 0.000674
+      "qty": 3,
+      "share": 0.000505
      },
      {
       "name": "Contactor/CB/Đóng cắt",
@@ -12417,78 +12426,78 @@ const REPORT_DATA = {
    {
     "code": "B6000",
     "qty": 2210,
-    "withText": 2177,
+    "withText": 2179,
     "thin": false,
     "reasons": [
      {
       "name": "Cơ cấu/Khóa slot BSS",
       "qty": 1059,
-      "share": 0.486449
+      "share": 0.486003
      },
      {
       "name": "Không tồn lỗi/Trụ bình thường",
-      "qty": 1011,
-      "share": 0.464401
+      "qty": 1012,
+      "share": 0.464433
      },
      {
       "name": "Pin/BMS",
-      "qty": 29,
-      "share": 0.013321
+      "qty": 30,
+      "share": 0.013768
      },
      {
       "name": "Ngoại cảnh/Tác động vật lý",
       "qty": 15,
-      "share": 0.00689
+      "share": 0.006884
      },
      {
       "name": "Thao tác người dùng/CCS",
       "qty": 14,
-      "share": 0.006431
+      "share": 0.006425
      },
      {
       "name": "Nguồn/Điện lưới",
       "qty": 11,
-      "share": 0.005053
+      "share": 0.005048
      },
      {
       "name": "Firmware/Phần mềm",
       "qty": 9,
-      "share": 0.004134
+      "share": 0.00413
      },
      {
       "name": "Cảm biến/Đo lường/Camera",
       "qty": 7,
-      "share": 0.003215
+      "share": 0.003212
      },
      {
       "name": "Bo mạch/PCBA",
       "qty": 6,
-      "share": 0.002756
+      "share": 0.002754
      },
      {
       "name": "Sai thông tin/Không liên hệ",
       "qty": 5,
-      "share": 0.002297
+      "share": 0.002295
      },
      {
       "name": "Mạng/Kết nối",
       "qty": 3,
-      "share": 0.001378
+      "share": 0.001377
      },
      {
       "name": "Contactor/CB/Đóng cắt",
       "qty": 2,
-      "share": 0.000919
+      "share": 0.000918
      },
      {
       "name": "Module sạc/Rectifier",
       "qty": 2,
-      "share": 0.000919
+      "share": 0.000918
      },
      {
       "name": "Trùng ticket/Trụ khác",
       "qty": 2,
-      "share": 0.000919
+      "share": 0.000918
      },
      {
       "name": "Chưa nghiệm thu/Chưa vận hành",
@@ -12608,176 +12617,176 @@ const REPORT_DATA = {
    {
     "code": "B6029",
     "qty": 1631,
-    "withText": 1535,
+    "withText": 1541,
     "thin": false,
     "reasons": [
      {
       "name": "Không tồn lỗi/Trụ bình thường",
-      "qty": 737,
-      "share": 0.48013
+      "qty": 738,
+      "share": 0.47891
      },
      {
       "name": "Cơ cấu/Khóa slot BSS",
-      "qty": 665,
-      "share": 0.433225
+      "qty": 668,
+      "share": 0.433485
      },
      {
       "name": "Pin/BMS",
       "qty": 29,
-      "share": 0.018893
+      "share": 0.018819
      },
      {
       "name": "Thao tác người dùng/CCS",
       "qty": 15,
-      "share": 0.009772
+      "share": 0.009734
      },
      {
       "name": "Firmware/Phần mềm",
-      "qty": 13,
-      "share": 0.008469
+      "qty": 14,
+      "share": 0.009085
+     },
+     {
+      "name": "Module sạc/Rectifier",
+      "qty": 11,
+      "share": 0.007138
      },
      {
       "name": "Nguồn/Điện lưới",
       "qty": 11,
-      "share": 0.007166
+      "share": 0.007138
      },
      {
       "name": "Cảm biến/Đo lường/Camera",
       "qty": 10,
-      "share": 0.006515
-     },
-     {
-      "name": "Module sạc/Rectifier",
-      "qty": 10,
-      "share": 0.006515
+      "share": 0.006489
      },
      {
       "name": "Súng/Cáp sạc",
       "qty": 9,
-      "share": 0.005863
+      "share": 0.00584
      },
      {
       "name": "Bo mạch/PCBA",
       "qty": 8,
-      "share": 0.005212
+      "share": 0.005191
      },
      {
       "name": "Ngoại cảnh/Tác động vật lý",
       "qty": 8,
-      "share": 0.005212
+      "share": 0.005191
      },
      {
       "name": "Sai thông tin/Không liên hệ",
       "qty": 8,
-      "share": 0.005212
+      "share": 0.005191
      },
      {
       "name": "Quạt/Tản nhiệt",
       "qty": 3,
-      "share": 0.001954
+      "share": 0.001947
      },
      {
       "name": "Trùng ticket/Trụ khác",
       "qty": 3,
-      "share": 0.001954
+      "share": 0.001947
      },
      {
       "name": "Contactor/CB/Đóng cắt",
       "qty": 2,
-      "share": 0.001303
+      "share": 0.001298
      },
      {
       "name": "Màn hình/HMI",
       "qty": 2,
-      "share": 0.001303
+      "share": 0.001298
      },
      {
       "name": "Mạng/Kết nối",
       "qty": 1,
-      "share": 0.000651
+      "share": 0.000649
      },
      {
       "name": "Vệ sinh/Bảo dưỡng",
       "qty": 1,
-      "share": 0.000651
+      "share": 0.000649
      }
     ]
    },
    {
     "code": "B6003",
     "qty": 1192,
-    "withText": 1167,
+    "withText": 1168,
     "thin": false,
     "reasons": [
      {
       "name": "Không tồn lỗi/Trụ bình thường",
       "qty": 535,
-      "share": 0.45844
+      "share": 0.458048
      },
      {
       "name": "Pin/BMS",
-      "qty": 289,
-      "share": 0.247644
+      "qty": 290,
+      "share": 0.248288
      },
      {
       "name": "Cơ cấu/Khóa slot BSS",
       "qty": 281,
-      "share": 0.240788
+      "share": 0.240582
      },
      {
       "name": "Bo mạch/PCBA",
       "qty": 35,
-      "share": 0.029991
+      "share": 0.029966
      },
      {
       "name": "Nguồn/Điện lưới",
       "qty": 7,
-      "share": 0.005998
+      "share": 0.005993
      },
      {
       "name": "Ngoại cảnh/Tác động vật lý",
       "qty": 5,
-      "share": 0.004284
+      "share": 0.004281
      },
      {
       "name": "Sai thông tin/Không liên hệ",
       "qty": 4,
-      "share": 0.003428
+      "share": 0.003425
      },
      {
       "name": "Firmware/Phần mềm",
       "qty": 2,
-      "share": 0.001714
+      "share": 0.001712
      },
      {
       "name": "Module sạc/Rectifier",
       "qty": 2,
-      "share": 0.001714
+      "share": 0.001712
      },
      {
       "name": "Súng/Cáp sạc",
       "qty": 2,
-      "share": 0.001714
+      "share": 0.001712
      },
      {
       "name": "Thao tác người dùng/CCS",
       "qty": 2,
-      "share": 0.001714
+      "share": 0.001712
      },
      {
       "name": "Cảm biến/Đo lường/Camera",
       "qty": 1,
-      "share": 0.000857
+      "share": 0.000856
      },
      {
       "name": "Mạng/Kết nối",
       "qty": 1,
-      "share": 0.000857
+      "share": 0.000856
      },
      {
       "name": "Trùng ticket/Trụ khác",
       "qty": 1,
-      "share": 0.000857
+      "share": 0.000856
      }
     ]
    },
@@ -12955,73 +12964,73 @@ const REPORT_DATA = {
    {
     "code": "A0605",
     "qty": 908,
-    "withText": 898,
+    "withText": 899,
     "thin": false,
     "reasons": [
      {
       "name": "Không tồn lỗi/Trụ bình thường",
       "qty": 385,
-      "share": 0.428731
+      "share": 0.428254
      },
      {
       "name": "Cảm biến/Đo lường/Camera",
       "qty": 286,
-      "share": 0.318486
+      "share": 0.318131
      },
      {
       "name": "Contactor/CB/Đóng cắt",
-      "qty": 183,
-      "share": 0.203786
+      "qty": 184,
+      "share": 0.204672
      },
      {
       "name": "Nguồn/Điện lưới",
       "qty": 12,
-      "share": 0.013363
+      "share": 0.013348
      },
      {
       "name": "Firmware/Phần mềm",
       "qty": 7,
-      "share": 0.007795
+      "share": 0.007786
      },
      {
       "name": "Trùng ticket/Trụ khác",
       "qty": 7,
-      "share": 0.007795
+      "share": 0.007786
      },
      {
       "name": "Ngoại cảnh/Tác động vật lý",
       "qty": 6,
-      "share": 0.006682
+      "share": 0.006674
      },
      {
       "name": "Bo mạch/PCBA",
       "qty": 3,
-      "share": 0.003341
+      "share": 0.003337
      },
      {
       "name": "Thao tác người dùng/CCS",
       "qty": 3,
-      "share": 0.003341
+      "share": 0.003337
      },
      {
       "name": "Module sạc/Rectifier",
       "qty": 2,
-      "share": 0.002227
+      "share": 0.002225
      },
      {
       "name": "Pin/BMS",
       "qty": 2,
-      "share": 0.002227
+      "share": 0.002225
      },
      {
       "name": "Quạt/Tản nhiệt",
       "qty": 1,
-      "share": 0.001114
+      "share": 0.001112
      },
      {
       "name": "SECC/Bộ điều khiển sạc",
       "qty": 1,
-      "share": 0.001114
+      "share": 0.001112
      }
     ]
    }
@@ -13029,18 +13038,18 @@ const REPORT_DATA = {
   "disEvcsM": [
    {
     "name": "Hạ tầng điện/mạng internet",
-    "qty": 706,
-    "share": 0.732365
+    "qty": 707,
+    "share": 0.732642
    },
    {
     "name": "Vệ sinh/bảo dưỡng",
     "qty": 16,
-    "share": 0.016598
+    "share": 0.01658
    },
    {
     "name": "Nhả nút dừng khẩn cấp",
     "qty": 65,
-    "share": 0.067427
+    "share": 0.067358
    },
    {
     "name": "Chưa lắp đặt/nghiệm thu",
@@ -13055,39 +13064,39 @@ const REPORT_DATA = {
    {
     "name": "Lỗi thao tác người dùng",
     "qty": 37,
-    "share": 0.038382
+    "share": 0.038342
    },
    {
     "name": "Móp, vỡ, trày xước, đâm đụng",
     "qty": 20,
-    "share": 0.020747
+    "share": 0.020725
    },
    {
     "name": "Không phát hiện lỗi",
     "qty": 15,
-    "share": 0.01556
+    "share": 0.015544
    },
    {
     "name": "Trùng lặp/sai thông tin",
     "qty": 86,
-    "share": 0.089212
+    "share": 0.089119
    },
    {
     "name": "Lý do khác",
     "qty": 19,
-    "share": 0.01971
+    "share": 0.019689
    }
   ],
   "disBssM": [
    {
     "name": "Hạ tầng điện/mạng internet",
     "qty": 1246,
-    "share": 0.747002
+    "share": 0.746555
    },
    {
     "name": "Vệ sinh/bảo dưỡng",
     "qty": 76,
-    "share": 0.045564
+    "share": 0.045536
    },
    {
     "name": "Nhả nút dừng khẩn cấp",
@@ -13097,37 +13106,37 @@ const REPORT_DATA = {
    {
     "name": "Chưa lắp đặt/nghiệm thu",
     "qty": 6,
-    "share": 0.003597
+    "share": 0.003595
    },
    {
     "name": "Tắt nguồn/ngắt CB",
     "qty": 3,
-    "share": 0.001799
+    "share": 0.001797
    },
    {
     "name": "Lỗi thao tác người dùng",
     "qty": 112,
-    "share": 0.067146
+    "share": 0.067106
    },
    {
     "name": "Móp, vỡ, trày xước, đâm đụng",
     "qty": 35,
-    "share": 0.020983
+    "share": 0.020971
    },
    {
     "name": "Không phát hiện lỗi",
     "qty": 32,
-    "share": 0.019185
+    "share": 0.019173
    },
    {
     "name": "Trùng lặp/sai thông tin",
-    "qty": 139,
-    "share": 0.083333
+    "qty": 140,
+    "share": 0.083883
    },
    {
     "name": "Lý do khác",
     "qty": 19,
-    "share": 0.011391
+    "share": 0.011384
    }
   ],
   "failEvcsM": [
@@ -13136,9 +13145,9 @@ const REPORT_DATA = {
     "onService": 8051,
     "failed": 683,
     "failRate": 0.084834,
-    "tickets": 811,
-    "ticketsPerUnit": 0.100733,
-    "freq": 1.187408
+    "tickets": 810,
+    "ticketsPerUnit": 0.100609,
+    "freq": 1.185944
    },
    {
     "model": "Core",
@@ -13181,38 +13190,38 @@ const REPORT_DATA = {
     "onService": 27299,
     "failed": 3704,
     "failRate": 0.135683,
-    "tickets": 5344,
-    "ticketsPerUnit": 0.195758,
-    "freq": 1.442765
+    "tickets": 5343,
+    "ticketsPerUnit": 0.195721,
+    "freq": 1.442495
    }
   ],
   "failBssM": [
    {
     "model": "BSS-06",
     "onService": 23316,
-    "failed": 10315,
-    "failRate": 0.4424,
-    "tickets": 15580,
-    "ticketsPerUnit": 0.668211,
-    "freq": 1.510422
+    "failed": 10318,
+    "failRate": 0.442529,
+    "tickets": 15582,
+    "ticketsPerUnit": 0.668296,
+    "freq": 1.510176
    },
    {
     "model": "BSS-12",
     "onService": 9584,
-    "failed": 4266,
-    "failRate": 0.445117,
-    "tickets": 6953,
-    "ticketsPerUnit": 0.72548,
-    "freq": 1.629864
+    "failed": 4265,
+    "failRate": 0.445013,
+    "tickets": 6950,
+    "ticketsPerUnit": 0.725167,
+    "freq": 1.629543
    },
    {
     "model": "Total",
     "onService": 32900,
-    "failed": 14581,
-    "failRate": 0.443191,
-    "tickets": 22533,
-    "ticketsPerUnit": 0.684894,
-    "freq": 1.545367
+    "failed": 14583,
+    "failRate": 0.443252,
+    "tickets": 22532,
+    "ticketsPerUnit": 0.684863,
+    "freq": 1.545087
    }
   ],
   "trendEvcsM": {
@@ -13225,7 +13234,7 @@ const REPORT_DATA = {
    ],
    "tickets": [
     [
-     422,
+     441,
      617,
      1305,
      1423,
@@ -13236,10 +13245,10 @@ const REPORT_DATA = {
      1142,
      1270,
      1008,
-     811
+     810
     ],
     [
-     3158,
+     3174,
      1673,
      1822,
      2105,
@@ -13253,7 +13262,7 @@ const REPORT_DATA = {
      1090
     ],
     [
-     5001,
+     5041,
      2528,
      2277,
      2339,
@@ -13267,7 +13276,7 @@ const REPORT_DATA = {
      1449
     ],
     [
-     1474,
+     1504,
      3045,
      2527,
      2720,
@@ -13281,7 +13290,7 @@ const REPORT_DATA = {
      1333
     ],
     [
-     330,
+     339,
      774,
      552,
      941,
@@ -13297,7 +13306,7 @@ const REPORT_DATA = {
    ],
    "failRate": [
     [
-     0.043473,
+     0.045833,
      0.060241,
      0.118122,
      0.13104,
@@ -13311,7 +13320,7 @@ const REPORT_DATA = {
      0.084834
     ],
     [
-     0.295173,
+     0.295964,
      0.183065,
      0.205223,
      0.255078,
@@ -13325,7 +13334,7 @@ const REPORT_DATA = {
      0.184912
     ],
     [
-     0.446272,
+     0.450552,
      0.29376,
      0.28565,
      0.315161,
@@ -13339,7 +13348,7 @@ const REPORT_DATA = {
      0.228205
     ],
     [
-     0.212329,
+     0.21771,
      0.356409,
      0.342466,
      0.395793,
@@ -13353,7 +13362,7 @@ const REPORT_DATA = {
      0.22089
     ],
     [
-     0.033478,
+     0.034199,
      0.075758,
      0.053102,
      0.078211,
@@ -13369,7 +13378,7 @@ const REPORT_DATA = {
    ],
    "failed": [
     [
-     350,
+     369,
      485,
      951,
      1055,
@@ -13383,7 +13392,7 @@ const REPORT_DATA = {
      683
     ],
     [
-     1119,
+     1122,
      694,
      778,
      967,
@@ -13397,7 +13406,7 @@ const REPORT_DATA = {
      701
     ],
     [
-     1981,
+     2000,
      1304,
      1268,
      1399,
@@ -13411,7 +13420,7 @@ const REPORT_DATA = {
      1013
     ],
     [
-     868,
+     890,
      1457,
      1400,
      1618,
@@ -13425,7 +13434,7 @@ const REPORT_DATA = {
      903
     ],
     [
-     232,
+     237,
      525,
      368,
      542,
@@ -13441,7 +13450,7 @@ const REPORT_DATA = {
    ],
    "freq": [
     [
-     1.205714,
+     1.195122,
      1.272165,
      1.37224,
      1.348815,
@@ -13452,10 +13461,10 @@ const REPORT_DATA = {
      1.434673,
      1.411111,
      1.315927,
-     1.187408
+     1.185944
     ],
     [
-     2.822163,
+     2.828877,
      2.410663,
      2.341902,
      2.176836,
@@ -13469,7 +13478,7 @@ const REPORT_DATA = {
      1.554922
     ],
     [
-     2.524483,
+     2.5205,
      1.93865,
      1.795741,
      1.671909,
@@ -13483,7 +13492,7 @@ const REPORT_DATA = {
      1.430405
     ],
     [
-     1.698157,
+     1.689888,
      2.089911,
      1.805,
      1.681088,
@@ -13497,7 +13506,7 @@ const REPORT_DATA = {
      1.47619
     ],
     [
-     1.422414,
+     1.43038,
      1.474286,
      1.5,
      1.736162,
@@ -13513,7 +13522,7 @@ const REPORT_DATA = {
    ],
    "ticketsPerUnit": [
     [
-     0.052416,
+     0.054776,
      0.076636,
      0.162092,
      0.176748,
@@ -13524,10 +13533,10 @@ const REPORT_DATA = {
      0.141846,
      0.157744,
      0.125202,
-     0.100733
+     0.100609
     ],
     [
-     0.833026,
+     0.837246,
      0.441308,
      0.480612,
      0.555262,
@@ -13541,7 +13550,7 @@ const REPORT_DATA = {
      0.287523
     ],
     [
-     1.126605,
+     1.135616,
      0.569498,
      0.512953,
      0.52692,
@@ -13555,7 +13564,7 @@ const REPORT_DATA = {
      0.326425
     ],
     [
-     0.360568,
+     0.367906,
      0.744863,
      0.618151,
      0.665362,
@@ -13569,7 +13578,7 @@ const REPORT_DATA = {
      0.326076
     ],
     [
-     0.047619,
+     0.048918,
      0.111688,
      0.079654,
      0.135786,
@@ -13591,7 +13600,7 @@ const REPORT_DATA = {
    ],
    "tickets": [
     [
-     3541,
+     4083,
      0,
      87,
      713,
@@ -13602,10 +13611,10 @@ const REPORT_DATA = {
      30831,
      38771,
      23951,
-     15580
+     15582
     ],
     [
-     1687,
+     2003,
      0,
      0,
      0,
@@ -13615,13 +13624,13 @@ const REPORT_DATA = {
      6497,
      7489,
      11947,
-     9966,
-     6953
+     9965,
+     6950
     ]
    ],
    "failRate": [
     [
-     0.123306,
+     0.139904,
      0.0,
      0.003517,
      0.027835,
@@ -13632,10 +13641,10 @@ const REPORT_DATA = {
      0.473237,
      0.61936,
      0.536413,
-     0.4424
+     0.442529
     ],
     [
-     0.147329,
+     0.171536,
      0.0,
      0.0,
      0.0,
@@ -13646,12 +13655,12 @@ const REPORT_DATA = {
      0.378861,
      0.60528,
      0.556344,
-     0.445117
+     0.445013
     ]
    ],
    "failed": [
     [
-     2875,
+     3262,
      0,
      82,
      649,
@@ -13662,10 +13671,10 @@ const REPORT_DATA = {
      11034,
      14441,
      12507,
-     10315
+     10318
     ],
     [
-     1412,
+     1644,
      0,
      0,
      0,
@@ -13676,12 +13685,12 @@ const REPORT_DATA = {
      3631,
      5801,
      5332,
-     4266
+     4265
     ]
    ],
    "freq": [
     [
-     1.231652,
+     1.251686,
      0,
      1.060976,
      1.098613,
@@ -13692,10 +13701,10 @@ const REPORT_DATA = {
      2.794182,
      2.684786,
      1.915008,
-     1.510422
+     1.510176
     ],
     [
-     1.194759,
+     1.21837,
      0,
      0,
      0,
@@ -13705,13 +13714,13 @@ const REPORT_DATA = {
      1.721972,
      2.062517,
      2.059473,
-     1.869092,
-     1.629864
+     1.868905,
+     1.629543
     ]
    ],
    "ticketsPerUnit": [
     [
-     0.15187,
+     0.175116,
      0.0,
      0.003731,
      0.03058,
@@ -13722,10 +13731,10 @@ const REPORT_DATA = {
      1.322311,
      1.66285,
      1.027235,
-     0.668211
+     0.668296
     ],
     [
-     0.176023,
+     0.208994,
      0.0,
      0.0,
      0.0,
@@ -13735,8 +13744,8 @@ const REPORT_DATA = {
      0.677901,
      0.781407,
      1.246557,
-     1.039858,
-     0.72548
+     1.039754,
+     0.725167
     ]
    ]
   },
@@ -13753,7 +13762,7 @@ const REPORT_DATA = {
    ],
    "series": [
     [
-     8013,
+     8061,
      7057,
      6144,
      6589,
@@ -13764,10 +13773,10 @@ const REPORT_DATA = {
      4575,
      4212,
      3662,
-     2119
+     2125
     ],
     [
-     1369,
+     1376,
      977,
      1149,
      1813,
@@ -13778,7 +13787,7 @@ const REPORT_DATA = {
      1357,
      332,
      477,
-     195
+     196
     ],
     [
      177,
@@ -13795,7 +13804,7 @@ const REPORT_DATA = {
      26
     ],
     [
-     316,
+     341,
      198,
      298,
      319,
@@ -13809,7 +13818,7 @@ const REPORT_DATA = {
      886
     ],
     [
-     188,
+     210,
      136,
      626,
      477,
@@ -13823,7 +13832,7 @@ const REPORT_DATA = {
      723
     ],
     [
-     486,
+     490,
      383,
      835,
      1026,
@@ -13834,10 +13843,10 @@ const REPORT_DATA = {
      92,
      99,
      112,
-     128
+     129
     ],
     [
-     234,
+     236,
      264,
      476,
      715,
@@ -13851,7 +13860,7 @@ const REPORT_DATA = {
      55
     ],
     [
-     67,
+     71,
      80,
      227,
      287,
@@ -13879,7 +13888,7 @@ const REPORT_DATA = {
    ],
    "series": [
     [
-     1545,
+     1891,
      0,
      6,
      216,
@@ -13889,11 +13898,11 @@ const REPORT_DATA = {
      18925,
      21012,
      31335,
-     20256,
-     8251
+     20254,
+     8263
     ],
     [
-     1442,
+     1727,
      0,
      9,
      41,
@@ -13903,11 +13912,11 @@ const REPORT_DATA = {
      3327,
      6170,
      7886,
-     6913,
-     7988
+     6912,
+     7999
     ],
     [
-     140,
+     153,
      0,
      53,
      246,
@@ -13918,10 +13927,10 @@ const REPORT_DATA = {
      6087,
      6262,
      1261,
-     793
+     797
     ],
     [
-     175,
+     211,
      0,
      0,
      18,
@@ -13931,11 +13940,11 @@ const REPORT_DATA = {
      1597,
      899,
      562,
-     645,
+     646,
      794
     ],
     [
-     156,
+     196,
      0,
      1,
      46,
@@ -13946,10 +13955,10 @@ const REPORT_DATA = {
      1018,
      963,
      874,
-     825
+     824
     ],
     [
-     292,
+     343,
      0,
      0,
      2,
@@ -13959,8 +13968,8 @@ const REPORT_DATA = {
      297,
      473,
      711,
-     1335,
-     1883
+     1337,
+     1885
     ],
     [
      15,
@@ -13974,10 +13983,10 @@ const REPORT_DATA = {
      703,
      553,
      740,
-     124
+     125
     ],
     [
-     2,
+     4,
      0,
      6,
      6,
@@ -14003,7 +14012,7 @@ const REPORT_DATA = {
    ],
    "total": [
     [
-     4522,
+     4565,
      3381,
      5395,
      3469,
@@ -14017,7 +14026,7 @@ const REPORT_DATA = {
      1428
     ],
     [
-     3374,
+     3396,
      5547,
      10028,
      4805,
@@ -14031,7 +14040,7 @@ const REPORT_DATA = {
      1338
     ],
     [
-     3494,
+     3528,
      3231,
      3588,
      2740,
@@ -14045,7 +14054,7 @@ const REPORT_DATA = {
      835
     ],
     [
-     229,
+     257,
      1,
      2474,
      1930,
@@ -14059,7 +14068,7 @@ const REPORT_DATA = {
      1648
     ],
     [
-     139,
+     153,
      0,
      1,
      4,
@@ -14089,7 +14098,7 @@ const REPORT_DATA = {
    ],
    "overdue": [
     [
-     151,
+     148,
      154,
      233,
      200,
@@ -14100,10 +14109,10 @@ const REPORT_DATA = {
      273,
      109,
      197,
-     144
+     154
     ],
     [
-     207,
+     211,
      222,
      334,
      179,
@@ -14114,10 +14123,10 @@ const REPORT_DATA = {
      242,
      231,
      171,
-     69
+     70
     ],
     [
-     49,
+     51,
      85,
      80,
      55,
@@ -14128,10 +14137,10 @@ const REPORT_DATA = {
      124,
      83,
      127,
-     63
+     67
     ],
     [
-     30,
+     31,
      0,
      580,
      379,
@@ -14145,7 +14154,7 @@ const REPORT_DATA = {
      340
     ],
     [
-     8,
+     9,
      0,
      1,
      0,
@@ -14175,7 +14184,7 @@ const REPORT_DATA = {
    ],
    "rate": [
     [
-     0.033392,
+     0.032421,
      0.045549,
      0.043188,
      0.057654,
@@ -14186,10 +14195,10 @@ const REPORT_DATA = {
      0.10085,
      0.067702,
      0.10724,
-     0.10084
+     0.107843
     ],
     [
-     0.061352,
+     0.062132,
      0.040022,
      0.033307,
      0.037253,
@@ -14200,10 +14209,10 @@ const REPORT_DATA = {
      0.100749,
      0.142857,
      0.107412,
-     0.05157
+     0.052317
     ],
     [
-     0.014024,
+     0.014456,
      0.026308,
      0.022297,
      0.020073,
@@ -14214,10 +14223,10 @@ const REPORT_DATA = {
      0.073113,
      0.071613,
      0.1163,
-     0.075449
+     0.08024
     ],
     [
-     0.131004,
+     0.120623,
      0.0,
      0.234438,
      0.196373,
@@ -14231,7 +14240,7 @@ const REPORT_DATA = {
      0.206311
     ],
     [
-     0.057554,
+     0.058824,
      0,
      1.0,
      0.0,
@@ -14271,7 +14280,7 @@ const REPORT_DATA = {
    ],
    "total": [
     [
-     1251,
+     1455,
      0,
      67,
      41,
@@ -14285,7 +14294,7 @@ const REPORT_DATA = {
      4818
     ],
     [
-     1136,
+     1302,
      3,
      9,
      363,
@@ -14299,7 +14308,7 @@ const REPORT_DATA = {
      4660
     ],
     [
-     684,
+     808,
      0,
      40,
      342,
@@ -14313,7 +14322,7 @@ const REPORT_DATA = {
      3246
     ],
     [
-     1061,
+     1255,
      0,
      0,
      158,
@@ -14327,7 +14336,7 @@ const REPORT_DATA = {
      5134
     ],
     [
-     1404,
+     1646,
      0,
      0,
      0,
@@ -14357,7 +14366,7 @@ const REPORT_DATA = {
    ],
    "overdue": [
     [
-     78,
+     114,
      0,
      42,
      8,
@@ -14368,10 +14377,10 @@ const REPORT_DATA = {
      608,
      289,
      483,
-     240
+     269
     ],
     [
-     78,
+     82,
      0,
      8,
      9,
@@ -14381,11 +14390,11 @@ const REPORT_DATA = {
      1782,
      2432,
      1621,
-     1121,
-     359
+     1122,
+     364
     ],
     [
-     50,
+     46,
      0,
      0,
      0,
@@ -14395,11 +14404,11 @@ const REPORT_DATA = {
      2370,
      1374,
      938,
-     809,
-     228
+     810,
+     261
     ],
     [
-     52,
+     51,
      0,
      0,
      3,
@@ -14410,10 +14419,10 @@ const REPORT_DATA = {
      544,
      912,
      730,
-     328
+     321
     ],
     [
-     101,
+     120,
      0,
      0,
      0,
@@ -14424,7 +14433,7 @@ const REPORT_DATA = {
      746,
      1295,
      1570,
-     884
+     892
     ],
     [
      0,
@@ -14443,7 +14452,7 @@ const REPORT_DATA = {
    ],
    "rate": [
     [
-     0.06235,
+     0.078351,
      0,
      0.626866,
      0.195122,
@@ -14454,10 +14463,10 @@ const REPORT_DATA = {
      0.100729,
      0.037056,
      0.072436,
-     0.049813
+     0.055832
     ],
     [
-     0.068662,
+     0.06298,
      0.0,
      0.888889,
      0.024793,
@@ -14467,11 +14476,11 @@ const REPORT_DATA = {
      0.169295,
      0.248823,
      0.14243,
-     0.141917,
-     0.077039
+     0.142043,
+     0.078112
     ],
     [
-     0.073099,
+     0.056931,
      0,
      0.0,
      0.0,
@@ -14481,11 +14490,11 @@ const REPORT_DATA = {
      0.326942,
      0.199622,
      0.1577,
-     0.176792,
-     0.07024
+     0.17701,
+     0.080407
     ],
     [
-     0.04901,
+     0.040637,
      0,
      0,
      0.018987,
@@ -14496,10 +14505,10 @@ const REPORT_DATA = {
      0.124258,
      0.08557,
      0.103782,
-     0.063888
+     0.062524
     ],
     [
-     0.071937,
+     0.072904,
      0,
      0,
      0,
@@ -14510,7 +14519,7 @@ const REPORT_DATA = {
      0.052766,
      0.077024,
      0.152635,
-     0.139366
+     0.140627
     ],
     [
      0,
@@ -14573,7 +14582,7 @@ const REPORT_DATA = {
       0
      ],
      "natural": [
-      11758,
+      11899,
       12160,
       21486,
       12948,
@@ -14603,7 +14612,7 @@ const REPORT_DATA = {
       0
      ],
      "natural": [
-      5536,
+      6466,
       3,
       116,
       904,
@@ -14634,10 +14643,10 @@ const REPORT_DATA = {
      21.0,
      24.5,
      31.0,
-     24.2
+     24.3
     ],
     "p90": [
-     44.2,
+     44.4,
      46.4,
      46.6,
      47.5,
@@ -14648,10 +14657,10 @@ const REPORT_DATA = {
      51.1,
      75.5,
      592.3,
-     191.0
+     193.7
     ],
     "voms": [
-     21.6,
+     22.1,
      null,
      null,
      1185.2,
@@ -14665,7 +14674,7 @@ const REPORT_DATA = {
      21.9
     ],
     "slow": [
-     286,
+     313,
      496,
      1443,
      996,
@@ -14676,10 +14685,10 @@ const REPORT_DATA = {
      1103,
      1424,
      2356,
-     1305
+     1313
     ],
     "done": [
-     11550,
+     11709,
      12156,
      21373,
      12927,
@@ -14690,12 +14699,12 @@ const REPORT_DATA = {
      9935,
      8185,
      7842,
-     5766
+     5773
     ]
    },
    "BSS": {
     "med": [
-     18.2,
+     18.3,
      44.4,
      47.2,
      45.3,
@@ -14706,10 +14715,10 @@ const REPORT_DATA = {
      16.9,
      12.5,
      23.3,
-     22.0
+     22.1
     ],
     "p90": [
-     44.1,
+     44.8,
      44.4,
      1343.2,
      110.8,
@@ -14719,11 +14728,11 @@ const REPORT_DATA = {
      112.9,
      56.4,
      47.9,
-     141.9,
-     91.6
+     142.1,
+     93.3
     ],
     "voms": [
-     18.4,
+     18.5,
      null,
      null,
      null,
@@ -14737,7 +14746,7 @@ const REPORT_DATA = {
      22.6
     ],
     "slow": [
-     214,
+     312,
      0,
      47,
      250,
@@ -14747,11 +14756,11 @@ const REPORT_DATA = {
      6980,
      4838,
      5077,
-     8372,
-     4131
+     8374,
+     4174
     ],
     "done": [
-     4435,
+     5349,
      3,
      114,
      875,
@@ -14761,13 +14770,13 @@ const REPORT_DATA = {
      33856,
      39177,
      52101,
-     36003,
-     23178
+     36005,
+     23219
     ]
    },
    "all": {
     "med": [
-     22.4,
+     22.1,
      23.7,
      21.8,
      27.5,
@@ -14778,10 +14787,10 @@ const REPORT_DATA = {
      17.8,
      13.6,
      24.3,
-     22.4
+     22.5
     ],
     "p90": [
-     44.2,
+     44.6,
      46.4,
      46.7,
      47.8,
@@ -14791,11 +14800,11 @@ const REPORT_DATA = {
      91.8,
      55.3,
      50.3,
-     168.7,
-     100.3
+     168.8,
+     102.9
     ],
     "voms": [
-     18.7,
+     18.9,
      null,
      null,
      1185.2,
@@ -14809,7 +14818,7 @@ const REPORT_DATA = {
      22.5
     ],
     "slow": [
-     500,
+     625,
      496,
      1490,
      1246,
@@ -14819,11 +14828,11 @@ const REPORT_DATA = {
      8149,
      5941,
      6501,
-     10728,
-     5436
+     10730,
+     5487
     ],
     "done": [
-     15985,
+     17058,
      12159,
      21487,
      13802,
@@ -14833,53 +14842,53 @@ const REPORT_DATA = {
      45444,
      49112,
      60286,
-     43845,
-     28944
+     43847,
+     28992
     ]
    }
   },
   "slaEvcsM": [
    {
     "status": "Appointment",
-    "total": 69,
-    "ontime": 27,
-    "overdue": 42,
-    "share": 0.007889
+    "total": 59,
+    "ontime": 24,
+    "overdue": 35,
+    "share": 0.006535
    },
    {
     "status": "Close rejected",
     "total": 4,
     "ontime": 2,
     "overdue": 2,
-    "share": 0.000376
+    "share": 0.000373
    },
    {
     "status": "Closed",
     "total": 194,
     "ontime": 191,
     "overdue": 3,
-    "share": 0.000563
+    "share": 0.00056
    },
    {
     "status": "Open",
-    "total": 54,
-    "ontime": 36,
-    "overdue": 18,
-    "share": 0.003381
+    "total": 56,
+    "ontime": 34,
+    "overdue": 22,
+    "share": 0.004108
    },
    {
     "status": "Pending closure",
-    "total": 3690,
-    "ontime": 3361,
-    "overdue": 329,
-    "share": 0.061796
+    "total": 3695,
+    "ontime": 3365,
+    "overdue": 330,
+    "share": 0.061613
    },
    {
     "status": "Pending for ASP close",
     "total": 70,
     "ontime": 67,
     "overdue": 3,
-    "share": 0.000563
+    "share": 0.00056
    },
    {
     "status": "Pending for client verification",
@@ -14897,17 +14906,17 @@ const REPORT_DATA = {
    },
    {
     "status": "Pending for local team close",
-    "total": 1212,
-    "ontime": 1030,
-    "overdue": 182,
-    "share": 0.034185
+    "total": 1244,
+    "ontime": 1037,
+    "overdue": 207,
+    "share": 0.038648
    },
    {
     "status": "Pending for others",
-    "total": 3,
-    "ontime": 1,
-    "overdue": 2,
-    "share": 0.000376
+    "total": 6,
+    "ontime": 5,
+    "overdue": 1,
+    "share": 0.000187
    },
    {
     "status": "Pending for RCA report",
@@ -14926,25 +14935,25 @@ const REPORT_DATA = {
    {
     "status": "Pending for spare parts",
     "total": 26,
-    "ontime": 11,
-    "overdue": 15,
-    "share": 0.002817
+    "ontime": 10,
+    "overdue": 16,
+    "share": 0.002987
    },
    {
     "status": "Grand total",
-    "total": 5324,
-    "ontime": 4728,
-    "overdue": 596,
-    "share": 0.111946
+    "total": 5356,
+    "ontime": 4737,
+    "overdue": 619,
+    "share": 0.115571
    }
   ],
   "slaBssM": [
    {
     "status": "Appointment",
-    "total": 174,
-    "ontime": 65,
-    "overdue": 109,
-    "share": 0.018787
+    "total": 154,
+    "ontime": 61,
+    "overdue": 93,
+    "share": 0.016322
    },
    {
     "status": "Close rejected",
@@ -14958,28 +14967,28 @@ const REPORT_DATA = {
     "total": 52,
     "ontime": 48,
     "overdue": 4,
-    "share": 0.000689
+    "share": 0.000702
    },
    {
     "status": "Open",
-    "total": 523,
-    "ontime": 301,
-    "overdue": 222,
-    "share": 0.038263
+    "total": 412,
+    "ontime": 209,
+    "overdue": 203,
+    "share": 0.035627
    },
    {
     "status": "Pending closure",
-    "total": 3510,
-    "ontime": 3345,
+    "total": 3513,
+    "ontime": 3348,
     "overdue": 165,
-    "share": 0.028438
+    "share": 0.028958
    },
    {
     "status": "Pending for ASP close",
-    "total": 329,
-    "ontime": 292,
-    "overdue": 37,
-    "share": 0.006377
+    "total": 263,
+    "ontime": 235,
+    "overdue": 28,
+    "share": 0.004914
    },
    {
     "status": "Pending for client verification",
@@ -14997,17 +15006,17 @@ const REPORT_DATA = {
    },
    {
     "status": "Pending for local team close",
-    "total": 1119,
-    "ontime": 1064,
-    "overdue": 55,
-    "share": 0.009479
+    "total": 1213,
+    "ontime": 1146,
+    "overdue": 67,
+    "share": 0.011759
    },
    {
     "status": "Pending for others",
-    "total": 27,
+    "total": 28,
     "ontime": 18,
-    "overdue": 9,
-    "share": 0.001551
+    "overdue": 10,
+    "share": 0.001755
    },
    {
     "status": "Pending for RCA report",
@@ -15025,43 +15034,43 @@ const REPORT_DATA = {
    },
    {
     "status": "Pending for spare parts",
-    "total": 56,
-    "ontime": 22,
-    "overdue": 34,
-    "share": 0.00586
+    "total": 51,
+    "ontime": 21,
+    "overdue": 30,
+    "share": 0.005265
    },
    {
     "status": "Grand total",
-    "total": 5802,
-    "ontime": 5167,
-    "overdue": 635,
-    "share": 0.109445
+    "total": 5698,
+    "ontime": 5098,
+    "overdue": 600,
+    "share": 0.1053
    }
   ],
   "resEvcsM": [
    {
     "res": "At ASP resource",
-    "total": 1409,
-    "ontime": 1162,
-    "overdue": 247,
-    "rate": 0.175302,
-    "share": 0.046394
+    "total": 1433,
+    "ontime": 1164,
+    "overdue": 269,
+    "rate": 0.187718,
+    "share": 0.050224
    },
    {
     "res": "At CCVN resource",
-    "total": 3886,
-    "ontime": 3554,
-    "overdue": 332,
-    "rate": 0.085435,
-    "share": 0.062359
+    "total": 3891,
+    "ontime": 3558,
+    "overdue": 333,
+    "rate": 0.085582,
+    "share": 0.062173
    },
    {
     "res": "At sparepart resource",
     "total": 26,
-    "ontime": 11,
-    "overdue": 15,
-    "rate": 0.576923,
-    "share": 0.002817
+    "ontime": 10,
+    "overdue": 16,
+    "rate": 0.615385,
+    "share": 0.002987
    },
    {
     "res": "At firmware resource",
@@ -15073,45 +15082,45 @@ const REPORT_DATA = {
    },
    {
     "res": "At VOMS system",
-    "total": 3,
-    "ontime": 1,
-    "overdue": 2,
-    "rate": 0.666667,
-    "share": 0.000376
+    "total": 6,
+    "ontime": 5,
+    "overdue": 1,
+    "rate": 0.166667,
+    "share": 0.000187
    },
    {
     "res": "Grand total",
-    "total": 5324,
-    "ontime": 4728,
-    "overdue": 596,
-    "rate": 0.111946,
-    "share": 0.111946
+    "total": 5356,
+    "ontime": 4737,
+    "overdue": 619,
+    "rate": 0.115571,
+    "share": 0.115571
    }
   ],
   "resBssM": [
    {
     "res": "At ASP resource",
-    "total": 2157,
-    "ontime": 1734,
-    "overdue": 423,
-    "rate": 0.196106,
-    "share": 0.072906
+    "total": 2054,
+    "ontime": 1663,
+    "overdue": 391,
+    "rate": 0.19036,
+    "share": 0.068621
    },
    {
     "res": "At CCVN resource",
-    "total": 3562,
-    "ontime": 3393,
+    "total": 3565,
+    "ontime": 3396,
     "overdue": 169,
-    "rate": 0.047445,
-    "share": 0.029128
+    "rate": 0.047405,
+    "share": 0.02966
    },
    {
     "res": "At sparepart resource",
-    "total": 56,
-    "ontime": 22,
-    "overdue": 34,
-    "rate": 0.607143,
-    "share": 0.00586
+    "total": 51,
+    "ontime": 21,
+    "overdue": 30,
+    "rate": 0.588235,
+    "share": 0.005265
    },
    {
     "res": "At firmware resource",
@@ -15123,19 +15132,19 @@ const REPORT_DATA = {
    },
    {
     "res": "At VOMS system",
-    "total": 27,
+    "total": 28,
     "ontime": 18,
-    "overdue": 9,
-    "rate": 0.333333,
-    "share": 0.001551
+    "overdue": 10,
+    "rate": 0.357143,
+    "share": 0.001755
    },
    {
     "res": "Grand total",
-    "total": 5802,
-    "ontime": 5167,
-    "overdue": 635,
-    "rate": 0.109445,
-    "share": 0.109445
+    "total": 5698,
+    "ontime": 5098,
+    "overdue": 600,
+    "rate": 0.1053,
+    "share": 0.1053
    }
   ]
  },
@@ -15241,7 +15250,6 @@ const REPORT_DATA = {
     "A1303 (PeEarthFault)",
     "A1501 (Lightening Protector Triggered)",
     "A2007 (RelayAdhesion)",
-    "A2403 (HV Board Communication Loss)",
     "A2403 (HV board communication loss)",
     "B0207 (DataMismatch)",
     "B0221 (BCC board ID conflict)",
@@ -15325,6 +15333,7 @@ const REPORT_DATA = {
     "C6040 (CellFanAlarm)",
     "C6100 (Abnormal Battery and Lock Signals)",
     "C6100 (Battery Lost)",
+    "C6100(Abnormal Battery and Lock Signals)",
     "C6100(Battery Lost)",
     "CONNECTION_LOST (Không kết nối)",
     "CONNECTION_LOST(Không kết nối)",
@@ -15465,7 +15474,7 @@ const REPORT_DATA = {
     "2026-12-27"
    ]
   },
-  "rows": [["91DZPDWMYK1T",6,7,4,"252101000384",0,6,1,25,0,1,48],["91BTMB553GN5",6,3,3,"BSS-255241020076",30,3,0,22,-1,0,48],["91BQCU5MPEKH",6,0,1,"251201000445",41,0,1,11,-1,2,48],["91BK2O7HXGQP",6,14,1,"241901000161",47,0,1,31,-1,2,48],["91BJHWZNF9C1",6,3,1,"BSS-255041000099",72,0,0,16,-1,0,48],["91BJHRH1ZVNL",6,13,4,"BSS-254341000086",87,0,0,15,-1,0,48],["91B32PDHDXJ5",6,14,4,"BSS-254741000631",13,3,0,19,-1,0,48],["91AVIW34GXZ5",6,0,1,"BSS-26020341000123",123,3,0,12,-1,0,48],["91AVIT36UW3L",6,11,3,"BSS-26060541001179",99,3,0,22,-1,0,48],["91AVILEEN20X",6,9,0,"BSS-260241000393",80,5,0,49,-1,2,48],["91ATDADV8UM9",6,0,1,"241901000236",0,0,1,9,-1,0,48],["91ASNXPZSBGH",6,13,2,"BSS-26030941000100",70,8,0,55,8,3,48],["91APPSPCWX6P",6,10,3,"BSS-26090741000577",78,3,0,22,-1,0,47],["91AO37I0H91D",6,16,0,"BSS-255141000172",123,0,0,38,-1,0,47],["91AN64N45M9T",6,3,3,"BSS-26090541000193",72,3,0,22,-1,0,47],["91AN5ZEBAS5D",6,14,4,"BSS-26063041027017",13,3,0,19,-1,0,47],["91AN5WY5DSSH",6,7,4,"BSS-26031641020739",19,3,0,25,-1,0,47],["91AMBQBH18U9",6,2,2,"BSS-26072341020605",82,0,0,46,-1,0,47],["91AK3UWWCAGX",6,16,0,"253001000276",0,0,1,51,-1,0,47],["91AGXE8NY41T",6,3,3,"BSS-26013041000007",9,3,0,22,-1,0,47],["91AGX9H1X8U9",6,3,3,"BSS-26091141001098",80,3,0,22,-1,0,47],["91AGL223HHXD",6,7,4,"253501001128",0,6,1,25,0,1,47],["91AGG6Y18Q9T",6,0,1,"BSS-26012741000401",70,0,0,56,-1,0,47],["91AGD55FDRLT",6,3,3,"BSS-26020141021809",85,3,0,22,-1,0,47],["91AGA56FDX4X",6,3,3,"BSS-26090941000989",122,3,0,22,-1,0,47],["91AF8ILH6N7L",6,0,1,"BSS-26070841000668",70,0,0,11,-1,0,47],["91ABQ634UGOX",6,2,0,"BSS-255341000456",98,6,0,52,0,1,47],["91ABPJ7YT2IP",6,0,1,"BSS-260141000672",72,0,0,56,-1,0,47],["91ABPHFAYTJ5",6,0,0,"BSS-254841001041",4,3,0,18,-1,2,47],["91ABPGUKS0ZL",6,8,3,"BSS-26033041021036",4,3,0,22,-1,0,47],["91ABP951K5XD",6,0,1,"BSS-260141003067",80,0,0,11,-1,0,47],["91AAOM3HCNPD",6,1,2,"BSS-26020341000022",99,9,0,41,2,0,47],["91AA77W4854X",6,2,2,"BSS-26020141022588",72,0,0,46,-1,0,47],["91AA73MEH341",6,14,1,"BSS-255141021660",123,8,0,14,8,3,47],["91AA730WTERL",6,7,4,"BSS-26022441000053",123,3,0,25,-1,0,47],["91AA71UDKS1T",6,1,4,"BSS-255141021101",72,3,0,34,-1,2,47],["91A8BUJQW3K1",6,16,0,"BSS-26031641023919",70,6,0,51,-1,2,47],["91A5THKT7X1D",6,3,3,"BSS-255141020687",101,3,0,22,-1,0,47],["91A5TECOXUDD",6,9,0,"BSS-255141002579",72,3,0,6,-1,0,47],["91A5TAE4RL6P",6,7,4,"BSS-26022741000091",123,3,0,25,-1,0,47],["91A5SS0SNDHD",6,2,2,"BSS-26031241000493",13,3,0,37,-1,0,47],["91A5SO747Q4H",6,2,2,"BSS-26020141021599",13,3,0,37,-1,0,47],["91A3PUZIWHS1",6,14,4,"252101000177",0,0,1,19,-1,0,47],["91A2Y9Z2K0ZL",6,7,4,"BSS-26032141000165",83,3,0,25,-1,0,47],["91A2W9PKB0N5",6,11,3,"BSS-26010741000031",72,3,0,22,-1,2,47],["91A2W6LQDSLD",6,7,4,"BSS-255141001584",98,3,0,25,-1,0,47],["91A2W50Q639D",6,9,0,"BSS-255141021974",100,0,0,29,-1,0,47],["91A2W24QW935",6,16,0,"BSS-26020141020261",72,0,0,38,-1,0,47],["91A1DPPMWS1T",6,0,0,"BSS-254641022620",87,3,0,18,-1,2,47],["91A1DIG21KHT",6,2,0,"BSS-255141020266",123,6,0,52,0,1,47],["91A1D8QXQGOX",6,1,0,"BSS-26060541001238",13,5,0,54,-1,2,47],["91A1D28OR9C1",6,3,3,"BSS-255041002041",86,3,0,22,-1,0,47],["919XV6FTGW75",6,7,4,"252901002450",0,3,1,25,-1,0,47],["919WVSW26NSX",6,7,4,"BSS-255141022392",123,3,0,25,-1,0,47],["919U4MO4RPXD",6,3,3,"242301000088",52,3,1,22,-1,0,47],["919TIREYAHA9",6,2,0,"BSS-26062541001044",122,5,0,52,0,1,47],["919TAIFYVFUP",6,9,0,"252101000156",112,0,1,6,0,1,47],["919T7YEHKBGH",6,7,4,"252601000403",109,8,1,25,8,3,47],["919S515FMJNL",6,1,0,"244500006415",0,6,1,48,0,1,47],["919QAZ3PM0AP",6,9,0,"244500005930",0,3,1,29,-1,0,47],["919PEXTVACCH",6,7,4,"250301000111",44,7,1,25,0,1,47],["919OB7HXWJK1",6,7,4,"253501001010",109,8,1,25,8,3,47],["919O6JBXZU2P",6,9,0,"BSS-26031641000613",72,6,0,29,0,1,47],["919O6DHYK8W1",6,11,3,"BSS-254841001275",100,6,0,22,0,1,47],["919O62FBQH35",6,12,3,"BSS-26013041000706",9,6,0,22,-1,2,47],["919O5TCC0ZK1",6,11,3,"BSS-26031641021311",72,3,0,22,-1,0,47],["919NBSZKIYO1",6,14,1,"244500000370",0,0,1,31,-1,2,47],["919KZE28MK8X",6,2,0,"BSS-26020141020276",123,0,0,10,-1,0,47],["919KZ85AA70H",6,0,0,"BSS-260141000229",92,6,0,18,0,1,47],["919KZ6D7CUF5",6,2,2,"BSS-26031641020413",13,3,0,37,-1,0,47],["919KYZJDCLC1",6,2,2,"BSS-26031641000865",123,3,0,37,-1,0,47],["919KYX4GDS75",6,1,2,"BSS-26032441000323",123,3,0,41,-1,2,47],["919KYRRJ981S",6,7,4,"BSS-26020141021865",83,3,0,25,-1,0,47],["919IN85YIHOH",6,1,0,"253001005296",0,3,1,48,-1,2,47],["919I2IPGEGOX",6,13,4,"253001004583",40,6,1,15,-1,2,47],["919HAA7PVU9T",6,0,1,"244500005162",0,6,1,12,0,1,47],["919EMK99NMRL",6,7,4,"244002000096",9,3,1,25,-1,0,47],["919EAB73KA9T",6,16,0,"BSS-26031641001163",77,0,0,51,-1,2,47],["919EA5KRADXD",6,11,3,"BSS-26031641024480",100,3,0,22,-1,0,47],["919BGRTQADC1",6,0,1,"243902000027",0,0,1,28,-1,0,47],["919BGQZFHL35",6,0,1,"243902000262",0,0,1,28,-1,0,47],["9198OWF7708X",6,16,2,"BSS-26072341020841",122,0,0,27,-1,0,47],["9198KXM26FWH",6,3,3,"BSS-254641001067",100,3,0,22,-1,0,47],["9198KV0C0Q2P",6,3,1,"BSS-26030741000093",80,0,0,16,-1,0,47],["9197QJAR2PDT",6,11,3,"241701000011",56,3,1,22,-1,0,47],["9196HG6EBDOH",6,0,0,"BSS-254841001251",30,6,0,18,0,1,47],["9195IMT401KX",6,14,4,"BSS-26012341000799",13,6,0,19,0,1,47],["9195IC8NFOCH",6,16,2,"BSS-26061741000037",122,3,0,27,-1,0,47],["9195I3PWFOXT",6,14,1,"BSS-254641025145",123,8,0,31,8,3,47],["9195HXKTX79D",6,11,3,"BSS-26022441000095",72,3,0,22,-1,0,47],["9191VZ3BSEM9",6,11,3,"BSS-26072241000727",70,3,0,22,-1,0,47],["9191MKR4ENSX",6,11,3,"BSS-26090741000424",70,3,0,22,-1,0,47],["918ZSNJ3BY0X",6,7,4,"244500007667",0,3,1,25,-1,0,47],["918Y8382914X",6,0,1,"BSS-254641001411",30,3,0,12,0,1,47],["918WKNTCHGXT",6,14,1,"BSS-26020141021154",0,0,0,14,-1,2,47],["918SX4MZVGG1",6,3,1,"BSS-254641025586",0,0,0,16,-1,0,47],["918S9SAF4FSX",6,7,4,"BSS-254641000254",83,6,0,25,0,1,47],["918S9RP9HEDD",6,10,3,"BSS-255241022095",100,3,0,22,-1,0,47],["918S9LCP9VCX",6,3,1,"BSS-254741000031",101,0,0,16,-1,0,47],["918S9KQQ4WLD",6,11,3,"BSS-255241002092",9,3,0,22,-1,0,47],["918S9J1OM8E9",6,1,0,"BSS-26060841020301",4,6,0,54,0,1,47],["918S9HQ5KWSH",6,14,1,"BSS-26020141022409",72,6,0,14,-1,2,47],["918P5T66OBUP",6,13,2,"BSS-255041000202",70,3,0,47,-1,0,47],["918H0XTYJMRL",6,0,1,"BSS-260141000039",30,6,0,28,0,1,47],["918GMS7ITF5T",6,10,3,"BSS-254641022816",70,6,0,22,0,1,47],["918EQF16ZBPD",6,2,0,"BSS-26011941000040",89,6,0,23,-1,2,47],["918DF1ZJ3YF5",6,0,1,"BSS-26063041023493",87,6,0,1,-1,2,47],["918DEZHUQ29T",6,10,3,"BSS-26020141022890",87,3,0,22,-1,0,47],["918D6MMM09VL",6,0,1,"252101000489",0,0,1,56,-1,2,47],["917Z8OPW4PVK",6,11,3,"253501001039",111,3,1,22,-1,0,47],["917WIG2151J5",6,10,3,"BSS-26090541000667",0,3,0,22,-1,0,47],["917U5PXW43R5",6,14,1,"BSS-26062241002257",3,0,0,31,-1,0,47],["917U4PL3S8AP",6,11,3,"BSS-255241000246",100,6,0,22,0,1,47],["917U4LEFWPHD",6,3,3,"BSS-26090941000319",122,3,0,22,-1,0,47],["917U34UHBD35",6,13,2,"BSS-26063041020158",87,6,0,47,0,1,47],["917PL40HGL4X",6,3,3,"BSS-26070641000673",70,3,0,22,-1,0,47],["917P6RO33KZL",6,11,3,"BSS-255241020984",70,6,0,22,-1,2,47],["917KAO6MMXA9",6,7,4,"253001005115",9,7,1,25,0,1,47],["917IC8RRWMBL",6,3,3,"BSS-254841000617",0,3,0,22,-1,0,47],["917G1CVYGIKH",6,1,0,"BSS-26031641001198",4,0,0,54,-1,0,47],["917G1CABC6PT",6,10,3,"BSS-254941001078",123,3,0,22,-1,0,47],["917G1835IIO1",6,11,3,"BSS-26051641020389",123,6,0,22,0,1,47],["917F4YEOGLC1",6,13,2,"253801000035",26,6,1,47,0,1,47],["917EYKNLOB9D",6,9,0,"244500007289",0,0,1,6,0,1,47],["917C7K0751XD",6,2,2,"252501000754",125,3,1,46,0,1,47],["9179GI5QBOQP",6,0,1,"BSS-255241000479",100,6,0,12,0,1,47],["91776N7TAB5T",6,14,1,"243502000185",125,0,1,31,-1,0,47],["913TZOOLO45D",6,11,3,"BSS-255241020563",72,3,0,22,-1,0,47],["9175E2BTIDXD",6,16,2,"BSS-26020741000299",21,6,0,57,-1,2,46],["9175E0Y5ZX8H",6,1,0,"BSS-26031941000352",13,0,0,54,-1,0,46],["9175DPK76ZGH",6,3,3,"BSS-26063041021952",122,3,0,22,-1,0,46],["9173HFELDJB5",6,14,1,"243502000213",0,0,1,42,-1,0,46],["9173HETX7SAP",6,14,1,"243502000305",0,0,1,42,-1,0,46],["91714TJ9648W",6,13,1,"253001000976",0,0,1,0,-1,0,46],["91712VAKYIV5",6,3,1,"BSS-26061641020311",80,0,0,16,-1,0,46],["91702V7BMP6P",6,0,1,"BSS-26060541000212",70,6,0,56,0,1,46],["916ZS6DGR0N5",6,11,3,"BSS-26062341001101",122,6,0,22,0,1,46],["916ZS3TYYWOX",6,16,0,"BSS-26020141023592",72,6,0,38,-1,2,46],["916ZRXZSIHA9",6,10,3,"BSS-26031241000737",100,3,0,22,-1,0,46],["916Z2SD7TIWX",6,7,4,"251301000034",41,7,1,25,0,1,46],["916XOD8J1KAP",6,3,1,"BSS-255241021575",70,0,0,16,-1,0,46],["916W2AW7Z2TD",6,1,0,"BSS-26013041000060",4,0,0,54,-1,0,46],["916W0G41QF41",6,2,2,"BSS-26031641021736",123,3,0,37,-1,0,46],["916TWIZJSSU9",6,10,3,"251231000111",125,6,1,22,-1,2,46],["916SEH021NNL",6,3,1,"BSS-255141020084",70,0,0,16,-1,0,46],["916PR8VW5AF5",6,16,0,"BSS-26031641021563",72,6,0,51,-1,2,46],["916PR66I3T35",6,1,4,"BSS-26071341000175",13,4,0,13,-1,2,46],["916PQMXEA329",6,3,1,"BSS-26020141023093",80,0,0,16,-1,0,46],["916OVXWJUJ9D",6,3,3,"BSS-255141021754",87,3,0,3,-1,2,46],["916OVH18KE0X",6,3,3,"BSS-26020341000233",123,3,0,22,-1,0,46],["916OGEMJS7I9",6,10,3,"BSS-254641024601",70,3,0,22,-1,0,46],["916MGC07P2IP",6,9,0,"244500008918",0,0,1,29,-1,0,46],["916LKQ6ERPJ5",6,7,4,"BSS-26031641024565",70,0,0,25,0,1,46],["916KJQVEI7EP",6,7,4,"BSS-26011541000022",80,6,0,25,0,1,46],["916KJEUP3F29",6,3,3,"BSS-254641023000",9,3,0,22,-1,0,46],["916KJDOLB18H",6,13,2,"BSS-255241022514",78,0,0,43,-1,2,46],["916KJCHSJNY9",6,14,1,"BSS-26031641023933",123,8,0,14,8,3,46],["916KIISB0Q9T",6,1,2,"BSS-254941001255",80,6,0,41,-1,2,46],["916KIGF6ZA4H",6,14,1,"BSS-26011941000186",72,6,0,14,-1,2,46],["916KI77EYSQP",6,9,0,"BSS-26030741000423",13,0,0,29,-1,0,46],["916KI4SUYC5D",6,3,1,"BSS-26011641000034",123,0,0,16,-1,0,46],["916KI3ABP9MP",6,16,0,"BSS-255241021124",123,8,0,38,8,3,46],["916GF2MUTQ81",6,12,3,"BSS-254741000828",70,3,0,22,-1,0,46],["916A1KYABU9T",6,16,0,"BSS-255041000223",73,6,0,51,0,1,46],["916A0WK40XZ5",6,3,1,"BSS-26031241000341",72,0,0,16,-1,0,46],["9169ULUX8Q9T",6,7,4,"SN241701000024",47,7,1,25,0,1,46],["9169NYW7FRI9",6,2,2,"252901001659",52,3,1,46,0,1,46],["9165LD42V2F5",6,13,1,"251900002926",0,0,1,0,-1,0,46],["9162SEU56OSH",6,10,3,"BSS-255241020016",100,6,0,22,0,1,46],["9162QBDK42YP",6,1,0,"BSS-26031641024094",80,0,0,54,-1,0,46],["9162Q9L1QHHD",6,0,0,"BSS-255241022493",123,6,0,18,0,1,46],["9162Q8EIYPKX",6,0,0,"BSS-26060841020542",100,6,0,18,0,1,46],["9162Q56CNLDT",6,0,2,"BSS-254941002072",4,6,0,53,0,1,46],["9162PX4EFWG1",6,11,3,"BSS-26090741000487",89,3,0,22,-1,0,46],["9162NVH87KLD",6,13,4,"252331001218",125,6,1,15,0,1,46],["9162FVI8NJ0H",6,0,0,"BSS-255141022234",123,6,0,18,0,1,46],["9162FSDDQOLD",6,0,1,"BSS-26063041022864",122,3,0,56,-1,0,46],["9162FQ5QZ7R5",6,7,4,"BSS-26033041020860",77,6,0,25,-1,2,46],["9162FPEZ2EBL",6,0,1,"BSS-26063041022815",122,3,0,56,-1,0,46],["9162FH684NI9",6,7,4,"BSS-26030541000269",77,3,0,25,-1,0,46],["9162FGBUTYWX",6,0,1,"BSS-26063041022069",122,3,0,56,-1,0,46],["9162FF5VKIYP",6,14,1,"BSS-26030541000276",123,8,0,14,8,3,46],["9160KZ3V1YIP",6,7,4,"251400000980",0,7,1,25,0,1,46],["915XWLGKXIIP",6,9,0,"243902000143",45,0,1,6,0,1,46],["915XWKWNRSHT",6,2,0,"252101000419",45,7,1,26,-1,2,46],["915WB16KGIYP",6,16,0,"BSS-254641000790",80,6,0,51,0,1,46],["915WAXFUGSU9",6,2,2,"BSS-26061941000461",13,3,0,37,-1,0,46],["915WAW9C5VR5",6,3,1,"BSS-254641023222",80,0,0,36,-1,0,46],["915WAEU9NITD",6,0,1,"BSS-26020141023505",123,3,0,9,-1,0,46],["915WAD48PEYP",6,1,4,"BSS-255141020412",13,6,0,34,-1,2,46],["915WA8HTYXOH",6,9,0,"BSS-254641024553",72,6,0,29,0,1,46],["915W83SB6YO1",6,3,3,"BSS-255041001457",73,3,0,3,-1,0,46],["915W7WY6Q9DT",6,2,0,"BSS-26031641000319",83,0,0,26,-1,0,46],["915W7OUN2WHT",6,0,1,"BSS-26031641001135",98,0,0,1,-1,0,46],["915W7NO2A329",6,1,2,"BSS-254641022940",123,3,0,41,0,1,46],["915W7LCJ7G1T",6,12,3,"BSS-260141001383",72,3,0,22,-1,0,46],["915W7H8PPREP",6,11,3,"BSS-26060541000922",100,3,0,22,-1,0,46],["915W7D44R6YP",6,1,2,"BSS-26031641021577",72,6,0,41,0,1,46],["915W7BC3UVWH",6,2,0,"BSS-254841000881",80,0,0,26,-1,0,46],["915W790BQD4X",6,9,0,"BSS-26031641000718",123,0,0,29,-1,0,46],["915W6XMDEA69",6,14,1,"BSS-26013041000067",123,0,0,14,-1,0,46],["915W6U2IMI9T",6,12,3,"BSS-26031441000174",72,6,0,22,0,1,46],["915VV23MIRY9",6,13,4,"252601000135",111,3,1,15,0,1,46],["915UP6EXC5J5",6,14,1,"253901000259",0,0,1,14,-1,2,46],["915T5V0TZX8H",6,16,0,"252601000194",109,7,1,51,0,1,46],["915PMDGOSKQP",6,1,0,"BSS-26022441000428",132,0,0,54,-1,0,46],["915NV6XE9QF5",6,16,0,"BSS-26063041024498",70,0,0,38,-1,0,46],["915KYKFYLFK1",6,16,0,"252301000719",0,6,1,51,0,1,46],["915JXA6TTK3L",6,10,3,"BSS-255241020379",0,7,0,22,0,1,46],["915JLXRWZHMP",6,10,3,"BSS-255141020317",0,7,0,22,0,1,46],["915J0DYHROXT",6,16,2,"BSS-26031641021093",4,6,0,27,-1,2,46],["915IUBWYCJK1",6,9,0,"BSS-255241001352",0,0,0,49,-1,0,46],["915IBQ6BGNWH",6,11,3,"BSS-26051641020647",70,3,0,22,0,1,46],["915H8769TKW1",6,3,1,"BSS-26012741000293",72,6,0,16,0,1,46],["915H7TK78QO1",6,7,4,"BSS-26071641000057",117,5,0,25,-1,0,46],["915H7PVPMMF5",6,11,3,"BSS-254641024620",123,6,0,22,0,1,46],["915CHWD2JW8X",6,16,0,"253001001993",0,0,1,38,-1,0,46],["915CHLQ1LA81",6,9,0,"251400000081",2,0,1,29,-1,0,46],["915935EA562P",6,16,2,"BSS-26063041027011",122,6,0,27,-1,2,46],["91592UQVRCOX",6,13,2,"BSS-26063041021165",87,3,0,47,-1,0,46],["9157993E92PT",6,2,0,"244500002798",0,0,1,26,-1,2,46],["9156UZTPUX35",6,7,4,"243200000964",42,7,1,25,0,1,46],["9155KK437G1T",6,10,3,"BSS-255141022659",80,3,0,22,-1,0,46],["9154TOMTGQO0",6,3,1,"BSS-254941000861",70,0,0,16,-1,0,46],["9153RNZ2V37L",6,11,3,"BSS-26051641020259",70,6,0,22,0,1,46],["9153QM0UV9J5",6,9,0,"253501001190",109,0,1,6,-1,2,46],["914WZE5M1VK1",6,1,0,"BSS-26022441000154",70,6,0,54,0,1,46],["914WZBV9WD8H",6,14,1,"BSS-26070641000762",87,6,0,14,-1,2,46],["914I3L0VBUV5",6,1,2,"BSS-26012741000336",94,6,0,41,0,1,46],["9147MHSEKN41",6,7,4,"PCVN0823090014",42,7,1,25,0,1,46],["9143TVT3FXTT",6,13,4,"BSS-255141020555",123,6,0,15,0,1,46],["9143TU17JFGH",6,9,0,"BSS-255041002527",123,3,0,6,-1,2,46],["9142LCV34KJK",6,7,4,"BSS-26061641020857",70,6,0,25,0,1,46],["913UPI8RU875",6,1,4,"243902000706",26,6,1,13,-1,2,46],["913QY4K3X2WX",6,9,0,"252731000990",125,0,1,6,-1,2,46],["913NTLWUJRI9",6,16,0,"BSS-26063041020466",80,6,0,38,0,1,46],["913MQXU96EIP",6,3,3,"BSS-26070941000179",70,6,0,22,0,1,46],["913M504AB3EP",6,3,1,"BSS-255141020339",0,0,0,16,-1,0,46],["912AHQDH2YGX",6,3,3,"26052101000358",26,6,1,22,0,1,46],["910OJGCEOXZ5",6,7,4,"BSS-254441000336",90,6,0,25,0,1,46],["913KCK8APR7L",6,1,0,"BSS-26072341021554",85,7,0,48,0,1,45],["913I6ZKIWK5D",6,3,1,"BSS-26011941000188",123,0,0,16,-1,0,45],["913I6X6AFVNK",6,3,1,"BSS-26033041020544",72,6,0,16,0,1,45],["913I6QRV9Y4H",6,1,0,"BSS-26031641000440",4,0,0,54,-1,0,45],["913I6Q2QTU69",6,2,2,"BSS-26031641024148",90,0,0,37,-1,0,45],["913GKWPBNZ0H",6,11,3,"BSS-26062341001141",70,6,0,22,0,1,45],["913CEJYW0KJL",6,16,0,"BSS-26071441000594",117,7,0,38,0,1,45],["913BJL0Y3L6P",6,8,3,"BSS-254441000023",98,6,0,22,-1,2,45],["913BJB2Q6XA9",6,1,0,"BSS-26031441000114",4,6,0,54,0,1,45],["913BJ9OL7669",6,1,2,"BSS-255241000466",4,6,0,41,-1,2,45],["913B2C14VQIP",6,9,0,"26052101000156",113,3,1,6,-1,2,45],["9136WSDUNYF5",6,0,1,"BSS-26032441000803",123,3,0,56,-1,0,45],["9136WPZ7OQO1",6,10,3,"BSS-254641022979",72,6,0,22,0,1,45],["9136WPEOISCH",6,10,3,"BSS-26031641000713",123,3,0,22,-1,0,45],["9134FRFIQ681",6,0,1,"BSS-26032241000725",123,3,0,56,-1,0,45],["9134E6MOCJY8",6,3,1,"BSS-254641024193",13,0,0,16,-1,0,45],["91332601HJWH",6,0,1,"BSS-26031641021123",123,3,0,56,-1,0,45],["912ZMYCSJRWH",6,0,1,"BSS-254741000757",77,3,0,56,-1,0,45],["912ZMX7G89VL",6,10,3,"BSS-26012541000491",98,3,0,22,-1,0,45],["912ZMTZ9X5OH",6,10,3,"BSS-26020141022212",83,3,0,22,-1,0,45],["912ZME98XGXT",6,16,0,"BSS-254441000087",80,0,0,38,-1,0,45],["912YN55V4JR5",6,2,2,"BSS-26020141023482",77,3,0,37,-1,0,45],["912YN2E759TT",6,3,3,"BSS-254841000801",84,3,0,22,-1,0,45],["912YMRM2YCXT",6,1,0,"BSS-26060841020368",4,6,0,54,0,1,45],["912YM7NXNA4H",6,3,1,"BSS-254641023940",123,6,0,16,0,1,45],["912YBM94RITD",6,3,3,"BSS-254841000546",80,3,0,22,-1,0,45],["912YB5W2PJB5",6,12,3,"BSS-254841001367",123,3,0,22,-1,0,45],["912YAKXMWOW1",6,3,1,"BSS-26061641020039",80,0,0,16,-1,0,45],["912YAJRC3GU9",6,3,1,"BSS-26061641020132",80,0,0,16,-1,0,45],["912TL0J9FC3L",6,1,2,"243502000083",125,3,1,41,-1,0,45],["912RKDDHEA69",6,2,0,"244500005875",125,3,1,26,-1,2,45],["912QZRRWO2RL",6,9,0,"243902000503",26,3,1,6,-1,2,45],["912QX0W1DIIP",6,1,0,"BSS-26031641024176",13,0,0,48,-1,0,45],["912QX0AYP88X",6,14,1,"BSS-26060541001117",123,6,0,31,-1,2,45],["912QWYINCGZL",6,2,2,"BSS-26031641021735",13,3,0,37,-1,0,45],["912QWTD3UV41",6,3,1,"BSS-254641024491",80,6,0,16,0,1,45],["912QWJL2O0SH",6,9,0,"BSS-26031641000432",80,0,0,29,-1,0,45],["912QWI0BZ20X",6,16,2,"BSS-26081351000415",122,0,0,27,-1,0,45],["912M8DWGJ4ZL",6,9,0,"244500002408",0,0,1,6,-1,2,45],["912IQJ2MBIF5",6,16,2,"251201000214",125,0,1,27,-1,0,45],["912INXMF3QIP",6,16,2,"26061701000042",125,0,1,27,-1,0,45],["912H82A27BI9",6,3,3,"BSS-26011541000333",72,3,0,22,-1,0,45],["912H806FT3WH",6,3,1,"BSS-26022441000372",123,0,0,16,-1,0,45],["912H7Y02GO3L",6,3,3,"BSS-254841001248",80,3,0,22,-1,0,45],["912H7EOJ8HZ5",6,0,1,"BSS-255041001725",123,6,0,56,0,1,45],["912H7DZMQXVL",6,11,3,"BSS-26063041024937",122,6,0,22,0,1,45],["912H7BW5TDS0",6,14,4,"BSS-26070841001092",117,6,0,19,-1,2,45],["912H78D0HG5D",6,10,3,"BSS-26020141021089",80,3,0,22,-1,0,45],["912H77N22K1T",6,3,1,"BSS-26022841000026",123,0,0,16,-1,0,45],["912H75GGRKE9",6,10,3,"BSS-26020141023454",80,3,0,22,-1,0,45],["912H70K4XLOH",6,1,0,"BSS-26061241000401",87,0,0,48,-1,0,45],["912H6WUOCWLD",6,2,2,"BSS-26031641000663",87,6,0,37,0,1,45],["912H6D11U329",6,11,3,"BSS-26032441000351",4,6,0,22,0,1,45],["912H6ASG41DT",6,11,3,"BSS-26032241000586",4,6,0,22,0,1,45],["912H693BMM0X",6,1,0,"BSS-26031641020716",13,0,0,54,-1,0,45],["912DRK6Y83Y9",6,1,2,"BSS-255141002471",80,9,0,41,2,2,45],["912DR919ISXT",6,13,2,"BSS-26063041021112",87,0,0,47,-1,0,45],["912DQZMESOAP",6,3,3,"BSS-254841000734",80,3,0,22,-1,0,45],["912CZZ9RPQ81",6,9,0,"251301000004",0,0,1,29,-1,2,45],["911ZO86AEK8X",6,7,4,"BSS-26031641020590",70,6,0,25,0,1,45],["911XXGV6MN0H",6,11,3,"BSS-26071741000319",70,6,0,22,0,1,45],["911XXBFI2ZUP",6,3,1,"BSS-255141021829",13,3,0,16,-1,0,45],["911XX5WF6BR5",6,3,3,"BSS-255141001745",90,3,0,22,-1,0,45],["911XX44J9TDT",6,14,1,"BSS-26011641000672",13,6,0,14,-1,2,45],["911XX23Z7ZSX",6,3,1,"BSS-254641023435",13,3,0,16,-1,0,45],["911XX1J1JI81",6,3,1,"BSS-26031641020609",123,3,0,16,-1,0,45],["911W0PZEBJ7L",6,14,4,"BSS-26063041022497",87,6,0,19,-1,2,45],["911W0K67AJGH",6,3,1,"BSS-26031641000142",13,3,0,16,-1,0,45],["911QFYITTZWH",6,0,1,"BSS-254941000712",30,3,0,12,-1,0,45],["911NJG424TFL",6,0,1,"BSS-254641001469",4,0,0,12,-1,0,45],["911NJCPTMTJ5",6,7,4,"BSS-26071741000392",76,6,0,25,0,1,45],["911NHA2NU135",6,1,0,"251800001256",37,0,1,35,-1,2,45],["911NFO8UGIKH",6,3,3,"244500003851",0,7,1,3,0,1,45],["911INLTO8SU9",6,9,0,"BSS-26063041024913",76,3,0,29,0,1,45],["911INIO6UVB5",6,8,3,"BSS-255041002430",80,6,0,22,0,1,45],["911INEJIXJPD",6,1,0,"BSS-26063041024768",76,0,0,54,-1,0,45],["911IM0OHD91D",6,7,4,"243602000212",38,7,1,25,0,1,45],["911F3SZY0Z5T",6,16,0,"BSS-26020741000178",70,6,0,51,0,1,45],["911C9JS70B9D",6,1,4,"BSS-26070941000315",76,6,0,13,0,1,45],["911C9B5COBGH",6,14,1,"BSS-26063041022493",76,6,0,14,0,1,45],["911C8ZS5T4AP",6,1,0,"BSS-26063041024544",76,6,0,54,0,1,45],["911C8XHZ49HD",6,1,4,"BSS-26070941000289",76,6,0,13,0,1,45],["911C8WWO0KJL",6,1,4,"BSS-26070941000429",76,6,0,13,0,1,45],["911C8WBIUDXD",6,16,0,"BSS-26063041024690",76,0,0,38,-1,0,45],["91199ZZOXS01",6,1,4,"BSS-26070941000292",76,6,0,13,0,1,45],["91199SEY0WSH",6,1,4,"BSS-26070941000293",76,6,0,13,0,1,45],["91199RSGXSSH",6,2,0,"BSS-26071341000131",76,6,0,26,0,1,45],["91199QEJFQPT",6,1,4,"BSS-26071341000164",76,6,0,13,0,1,45],["91199KS4NY0X",6,1,4,"BSS-26070941000275",76,6,0,13,0,1,45],["91199D4XVRWH",6,7,4,"BSS-26071441000209",76,6,0,25,0,1,45],["91199AF2TUYP",6,11,3,"BSS-26031641024460",100,6,0,22,0,1,45],["911992RW1OU9",6,10,3,"BSS-26031241000523",100,3,0,22,-1,0,45],["911989J9SXZ5",6,11,3,"BSS-255341000545",100,3,0,22,-1,0,45],["9117OQ21BW1T",6,9,4,"252601000177",109,7,1,39,0,1,45],["9115N6MXZ5KX",6,13,4,"252131000530",125,6,1,15,0,1,45],["911385NA9CZK",6,16,0,"252301000719",26,3,1,51,0,1,45],["910ZHKVJYOLD",6,7,4,"250301000163",125,7,1,25,0,1,45],["910ZH6A6BIF5",6,2,0,"252601000492",110,3,1,26,0,1,45],["910OK06T5I4H",6,7,4,"BSS-26032241000944",80,3,0,25,-1,0,45],["910OJZ0ZTKHT",6,7,4,"BSS-26032441000166",72,3,0,25,0,1,45],["910OJWMZBFUP",6,11,3,"BSS-255241003413",73,6,0,22,0,1,45],["910OJKXKY3UP",6,14,1,"BSS-26011641000513",21,6,0,14,-1,2,45],["910LHU3A0XKX",6,7,4,"251301000123",129,7,1,25,0,1,45],["910IEB98S45D",6,9,4,"253801000190",109,4,1,39,0,1,45],["910B1O5H0HZ5",6,11,3,"BSS-26060541000279",100,6,0,22,0,1,45],["910B1NK0X0CH",6,1,0,"BSS-26030741000617",80,6,0,54,0,1,45],["91082QO8RCHT",6,11,3,"BSS-26062541000442",70,6,0,22,0,1,45],["9103ZTZX4KXT",6,10,3,"BSS-26031641000698",87,3,0,22,-1,0,45],["9103ZSSKUVPD",6,1,2,"BSS-255241000054",80,9,0,41,2,0,45],["9103ZQAT1DKX",6,1,0,"BSS-26031641000678",118,0,0,54,-1,0,45],["9103ZM8VFT35",6,10,3,"BSS-260141000496",123,6,0,22,0,1,45],["90ZBPUXNMUPT",6,1,0,"BSS-26060541001045",30,6,0,54,0,1,45],["90WV13TS4QO1",6,3,3,"BSS-26071641000136",121,6,0,22,0,1,45],["9100ZDO94S1T",6,11,3,"BSS-26013041000109",78,6,0,22,0,1,44],["9100ZD3LFVUP",6,2,0,"BSS-254841000944",80,6,0,26,0,1,44],["90ZXGF83WDMP",6,3,1,"BSS-26020541000015",72,3,0,16,-1,0,44],["90ZVNDBEJ30H",6,0,2,"253001004481",52,6,1,53,0,1,44],["90ZV9E4NDTZ5",6,16,2,"BSS-26030741000520",13,0,0,27,-1,0,44],["90ZV8XCBY6F5",6,13,2,"BSS-254741000575",123,6,0,43,0,1,44],["90ZPB70RNN5T",6,11,3,"BSS-26060541001239",72,3,0,22,-1,2,44],["90ZPAESUF75T",6,2,2,"BSS-26031641001057",80,3,0,37,-1,0,44],["90ZP9X4EBOQP",6,3,3,"BSS-255241021011",38,3,0,22,-1,0,44],["90ZN6QDQA3UP",6,2,2,"BSS-26031641000450",13,0,0,37,-1,0,44],["90ZMCF6NM4N5",6,13,2,"242201000073",62,0,1,43,-1,0,44],["90ZIY6Y3BVNK",6,13,2,"BSS-254641023779",123,6,0,43,0,1,44],["90ZG0LBZ2ADD",6,10,3,"BSS-255241022378",123,6,0,22,0,1,44],["90ZG0JLJLN9D",6,13,2,"BSS-255141020831",13,0,0,55,-1,0,44],["90ZG0HDCUZNL",6,3,3,"BSS-255041002404",123,3,0,22,-1,0,44],["90ZG0GRS8K5D",6,3,1,"BSS-26063041025890",122,3,0,16,-1,0,44],["90ZDDA9EHMV5",6,2,2,"BSS-26031641000449",77,6,0,37,0,1,44],["90ZCM8G12Z9D",6,2,2,"BSS-26031641021719",13,0,0,37,-1,0,44],["90ZA4GO4E77L",6,1,0,"BSS-26031641000596",0,9,0,48,2,0,44],["90Z9397UIQDD",6,3,1,"BSS-255241021767",123,3,0,16,-1,0,44],["90Z76CY7277L",6,1,0,"BSS-26020141021441",123,0,0,54,-1,0,44],["90Z76C5W7M69",6,3,1,"BSS-26030941000367",9,6,0,36,-1,2,44],["90Z5SMUHOVSX",6,14,1,"BSS-26063041026001",77,3,0,14,-1,0,44],["90Z5SHEM4EF5",6,12,3,"BSS-254941000832",77,6,0,22,-1,2,44],["90Z5SB6YQT4X",6,9,4,"BSS-26011641000209",123,6,0,39,-1,2,44],["90Z3634S308X",6,1,2,"BSS-255141002165",123,9,0,41,2,2,44],["90Z33TVQIKU9",6,2,0,"252301000523",115,0,1,10,-1,0,44],["90Z1D9RL6KU9",6,14,1,"242201000034",47,0,1,31,-1,2,44],["90YY0LA4CB9D",6,13,2,"BSS-254641023172",77,0,0,47,-1,0,44],["90YY0K1QM4U9",6,3,1,"BSS-26020341000245",83,3,0,36,-1,2,44],["90YY09P8R8JL",6,13,4,"BSS-26062541001122",117,6,0,15,-1,2,44],["90YVJ59TXM9T",6,0,1,"BSS-254641001090",123,0,0,12,-1,0,44],["90YVJ34MKLJ5",6,13,4,"BSS-26031641020594",13,6,0,15,-1,2,44],["90YVIWJ485XD",6,14,4,"BSS-26032241000991",77,6,0,19,0,1,44],["90YUSKP68DFL",6,3,1,"BSS-254641001215",0,3,0,16,-1,0,44],["90YP2H7AARK1",6,1,0,"BSS-26031641021693",123,0,0,54,-1,0,44],["90YP2EDGWMWX",6,16,0,"BSS-255141002158",80,0,0,38,-1,0,44],["90YP1VI8IM0X",6,1,0,"BSS-26020141022236",123,0,0,54,-1,0,44],["90YP186K5DKX",6,3,3,"BSS-26081041024122",122,3,0,22,-1,0,44],["90YP13K2G54X",6,14,1,"BSS-26012341000002",72,3,0,14,0,1,44],["90YOISHSWNPD",6,7,4,"BSS-26063041026292",122,6,0,25,0,1,44],["90YN1UGF5VY8",6,3,1,"BSS-26020141020983",70,6,0,16,0,1,44],["90YI9I75B8CH",6,11,3,"242601000152",52,7,1,22,0,1,44],["90YH9VBXNW8X",6,2,2,"BSS-26031441000533",13,0,0,37,-1,0,44],["90YH9UN664U9",6,11,3,"BSS-26060541000308",100,6,0,22,0,1,44],["90YH9Q05FF9D",6,3,1,"BSS-26012341000675",73,3,0,16,-1,0,44],["90YH9PD9CX6P",6,10,3,"BSS-26060541000851",100,0,0,22,-1,0,44],["90YES21X6AKH",6,13,4,"BSS-26032641000220",77,0,0,2,-1,0,44],["90YD41T7W8W1",6,7,4,"251301000331",125,7,1,25,0,1,44],["90YB05P41MGX",6,7,4,"251301000034",41,7,1,25,0,1,44],["90YAK7AY2HOH",6,13,2,"26062701000078",22,6,1,55,0,1,44],["90Y7FP244269",6,15,1,"252301000417",115,3,1,36,0,1,44],["90Y4ELMQGHS1",6,3,3,"BSS-26063041020268",11,3,0,22,-1,0,44],["90Y2NEZU2XHD",6,1,0,"BSS-26022441000353",4,6,0,54,0,1,44],["90Y2N9XE11J5",6,3,3,"BSS-26031941000412",72,6,0,22,0,1,44],["90Y2N8PRAW3L",6,11,3,"BSS-26060541000066",99,6,0,22,0,1,44],["90Y2N22V0HKX",6,16,0,"BSS-254441000085",118,0,0,38,-1,0,44],["90Y2MYBBZOXT",6,16,0,"BSS-26063041026049",122,6,0,38,0,1,44],["90Y2MOYRO7PD",6,11,3,"BSS-26051641020212",99,3,0,22,-1,0,44],["90XZ9SQDO45D",6,14,1,"252501000732",0,0,1,14,0,1,44],["90XXMG1QX0QP",6,14,1,"242401000037",50,0,1,14,-1,2,44],["90XWA95IR9Q9",6,1,0,"252501001328",17,0,1,54,-1,0,44],["90XJWFTDIOZL",6,12,3,"BSS-255141002525",72,6,0,22,0,1,44],["90WV165I87WH",6,11,3,"BSS-260141000191",123,3,0,22,0,1,44],["90WLWS0AI7EP",6,9,0,"242501000050",46,6,1,29,0,1,44],["90WKVPWKSY69",6,3,3,"BSS-26071641000136",121,6,0,22,0,1,44],["90WKML8BQW3L",6,16,0,"251400009573",0,3,1,38,0,1,44],["90WHVE1D97NL",6,14,1,"BSS-255141000290",0,0,0,14,-1,0,44],["90WHMJ0HLXXD",6,3,3,"BSS-26063041025527",70,0,0,22,0,1,44],["90WGXOX7J94W",6,7,4,"252901001929",61,6,1,25,0,1,44],["90VWLD3NALTT",6,7,4,"BSS-255141001975",13,6,0,25,0,1,44],["90VU8PM9VV29",6,3,3,"BSS-26071641000136",121,6,0,22,0,1,44],["90WFKR7CLGQP",6,10,3,"BSS-260141000884",78,3,0,22,-1,0,43],["90WCUVOUTY4H",6,10,3,"BSS-254641024432",119,3,0,22,-1,0,43],["90WAA5Y8OEM9",6,1,0,"BSS-26020141023570",77,0,0,54,-1,0,43],["90WAA0H8OOW1",6,10,3,"BSS-254341000138",85,3,0,22,-1,0,43],["90W6SF6H258H",6,14,4,"BSS-254641022616",77,0,0,19,-1,0,43],["90W4ZH9ATON5",6,11,3,"BSS-260141000887",80,3,0,22,-1,0,43],["90W4ZG4102YP",6,3,3,"BSS-26022841000199",78,6,0,22,0,1,43],["90W4Z9L2L1C1",6,13,2,"BSS-26063041021086",117,0,0,47,-1,0,43],["90W4X5ABPFY9",6,16,0,"BSS-26063041026454",117,0,0,51,-1,0,43],["90VZZRBBSXKX",6,16,0,"BSS-255141002514",80,6,0,38,-1,2,43],["90VZZOAJR8QP",6,11,3,"BSS-255141021709",78,3,0,22,0,1,43],["90VZZK5YSOAP",6,10,3,"BSS-26031241000540",80,0,0,22,-1,0,43],["90VZ80EM330H",6,15,1,"BSS-255141020381",30,6,0,17,0,1,43],["90VYB1H7JIM9",6,11,3,"BSS-26071641000113",70,6,0,22,0,1,43],["90VXU3ZTEYO1",6,3,1,"BSS-254741001086",70,3,0,16,-1,0,43],["90VXDBJ8I29T",6,2,0,"242201000076",52,7,1,23,-1,2,43],["90VWLETV9JWH",6,0,1,"BSS-254441000605",100,0,0,12,-1,0,43],["90VWL1L4581T",6,9,0,"BSS-26061941000365",117,9,0,29,2,2,43],["90VWK22CMJGH",6,11,3,"BSS-26060541000387",100,6,0,22,0,1,43],["90VVQOAN1L35",6,11,3,"BSS-260141000899",70,3,0,22,0,1,43],["90VU9MITRJEP",6,10,3,"BSS-26031941000310",72,3,0,22,-1,0,43],["90VU8V6DS5J5",6,9,0,"BSS-255141001420",98,0,0,29,-1,0,43],["90VT4ZM50T1D",6,7,4,"244500005020",0,6,1,25,0,1,43],["90VRL96KOYDC",6,7,4,"251900001483",0,6,1,25,0,1,43],["90VQWGBYSW75",6,13,2,"BSS-26030541000304",101,6,0,55,0,1,43],["90VQUVNA96O1",6,16,2,"BSS-26020141022801",98,0,0,27,-1,0,43],["90VOB5F7CJCX",6,3,3,"BSS-26063041020957",70,6,0,22,0,1,43],["90VKNLQK0ZK1",6,3,1,"BSS-26012341000573",123,3,0,16,-1,0,43],["90VJKXGYA9DT",6,2,2,"BSS-26031641020766",0,0,0,37,0,1,43],["90VJBJ3PG1DT",6,1,0,"BSS-26031641023896",0,3,0,48,0,1,43],["90VIHA5DHWJK",6,15,1,"243200001544",0,6,1,16,0,1,43],["90VHF4BJ711D",6,11,3,"BSS-254941001184",4,6,0,22,-1,2,43],["90VGZPQPZJSX",6,7,4,"245301000029",9,7,1,25,0,1,43],["90VF68W3GB9D",6,7,4,"252901002013",0,6,1,25,0,1,43],["90VDJU7CHC75",6,13,2,"242201000025",125,0,1,43,-1,0,43],["90VBP1IHPXQ9",6,13,2,"242201000032",125,0,1,43,-1,0,43],["90VBL9O907PD",6,3,3,"BSS-255341000021",13,6,0,22,0,1,43],["90VBKO6TG1DT",6,16,2,"BSS-254641000047",80,0,0,27,-1,0,43],["90VBIVW7RM69",6,10,3,"BSS-26030741000763",80,3,0,22,-1,0,43],["90VB6BUX9LVL",6,1,2,"BSS-26011541000254",13,3,0,41,-1,2,43],["90VB698AVMYP",6,2,0,"BSS-26061641020543",13,6,0,26,-1,2,43],["90VB5TH6603L",6,0,1,"BSS-254841001137",123,0,0,28,-1,0,43],["90VB5SQY8DFL",6,1,2,"BSS-26031641000788",123,6,0,41,-1,2,43],["90VB5EQ691XD",6,1,2,"BSS-254941001374",80,3,0,41,0,1,43],["90VB53BNXS75",6,9,0,"BSS-254441000510",123,0,0,29,-1,2,43],["90VB4N9MXNNL",6,1,0,"BSS-255341000004",73,6,0,54,0,1,43],["90VB4LMT3B41",6,1,0,"BSS-255241000167",73,6,0,54,0,1,43],["90VB2EKSIJNL",6,10,3,"BSS-26031641021385",123,6,0,22,0,1,43],["90VA2XOEV9J5",6,3,3,"BSS-255241021749",70,3,0,22,-1,0,43],["90V2FI3Q4075",6,10,3,"BSS-26012541000479",70,3,0,22,-1,0,43],["90UYWUJJZ4E9",6,2,0,"252101000419",45,7,1,26,-1,2,43],["90UYKI2VMM0X",6,14,1,"252501000257",0,6,1,14,0,1,43],["90UX9WY4696P",6,1,4,"243200003698",0,7,1,13,0,1,43],["90UWHNWBI41T",6,7,4,"252631001622",0,7,1,25,0,1,43],["90UTHHPL69S1",6,0,1,"252601000407",114,6,1,11,0,1,43],["90UT7J8D9HXD",6,8,3,"253501001021",61,7,1,22,0,1,43],["90UPVA4GMH35",6,2,0,"BSS-255241001262",123,6,0,26,0,1,43],["90UPUSJWU4U9",6,11,3,"BSS-26051641020085",72,6,0,22,0,1,43],["90UOEFJIL62P",6,11,3,"243200001492",0,6,1,22,0,1,43],["90UO5KSCS45D",6,9,0,"244500001110",0,0,1,4,0,1,43],["90UNRR7QF2F5",6,9,0,"244500005930",0,0,1,29,-1,0,43],["90UKVK3ZGY69",6,1,0,"243200003021",0,0,1,48,-1,0,43],["90UF3299M1VL",6,14,1,"BSS-254941001826",30,0,0,14,-1,2,43],["90UD7KNZSG75",6,10,3,"BSS-254641022410",101,3,0,22,-1,0,43],["90UBJWPMK83L",6,11,3,"BSS-26071641000264",70,6,0,22,0,1,43],["90TW45KK385D",6,3,3,"BSS-26090541000770",11,3,0,22,-1,0,43],["90TW43BEMF41",6,7,4,"BSS-26031641020231",80,6,0,25,0,1,43],["90TW41N1UAYP",6,10,3,"BSS-254641025173",100,3,0,22,-1,0,43],["90TW3ZE8UZNL",6,3,3,"BSS-255241001999",100,3,0,22,-1,0,43],["90TW3W0SAQDD",6,16,2,"BSS-255241001801",85,6,0,27,-1,2,43],["90TW3UBT1J41",6,10,3,"BSS-255241021562",99,3,0,22,-1,0,43],["90TW3OP4A51D",6,11,3,"BSS-26063041024943",78,6,0,22,0,1,43],["90TW3FJRWJ5T",6,8,3,"BSS-254641000540",83,6,0,22,0,1,43],["90TW3EZ60935",6,11,3,"BSS-255241000125",100,6,0,22,0,1,43],["90THHZ02HA80",6,3,3,"242301000088",52,7,1,22,0,1,43],["90TH556T1WJL",6,16,0,"241701000076",107,7,1,38,-1,2,43],["90TDPBK19ATD",6,16,0,"BSS-254641025009",0,0,0,38,-1,0,43],["90TABM5LEP6P",6,7,4,"242601000184",46,7,1,25,0,1,43],["90T6QLAILPTT",6,10,3,"BSS-254341000053",0,6,0,22,0,1,43],["90T6QDWD5MV5",6,3,1,"BSS-26061641020028",0,3,0,16,0,1,43],["90T3CRXE1X4X",6,7,4,"253501000464",69,7,1,25,0,1,43],["90T3COJII9S1",6,7,4,"245301000110",68,7,1,25,0,1,43],["90SWS7DD02YP",6,11,3,"252731006273",5,7,1,22,0,1,43],["90SWOPVRDHC1",6,11,3,"BSS-26051641020560",78,3,0,22,-1,0,43],["90SVRID24YYP",6,10,3,"BSS-26031641000684",100,6,0,22,0,1,42],["90SSPLPYPC75",6,1,0,"BSS-26061241000301",78,7,0,48,0,1,42],["90SSPJOUOBUP",6,11,3,"BSS-254941001338",72,3,0,22,0,1,42],["90SSOTMJJV9D",6,2,0,"BSS-254641024201",19,6,0,52,0,1,42],["90SSOOVCIE4H",6,11,3,"BSS-26012541000244",73,6,0,22,0,1,42],["90SSODADYK8W",6,3,1,"BSS-255041001247",80,3,0,16,-1,0,42],["90SR3MZZLOU8",6,11,3,"BSS-26011441000091",70,6,0,22,0,1,42],["90SPRB9V8UM9",6,2,0,"BSS-26012341000541",77,3,0,26,-1,2,42],["90SPPWEJ6SCH",6,3,3,"BSS-26062241000858",121,3,0,22,-1,0,42],["90SME88KEGOX",6,11,3,"BSS-254841000646",80,3,0,22,0,1,42],["90SLE4BYF75T",6,9,0,"252501000130",59,7,1,6,0,1,42],["90SK6EX6NH1D",6,7,4,"252501000251",14,7,1,25,0,1,42],["90SJLPP7GJ5T",6,3,1,"BSS-26063041024543",3,6,0,16,0,1,42],["90SG8OGWH14X",6,13,2,"243902001256",125,0,1,47,-1,2,42],["90SG7E9ALIPT",6,3,3,"252201000275",131,7,1,3,0,1,42],["90SG1ALK1JB4",6,14,1,"252731001399",42,4,1,14,0,1,42],["90SFQLVUIWOX",6,11,3,"BSS-26031641021163",70,3,0,22,0,1,42],["90SF2JDHBNCX",6,3,3,"BSS-26031641021523",78,6,0,22,0,1,42],["90SF2GZYAT4W",6,10,3,"BSS-26031641001105",80,3,0,22,-1,0,42],["90SEXRRXXQ81",6,11,3,"251400001468",5,0,1,22,-1,0,42],["90SCGE3IMB5T",6,11,3,"BSS-255241021275",80,3,0,22,-1,0,42],["90SCGAOO42YP",6,10,3,"BSS-26031241000035",80,3,0,22,-1,0,42],["90SCFKION01T",6,10,3,"BSS-26031641024071",80,3,0,22,-1,0,42],["90SCAG5V6QRL",6,3,1,"BSS-254441000688",70,3,0,16,-1,0,42],["90S9A4BTMFB5",6,3,3,"BSS-26090541000134",117,3,0,22,-1,0,42],["90S9A34M43CX",6,1,0,"BSS-26020141020327",83,6,0,54,0,1,42],["90S8QDYHECJL",6,16,0,"BSS-254941001075",70,0,0,38,-1,0,42],["90S8BLA7WHKX",6,10,3,"BSS-254641023440",72,6,0,22,-1,2,42],["90S8BGHF6X35",6,11,3,"BSS-255241020386",78,6,0,22,0,1,42],["90S8BCKOEVPD",6,12,3,"BSS-255241021405",13,6,0,22,0,1,42],["90S6DVSM8HDT",6,10,3,"BSS-26031641021390",80,3,0,22,-1,0,42],["90S49ILIUOZL",6,2,0,"253001004607",64,7,1,52,-1,2,42],["90S1KMCFHKAP",6,3,1,"BSS-26072141000463",76,3,0,16,-1,0,42],["90RVMIYPB20X",6,7,4,"252301000619",0,7,1,25,0,1,42],["90RU803KRE2P",6,14,4,"BSS-26031641020597",72,6,0,19,-1,2,42],["90RTVJ9PKGZL",6,3,1,"BSS-26063041024497",3,6,0,16,0,1,42],["90RP8267X6V5",6,8,3,"BSS-26081741000007",11,6,0,22,0,1,42],["90RL5Q1F73EP",6,13,4,"BSS-254641023757",30,6,0,15,-1,2,42],["90RHMXR67JEP",6,3,1,"BSS-26032441000210",80,6,0,16,0,1,42],["90RHMU94LJWH",6,3,1,"BSS-26020141020944",4,6,0,16,-1,2,42],["90RHMTOSXAM9",6,3,1,"BSS-26020141020915",4,6,0,16,-1,2,42],["90RHMJIHJSHT",6,3,1,"BSS-26030241000173",4,6,0,16,-1,2,42],["90RHMIXVNIF5",6,3,1,"BSS-26020141020911",4,6,0,16,-1,2,42],["90RHMH8CVZ7L",6,3,1,"BSS-26020141020920",4,6,0,16,-1,2,42],["90RHMDSQWV7L",6,10,3,"BSS-255241021052",100,6,0,22,0,1,42],["90RHMC2Q76RL",6,7,4,"BSS-26031641024437",72,3,0,25,-1,0,42],["90RHM4GJ2VPD",6,3,3,"BSS-26063041021321",73,6,0,22,0,1,42],["90RF9G6PCWE9",6,3,1,"BSS-260141001220",70,3,0,16,-1,0,42],["90RF94K5DEKH",6,13,4,"BSS-26062341001011",117,6,0,45,0,1,42],["90R7UDCVRE9T",6,3,3,"BSS-26063041021939",117,3,0,22,-1,0,42],["90R7TX21UL8H",6,3,3,"BSS-26030541000202",72,6,0,22,0,1,42],["90R4P76Y1IWX",6,3,1,"BSS-255141001774",123,0,0,16,-1,0,42],["90R3EVXTMQDD",6,2,2,"BSS-26061941000690",70,0,0,37,-1,0,42],["90R2BL09PO8X",6,2,0,"243902000978",0,6,1,23,0,1,42],["90R12ZF80XZ5",6,14,4,"252101000013",115,7,1,19,-1,2,42],["90QXZ3C3N5S1",6,10,3,"252601000312",131,7,1,22,0,1,42],["90QVLRQ1KR9C",6,7,4,"253001005164",0,3,1,25,0,1,42],["90QUFRR55SE9",6,16,0,"243200005342",0,0,1,51,0,1,42],["90QSZVI3DWCH",6,2,0,"243200005409",0,0,1,26,-1,2,42],["90QNHELLBJEP",6,3,3,"BSS-254941001890",100,6,0,22,0,1,42],["90QNHCVAM9KX",6,0,1,"BSS-26070641000486",72,6,0,1,0,1,42],["90QNH6N8YKG1",6,3,3,"BSS-254941001634",100,6,0,3,0,1,42],["90QJ9QJDGJK0",6,7,4,"251400008041",37,7,1,25,0,1,42],["90QJ4WBMO1KX",6,11,3,"262131000226",125,7,1,22,0,1,42],["90QGZDJ25MO1",6,11,3,"BSS-255241021684",0,6,0,22,0,1,42],["90Q36IB5FPJ5",6,2,0,"252601000484",52,7,1,26,0,1,42],["90PWXQJB01S1",6,13,4,"252331001373",42,7,1,15,-1,2,42],["90PVXN2V3K75",6,11,3,"BSS-254741000347",100,6,0,22,0,1,42],["90PVXKKW0SG1",6,10,3,"BSS-260141000952",72,3,0,22,-1,0,42],["90PKKYB57ZEP",6,10,3,"BSS-255041002299",70,3,0,22,-1,0,42],["90PJLESIDIBL",6,3,1,"BSS-260141000826",70,6,0,16,0,1,42],["90PGMA4OMS5D",6,3,1,"BSS-26011941000061",98,3,0,16,-1,0,42],["90PGM8CXHN29",6,0,1,"BSS-26070841000832",117,6,0,11,0,1,42],["90PGM63PAI9T",6,3,3,"BSS-26062241001000",117,3,0,22,-1,0,42],["90PDQAPAG935",6,1,0,"BSS-26030941000121",70,3,0,54,-1,2,42],["90PDHCIUX5HD",6,1,2,"BSS-254641023815",73,6,0,41,0,1,42],["90PC4E1GU39D",6,11,3,"BSS-26051641020109",99,6,0,22,0,1,42],["90PA3DQ9BEO1",5,1,2,"BSS-254941001477",80,9,0,41,2,0,41],["90P9OQEYZ5DT",5,16,0,"251301000325",34,7,1,51,-1,2,41],["90P5EYJ2B5S1",5,12,3,"BSS-255141000159",72,3,0,22,-1,0,41],["90P3D1RY00E9",5,11,3,"BSS-26051641020394",30,3,0,22,-1,0,41],["90OXROOBOIRL",5,3,3,"BSS-26090941000445",80,6,0,22,0,1,41],["90OXRL0E1LA9",5,3,3,"BSS-26090941000221",80,3,0,22,-1,0,41],["90OVF4IDY4G1",5,11,3,"BSS-255141002077",70,0,0,22,-1,0,41],["90OTQHOA9IIP",5,2,0,"BSS-26071441000072",117,6,0,26,-1,2,41],["90OSY5VX3M69",5,3,3,"BSS-255341000122",80,6,0,22,0,1,41],["90OPMLN63RI9",5,3,1,"BSS-260141000424",70,3,0,36,-1,0,41],["90OPDJDJSHS1",5,3,3,"BSS-26091141000477",13,3,0,22,0,1,41],["90OPCRBZLFCX",5,13,1,"BSS-254741000957",98,6,0,42,0,1,41],["90OPCOXK3WN5",5,3,3,"BSS-26091141001996",80,3,0,22,0,1,41],["90OM3V1EF9J5",5,9,0,"252901000382",109,7,1,29,0,1,41],["90OLX4Q70MBK",5,11,3,"BSS-26060541000478",99,6,0,22,-1,0,41],["90OLLO4ETC01",5,3,1,"BSS-254941001938",101,3,0,16,-1,0,41],["90OLKBQ2N18H",5,7,4,"243200004884",0,3,1,25,0,1,41],["90OJ06RPC35T",5,9,0,"252001000142",64,0,1,6,0,1,41],["90OIR9CDYVB5",5,3,1,"BSS-26012741000269",83,6,0,16,0,1,41],["90OIR2X73MKH",5,8,3,"BSS-26010741000090",72,3,0,22,0,1,41],["90OA2BDKKXS1",5,13,2,"BSS-255141021902",30,6,0,55,0,1,41],["90O9WVXHCYRL",5,3,3,"BSS-26091141001142",80,3,0,22,-1,0,41],["90O6PFS0DVCX",5,7,4,"BSS-255141020053",38,6,0,25,0,1,41],["90O6P3BU3PXD",5,3,3,"BSS-26062241001029",80,6,0,22,0,1,41],["90O6OZR3KJR5",5,3,3,"BSS-26090541000497",4,3,0,22,-1,0,41],["90O6CPK1XPFL",5,3,3,"BSS-26062341000011",121,3,0,22,-1,0,41],["90O6CIIIZ5DT",5,13,2,"BSS-254941001407",123,6,0,55,0,1,41],["90O6C08SPNNL",5,2,0,"BSS-26033041020607",123,3,0,26,-1,2,41],["90O6BTRAYWOX",5,3,1,"BSS-26030941000222",100,6,0,16,0,1,41],["90O6BO271HXD",5,3,3,"BSS-26072241000406",80,3,0,22,-1,0,41],["90O5FJC99FK1",5,11,3,"BSS-260141000128",70,3,0,22,0,1,41],["90O36Q40TXQ9",5,14,1,"BSS-26063041021194",0,6,0,14,0,1,41],["90O34H5C1O1T",5,14,1,"BSS-26063041021126",0,6,0,14,0,1,41],["90O0VVB717NL",5,1,0,"BSS-26030541000271",13,0,0,48,0,1,41],["90O0VRC5M3GH",5,11,3,"BSS-26032441000309",72,6,0,22,0,1,41],["90O0F3S9PXQ9",5,16,0,"251400002446",0,3,1,51,-1,2,41],["90NX44LEWZY9",5,11,3,"BSS-26071741000672",70,6,0,22,0,1,41],["90NV9OOQOM4H",5,0,1,"BSS-260141000672",72,6,0,56,0,1,41],["90NS8IXIN20X",5,3,3,"BSS-26091141001952",72,6,0,22,0,1,41],["90NP41PB711D",5,3,3,"BSS-26081041024116",70,3,0,22,-1,0,41],["90NOS0SR74ZL",5,11,3,"BSS-26060541000380",100,6,0,22,-1,2,41],["90NNBV2AAVI9",5,16,0,"26080801000112",57,7,1,51,-1,2,41],["90NMMZHYCP35",5,13,2,"BSS-254641023953",30,6,0,55,0,1,41],["90NKJCNV4LC1",5,7,1,"244500001426",125,0,1,25,0,1,41],["90NJKWHOGVLT",5,14,1,"252501000257",0,6,1,14,0,1,41],["90NJBONIKN41",5,8,3,"252501001682",0,7,1,22,0,1,41],["90NC6I3WLJ41",5,2,0,"BSS-26072341020123",11,6,0,26,0,1,41],["90NB2UVNWQ9S",5,14,4,"BSS-26063041025235",77,6,0,19,0,1,41],["90N6UDGIIFB5",5,3,3,"BSS-255141020239",30,8,0,22,8,3,41],["90N0NQ9W114W",5,11,3,"BSS-254641022118",80,6,0,22,0,1,41],["90N0N85KS1S1",5,3,1,"BSS-26063041023390",4,6,0,36,-1,0,41],["90N0N4UW3QBL",5,3,1,"BSS-254641000788",123,3,0,16,0,1,41],["90MYB4PO2NLT",5,16,0,"252601000147",45,0,1,51,-1,2,41],["90MJY49O4RGH",5,13,2,"BSS-260141000740",30,6,0,55,0,1,41],["90M8IGWHHAF5",5,3,3,"BSS-26062541000008",117,3,0,22,-1,0,41],["90M8ICCCX14X",5,10,3,"BSS-26020141022971",83,6,0,22,0,1,41],["90M8I9HCU77L",5,1,0,"BSS-26061241000401",72,6,0,48,0,1,41],["90M8I8WTFTHD",5,3,3,"BSS-26063041025625",117,6,0,22,0,1,41],["90M5SG6ACGE9",5,0,1,"252301000445",109,9,1,1,2,2,41],["90M0LPBVEY9T",5,11,3,"BSS-26051641020631",0,6,0,22,0,1,41],["90LR4AFR5BEP",5,9,0,"BSS-26031641020191",72,6,0,29,0,1,40],["90LR470K5LHC",5,3,3,"BSS-26082441000505",82,6,0,22,0,1,40],["90LR3X9RWXDT",5,10,3,"BSS-26010741000041",100,3,0,22,-1,0,40],["90LO21RJBI80",5,7,4,"SN241901000152",47,7,1,25,0,1,40],["90LG2LUW87I9",5,3,1,"BSS-26072341023725",70,3,0,16,-1,0,40],["90LBXCK0WKJL",5,7,4,"244500004648",0,6,1,25,0,1,40],["90LBOIOEUH35",5,11,3,"BSS-26051641020159",100,3,0,22,0,1,40],["90LBO83T1VR5",5,16,2,"BSS-26061941000815",4,0,0,27,-1,0,40],["90LBO6F1ADJ5",5,7,4,"BSS-26032141000165",83,6,0,25,0,1,40],["90LBNCHKTJI9",5,2,0,"BSS-254841000269",4,6,0,52,-1,2,40],["90LBMVIIXB0H",5,13,4,"BSS-26081841000166",117,6,0,15,-1,2,40],["90LBMSMCE77L",5,3,3,"BSS-26081041024420",78,6,0,22,0,1,40],["90LA4BDEXYPT",5,13,1,"BSS-255141020957",30,0,0,42,-1,2,40],["90L9AR94X1XD",5,9,0,"243602000084",21,3,1,29,0,1,40],["90L90X60BDA9",5,13,4,"BSS-255141020117",70,6,0,15,-1,2,40],["90L50N8MZYM9",5,13,4,"BSS-26063041022423",70,6,0,15,-1,0,40],["90L2ACVQYGW1",5,11,3,"251201000464",62,3,1,22,0,1,40],["90L22OVJCWSH",5,10,3,"BSS-255041001951",123,3,0,22,-1,0,40],["90L22FM0WYRL",5,2,0,"BSS-26062341000502",80,6,0,26,0,1,40],["90L22DJBGAGX",5,11,3,"BSS-255141021178",0,6,0,22,0,1,40],["90L21M5ESLXD",5,3,1,"BSS-26070841000849",0,6,0,36,0,1,40],["90L21KA4J2M9",5,2,0,"BSS-26072241000449",122,6,0,26,0,1,40],["90L21ISUXGJL",5,1,0,"BSS-26030741000185",77,0,0,54,-1,0,40],["90L208Z1RBI9",5,0,0,"BSS-255241000624",19,6,0,18,0,1,40],["90KZKK2KQJ9D",5,9,0,"251400008619",0,6,1,29,-1,2,40],["90KZ1VCZFLZ5",5,3,1,"BSS-26063041020982",70,6,0,16,0,1,40],["90KU2Y2CQ1VL",5,3,1,"BSS-255141021234",80,6,0,16,-1,0,40],["90KU21AFOPVL",5,0,1,"BSS-26031241000392",80,6,0,11,0,1,40],["90KU1R8TNGG1",5,3,3,"BSS-26090541000580",13,6,0,22,0,1,40],["90KU1Q34UGOX",5,11,3,"BSS-26051641020594",72,6,0,22,0,1,40],["90KPDNAV670H",5,7,4,"252601000125",45,7,1,25,0,1,40],["90KPB94EAA69",5,11,3,"253001001889",125,7,1,22,0,1,40],["90KNJXSATFY9",5,10,3,"BSS-26091541000340",30,3,0,22,-1,0,40],["90KN5I2157UP",5,2,2,"BSS-26072341020286",117,3,0,46,-1,0,40],["90KN5HGO8WSH",5,2,2,"BSS-26061941000273",121,3,0,46,-1,0,40],["90KN2I4KBKE9",5,0,1,"BSS-254741000202",0,3,0,1,0,1,40],["90KMPKFO2IV5",5,10,3,"BSS-26030241000394",0,3,0,22,-1,0,40],["90KMFLZMUGAP",5,10,3,"BSS-26082151000285",0,6,0,22,0,1,40],["90KLWLBCS83L",5,16,2,"BSS-26062241000485",11,6,0,27,0,1,40],["90KLWK4OS83L",5,10,3,"BSS-26031641001104",72,6,0,22,0,1,40],["90KLWEJQGAO0",5,3,1,"BSS-260241000476",100,3,0,16,-1,0,40],["90KLNJCCAZUP",5,11,3,"BSS-26012341000410",70,6,0,22,0,1,40],["90KIE71BKDFL",5,7,4,"253001000059",68,7,1,25,0,1,40],["90KI0C65D0CH",5,2,0,"243200003453",0,6,1,26,0,1,40],["90KHTSXBCK5D",5,9,0,"242601000178",0,0,1,29,-1,0,40],["90KEP7D10HZ5",5,11,3,"BSS-26051641020115",73,6,0,22,0,1,40],["90KEL8VM97GH",5,1,0,"BSS-26061941000686",38,0,0,54,0,1,40],["90KEK5HZDQTD",5,3,1,"BSS-255141021543",80,3,0,16,-1,0,40],["90KEK4D4JJ7L",5,1,0,"BSS-26031941000453",18,0,0,54,-1,0,40],["90K9I66GPLA9",5,10,3,"BSS-255041001758",13,3,0,22,-1,0,40],["90K9GGDRDM2P",5,10,3,"BSS-260141000636",80,3,0,22,-1,0,40],["90K8YUV0GIYP",5,3,3,"243902000590",13,7,1,3,0,1,40],["90K78V2BF9C1",5,3,3,"BSS-26020141022691",73,3,0,22,0,1,40],["90K6YO1QI9S1",5,2,0,"244500006272",0,7,1,26,0,1,40],["90K5KGK7T729",5,7,4,"251900001662",0,7,1,25,0,1,40],["90K31QK5PIPT",5,16,0,"253001005354",0,0,1,38,-1,0,40],["90K24PEQ4DMP",5,13,4,"BSS-255041000400",21,6,0,45,0,1,40],["90K1ZXTJ7Y81",5,7,4,"252731000772",125,6,1,25,0,1,40],["90K1XA4QIK1T",5,7,4,"251301000353",62,7,1,25,0,1,40],["90K16W5S6L1D",5,16,0,"252301000343",0,6,1,38,0,1,40],["90K0JLGDIZ9D",5,3,3,"BSS-26063041021058",70,6,0,22,0,1,40],["90JYL0GD7H8H",5,16,2,"252731001096",0,6,1,27,0,1,40],["90JWZMWZMZGH",5,0,1,"243902000646",125,0,1,1,-1,0,40],["90JWLJWH3BWH",5,14,1,"253001004563",0,0,1,14,-1,0,40],["90JVWWCCXDS1",5,9,0,"BSS-254641025330",72,6,0,6,0,1,40],["90JTHOJ0WF0H",5,16,0,"253001001760",59,6,1,38,0,1,40],["90JP7780YOE9",5,1,2,"BSS-254941000650",80,9,0,41,2,0,40],["90JISC3Y9R7L",5,16,0,"251301000275",41,7,1,51,-1,2,40],["90J8SWT3DE69",5,3,3,"BSS-26063041020196",90,6,0,22,0,1,40],["90J8SQI9LBSX",5,11,3,"BSS-26061641020251",99,6,0,22,0,1,40],["90ILIW3PM9S1",5,11,3,"BSS-26060541000888",99,6,0,22,0,1,40],["90IHKHQY5H4X",5,7,4,"BSS-26031241000231",72,6,0,25,0,1,40],["90IG94PWR6YP",5,7,4,"BSS-260141000537",80,6,0,25,0,1,40],["90ICMW92IXHD",5,3,3,"252101000267",0,6,1,3,0,1,40],["90IBHS1T4DTT",5,11,3,"BSS-26010741000058",100,6,0,22,0,1,40],["90I290N09URL",5,11,3,"BSS-26051641020647",70,6,0,22,0,1,39],["90I0T605V85D",5,7,4,"253001000081",0,7,1,25,0,1,39],["90I0DFHH5XXD",5,0,1,"251201000445",41,6,1,11,-1,0,39],["90I02KUR1H4X",5,12,3,"BSS-26063041026390",0,6,0,22,0,1,39],["90HZKIBP9ZB5",5,16,2,"BSS-254941000107",72,6,0,27,0,1,39],["90HZKDJJICQP",5,9,0,"BSS-26072941000269",4,6,0,29,0,1,39],["90HZK7NRM9DT",5,2,2,"BSS-260141001110",4,0,0,37,-1,0,39],["90HZK04M524H",5,9,0,"BSS-26072241000788",4,6,0,29,0,1,39],["90HZJX6YXNNL",5,3,3,"BSS-254941000475",72,6,0,22,0,1,39],["90HZ9VXDLRLT",5,10,3,"BSS-26031641024070",0,6,0,22,0,1,39],["90HYQYYCE41T",5,7,4,"26052101000102",61,7,1,25,0,1,39],["90HYNAVNEGW1",5,12,3,"BSS-26063041026393",0,3,0,22,0,1,39],["90HYI0PU6HHD",5,13,4,"BSS-26062341000092",117,6,0,45,0,1,39],["90HYHX7DL3WH",5,16,2,"BSS-26080241001566",122,0,0,27,-1,0,39],["90HYHI8OHFCX",5,3,3,"BSS-26030741000007",78,6,0,22,0,1,39],["90HYHGZ6KG01",5,11,3,"BSS-26020341000036",83,6,0,22,0,1,39],["90HY6SH18R29",5,11,3,"BSS-255241003440",70,3,0,22,0,1,39],["90HV70U5MBCX",5,3,1,"BSS-26061641020089",0,3,0,16,-1,0,39],["90HUPQ1UHQ0X",5,7,4,"244500004287",0,6,1,25,0,1,39],["90HUL7J5L2BL",5,9,0,"251301000483",0,6,1,29,0,1,39],["90HSCGVLMDQ8",5,0,1,"BSS-26060541000212",99,6,0,56,0,1,39],["90HSC93FQSXT",5,0,1,"BSS-26031641021932",77,6,0,11,0,1,39],["90HQMN4UQ681",5,7,4,"244500007667",0,7,1,25,0,1,39],["90HOMF6ZXATD",5,3,1,"BSS-260141001651",70,0,0,16,-1,0,39],["90HOLVYXSHDT",5,11,3,"BSS-255241021843",70,6,0,22,0,1,39],["90HNL0G3Q58H",5,13,4,"BSS-254641001331",80,6,0,15,0,1,39],["90HNKTH55TZ5",5,1,0,"BSS-26060841020448",123,6,0,54,0,1,39],["90HNKPOMH69T",5,14,4,"BSS-255041001319",80,6,0,19,-1,2,39],["90HMDEKTJF29",5,7,4,"253001000075",125,7,1,25,0,1,39],["90HMCQXADYWW",5,7,4,"252631001389",125,7,1,25,0,1,39],["90HL161D97NL",5,10,3,"BSS-26020141021924",98,3,0,22,0,1,39],["90HL0XMLAQ69",5,1,2,"BSS-255141021760",123,6,0,41,-1,2,39],["90HL0X12XRLT",5,11,3,"BSS-26031641021289",72,6,0,22,0,1,39],["90HL0N2LQSJL",5,13,4,"BSS-255041001479",123,6,0,45,0,1,39],["90HL0JLTBEO1",5,1,0,"BSS-254741001218",13,3,0,54,0,1,39],["90HKZDU37HMP",5,3,1,"BSS-255241021951",73,3,0,16,-1,0,39],["90HJ4G9EK9OH",5,7,4,"244500007226",0,7,1,25,0,1,39],["90HJ2ZU89X4X",5,7,4,"BSS-255141002197",0,6,0,25,-1,0,39],["90HHVOVOW0SG",5,7,4,"243200003699",125,7,1,25,0,1,39],["90HHVOBPXON5",5,7,4,"243200002190",125,7,1,25,0,1,39],["90HHVN2CS2KG",5,7,4,"243200003595",125,7,1,25,0,1,39],["90HFVIB3BI81",5,15,1,"26071401000081",48,9,1,36,2,0,39],["90HFP25Q1I4H",5,7,4,"243200001890",125,7,1,25,0,1,39],["90HFP1KCWRNL",5,7,4,"243200001344",125,7,1,25,0,1,39],["90HFP10KZ9Q9",5,7,4,"243200001489",125,7,1,25,0,1,39],["90HFOZVV4UTD",5,7,4,"243200001304",125,7,1,25,0,1,39],["90HFOZ5ZX5A9",5,7,4,"243200001018",125,7,1,25,0,1,39],["90HEYR9EPMGX",5,3,3,"252601000035",45,7,1,22,0,1,39],["90HDPV3BS1Z5",5,13,2,"BSS-26020141021928",123,6,0,47,0,1,39],["90HDPAXYRJ7L",5,3,3,"BSS-26063041022367",85,6,0,22,0,1,39],["90HDP7DMQWAP",5,11,3,"BSS-255241021684",70,6,0,22,0,1,39],["90HDB5BISW75",5,13,4,"BSS-26081141000214",122,6,0,15,-1,2,39],["90HDB2SIQI2P",5,13,4,"BSS-26072141000038",122,6,0,45,0,1,39],["90HDB27HUTXD",5,2,2,"BSS-26020141022746",80,9,0,46,2,0,39],["90HD65HXON41",5,7,4,"243200002155",125,7,1,25,0,1,39],["90HD645XEGHT",5,9,0,"252201000300",61,6,1,29,0,1,39],["90HD63H654HT",5,7,4,"252901000122",61,7,1,25,0,1,39],["90HAD7EB0LJ5",5,7,4,"253501000938",0,7,1,25,0,1,39],["90H8YHX742DD",5,9,0,"244500002991",0,0,1,29,0,1,39],["90H8S22FO3R5",5,0,1,"252631001893",125,5,1,56,-1,0,39],["90H8JKYSNBWG",5,15,1,"252331000302",125,0,1,36,-1,2,39],["90H6GTON8WZL",5,16,0,"BSS-254641000538",30,0,0,38,-1,0,39],["90H68RQX19MP",5,1,0,"BSS-255241021133",30,0,0,48,0,1,39],["90H3JA9OQCXT",5,13,2,"BSS-26062241001229",117,0,0,55,0,1,39],["90H3J6KWW7WH",5,3,3,"BSS-26063041025062",117,6,0,22,0,1,39],["90H24FEW8DTT",5,12,3,"BSS-255141001613",0,6,0,22,0,1,39],["90H1VWS96J9D",5,2,0,"BSS-26061941000010",122,6,0,52,-1,2,39],["90H1VQP4L79D",5,7,4,"BSS-254641023126",21,3,0,25,-1,0,39],["90H1VL9ZSBGH",5,10,3,"BSS-26033041020972",70,6,0,22,0,1,39],["90H1VA050OAP",5,16,2,"BSS-26060841020147",80,6,0,27,0,1,39],["90H1V5RQPOU9",5,3,3,"BSS-26022441000125",21,3,0,22,-1,2,39],["90H1V42Z6M0W",5,11,3,"BSS-26011641000063",80,6,0,22,0,1,39],["90H0MX3FNZSX",5,7,4,"BSS-26032241000293",0,6,0,25,0,1,39],["90H0AOXB1BLT",5,1,0,"BSS-254841000484",80,3,0,54,0,1,39],["90H0ALAEMFWH",5,3,1,"BSS-26012341000424",80,3,0,16,-1,0,39],["90H09XYE054X",5,9,0,"BSS-26030641000088",13,6,0,29,0,1,39],["90GWEWHAWR9D",5,3,1,"BSS-26031241000359",0,6,0,16,0,1,39],["90GUUV1DOXDT",5,1,2,"BSS-255141002198",80,9,0,41,2,2,39],["90GUUQUIBPJ5",5,11,3,"BSS-26011541000063",80,6,0,22,0,1,39],["90GN6BD4464H",5,3,3,"BSS-26090741000282",72,3,0,22,-1,0,39],["90GN691GA5TT",5,3,3,"BSS-26013041000329",78,6,0,22,0,1,39],["90GN64MGQTJ5",5,2,0,"BSS-26061241000434",117,6,0,52,-1,2,39],["90GMV1CRRF29",5,13,2,"26062701000078",22,7,1,55,0,1,39],["90GMRFMMLLVL",5,3,3,"BSS-26070841001001",13,6,0,22,0,1,39],["90GMR66L6RY9",5,3,1,"BSS-26060541000840",4,6,0,36,0,1,39],["90GMQESRHUKH",5,3,1,"BSS-254741000246",80,3,0,36,-1,2,39],["90GMQDMKZ4ZL",5,10,3,"BSS-26011941000231",100,6,0,22,0,1,39],["90GMQBV4AG3L",5,7,4,"BSS-26031441000165",73,6,0,25,-1,2,39],["90GM985B2ZNL",5,2,0,"BSS-254741001228",123,6,0,23,0,1,39],["90GLO132YRY9",5,1,2,"252901000290",0,9,1,41,2,0,39],["90GKXT21PBLT",5,3,3,"BSS-26090741000429",11,3,0,22,-1,0,39],["90GJPG2PXCSH",5,7,4,"BSS-254641000030",100,6,0,25,0,1,39],["90GHW4A1HUYP",5,9,0,"244500004710",0,0,1,49,-1,0,39],["90GDH93Y2N7L",5,13,2,"BSS-26063041020897",43,0,0,47,-1,0,39],["90GDH7VHM51D",5,2,2,"BSS-26031641022136",80,9,0,46,2,0,39],["90GDFUR003Y8",5,2,0,"BSS-255041001797",123,3,0,26,0,1,39],["90GCA6CPF1TT",5,3,3,"BSS-254641001261",72,6,0,22,0,1,39],["90GBTT91ZVNL",5,3,3,"BSS-255141001568",30,3,0,22,-1,0,39],["90G531OJ17NL",5,16,2,"BSS-26072241000851",9,6,0,27,0,1,39],["90FYQZYKGSG1",5,15,1,"253001005084",110,6,1,36,0,1,39],["90FW3MEKBP4X",5,0,1,"252901001797",52,5,1,11,-1,0,39],["90FT7QEPUT4X",5,9,0,"244500005952",0,7,1,6,0,1,39],["90FH9YNA524H",5,14,1,"BSS-26020141023449",123,6,0,14,-1,2,39],["90FH9ULR20W1",5,1,0,"BSS-26031641024176",123,6,0,48,0,1,39],["90FH1CDIY7EP",5,10,3,"BSS-254441000182",70,6,0,22,0,1,39],["90F6W3NM0C8X",5,3,3,"BSS-26020141020154",100,6,0,22,0,1,39],["90F6W1UWDH4X",5,3,3,"BSS-26090941000319",80,6,0,22,0,1,39],["90F6W02IR8XT",5,11,3,"BSS-254741000689",80,3,0,22,0,1,39],["90F6VV7DDK3L",5,7,4,"BSS-254641025936",88,6,0,25,0,1,39],["90EY4XWTMR5T",5,7,4,"253001005139",45,7,1,25,0,1,39],["90EWCK800VLT",5,11,3,"BSS-26060541000603",99,6,0,22,0,1,39],["90ETMZ38U03L",5,12,3,"BSS-26063041021418",70,6,0,22,0,1,39],["90EJ6AP9JY0X",5,16,0,"BSS-254941001592",70,3,0,38,0,1,38],["90EJ0S7L0S8X",5,11,3,"BSS-26033041020907",78,6,0,22,0,1,38],["90EG2K1OHKW0",5,16,0,"BSS-254941001480",80,4,0,38,0,1,38],["90EFWJ2S8BGH",5,9,0,"BSS-254941000420",77,9,0,29,2,1,38],["90EFWG0TYS5D",5,11,3,"BSS-255041000302",78,6,0,22,0,1,38],["90EFW57JSG75",5,16,2,"BSS-26020141021061",77,0,0,27,-1,0,38],["90EBC0YZIJUP",5,16,2,"BSS-26072241000402",87,6,0,27,0,1,38],["90EBBWAF4SG1",5,16,0,"BSS-254741000245",80,4,0,38,0,1,38],["90EBBS7D3ZLT",5,11,3,"BSS-254341000159",72,6,0,22,0,1,38],["90E70NJ8LKOX",5,2,0,"BSS-26032441000296",87,6,0,52,0,1,38],["90E70JRZ3IM9",5,0,1,"BSS-26012741000401",101,6,0,56,0,1,38],["90E70AIBW7B5",5,13,4,"BSS-26063041022825",13,6,0,45,0,1,38],["90E6NIT3LZWH",5,10,3,"BSS-26031041000295",70,3,0,22,-1,0,38],["90E65KEWSNWH",5,12,3,"BSS-254641025342",0,6,0,22,0,1,38],["90E5LG7LBBI9",5,11,3,"BSS-255141002288",123,6,0,22,0,1,38],["90E3X1CQGD1D",5,3,3,"BSS-254941001237",70,6,0,22,0,1,38],["90E3LXWDI9Z5",5,12,3,"BSS-26063041026964",0,3,0,22,0,1,38],["90E3EZGSHHQ9",5,13,4,"BSS-255141020183",123,6,0,45,-1,2,38],["90E3EQMGXBEP",5,10,3,"BSS-255041002306",77,6,0,22,0,1,38],["90E2TGLYW6PS",5,11,3,"BSS-26062341001110",0,6,0,22,0,1,38],["90E1GGID7FNL",5,8,3,"BSS-26072341024267",0,3,0,22,0,1,38],["90DV3ITWPVK1",5,14,4,"BSS-26091541000092",30,6,0,19,0,1,38],["90DQS71255A9",5,3,3,"BSS-26020341000240",123,7,0,22,0,1,38],["90DQMRK7OPVL",5,9,0,"252331000714",125,7,1,6,0,1,38],["90DO4UFOEN0H",5,0,1,"BSS-254641000380",30,0,0,5,-1,0,38],["90DM7QLYGK5D",5,15,1,"243902000896",0,6,1,16,-1,2,38],["90DM6G6ZYM81",5,15,1,"252301000055",0,3,1,16,-1,2,38],["90DJV6LWZJ7L",5,2,0,"BSS-255041002337",80,8,0,26,8,3,38],["90DJUZOW6RCX",5,2,0,"BSS-26071441000351",0,6,0,26,-1,2,38],["90DIAPH5B3LT",5,16,0,"251201000147",0,6,1,38,0,1,38],["90DH5J7QF2F5",5,14,4,"BSS-255141020721",123,6,0,19,0,1,38],["90DH5GPWHPMP",5,0,1,"BSS-255141022472",101,6,0,56,0,1,38],["90DF7IIMKQ9T",5,3,3,"BSS-26062341000485",118,6,0,22,0,1,38],["90DF7G7DYJGH",5,3,3,"BSS-254641023319",90,3,0,22,0,1,38],["90DF7BRCYPZ5",5,10,3,"BSS-26031641001109",101,3,0,22,-1,0,38],["90DF7175ZWG1",5,2,0,"BSS-26071541000087",82,6,0,26,-1,2,38],["90DD2CVTT0CH",5,9,0,"251800000254",0,6,1,29,0,1,38],["90DBX4GG5VR5",5,11,3,"BSS-26051641020113",0,6,0,22,0,1,38],["90DBK7DYQHA9",5,10,3,"BSS-26020141023399",123,6,0,22,0,1,38],["90D5OQ9CJR41",5,3,1,"BSS-255241021215",70,0,0,16,-1,0,38],["90D497RDGMPT",5,11,3,"BSS-26072241000162",70,6,0,22,0,1,38],["90D3UXATQEBL",5,3,3,"BSS-26081041024018",4,7,0,22,0,1,38],["90D3UW2X0NI9",5,11,3,"BSS-26032441000351",80,6,0,22,0,1,38],["90D2PJ1TM135",5,10,3,"BSS-26020141022935",123,6,0,22,0,1,38],["90D1DPE0H5VL",5,14,1,"BSS-26063041022930",70,6,0,14,0,1,38],["90D0MEIFARCX",5,1,0,"26080701000152",115,0,1,54,-1,0,38],["90CZ6K4Y0FEP",5,3,1,"BSS-26020141021277",123,9,0,36,2,0,38],["90CZ6I7IEUIP",5,7,4,"BSS-26072341022033",77,6,0,25,0,1,38],["90CZ37P2U96P",5,11,3,"26052101000057",0,7,1,22,0,1,38],["90CYV3FCGQ2P",5,10,3,"BSS-254641022656",100,6,0,22,0,1,38],["90CYU6ZZHTS1",5,7,4,"SN241901000152",52,7,1,25,0,1,38],["90CYE4DEO1KX",5,3,3,"251231000372",1,6,1,3,-1,2,38],["90CYD840DLVL",5,7,4,"253701000999",45,7,1,25,0,1,38],["90CY9OVP55HD",5,9,0,"BSS-255141002142",80,0,0,29,0,1,38],["90CY9MVWHEKH",5,9,0,"BSS-26032241000822",73,6,0,29,-1,2,38],["90CX4QUOPDDT",5,7,4,"BSS-26031641000375",132,7,0,25,0,1,38],["90CWVRFB01S1",5,9,0,"BSS-26020141021613",30,0,0,29,0,1,38],["90CWH00JKSG1",5,9,0,"BSS-254941000833",77,0,0,6,-1,0,38],["90CW4IYCSV0H",5,7,4,"253001001774",0,7,1,25,0,1,38],["90CV7Y2KLFY9",5,7,4,"BSS-26012741000210",0,3,0,25,-1,0,38],["90CSTCSTF7CX",5,7,4,"251301000366",8,7,1,25,0,1,38],["90CR5UJPCM4H",5,2,2,"244500006347",0,0,1,46,-1,0,38],["90COV6VDW2YP",5,13,4,"BSS-260141001428",72,6,0,15,0,1,38],["90CO5DD11DKX",5,7,4,"253001000059",68,4,1,25,0,1,38],["90CLL3WC6CCH",5,13,4,"BSS-260141001200",72,6,0,15,0,1,38],["90CLCYA49RLT",5,8,3,"BSS-26031641020340",123,3,0,22,-1,0,38],["90CJZA0Y8RNL",5,9,0,"243602000105",7,6,1,29,0,1,38],["90C7TNMYDTDT",5,11,3,"253001000901",27,3,1,22,0,1,38],["90C7HUEW2I2P",5,8,3,"BSS-255041001305",78,6,0,22,0,1,38],["90BXDAUWDQM9",5,13,4,"252901001568",0,6,1,15,-1,2,38],["90BUF48FBUV5",5,7,4,"251201000004",32,7,1,25,0,1,38],["90BQF09OADQ9",5,7,4,"244500006073",125,4,1,25,0,1,38],["90BQE9AORAWX",5,7,4,"244500008736",125,7,1,25,0,1,38],["90BQDTVOTH4X",5,7,4,"244500005807",125,4,1,25,0,1,38],["90BQCCJMSFLT",5,7,4,"244500006398",125,4,1,25,0,1,38],["90BCZVPI6ZNL",5,2,2,"BSS-255041002053",80,9,0,46,2,2,38],["90BBXE0PWIRL",5,10,3,"BSS-255241001718",70,6,0,22,0,1,38],["90BAOBOT2DXC",5,9,0,"242601000061",23,3,1,29,-1,2,38],["90B9W9VMAVI9",5,15,1,"241901000147",25,9,1,7,2,2,38],["90B6TKLO6YGX",5,11,3,"BSS-26090941000627",70,6,0,22,-1,0,38],["90B5OHHGP9FL",5,0,1,"BSS-26020141022531",70,0,0,1,-1,2,38],["90B488L6603L",5,2,0,"251400005080",0,7,1,26,0,1,38],["90B1SR2870U9",5,9,0,"252501000787",0,7,1,29,0,1,37],["90B1PUL9KQGX",5,3,3,"BSS-254741000389",72,3,0,22,-1,0,37],["90B1POXTCGLD",5,10,3,"BSS-26020141022253",83,3,0,22,-1,0,37],["90B1PLWRS16P",5,1,4,"BSS-26061241000233",13,4,0,34,0,1,37],["90AY07147LDT",5,3,3,"BSS-255241020400",85,6,0,22,0,1,37],["90AY010MIEIP",5,2,0,"BSS-254641025095",4,6,0,52,-1,2,37],["90AXZW702HA9",5,10,3,"BSS-26020141022890",119,6,0,22,-1,2,37],["90AXZMC9ESCH",5,3,3,"BSS-254841000776",83,6,0,22,0,1,37],["90AWSQHZ4VLT",5,7,4,"242601000106",33,4,1,25,0,1,37],["90ASCLDKRSAP",5,11,3,"241901000256",107,6,1,22,0,1,37],["90ARYGR2I6M9",5,8,3,"BSS-26063041025592",70,6,0,22,0,1,37],["90ARJDDC6EPT",5,13,4,"BSS-254641022136",70,6,0,15,-1,2,37],["90ARAH0E2AKH",5,10,3,"BSS-26020141021982",83,6,0,22,0,1,37],["90ARAF429GXT",5,10,3,"BSS-26020141020039",123,6,0,22,0,1,37],["90ARA6KMRCW1",5,8,3,"BSS-26031641020351",4,6,0,22,-1,2,37],["90ARA5BELJI9",5,8,3,"BSS-26031641021805",4,6,0,22,-1,2,37],["90ARA1OKWZK1",5,8,3,"BSS-26031641021173",4,6,0,22,-1,2,37],["90ARA128WHDT",5,8,3,"BSS-26031641020307",4,6,0,22,-1,2,37],["90AQC0LVQRCX",5,3,1,"BSS-254741000814",70,6,0,16,0,1,37],["90AMVPP15OG1",5,10,3,"BSS-26031641022309",123,3,0,22,-1,0,37],["90AMQTHX0269",5,7,4,"BSS-255041001312",0,6,0,25,0,1,37],["90AL7TCZRQ4H",5,11,3,"BSS-255141022622",83,6,0,22,0,1,37],["90AJFDHUJ7R5",5,8,3,"BSS-26063041022478",0,6,0,22,0,1,37],["90AHNC2Y8741",5,14,4,"252101000105",0,7,1,19,0,1,37],["90AGMJVX0ZCX",5,3,3,"BSS-26070841001147",0,6,0,22,0,1,37],["90ADID0JXCE9",5,10,3,"BSS-26031641000746",72,3,0,22,-1,0,37],["90ADI1XZ4M4H",5,10,3,"BSS-26011441000138",13,3,0,22,-1,0,37],["90ADHOV1RRB4",5,3,1,"BSS-26020241000091",80,6,0,36,0,1,37],["90ADA65IZYM9",5,16,2,"BSS-260141000723",123,6,0,27,-1,2,37],["90ADA5JOB4LD",5,3,1,"BSS-260141000424",123,6,0,36,0,1,37],["90AD9IAZBJ0H",5,13,4,"BSS-26063041020748",122,6,0,45,0,1,37],["90AD8XNXLP8H",5,3,1,"BSS-26070641000310",80,6,0,16,0,1,37],["90AD8TB5Z401",5,10,3,"BSS-255041000205",88,3,0,22,0,1,37],["90ACDUDRYI9T",5,0,1,"BSS-254941000058",70,9,0,56,2,1,37],["90A81HDYB7CX",5,10,3,"BSS-26031441000298",72,6,0,22,0,1,37],["90A52AN2MB5T",5,9,0,"243200003503",0,7,1,49,-1,2,37],["90A4K8N3W4XT",5,16,2,"243902001167",21,0,1,27,-1,0,37],["90A4GGLXGKCH",5,7,4,"BSS-26031641022393",0,6,0,25,0,1,37],["90A3TMJHVMDD",5,10,3,"BSS-26011941000199",72,3,0,22,-1,2,37],["90A3KO2Q9N9D",5,7,4,"252301000172",125,7,1,25,0,1,37],["909YOGM0NQWX",5,2,0,"BSS-254641022387",80,6,0,26,-1,2,37],["909YO93K8C8W",5,0,1,"BSS-254941000708",87,3,0,56,0,1,37],["909XCHX3GQ9T",5,3,3,"BSS-255341000470",100,6,0,22,0,1,37],["909XCD57J2TD",5,7,4,"BSS-26031641023725",72,6,0,25,0,1,37],["909W5J58K4JL",5,10,3,"BSS-255241021956",72,6,0,22,0,1,37],["909VXA23B6DD",5,3,1,"BSS-26063041024497",18,6,0,16,-1,0,37],["909UETPHJMYP",5,14,4,"BSS-26032441000596",132,5,0,19,-1,2,37],["909U3M602UPT",5,11,3,"BSS-254641023884",123,0,0,22,-1,0,37],["909TYWJ7TE69",5,10,3,"BSS-26031241000636",72,6,0,22,0,1,37],["909TQ8EY2BCX",5,13,2,"BSS-26051641020519",16,6,0,55,0,1,37],["909TPQR7EN7L",5,16,0,"244500005596",125,0,1,38,-1,0,37],["909TPPREV0U9",5,16,0,"244500005641",125,0,1,38,-1,0,37],["909TFTKT0JK1",5,7,4,"253001005164",125,7,1,25,0,1,37],["909T0BNKJNY8",5,7,4,"243902000753",68,7,1,25,0,1,37],["909RB9UCP69T",5,11,3,"BSS-26051641020157",0,6,0,22,-1,2,37],["909R3YF66NSX",5,10,3,"BSS-26031641001123",0,3,0,22,-1,0,37],["909R1HP7IN0H",5,3,1,"BSS-26070641000133",0,6,0,16,0,1,37],["909QXVBMB4ZL",5,11,3,"BSS-26051641020668",123,6,0,22,0,1,37],["909QSWEF7V29",5,11,3,"BSS-26031641024456",70,6,0,22,0,1,37],["909QCGTUETQ9",5,11,3,"BSS-26013041000409",83,6,0,22,0,1,37],["909QCCA9ZDHD",5,7,4,"BSS-254441000386",100,6,0,25,0,1,37],["909KW3AST7NL",5,13,2,"BSS-26063041021153",122,6,0,47,0,1,37],["909KVG3MOKJL",5,2,0,"BSS-26011641000664",123,6,0,26,0,1,37],["909KVCDW4A2P",5,11,3,"BSS-254641022513",123,6,0,22,0,1,37],["909KVAYAAM0X",5,2,0,"BSS-26012341000777",123,6,0,26,0,1,37],["909KU6IKGVLT",5,3,3,"BSS-26031641001037",100,3,0,22,-1,0,37],["909KU3VYBC3L",5,7,4,"BSS-26031641021411",80,6,0,25,0,1,37],["909IS2AV2RR5",5,13,4,"BSS-254641002021",80,6,0,15,0,1,37],["909IRW5ZZ5Z5",5,13,2,"BSS-26061241000381",122,6,0,47,-1,2,37],["909IFTHHNOCH",5,2,0,"BSS-254841000432",0,6,0,26,-1,2,37],["909I4AG0XVY9",5,9,0,"244500001907",0,0,1,6,-1,2,37],["909HV1VFP4W1",5,10,3,"BSS-255241020316",0,6,0,22,0,1,37],["909H7AKKTTS1",5,11,3,"BSS-254641023964",0,6,0,22,0,1,37],["909H461QEXOG",5,1,0,"BSS-26063041026240",0,6,0,54,-1,2,37],["909GW8PSGOHT",5,12,3,"BSS-254741001244",132,0,0,22,-1,0,37],["909GPVLGTWXT",5,3,3,"BSS-254741000490",80,3,0,22,-1,0,37],["909GPTPCISCH",5,1,0,"BSS-26031641022304",72,0,0,54,-1,0,37],["909GPPVIMHHD",5,16,0,"BSS-255041001616",80,6,0,38,0,1,37],["909GM22J07B5",5,7,4,"252601000134",109,6,1,25,-1,0,37],["909EUZ20UY2P",5,3,1,"BSS-26031041000118",70,6,0,16,0,1,37],["909E0LMMGIKH",5,13,2,"253801000085",0,7,1,47,0,1,37],["909DHNHWOAO1",5,8,3,"252331001814",1,6,1,22,0,1,37],["90991KEOU41T",5,3,3,"241901000208",125,7,1,3,0,1,37],["90989Z698IDD",5,10,3,"BSS-254441000213",72,6,0,22,0,1,37],["9097XB6U0HS1",5,7,4,"253001000059",0,7,1,25,0,1,37],["90961TMGW001",5,7,4,"251700001458",15,4,1,25,0,1,37],["90960AAMCTTT",5,1,4,"251700001045",0,4,1,34,0,1,37],["9095NNTUZMRL",5,16,2,"BSS-254941002007",77,6,0,27,0,1,37],["909569X3XL35",5,10,3,"BSS-26063041024955",70,6,0,22,0,1,37],["908ZNWL2BZSX",5,2,0,"252501001175",22,7,1,52,-1,2,37],["908YZX9S6RCX",5,7,4,"26072001000069",128,7,1,25,0,1,37],["908YMBBARCW1",5,7,4,"251301000353",62,6,1,25,0,1,37],["908YBZC8IQRL",5,11,3,"BSS-255241000246",100,6,0,22,0,1,37],["908WE69W34ZL",5,11,3,"BSS-26060541000968",0,6,0,22,0,1,37],["908TNQYNVFNL",5,2,2,"BSS-26070641000139",87,6,0,46,-1,2,37],["908TNQDX4Z5T",5,11,3,"BSS-255141001128",123,6,0,22,0,1,37],["908KSVYPZWG1",5,11,3,"252901000279",106,7,1,22,0,1,37],["908H33D903R5",5,11,3,"BSS-254741000997",100,6,0,22,0,1,37],["908B4RQKE5MP",5,0,1,"242301000129",22,6,1,12,-1,2,37],["9089SLNJXPTT",5,7,4,"241901000142",129,6,1,25,0,1,37],["9088SPURTTZ5",5,12,3,"BSS-255041000403",100,6,0,22,0,1,37],["9088SNZ2NPQ9",5,3,3,"BSS-255241022510",72,6,0,22,0,1,37],["90835DTAWEM9",5,3,1,"BSS-26072141000970",87,6,0,36,-1,2,37],["90835CMN4U0X",5,11,3,"BSS-26060541000349",99,6,0,22,0,1,37],["90833SQQWZY9",5,7,4,"252501000630",59,4,1,25,0,1,37],["90824F523NK1",5,10,3,"BSS-26062541000495",78,3,0,22,-1,0,37],["9080ADHHIEPT",5,15,1,"252501000056",69,6,1,16,0,1,37],["907XSFNZ629T",5,7,4,"252731003715",125,4,1,25,0,1,37],["907SN9WO75KW",5,7,4,"251400007930",0,4,1,25,0,1,37],["907S94519D6P",5,10,3,"243200001724",0,3,1,22,-1,0,37],["907R8ZN4SVSX",5,13,2,"BSS-26063041021113",117,0,0,47,-1,0,37],["907IB4O6XI4H",5,11,3,"BSS-26063041024902",82,6,0,22,0,1,37],["907HKB4WDIPT",5,10,3,"BSS-254641022684",83,6,0,22,0,1,37],["907G63JANO5D",5,11,3,"BSS-26081741000189",70,6,0,22,0,1,36],["907AXWUL0GE9",5,3,1,"BSS-26062241002347",70,6,0,16,-1,0,36],["90795UBVBPC1",5,10,3,"BSS-26031641021657",80,3,0,22,-1,0,36],["90795TOKCMBL",5,11,3,"BSS-26032441000216",123,6,0,22,0,1,36],["90795NJ59TS1",5,10,3,"BSS-26031641021653",123,3,0,22,-1,0,36],["90795LPE0V7L",5,10,3,"BSS-26082151000265",122,6,0,22,0,1,36],["90795L3EF1MP",5,10,3,"BSS-26020141021848",80,3,0,22,-1,0,36],["90795GQHPUKH",5,10,3,"BSS-26031641001122",72,3,0,22,-1,0,36],["90795G59KWSH",5,10,3,"BSS-26031641000495",77,3,0,22,0,1,36],["90795EVU07I9",5,0,1,"BSS-26013041000258",123,6,0,56,0,1,36],["9079583SUI9T",5,12,3,"BSS-255141001036",78,6,0,22,0,1,36],["90794ZGF2ZNL",5,11,3,"BSS-26071541000212",122,6,0,22,0,1,36],["90794Y88AUBL",5,10,3,"BSS-26082151000076",80,3,0,22,0,1,36],["9076UZJSRFNL",5,0,1,"BSS-26032241000984",80,6,0,1,0,1,36],["9076UL0FJBI9",5,3,3,"BSS-254841001342",85,6,0,22,0,1,36],["9076UESNPLHD",5,11,3,"BSS-26051641020117",123,0,0,22,-1,0,36],["9076UDL3EJ9D",5,11,3,"BSS-26060541000534",99,3,0,22,0,1,36],["9074ZA2WA51D",5,9,0,"252101000156",112,7,1,6,0,1,36],["906ZNCN9WGE9",5,0,1,"BSS-26031641021310",70,6,0,30,0,1,36],["906WERUNWHKX",5,13,4,"BSS-260141001182",70,6,0,15,-1,2,36],["906UP70LH05D",5,0,2,"BSS-26032641000225",100,6,0,53,0,1,36],["906UP5UMLLVK",5,3,3,"BSS-254441000598",89,3,0,3,-1,2,36],["906UP42J7EGX",5,10,3,"BSS-26031241000799",119,3,0,22,0,1,36],["906UO3IGA51D",5,10,3,"BSS-26031241000800",72,3,0,22,0,1,36],["906RXB9AFGN5",5,7,4,"BSS-26031441000450",72,6,0,25,0,1,36],["906RW0S6FUV5",5,0,1,"BSS-26032641000140",123,6,0,56,0,1,36],["906RVNSIG8AP",5,11,3,"BSS-26060541000380",100,6,0,22,0,1,36],["906QMARH41Z5",5,7,4,"243200002346",0,7,1,25,0,1,36],["906O6G9Z10JK",5,11,3,"253001004489",0,7,1,22,0,1,36],["906LCCP3SKXT",5,3,1,"BSS-26070641001013",70,6,0,16,0,1,36],["906K2VA9IYGX",5,10,3,"BSS-255141001659",0,6,0,22,0,1,36],["906JKV9QQM0X",5,9,0,"243602000143",125,7,1,49,0,1,36],["906G6LG3CPOH",5,15,1,"244500001514",0,9,1,36,2,2,36],["906DGN2GA51D",5,7,4,"BSS-255241003556",119,6,0,25,0,1,36],["906CE8P1MZ29",5,0,0,"BSS-26063041022026",77,6,0,18,0,1,36],["906CDA796ZUO",5,7,4,"BSS-26031941000328",83,6,0,25,0,1,36],["90699JCGNM69",5,7,4,"245301000097",7,7,1,25,0,1,36],["90699IRDFNY9",5,7,4,"245301000086",7,4,1,25,0,1,36],["9068DF278LXD",5,3,3,"BSS-26063041025460",0,6,0,22,0,1,36],["90682H2CSY68",5,11,3,"BSS-254841000784",78,6,0,22,0,1,36],["9068035E14OX",5,7,4,"244500009709",0,7,1,25,0,1,36],["9067FHPFYQYP",5,7,4,"BSS-254841000701",19,6,0,25,0,1,36],["9065ZVNHI3NL",5,9,4,"BSS-26063041025418",13,4,0,39,-1,2,36],["9065YVGPYJGH",5,0,1,"BSS-26032241000581",123,6,0,1,0,1,36],["9065YLNPVXFL",5,16,0,"BSS-254741000301",123,8,0,51,8,3,36],["905YCOQY4V0H",5,10,3,"BSS-255241020773",100,6,0,22,0,1,36],["905Y9JF3WEF5",5,7,4,"250901000005",7,4,1,25,0,1,36],["905Y6E19BOXT",5,2,0,"244500002758",0,6,1,10,-1,2,36],["905XKX3VHL35",5,0,0,"243302000137",62,6,1,50,-1,2,36],["905VRKKMMYV5",5,3,1,"BSS-26063041020635",117,6,0,36,-1,2,36],["905TQGHQSGE9",5,11,3,"BSS-26031641024081",98,6,0,22,0,1,36],["905ROZGIH729",5,0,2,"BSS-254741000458",30,6,0,53,0,1,36],["905RGZMQOE81",5,7,4,"BSS-254341000158",0,6,0,25,0,1,36],["905RDZZGS7B5",5,3,1,"BSS-26011441000180",0,3,0,16,-1,0,36],["905P8SWKMPS1",5,11,3,"BSS-26030241000394",0,6,0,22,0,1,36],["905OYXJV2HHD",5,10,3,"BSS-255141022429",123,6,0,22,0,1,36],["905OKW2UCFLT",5,11,3,"BSS-26060541000477",70,6,0,22,0,1,36],["905ODQZIZNK1",5,3,3,"BSS-26063041022802",122,6,0,22,0,1,36],["905ODMARCMIP",5,3,3,"BSS-26012341000173",9,6,0,22,0,1,36],["905JXRJMBBB5",5,11,3,"252901000404",0,7,1,22,0,1,36],["905IX6OSVG8X",5,10,3,"BSS-255241020898",123,6,0,22,0,1,36],["905EQ5M9AFWH",5,15,1,"251601000092",63,7,1,8,0,1,36],["905DXUGIA9DS",5,0,2,"244500001854",5,0,1,33,0,1,36],["9057YZIPCQ2P",5,10,3,"BSS-255141001273",100,6,0,22,0,1,36],["9057YWOE0G75",5,11,3,"BSS-254441000568",100,6,0,22,0,1,36],["904QIVP2LH4X",5,3,3,"BSS-26090741000282",78,6,0,22,-1,2,36],["9047DJ2RPPFL",5,3,3,"244702000174",10,7,1,3,0,1,36],["903YCQ8AP88X",5,3,3,"BSS-26013041000007",9,6,0,22,0,1,36],["903THTESWT8H",5,14,1,"BSS-26031641020944",80,6,0,14,0,1,35],["903THSSLTAM9",5,10,3,"BSS-255141020282",100,6,0,22,0,1,35],["903THMU4GCN5",5,3,1,"BSS-254741000351",13,6,0,36,0,1,35],["903THJ7SBW8X",5,3,3,"BSS-260141000551",78,6,0,22,0,1,35],["903THI19HB7L",5,16,0,"BSS-26020141020846",4,6,0,51,0,1,35],["903THB7UJ9C1",5,16,0,"BSS-254941000595",118,4,0,38,0,1,35],["903TH89KRYM9",5,10,3,"BSS-26020141023696",4,3,0,22,-1,0,35],["903ODPS42FPC",5,3,3,"BSS-26031441000565",70,6,0,22,0,1,35],["903O6EY0RVGH",5,0,1,"BSS-254641001242",30,6,0,56,0,1,35],["903JBZ44JN5T",5,7,4,"244500006708",0,7,1,25,0,1,35],["903JAP2MCE0X",5,7,4,"244500008736",0,7,1,25,0,1,35],["903J9AP921A9",5,7,4,"244500005703",0,7,1,25,0,1,35],["903J8H7LPMO1",5,7,4,"244500005845",0,7,1,25,0,1,35],["903J6N97B37L",5,7,4,"244500006579",0,7,1,25,0,1,35],["903F4VFVCKXT",5,3,3,"BSS-254941000475",73,6,0,22,0,1,35],["903F4Q6FJSW1",5,0,1,"BSS-26011941000143",72,6,0,30,0,1,35],["903F4N978ZCX",5,3,3,"BSS-26062241002239",78,6,0,22,0,1,35],["903EH8MKEUWX",5,10,3,"BSS-255241003061",72,3,0,22,-1,0,35],["903EF070M58H",5,3,3,"BSS-255241022614",80,3,0,22,-1,0,35],["903E9QEXU29T",5,3,3,"BSS-255241001873",123,3,0,22,0,1,35],["903CYG3HYYGX",5,11,3,"BSS-254641000326",0,6,0,22,0,1,35],["903CETYRB4SH",5,10,3,"BSS-255141020463",0,7,0,22,0,1,35],["903CCOUV5BEP",5,7,4,"BSS-26071741000197",70,6,0,25,0,1,35],["903BSQ1HGWZL",5,1,0,"244500003418",0,0,1,54,-1,0,35],["903AYXMQB85D",5,3,3,"BSS-254841001098",70,6,0,22,0,1,35],["9038PY2KGIYP",5,3,3,"BSS-26091541000520",70,6,0,22,0,1,35],["9035NERDP5A9",5,11,3,"BSS-26071441000219",70,6,0,22,0,1,35],["90354P6IBMDD",5,7,4,"BSS-255041001547",13,6,0,25,0,1,35],["90354K7YKWLD",5,0,1,"BSS-254641001182",123,4,0,56,-1,2,35],["902ZDNCQO9HD",5,3,1,"BSS-26022441000411",0,6,0,16,0,1,35],["902YXOSVDSE9",5,8,3,"BSS-26013041000623",73,3,0,22,0,1,35],["902YXAB168ZL",5,0,1,"BSS-255041002425",13,6,0,56,0,1,35],["902YX23E42KH",5,11,3,"BSS-254341000139",100,6,0,22,0,1,35],["902YWHWZPVR5",5,13,4,"BSS-26032441000733",123,6,0,45,0,1,35],["902U7H600HDT",5,8,3,"BSS-26012341000459",72,6,0,22,0,1,35],["902TYS5THAF5",5,11,3,"BSS-255141000237",70,6,0,22,0,1,35],["902RXSJG9I4G",5,8,3,"BSS-26013041000516",80,6,0,22,0,1,35],["902QBXMVUC5D",5,11,3,"BSS-26062341001133",122,6,0,22,0,1,35],["902Q68EK696P",5,0,1,"252901000409",0,9,1,1,2,2,35],["902PL53BC2RL",5,14,4,"BSS-26030741000200",123,6,0,19,-1,2,35],["902PETRUHLA9",5,7,4,"253001005250",61,4,1,25,0,1,35],["902ORQ9XS8OX",5,10,3,"BSS-255141001721",0,6,0,22,0,1,35],["902O3ZH96C5D",5,16,0,"BSS-254941000378",72,8,0,38,8,3,35],["902MHDYJ4I69",5,16,0,"BSS-254841001336",72,8,0,38,8,3,35],["902KM20FUTJ5",5,13,2,"BSS-26032441000008",70,8,0,55,8,3,35],["902KHPM756O1",5,3,1,"BSS-26020141021620",0,3,0,16,0,1,35],["902IY5PI9MGX",5,9,0,"BSS-26063041024232",13,6,0,29,-1,2,35],["902IX8G40OHT",5,16,0,"BSS-26063041024872",80,0,0,38,-1,0,35],["902DXIRUIWOX",5,7,4,"252101000513",109,7,1,25,0,1,35],["902BTQH8JY81",5,1,2,"BSS-255041001955",30,6,0,41,0,1,35],["902BHCU6718H",5,7,4,"BSS-26011641000444",72,6,0,25,-1,0,35],["902BH954LQ81",5,7,4,"BSS-26031641001031",72,6,0,25,-1,0,35],["902BH66PXFY9",5,7,4,"BSS-26013041000203",72,6,0,25,-1,0,35],["902BH4E025FK",5,7,4,"BSS-26011641000445",72,6,0,25,-1,0,35],["902ACWSMIKU9",5,0,1,"BSS-26031641020029",123,3,0,56,0,1,35],["902ACW7TA801",5,13,4,"BSS-26070941000459",122,6,0,45,0,1,35],["9029LVIHANSX",5,3,3,"251201000389",57,7,1,3,0,1,35],["9029HHRW4L4X",5,3,3,"BSS-26081041024498",70,6,0,22,0,1,35],["90284ST3DQTD",5,7,4,"252901000179",109,6,1,25,-1,0,35],["9026P4H592WX",5,7,4,"BSS-26063041022901",0,6,0,25,0,1,35],["9025LB963JLT",5,12,3,"BSS-255041001497",9,6,0,22,0,1,35],["9024EKNU54HT",5,0,1,"BSS-255341000684",9,6,0,12,0,1,35],["90210M9IYGW1",5,2,2,"BSS-26012341000356",70,0,0,46,-1,0,35],["9020NE3HRRB5",5,7,4,"251900001483",0,7,1,25,0,1,35],["901YH4GNGJY9",5,0,1,"242201000079",47,0,1,12,-1,2,35],["901VEMY6N9XD",5,7,4,"253001002177",56,6,1,25,0,1,35],["901NXUGDG2YP",5,3,3,"BSS-26091141002296",70,6,0,22,0,1,35],["901NVSYOKJK1",5,3,1,"BSS-26010741000074",86,3,0,36,0,1,35],["901NQ88LT14X",5,3,1,"BSS-26070641000829",70,6,0,16,-1,0,35],["901JILQ36IV5",5,7,4,"BSS-26061641020850",85,6,0,25,0,1,35],["901JIJ3TFNY9",5,3,1,"BSS-26030541000150",78,6,0,16,0,1,35],["901C95LSOEM9",5,3,3,"BSS-254641023833",30,6,0,3,0,1,35],["901B46ML4O3L",5,2,0,"BSS-26031641021997",19,9,0,26,2,2,35],["901B42Z4Z11D",5,0,1,"BSS-254441000764",98,6,0,30,-1,0,35],["9013K96O7Q4H",5,3,3,"253001000516",125,6,1,3,0,1,35],["90127ESOEJ29",5,10,3,"BSS-255141020076",98,3,0,22,-1,0,35],["90127DICD5A9",5,3,1,"BSS-26020341000213",72,3,0,16,0,1,35],["900TJ8KNOJK1",5,13,4,"BSS-255241021647",9,6,0,44,-1,2,35],["900N7W6L4HS1",5,14,4,"BSS-26070641000573",122,6,0,19,0,1,35],["900MTLU7AZ9D",5,10,3,"BSS-255241020613",101,3,0,22,-1,2,35],["900MPYEBKPA9",5,10,3,"BSS-255141001721",0,3,0,22,-1,2,35],["900MAG2XOJ5T",5,3,1,"BSS-254441000281",0,0,0,16,-1,0,35],["900L9AO6QNLT",5,0,1,"241801000022",129,3,1,9,-1,2,35],["900JOJN0GYRL",5,3,1,"BSS-260141001506",70,3,0,16,-1,2,35],["900FNNWMN56P",5,10,3,"BSS-254441000767",123,6,0,22,0,1,35],["900FNHRF21OH",5,3,3,"BSS-26031441000062",72,6,0,22,0,1,35],["900CT1A0A875",5,11,3,"241901000301",24,7,1,22,-1,2,35],["9006BVLLEYO1",4,0,1,"BSS-26070641000631",86,6,0,1,0,1,34],["9006BT7PWMPT",4,13,2,"BSS-254641022514",80,6,0,47,0,1,34],["9003V6562O01",4,16,0,"252301000750",26,3,1,38,0,1,34],["9002FNB6Z3SX",4,3,1,"BSS-26072141000463",87,6,0,16,-1,0,34],["9001UD0AD79D",4,10,3,"BSS-254641024601",123,6,0,22,0,1,34],["8ZZZ34Z5LOG1",4,7,4,"251400007885",0,7,1,25,0,1,34],["8ZZX67AD6AKH",4,7,4,"252301000015",113,7,1,25,0,1,34],["8ZZX1DUNH7NL",4,7,4,"251700001458",15,4,1,25,0,1,34],["8ZZWGA09F1TT",4,7,4,"BSS-26030941000189",70,6,0,25,0,1,34],["8ZZW9PM0CRUP",4,3,3,"BSS-254641000279",72,6,0,22,0,1,34],["8ZZU0IU7K0SH",4,12,3,"BSS-255141020441",70,6,0,22,0,1,34],["8ZZTFIZM5FK1",4,3,3,"BSS-26062341001115",117,3,0,22,-1,0,34],["8ZZS8AFSE9KX",4,3,1,"BSS-255241021165",70,6,0,16,0,1,34],["8ZZMWW6ZFNK1",4,15,1,"252301000417",115,4,1,36,0,1,34],["8ZZMC0UWX88X",4,7,4,"BSS-26032241000572",77,3,0,25,-1,0,34],["8ZZM46QGURR5",4,10,3,"BSS-26031641000871",70,3,0,22,-1,0,34],["8ZZM43J1JOJL",4,3,3,"BSS-26091141002311",70,6,0,22,0,1,34],["8ZZM0S0JFVGH",4,2,0,"251301000271",41,6,1,23,-1,2,34],["8ZZ9Z7YMCWZL",4,7,4,"243902001283",113,7,1,25,0,1,34],["8ZZ6ZOB9MJ9D",4,7,4,"BSS-254641000366",83,6,0,25,0,1,34],["8ZZ6VME3NWN5",4,2,0,"BSS-254941001853",123,3,0,52,-1,2,34],["8ZZ6VEH2O741",4,8,3,"BSS-26013041000210",80,6,0,22,0,1,34],["8ZZ6VB16SAV5",4,3,3,"BSS-255241022476",123,3,0,22,0,1,34],["8ZZ5773ZFA4H",4,3,3,"BSS-26091541000574",70,6,0,22,0,1,34],["8ZYYSY8LLTZ5",4,3,3,"BSS-255141020749",4,6,0,22,0,1,34],["8ZYYSX0EZAWX",4,16,0,"BSS-26070941000395",122,5,0,38,-1,0,34],["8ZYWUTWQQGHT",4,14,4,"BSS-254641024887",98,6,0,19,0,1,34],["8ZYWTU4YKYYP",4,3,3,"BSS-26063041020196",72,6,0,22,0,1,34],["8ZYWTJ82JX1D",4,16,2,"BSS-26020141020692",123,0,0,27,-1,2,34],["8ZYVPOJ5Z0U9",4,7,4,"252101000268",0,7,1,25,0,1,34],["8ZYS5WLZEG3L",4,7,4,"BSS-254641000498",70,6,0,25,0,1,34],["8ZYR2MDLYJGH",4,7,4,"26052101000107",61,4,1,25,0,1,34],["8ZYP8W6WL43L",4,8,3,"BSS-26011841000114",80,6,0,22,0,1,34],["8ZYOZXOC4L4X",4,7,4,"BSS-26031641020016",72,6,0,25,0,1,34],["8ZYOZRQYQ0OX",4,2,0,"BSS-254941001381",80,6,0,23,0,1,34],["8ZYGAP94T0JL",4,7,4,"BSS-254641000787",30,6,0,25,0,1,34],["8ZYBZN7YUTQ9",4,8,3,"BSS-254441000295",123,6,0,22,0,1,34],["8ZY91I8IWK5D",4,7,0,"244500009321",65,7,1,25,0,1,34],["8ZY2BXSOO3K1",4,2,0,"BSS-26081541000002",117,6,0,52,0,1,34],["8ZY2BWBTQN0H",4,3,3,"BSS-255241020099",21,0,0,3,-1,2,34],["8ZY0X9UZS16P",4,3,3,"BSS-26071741000668",70,6,0,22,0,1,34],["8ZXZN11HGNI9",4,3,3,"252201000199",55,3,1,3,0,1,34],["8ZXXT31KIQRL",4,10,3,"252231000190",1,6,1,22,-1,2,34],["8ZXXDW4WFJEP",4,9,0,"242102000017",0,7,1,29,-1,2,34],["8ZXUFLELT5VL",4,15,1,"243402000156",125,0,1,7,-1,0,34],["8ZXOFW1XGNI9",4,7,4,"PCVN0823090002",42,4,1,25,0,1,34],["8ZXJM9NQNO5D",4,8,3,"BSS-255241020683",72,6,0,22,0,1,34],["8ZXJM5XB4E81",4,0,2,"BSS-26020141022476",78,0,0,33,-1,2,34],["8ZXIJJ8BB9J5",4,10,3,"262131000030",125,7,1,22,0,1,34],["8ZXIJHK8R669",4,14,1,"252731002681",125,4,1,14,0,1,34],["8ZXCB54YJNK1",4,0,1,"BSS-254641000751",30,6,0,1,0,1,34],["8ZXA0EAEB475",4,13,4,"BSS-254641001365",0,9,0,44,2,0,34],["8ZX71O2TC9HD",4,2,0,"243902000737",104,6,1,26,-1,2,34],["8ZX3S7WSBVGH",4,0,1,"BSS-26062541000905",70,6,0,12,0,1,34],["8ZWRYUDERDOH",4,7,4,"243200001706",125,4,1,25,0,1,33],["8ZWN1Z75CJR5",4,7,4,"BSS-255141002080",72,6,0,25,0,1,33],["8ZWMHOZTEVI9",4,3,3,"BSS-26063041021858",13,6,0,22,0,1,33],["8ZWMHJT82QRL",4,8,3,"BSS-26063041025100",117,6,0,22,0,1,33],["8ZWMGJ545R0H",4,3,3,"BSS-26063041020268",38,6,0,22,0,1,33],["8ZWMGIJ9MJ9C",4,3,3,"BSS-26063041021600",77,6,0,22,0,1,33],["8ZWL5281181T",4,3,3,"BSS-26081041024481",70,6,0,22,0,1,33],["8ZWHPQJGW5J5",4,3,3,"BSS-254941000446",70,6,0,22,0,1,33],["8ZWHNV51IXOH",4,10,3,"BSS-26020141022177",77,3,0,22,-1,0,33],["8ZWD5UM7SMIP",4,9,4,"253001000634",22,4,1,39,0,1,33],["8ZW8YTWI6U4H",4,7,4,"BSS-26031641000258",71,6,0,25,0,1,33],["8ZW8OKJN76KH",4,10,3,"BSS-26063041020498",0,6,0,22,-1,2,33],["8ZW65MB955HD",4,10,3,"BSS-254641022701",123,6,0,22,0,1,33],["8ZW64X0M5REP",4,13,4,"BSS-254441000383",83,6,0,15,0,1,33],["8ZW5Y22G49A9",4,3,3,"BSS-26091541000578",30,3,0,22,-1,0,33],["8ZW35D1LTMGX",4,10,3,"BSS-26020141022464",70,3,0,22,0,1,33],["8ZW1Z1YVNR41",4,9,0,"252601000242",111,4,1,6,-1,2,33],["8ZW0872M4U81",4,7,4,"243902000512",113,4,1,25,0,1,33],["8ZW07R6HGW74",4,2,2,"BSS-26012341000327",70,0,0,46,-1,0,33],["8ZVZQOAI7EO1",4,7,4,"252501001338",14,4,1,25,0,1,33],["8ZVZELH00F0H",4,3,3,"BSS-26020341000240",70,6,0,22,0,1,33],["8ZVZEC5TMWOX",4,0,2,"BSS-254441000392",4,6,0,53,0,1,33],["8ZVZARUNWHKX",4,10,3,"BSS-26020141023253",123,6,0,22,0,1,33],["8ZVZAH9PGS8W",4,3,1,"BSS-26020141022964",80,3,0,16,-1,0,33],["8ZVXEYRU4IDD",4,7,4,"251400005963",0,7,1,25,0,1,33],["8ZVX0PTLRLS0",4,3,3,"BSS-255241021755",80,6,0,22,0,1,33],["8ZVQXVLQL2WW",4,0,1,"BSS-254841000718",70,6,0,1,0,1,33],["8ZVOJXXZUY9T",4,3,1,"BSS-255241001608",72,6,0,16,0,1,33],["8ZVOJR9X1GQP",4,3,3,"BSS-260241000107",72,3,0,58,0,1,33],["8ZVOJQOHETXD",4,8,3,"BSS-255141001753",38,6,0,22,0,1,33],["8ZVK78HIG7I9",4,9,0,"BSS-254741000474",123,0,0,29,-1,2,33],["8ZVK73MI2BCX",4,13,4,"BSS-26071741000564",122,6,0,15,0,1,33],["8ZVK70LVEGW1",4,7,4,"BSS-26061741000111",82,6,0,25,0,1,33],["8ZVK6YRZ5PMP",4,13,2,"BSS-26032241000634",123,3,0,47,0,1,33],["8ZVJ8R8JV8JL",4,9,0,"26082801000029",66,0,1,6,-1,2,33],["8ZVJ86QCVHTT",4,0,1,"251400003690",0,6,1,3,0,1,33],["8ZVBD9LP2TQ9",4,3,3,"BSS-26070641000183",122,6,0,22,0,1,33],["8ZVBD7Q9THQ9",4,3,3,"BSS-26081041024122",122,6,0,22,0,1,33],["8ZVBD6IALUKH",4,3,3,"BSS-254941001550",123,6,0,22,0,1,33],["8ZVBD59JUIGX",4,3,3,"BSS-254441000076",83,6,0,22,0,1,33],["8ZV9286G8K5D",4,16,0,"BSS-26063041022959",72,0,0,38,-1,0,33],["8ZV6T7UVUC5D",4,13,4,"BSS-254341000184",123,6,0,15,-1,2,33],["8ZV6T6MP7T35",4,2,0,"BSS-26031641021767",123,6,0,26,0,1,33],["8ZV6RGKOY70H",4,11,3,"BSS-26051641020115",99,6,0,22,0,1,33],["8ZV5NVGJFLZ5",4,2,0,"253001005001",13,6,1,52,-1,2,33],["8ZV507HEP3I9",4,15,1,"243902000925",113,7,1,16,-1,2,33],["8ZV258AXPERL",4,3,3,"BSS-254641000528",78,6,0,22,0,1,33],["8ZV257PKKOAP",4,3,3,"BSS-254641000262",72,6,0,22,0,1,33],["8ZV256G2F9J5",4,0,1,"BSS-26031641021123",90,6,0,56,0,1,33],["8ZUWZAZHKDTS",4,0,1,"252301000369",26,9,1,30,2,2,33],["8ZUV3026WKXT",4,3,3,"BSS-26071441000136",70,6,0,22,0,1,33],["8ZUURNZK5CSH",4,7,4,"253001005208",45,7,1,25,0,1,33],["8ZUM9UD7E8ZL",4,7,4,"253501001168",109,7,1,25,0,1,33],["8ZUM1VKM31FL",4,7,4,"26072001000069",128,4,1,25,0,1,33],["8ZUIS5AM7NCX",4,9,0,"BSS-26051641020070",4,9,0,29,2,1,33],["8ZUINKSA1341",4,3,3,"BSS-26063041024413",85,6,0,22,0,1,33],["8ZU8ZOQ3H5A9",4,11,3,"BSS-26060541000579",99,6,0,22,0,1,33],["8ZU5P0K89P8H",4,0,1,"BSS-26033041021180",123,6,0,1,0,1,33],["8ZU41A8VZTOG",4,13,4,"BSS-254741000016",0,9,0,44,2,0,33],["8ZTU4UAJXDZ5",4,7,4,"245301000005",110,7,1,25,0,1,33],["8ZTS5JUWLDKX",4,7,4,"243200001376",15,4,1,25,0,1,33],["8ZTRN9PV79Q9",4,11,3,"BSS-26060541000542",99,6,0,22,0,1,33],["8ZTRN110X2PS",4,9,0,"BSS-254941001829",19,6,0,6,-1,2,33],["8ZTQTGQKYFPD",4,7,4,"252631002305",125,4,1,25,0,1,33],["8ZTKWN4I7Z7L",4,7,4,"BSS-26011641000067",90,6,0,25,-1,0,33],["8ZTKWMHTN669",4,11,3,"BSS-26060541000143",93,6,0,22,0,1,33],["8ZTKWF8SR5DT",4,13,2,"BSS-26032241000144",80,6,0,55,0,1,33],["8ZTD4VKMSOAP",4,12,3,"BSS-26011541000373",72,6,0,22,0,1,33],["8ZT4NSNOYNLT",4,12,3,"BSS-26072141000781",120,6,0,22,0,1,32],["8ZT4NQV6L24H",4,3,1,"BSS-26020141020375",123,6,0,16,0,1,32],["8ZT4NNSVZNCX",4,12,3,"BSS-26033041020107",72,6,0,22,0,1,32],["8ZT4M1ML4EM9",4,0,1,"BSS-26063041023410",78,6,0,1,0,1,32],["8ZT4LZPFIF41",4,11,3,"BSS-255241022436",101,6,0,22,0,1,32],["8ZT357EMAJNL",4,12,3,"BSS-255141001613",0,6,0,22,0,1,32],["8ZT29DUL6C5D",4,12,3,"BSS-26013041000699",70,6,0,22,0,1,32],["8ZSZ86I7ASXT",4,11,3,"BSS-255241022435",99,6,0,22,0,1,32],["8ZSZ5UP9CX6P",4,11,3,"BSS-26060541000798",127,6,0,22,0,1,32],["8ZSZ51HBMAYP",4,3,1,"BSS-254641022689",123,6,0,16,0,1,32],["8ZSZ2DK2KJ5T",4,3,1,"BSS-26011641000533",118,6,0,16,0,1,32],["8ZSZ2CCFRKLD",4,7,4,"BSS-26031641024054",72,6,0,25,0,1,32],["8ZSSIAFSX88X",4,10,3,"BSS-26031641000494",13,6,0,22,0,1,32],["8ZSSI7IPP0JL",4,3,1,"BSS-26012341000186",77,6,0,16,0,1,32],["8ZSSI5OTDG5D",4,3,3,"BSS-255241001744",72,6,0,22,0,1,32],["8ZSQ6T51TAM9",4,3,3,"BSS-26072341025093",120,6,0,22,0,1,32],["8ZSOVDQEW9VL",4,11,3,"BSS-26031641024243",72,6,0,22,0,1,32],["8ZSN7PJ3J56P",4,11,3,"BSS-254841001320",30,6,0,22,-1,2,32],["8ZSMX31ZTDDT",4,2,0,"BSS-26030941000087",80,6,0,26,0,1,32],["8ZSLN4F33IM9",4,16,0,"BSS-255041000325",0,6,0,51,0,1,32],["8ZSLEB2OZQBL",4,7,4,"BSS-254641022745",30,6,0,25,0,1,32],["8ZSLDEKWJKSH",4,12,3,"BSS-26033041020695",83,6,0,22,0,1,32],["8ZSL4N22COAP",4,13,2,"253001004629",45,7,1,55,-1,2,32],["8ZSIVFECOZY9",4,13,4,"BSS-260141001182",70,6,0,15,-1,2,32],["8ZSI9982AYO1",4,16,2,"BSS-26020141022801",73,6,0,27,0,1,32],["8ZSE737D4S1T",4,14,1,"BSS-26063041021096",117,0,0,14,0,1,32],["8ZSE71CHUMTD",4,0,1,"BSS-254941000022",4,6,0,11,0,1,32],["8ZSE6AVVZUGX",4,3,3,"BSS-26090941000223",13,6,0,22,0,1,32],["8ZSE65URUVWG",4,3,1,"BSS-255241003060",83,3,0,16,-1,0,32],["8ZSDPZXIIEIO",4,9,0,"BSS-26063041022372",13,4,0,29,0,1,32],["8ZSDPY1BPDKW",4,0,1,"BSS-254941000485",79,6,0,1,0,1,32],["8ZSDPVD4464H",4,7,4,"BSS-254941001809",98,6,0,25,0,1,32],["8ZSDPS4KXIIP",4,14,1,"BSS-26062341000125",117,0,0,14,-1,0,32],["8ZSDPLF4622P",4,3,1,"BSS-26013041000688",77,6,0,16,0,1,32],["8ZSD7SCNSKXT",4,7,4,"244500005754",125,4,1,25,0,1,32],["8ZSBN465FGU9",4,0,1,"BSS-260141003071",0,6,0,56,0,1,32],["8ZSB9YXOVG8X",4,12,3,"BSS-255241000198",0,6,0,22,0,1,32],["8ZSAJ2PMTVR5",4,12,3,"BSS-255241021177",30,6,0,22,0,1,32],["8ZS9DHZF162P",4,3,3,"BSS-254441000138",123,6,0,22,0,1,32],["8ZS9DEU54XKX",4,12,3,"BSS-26063041020264",122,6,0,22,0,1,32],["8ZS9D9SYKVSX",4,3,3,"BSS-26090541000884",122,6,0,22,0,1,32],["8ZS9D985FC3L",4,12,3,"BSS-26063041020691",122,6,0,22,0,1,32],["8ZS9D4YX2RCX",4,3,1,"BSS-254841001150",123,6,0,16,0,1,32],["8ZS9D1RZBRPD",4,12,3,"BSS-26063041020935",122,6,0,22,0,1,32],["8ZS8L8RIORNL",4,9,0,"241901000060",0,0,1,4,0,1,32],["8ZS6Q4YUEW3L",4,7,4,"BSS-254641000630",123,6,0,25,0,1,32],["8ZS6Q3N9CIYP",4,3,3,"BSS-26031441000055",123,6,0,22,0,1,32],["8ZS6PZYA94AP",4,3,1,"BSS-26012341000681",123,6,0,16,0,1,32],["8ZS690V8F94X",4,2,0,"252501000237",57,6,1,52,0,1,32],["8ZS5GV0DKWSH",4,3,1,"BSS-255241021575",70,6,0,16,0,1,32],["8ZS5GSQDZPC1",4,7,4,"BSS-26080241000379",13,6,0,25,0,1,32],["8ZS5GS1HFC3L",4,11,3,"BSS-26030541000200",80,6,0,22,0,1,32],["8ZS4BPSHNYM9",4,0,1,"BSS-254641000384",100,6,0,1,0,1,32],["8ZS4BK6WXR7L",4,14,4,"BSS-26033041020957",123,6,0,19,0,1,32],["8ZS4BB42598H",4,0,1,"BSS-26062241001414",117,6,0,28,-1,0,32],["8ZS4AU69IFI9",4,7,4,"BSS-26080241001805",80,6,0,25,0,1,32],["8ZS31G8A0GZL",4,3,1,"BSS-26031441000250",119,6,0,16,0,1,32],["8ZS0X6KGYEWW",4,7,4,"243200001440",125,6,1,25,0,1,32],["8ZRZ4DW1MK1T",4,3,3,"BSS-255041001293",123,6,0,22,0,1,32],["8ZRZ44FGGYRL",4,13,2,"BSS-255241020119",123,6,0,55,-1,2,32],["8ZRYLM2FJ6RL",4,13,4,"243402000011",62,7,1,44,0,1,32],["8ZRYA37WOV7L",4,9,0,"244500007564",0,3,1,4,0,1,32],["8ZRWUOJ9XY4H",4,12,3,"BSS-26031641021224",72,6,0,22,0,1,32],["8ZRQG2S6H341",4,7,4,"253000005791",125,4,1,25,0,1,32],["8ZRPOU13OPVL",4,3,3,"BSS-255241020474",123,3,0,22,0,1,32],["8ZRPORCJOTTT",4,3,3,"BSS-26063041021168",122,6,0,22,0,1,32],["8ZRPOO5LV11D",4,11,3,"BSS-255241022346",123,6,0,22,0,1,32],["8ZRPOKCTCE81",4,3,1,"BSS-26012341000250",13,6,0,16,0,1,32],["8ZRPNCCU8CN5",4,7,4,"BSS-26012741000049",80,6,0,25,0,1,32],["8ZRLQZ8QXHC1",4,12,3,"BSS-255241000198",0,6,0,22,0,1,32],["8ZRLK7ZEWS1T",4,3,3,"BSS-254441000649",123,7,0,3,0,1,32],["8ZRLK54R30G1",4,10,3,"BSS-255141001995",100,3,0,22,-1,0,32],["8ZRLJXE3TYPT",4,3,3,"BSS-255141001745",123,6,0,22,0,1,32],["8ZRLJV6M2AKH",4,11,3,"BSS-26031641024081",123,6,0,22,0,1,32],["8ZRLJUGVLYBL",4,11,3,"BSS-26012341000627",123,7,0,22,0,1,32],["8ZRLJOHCVCAP",4,11,3,"BSS-26033041020988",80,6,0,22,0,1,32],["8ZRLJJYTZ6DD",4,13,4,"BSS-26061641020789",77,6,0,45,-1,2,32],["8ZRLIN15R2TD",4,12,3,"BSS-26011541000076",72,6,0,22,0,1,32],["8ZRLI6T0ZVUP",4,10,3,"BSS-26072941000091",80,3,0,22,-1,0,32],["8ZRKTOI2N4E9",4,2,0,"251400006137",0,7,1,52,0,1,32],["8ZRGTRG7HFK1",4,1,2,"242601000220",125,9,1,41,2,0,32],["8ZREFAO55RLT",4,3,3,"BSS-26091141001355",0,6,0,22,0,1,32],["8ZRDOVQS854X",4,0,2,"243200002891",0,7,1,53,0,1,32],["8ZRD227FG3CX",4,11,3,"BSS-26012341000562",72,6,0,22,0,1,32],["8ZRD1VRBVQPT",4,0,1,"BSS-26020141022501",83,6,0,5,0,1,32],["8ZRD1V3LRNCX",4,11,3,"BSS-26011541000042",72,6,0,22,0,1,32],["8ZRD1UE0B3SX",4,3,1,"BSS-254941000959",100,6,0,36,0,1,32],["8ZRD1T4S83K1",4,11,3,"BSS-26031641024455",123,6,0,22,0,1,32],["8ZRD1R7WIWAP",4,0,1,"BSS-254641022261",80,6,0,1,0,1,32],["8ZR6AMHGLB7L",4,9,0,"BSS-255041002235",30,9,0,29,2,1,32],["8ZR4M4Q4Z85D",4,3,3,"BSS-26063041022728",4,6,0,22,0,1,32],["8ZR208VUYSQP",4,7,4,"253001005136",45,4,1,25,0,1,32],["8ZQXP1TXD535",4,0,1,"BSS-254941002021",30,6,0,1,0,1,32],["8ZQWGQ8QW5XD",4,7,4,"250301000056",59,4,1,25,0,1,32],["8ZQSNUHBZWU9",4,11,3,"BSS-26033041020545",123,6,0,22,0,1,32],["8ZQM2M18HHQ9",4,3,3,"BSS-26063041023354",117,3,0,22,-1,0,32],["8ZQM2JMXZRPD",4,0,1,"BSS-254941000099",119,6,0,1,0,1,32],["8ZQILCS7NEGW",4,9,0,"252601000071",103,4,1,6,0,1,32],["8ZQ1MF923KE9",4,2,0,"BSS-254641025164",80,6,0,26,0,1,32],["8ZQ1L459J5KX",4,0,2,"BSS-255141001685",11,6,0,53,0,1,32],["8ZPXOHA1FBB5",4,7,4,"252501000851",69,4,1,25,0,1,32],["8ZPVFZ7DEM0X",4,14,4,"251901000101",113,7,1,2,0,1,32],["8ZPU3T42YKU9",4,12,3,"252731000701",42,7,1,22,0,1,32],["8ZPPN8LXLTZ5",4,9,0,"252731000990",1,4,1,6,0,1,32],["8ZPNK1EQRK01",4,8,3,"BSS-255041002238",123,6,0,22,0,1,32],["8ZPNJWY37U9T",4,10,3,"BSS-26031441000017",77,0,0,22,-1,0,32],["8ZPMYWA0L79D",4,8,3,"252301000225",115,4,1,22,0,1,31],["8ZPMM2HSUQ69",4,7,4,"252731001805",125,4,1,25,0,1,31],["8ZPMLMFHV08X",4,7,4,"252731002659",125,4,1,25,0,1,31],["8ZPMKW63PNUP",4,7,4,"251231000045",125,4,1,25,0,1,31],["8ZPGB7AJHHXD",4,13,2,"BSS-255341000183",83,6,0,47,-1,0,31],["8ZPGAE6P2W3L",4,11,3,"BSS-26060541000534",99,6,0,22,0,1,31],["8ZPFGESHN669",4,13,4,"BSS-255141021041",70,6,0,15,0,1,31],["8ZPELH011HJ5",4,10,3,"BSS-26031641021385",83,6,0,22,0,1,31],["8ZPELDWMNBI9",4,3,1,"BSS-26020141020483",123,3,0,16,-1,0,31],["8ZPEL8XVC3K1",4,7,4,"BSS-254441000526",119,6,0,25,0,1,31],["8ZPEL89GBTVL",4,3,3,"BSS-26062341000574",120,6,0,22,0,1,31],["8ZPE1NGUPK3L",4,11,3,"BSS-26071641000113",70,6,0,22,0,1,31],["8ZPC8NE4ML1D",4,3,1,"BSS-26020141023103",9,6,0,16,0,1,31],["8ZPC7OORWV0H",4,7,4,"BSS-254641023677",98,3,0,25,0,1,31],["8ZPC7LNDUXVL",4,11,3,"BSS-26051641020614",99,6,0,22,0,1,31],["8ZPC7GMC7VNL",4,3,1,"BSS-255141001028",72,6,0,16,0,1,31],["8ZPC71SFI03L",4,7,4,"BSS-255141002318",13,6,0,25,0,1,31],["8ZPC6RIHYJGH",4,3,3,"BSS-26090941000976",117,3,0,22,-1,0,31],["8ZPBV0MAW4CH",4,1,2,"BSS-255041002543",19,3,0,41,0,1,31],["8ZPBUWZW45C1",4,3,1,"BSS-254441000637",19,9,0,36,2,2,31],["8ZPBUUJV9RSX",4,3,1,"BSS-255241020104",123,3,0,16,0,1,31],["8ZP3LQ1USYKH",4,7,4,"243602000005",62,4,1,25,0,1,31],["8ZP2JEIHLA81",4,13,4,"BSS-26063041023915",30,6,0,45,0,1,31],["8ZP1DGU4QPKX",4,3,1,"BSS-26013141000246",0,6,0,36,0,1,31],["8ZP15HTCUADD",4,14,1,"BSS-255241003101",19,0,0,14,-1,2,31],["8ZP15FQUVB41",4,10,3,"BSS-26020141022234",80,6,0,22,0,1,31],["8ZP15DSNN85D",4,13,2,"BSS-26063041020176",72,6,0,47,0,1,31],["8ZP15A89D4AP",4,0,1,"BSS-26020141023607",123,4,0,1,0,1,31],["8ZOVQOBTQADC",4,3,3,"BSS-26063041021041",70,6,0,22,0,1,31],["8ZOUXSF50CG1",4,8,3,"BSS-26063041023885",72,3,0,22,0,1,31],["8ZOUXJ81YUIP",4,3,3,"BSS-26063041025867",13,6,0,22,0,1,31],["8ZOUUBEIYG3L",4,7,0,"251400000377",0,4,1,25,0,1,31],["8ZOUNQCCADQ9",4,0,1,"BSS-26020141022715",0,6,0,11,0,1,31],["8ZOUD2WMEGAP",4,11,3,"BSS-254841001285",0,6,0,22,0,1,31],["8ZOSES3HFN5T",4,7,4,"BSS-26072341022609",70,6,0,25,0,1,31],["8ZOSD8XJ5UDD",4,2,0,"250700000122",0,7,1,26,0,1,31],["8ZOS43FSEVPD",4,3,1,"BSS-26062241002206",11,6,0,16,0,1,31],["8ZORXY9QKDMP",4,7,4,"BSS-26080241000207",122,6,0,25,0,1,31],["8ZORXUZOD5A9",4,3,3,"BSS-26082041000002",117,0,0,22,-1,0,31],["8ZORXUDERQBL",4,13,2,"BSS-26063041021143",122,6,0,47,0,1,31],["8ZORF11YV4SH",4,8,3,"BSS-26031641020351",80,6,0,22,0,1,31],["8ZOREZSLSBUP",4,16,0,"BSS-26051641020733",80,0,0,38,-1,0,31],["8ZORDHBRHS75",4,7,4,"BSS-26020141022400",123,6,0,25,0,1,31],["8ZORDG1MSH6P",4,11,3,"BSS-254841000784",123,6,0,22,0,1,31],["8ZOP7TPUG8AP",4,11,3,"250700000526",37,6,1,22,0,1,31],["8ZONQ5NBVNK1",4,1,0,"244500001498",0,7,1,48,0,1,31],["8ZON728MBGU9",4,11,3,"BSS-255341000160",0,6,0,22,0,1,31],["8ZOLRZCKT7NL",4,7,4,"252331001615",125,4,1,25,0,1,31],["8ZOL0SC9YZ9D",4,11,3,"BSS-255241021216",70,6,0,22,0,1,31],["8ZOK0E727K75",4,13,4,"BSS-255041001462",123,6,0,32,0,1,31],["8ZOK07G2L5A9",4,14,1,"BSS-26061641020150",123,6,0,31,-1,2,31],["8ZOK04JTBPQ9",4,0,0,"BSS-255141002603",19,6,0,18,0,1,31],["8ZOJCXG9E329",4,3,1,"BSS-26031041000502",123,6,0,16,0,1,31],["8ZOJCV3MTXC1",4,0,0,"BSS-254941002016",80,6,0,18,0,1,31],["8ZOJCHIQPCZL",4,13,2,"BSS-254641024376",80,6,0,47,0,1,31],["8ZOI2HMBWWLD",4,7,4,"BSS-260141000808",75,6,0,25,0,1,31],["8ZOH18IBW0ZL",4,11,3,"BSS-26062541001010",73,6,0,22,0,1,31],["8ZOGG8M01Z41",4,12,3,"BSS-254741001289",70,6,0,22,0,1,31],["8ZOFZ5RCBDA9",4,7,4,"253001005208",0,4,1,25,0,1,31],["8ZOE0TQKP7UP",4,12,3,"BSS-254641023930",0,6,0,22,0,1,31],["8ZODIIP7MEWX",4,10,3,"BSS-255241003129",0,6,0,22,0,1,31],["8ZOCTD5A7NCX",4,10,3,"BSS-26020141022464",101,7,0,22,0,1,31],["8ZOBMCJQED4X",4,7,4,"BSS-254841000911",119,6,0,25,0,1,31],["8ZOBMBXOAN7L",4,0,1,"BSS-26020141022531",77,6,0,1,0,1,31],["8ZOBM758DSZL",4,10,3,"BSS-26082151000343",122,3,0,22,0,1,31],["8ZOBLZE65D6P",4,8,3,"BSS-26011641000590",123,6,0,22,0,1,31],["8ZOBLWZGO935",4,10,3,"BSS-26082151000067",80,6,0,22,0,1,31],["8ZOBLV5WWZK1",4,10,3,"BSS-26031641021635",72,3,0,22,0,1,31],["8ZOBLRZ1I9Z5",4,13,4,"BSS-26071341000403",122,6,0,45,0,1,31],["8ZO8R9OFDVK1",4,11,3,"244500007422",0,7,1,22,0,1,31],["8ZO877B4WNPD",4,10,3,"BSS-26020141022212",70,6,0,22,0,1,31],["8ZO6LBK9ANSX",4,3,1,"BSS-26020141023408",13,4,0,16,0,1,31],["8ZO6LABQ10QP",4,7,4,"BSS-26031641022197",73,6,0,25,0,1,31],["8ZO6L7S8BPXD",4,10,3,"BSS-26020141022251",123,6,0,22,0,1,31],["8ZO6L5VA1T6P",4,2,0,"BSS-26072341021879",122,6,0,52,-1,2,31],["8ZO6L3D67O5D",4,9,0,"BSS-254641001038",123,0,0,29,-1,2,31],["8ZO6HEMOJ85D",4,10,3,"BSS-26020141020960",123,6,0,22,0,1,31],["8ZO6HB1SRTVL",4,1,0,"BSS-254641023429",19,0,0,35,-1,2,31],["8ZO3RSNJT8N5",4,11,3,"BSS-26091141001401",0,6,0,22,0,1,31],["8ZO3RNYAOX6P",4,14,1,"BSS-254641022842",0,0,0,14,-1,0,31],["8ZO2MJZ2VSHT",4,3,3,"BSS-254441000448",100,3,0,3,0,1,31],["8ZNXDNUQM41T",4,16,0,"BSS-26031641021937",98,7,0,51,-1,2,31],["8ZNWHO3HKK5D",4,10,3,"BSS-254641000711",0,6,0,22,0,1,31],["8ZNVR3JSD1C1",4,3,3,"BSS-255041002013",80,6,0,22,0,1,31],["8ZNTEJGZ02KH",4,9,0,"252601000071",105,4,1,6,-1,2,31],["8ZNT7SCZ6QRL",4,0,1,"BSS-254641024322",80,6,0,12,0,1,31],["8ZNPFWD513B5",4,7,4,"251800002482",0,7,1,25,0,1,31],["8ZNKTM47R9J5",4,3,1,"BSS-26063041025009",0,6,0,36,0,1,31],["8ZNK3W735G5D",4,7,4,"251400007764",0,7,1,25,0,1,31],["8ZNK2E8ROLXD",4,7,4,"251700000475",0,7,1,25,0,1,31],["8ZN9CXY2GPOH",4,0,1,"BSS-254641000411",30,6,0,11,0,1,31],["8ZN7MBMHB9XD",4,3,3,"BSS-255241022555",30,6,0,22,0,1,31],["8ZN48YBIREGX",4,3,3,"BSS-260141000239",123,4,0,22,0,1,31],["8ZMNH50QQT4X",4,11,3,"252731003582",125,4,1,22,0,1,31],["8ZMJXGD2BGU9",4,0,1,"BSS-254641001117",98,0,0,56,-1,0,31],["8ZMJX41GXFCX",4,0,1,"BSS-254841000672",98,6,0,28,0,1,31],["8ZMAG4ZJEKU9",4,10,3,"BSS-254741000080",0,6,0,22,0,1,31],["8ZM6R2BVG9OH",4,8,3,"BSS-26020141021958",85,6,0,22,0,1,31],["8ZM6R1PBV9C1",4,11,3,"BSS-26051641020456",99,6,0,22,0,1,31],["8ZM33QBIEEPT",4,11,3,"BSS-255141000437",123,6,0,22,0,1,31],["8ZM2IAOY05XD",4,7,4,"BSS-254641001338",70,6,0,25,0,1,30],["8ZM1QBBUQJNL",4,3,3,"BSS-255141021643",0,6,0,22,0,1,30],["8ZM08N566FWH",4,11,3,"BSS-255241003343",78,6,0,22,0,1,30],["8ZM08HP2Q7SX",4,8,3,"BSS-254641000540",123,6,0,22,0,1,30],["8ZLZE3W5DKW1",4,16,0,"252301000188",113,6,1,51,-1,2,30],["8ZLV6MWUKQ9T",4,7,4,"BSS-26030241000296",123,6,0,25,0,1,30],["8ZLV6FCV7K01",4,3,1,"BSS-254841000150",123,0,0,16,-1,0,30],["8ZLV64IEKY69",4,7,4,"BSS-26081041020078",117,6,0,25,0,1,30],["8ZLV5ZK9TMGX",4,3,3,"BSS-26011541000333",123,6,0,22,0,1,30],["8ZLV5YC5M6M9",4,10,3,"BSS-254441000648",123,8,0,22,8,3,30],["8ZLV5XQ3FNK1",4,10,3,"BSS-26031041000575",100,6,0,22,-1,0,30],["8ZLPTH4CLVR5",4,0,1,"BSS-26020141020525",80,7,0,12,0,1,30],["8ZLPSZQGJSOX",4,7,4,"BSS-26031641020578",80,6,0,25,0,1,30],["8ZLPBR7L416P",4,8,3,"BSS-26063041027218",70,6,0,22,0,1,30],["8ZLOOQN6P3I9",4,13,4,"244702000240",104,6,1,44,0,1,30],["8ZLNDR1WK2YP",4,2,0,"242102000002",47,7,1,52,-1,2,30],["8ZLJXDPNOIRL",4,2,0,"BSS-26063041025914",122,6,0,26,-1,2,30],["8ZLJX4QTSXZ5",4,1,0,"BSS-26030541000267",77,0,0,54,-1,0,30],["8ZLJX41KR30H",4,7,4,"BSS-26031641020622",123,6,0,25,0,1,30],["8ZLITN86IUBL",4,3,3,"243902000889",62,4,1,3,0,1,30],["8ZLI6QJYTY4H",4,7,4,"243902001222",14,4,1,25,0,1,30],["8ZLGZ6BZNMDD",4,3,1,"BSS-254641024670",101,3,0,16,-1,0,30],["8ZLGY02G07WH",4,0,0,"BSS-254841001041",4,6,0,18,-1,2,30],["8ZLGXE40PQ0X",4,10,3,"BSS-26031641001134",100,6,0,22,0,1,30],["8ZLGEUPTD5VL",4,0,1,"BSS-26063041024516",117,6,0,1,0,1,30],["8ZLG5KRRH62P",4,11,3,"BSS-26031641024234",77,6,0,22,0,1,30],["8ZLG5JJS9IWX",4,14,1,"BSS-26020141023487",19,0,0,14,-1,2,30],["8ZLG5ENBIKN5",4,9,0,"BSS-26070641000063",122,4,0,29,0,1,30],["8ZLG5DGDREO1",4,0,1,"BSS-26020141023062",71,0,0,11,-1,0,30],["8ZLG5357CKXT",4,9,0,"BSS-26070641000094",122,4,0,29,0,1,30],["8ZLEBI1CJKSH",4,8,3,"BSS-255341000540",0,6,0,22,0,1,30],["8ZL92D7YF75T",4,3,1,"BSS-26031041000226",100,3,0,16,-1,0,30],["8ZL91Y0IOB29",4,1,0,"BSS-254641022667",123,4,0,48,0,1,30],["8ZL8HUSI0V7L",4,11,3,"BSS-26051641020647",70,6,0,22,0,1,30],["8ZL839LG31TT",4,7,4,"250301000051",62,4,1,25,0,1,30],["8ZL7H6OSR8JL",4,11,3,"251400000029",125,4,1,22,0,1,30],["8ZL67G7B9M9T",4,7,4,"252731002665",125,4,1,25,0,1,30],["8ZL3A0RNUJ9D",4,7,4,"242601000209",104,4,1,25,0,1,30],["8ZKYJKA1XNUP",4,2,0,"BSS-26031641020431",123,6,0,26,-1,2,30],["8ZKYJB9U1B0H",4,7,4,"BSS-254641000178",85,6,0,25,-1,0,30],["8ZKYJ9WL46PT",4,3,1,"BSS-254441000272",78,6,0,16,0,1,30],["8ZKXKKEJ3Z7L",4,13,4,"BSS-255141021426",70,6,0,15,-1,2,30],["8ZKXJA6FOD8H",4,10,3,"BSS-255141022115",0,6,0,22,0,1,30],["8ZKXIT9VZPQ9",4,10,3,"BSS-255141022115",0,6,0,22,0,1,30],["8ZKWQX1ZYTC1",4,13,4,"BSS-26071741001531",122,6,0,45,-1,2,30],["8ZKROJQM39C1",4,16,0,"252201000225",109,8,1,51,8,3,30],["8ZKQM41WDBLT",4,13,4,"BSS-254641025971",123,6,0,45,-1,2,30],["8ZKQ9AQC1AM9",4,16,0,"BSS-26031641021117",123,6,0,51,-1,2,30],["8ZKQ8ZYZS4CH",4,14,4,"BSS-26091541000196",82,6,0,19,0,1,30],["8ZKQ50YCZPJ5",4,11,3,"BSS-26061641020297",101,6,0,22,0,1,30],["8ZKQ0A65WUM9",4,11,3,"BSS-26031641021258",0,6,0,22,0,1,30],["8ZKPG8QDQ801",4,14,4,"252101000105",113,7,1,19,0,4,30],["8ZKNB97BY41T",4,7,4,"242601000039",125,7,1,25,0,1,30],["8ZKLTN3UHLA9",4,7,4,"251201000020",14,4,1,25,0,1,30],["8ZKLTMHPVZ0H",4,7,4,"251201000066",14,4,1,25,0,1,30],["8ZKKCMVXXQ81",4,11,3,"BSS-260141000245",0,6,0,22,0,1,30],["8ZKITEJ12WW1",4,2,2,"BSS-26012341000037",70,0,0,46,-1,0,30],["8ZKHB1P38TTT",4,3,1,"BSS-254841000239",13,6,0,16,0,1,30],["8ZKHAZTNZHTT",4,3,1,"BSS-255241022373",123,3,0,16,-1,2,30],["8ZKER3XDM48X",4,7,4,"253001001781",69,7,1,25,0,1,30],["8ZKCKD4Z29KX",4,11,3,"BSS-26031641024011",123,3,0,22,0,1,30],["8ZKCGK38JDOH",4,11,3,"BSS-26051641020083",99,6,0,22,0,1,30],["8ZKCGC94L0XT",4,11,3,"BSS-26051641020206",100,6,0,22,0,1,30],["8ZKA4WTB94W0",4,7,4,"241701000045",14,4,1,25,0,1,30],["8ZK8OEO26B5T",4,10,3,"BSS-254641000711",0,6,0,22,0,1,30],["8ZK8I21ABV29",4,7,4,"244002000099",22,7,1,25,-1,2,30],["8ZK79BU65PTT",4,16,0,"BSS-255041000582",70,6,0,51,0,1,30],["8ZK5HF9G701T",4,7,4,"251400008181",125,7,1,25,0,1,30],["8ZK3HOQVGZR5",4,7,4,"BSS-26031941000429",70,8,0,25,8,3,30],["8ZJW0IZYNZ7K",4,7,4,"252101000091",113,6,1,25,-1,0,30],["8ZJRZY7FQZ9D",4,9,0,"251601000121",54,4,1,6,-1,2,30],["8ZJOZ3OOJ3EO",4,2,0,"242201000033",47,6,1,23,-1,2,30],["8ZJFBB9LNAWX",4,11,3,"BSS-26051641020234",100,6,0,22,0,1,30],["8ZJE89IZRY0X",4,7,4,"BSS-26072341022415",122,6,0,25,0,1,30],["8ZJDDY0H5IWX",4,3,3,"BSS-255141022369",30,3,0,22,-1,0,30],["8ZIZGGQ3YCQP",4,10,3,"BSS-254641025765",98,6,0,22,0,1,30],["8ZIZ1BR2VM69",4,11,3,"BSS-255041001288",100,6,0,22,0,1,30],["8ZIYPFNSU5MP",4,0,1,"252901001489",45,6,1,12,0,1,30],["8ZIYJX3REG3L",4,10,3,"BSS-254741000080",0,6,0,22,0,1,30],["8ZIW9CU2YG3L",4,11,3,"BSS-26060541000321",99,6,0,22,0,1,30],["8ZIVVV5IOZK1",4,0,1,"252901001524",52,6,1,1,-1,2,30],["8ZITW1Y1ESCH",4,14,4,"BSS-255341000193",100,6,0,19,0,1,30],["8ZISSETYBGU9",4,7,4,"252331001884",125,4,1,25,0,1,30],["8ZILWMVX00LD",4,7,4,"BSS-26072341021848",97,6,0,25,0,1,30],["8ZILWM9AZX1D",4,2,0,"BSS-26012341000718",13,6,0,26,-1,2,30],["8ZILWIO7O0LD",4,11,3,"BSS-26060541000827",99,6,0,22,0,1,30],["8ZILWI1Y2LMP",4,11,3,"BSS-26060541000579",100,6,0,22,0,1,30],["8ZILW8WLGKCH",4,11,3,"BSS-255141000437",83,6,0,22,0,1,30],["8ZILVXZ318G1",4,3,3,"BSS-26022441000122",72,6,0,3,0,1,30],["8ZILVW3DSB29",4,10,3,"BSS-254641025636",87,6,0,22,0,1,30],["8ZILVT92G16P",4,7,4,"BSS-26061641020868",99,6,0,25,0,1,30],["8ZILR5OFL91D",4,2,0,"BSS-260141001527",70,6,0,26,-1,2,30],["8ZIFGNEEW0E9",4,11,3,"BSS-26051641020682",70,3,0,22,0,1,29],["8ZIF4GVV6IV4",4,11,3,"BSS-255141001823",72,6,0,22,0,1,29],["8ZIF4G8MJPXC",4,7,4,"BSS-260141001367",100,6,0,25,0,1,29],["8ZI9L0POHR7L",4,2,0,"242302000032",104,4,1,23,-1,2,29],["8ZI8WIKEWO3L",4,11,3,"BSS-26031641021068",83,6,0,22,0,1,29],["8ZI8W9W4LNUP",4,7,4,"BSS-26031441000063",99,6,0,25,0,1,29],["8ZI8HN0V15A9",4,16,2,"BSS-26063041022750",122,6,0,27,0,1,29],["8ZI7FPKFAGAP",4,3,1,"BSS-260141001666",70,6,0,16,0,1,29],["8ZI6NSN5APDT",4,9,0,"BSS-26042041020149",92,0,0,29,-1,2,29],["8ZI6NHMFX8G1",4,1,0,"BSS-26031441000510",123,8,0,54,8,3,29],["8ZI6N555RIM9",4,13,2,"BSS-26063041020163",13,6,0,47,0,1,29],["8ZI6MYA7SW01",4,2,0,"BSS-254941001452",123,6,0,23,-1,2,29],["8ZI6MQD6VZLT",4,1,2,"BSS-26020141020283",20,9,0,41,2,0,29],["8ZI6JTW0S075",4,0,1,"BSS-26020141023029",123,6,0,1,0,1,29],["8ZI4D4RYP14X",4,10,3,"BSS-254941000964",70,6,0,22,0,1,29],["8ZI09YMIECCH",4,3,1,"BSS-26011641000642",70,6,0,16,0,1,29],["8ZHYVNDVCMIP",4,9,0,"243902001139",113,4,1,6,0,1,29],["8ZHYGCGI562P",4,12,3,"BSS-26063041026660",70,6,0,22,0,1,29],["8ZHY78YCBTVL",4,0,1,"BSS-26063041022853",0,0,0,11,-1,0,29],["8ZHXNPL7M8LD",4,3,3,"BSS-254641025192",9,6,0,22,0,1,29],["8ZHU2CBCJVUP",4,7,4,"253601000694",0,7,1,25,0,1,29],["8ZHTXJG0Y5FL",4,10,3,"BSS-26020141022982",13,6,0,22,0,1,29],["8ZHTXECYW16P",4,7,4,"BSS-26081141000704",117,0,0,25,-1,0,29],["8ZHTXD4S9I4H",4,11,3,"BSS-26060541000253",99,6,0,22,0,1,29],["8ZHTXAKSXAM9",4,11,3,"BSS-26061641020251",99,6,0,22,0,1,29],["8ZHRWRDS3C3L",4,11,3,"BSS-254741001249",0,6,0,22,0,1,29],["8ZHQG2XFEGW1",4,7,4,"BSS-26072341022212",122,6,0,25,0,1,29],["8ZHQG2BN7J7K",4,3,3,"BSS-260241000439",100,6,0,3,0,1,29],["8ZHQDO2QZZEP",4,15,1,"252301000714",0,9,1,16,2,2,29],["8ZHPIFSXNP4X",4,15,1,"251901000066",113,4,1,17,0,1,29],["8ZHPD7KF7475",4,7,4,"26072001000151",61,7,1,25,0,1,29],["8ZHO8EZI7K75",4,7,4,"BSS-26072341022070",118,6,0,25,0,1,29],["8ZHO89WB5N9D",4,7,4,"BSS-26072341023706",122,6,0,25,0,1,29],["8ZHO7Q53N85D",4,10,3,"BSS-26032141000138",77,0,0,22,-1,0,29],["8ZHK3R12Q7SX",4,3,3,"BSS-254941000041",123,6,0,22,0,1,29],["8ZHK3PHSH4AP",4,7,4,"BSS-26071441000170",117,6,0,25,0,1,29],["8ZHK3MX1QU4H",4,11,3,"BSS-26060541001203",100,6,0,22,0,1,29],["8ZHK3LOSJLKX",4,12,3,"BSS-255041000030",98,4,0,22,0,1,29],["8ZHDWYAW0HDT",4,9,0,"243302000021",104,4,1,49,0,1,29],["8ZHDWRN39EDD",4,0,2,"BSS-254941000461",123,6,0,53,0,1,29],["8ZHDWR09OSN5",4,12,3,"BSS-255141002525",78,6,0,22,0,1,29],["8ZHDVKRMI2O1",4,7,4,"BSS-254341000194",100,6,0,25,-1,0,29],["8ZHDVCD4AR5T",4,3,3,"BSS-254641025725",77,6,0,58,0,1,29],["8ZHCO9GLXON5",4,13,2,"BSS-254841000022",13,0,0,43,-1,0,29],["8ZHC9CVJ5VY9",4,8,3,"BSS-255141001123",0,6,0,22,0,1,29],["8ZHC3GYAPJB5",4,10,3,"BSS-26063041020498",0,3,0,22,0,1,29],["8ZHA35DTSM4H",4,2,2,"244500007745",0,7,1,46,0,1,29],["8ZH9NVKJVOCH",4,11,3,"BSS-26031641020391",70,6,0,22,0,1,29],["8ZH9NG7UCHZ5",4,11,3,"BSS-26013041000109",78,6,0,22,0,1,29],["8ZH9MWQJRY0X",4,7,4,"BSS-254741000123",80,6,0,25,-1,0,29],["8ZH9MR15PBLT",4,3,3,"BSS-254841001187",80,6,0,22,0,1,29],["8ZH9MQ67VSAP",4,0,1,"BSS-254641000766",98,9,0,30,2,2,29],["8ZH9H4048EM9",4,11,3,"BSS-26060541000864",100,6,0,22,0,1,29],["8ZH9GZL4P2BL",4,7,4,"BSS-26080241001869",13,6,0,25,0,1,29],["8ZH9GX21WCG1",4,11,3,"BSS-255241022455",9,6,0,22,0,1,29],["8ZH6W1VGQPKX",4,7,4,"BSS-26011441000222",0,6,0,25,0,1,29],["8ZH58ANQD1Q9",4,3,3,"BSS-26011941000115",70,6,0,22,0,1,29],["8ZH0J8Y7277L",4,11,3,"251400001229",1,6,1,22,-1,0,29],["8ZGZN5ZG7NR5",4,15,1,"253601000779",33,9,1,36,2,0,29],["8ZGZCS83356P",4,3,1,"BSS-26070841000960",122,6,0,36,0,1,29],["8ZGY27DLJ01T",4,7,4,"BSS-26032241000829",0,6,0,25,0,1,29],["8ZGY19JBGZR5",4,7,4,"BSS-26012741000163",0,6,0,25,0,1,29],["8ZGXYW4BJOXT",4,7,4,"BSS-26032241000631",0,6,0,25,0,1,29],["8ZGQXHGTXZPD",4,0,0,"BSS-254941002015",30,6,0,18,0,1,29],["8ZGQAGOG9X4X",4,0,0,"BSS-254941001488",87,6,0,18,0,1,29],["8ZGQA9UW99FL",4,3,3,"BSS-26071641000423",117,0,0,22,0,1,29],["8ZGQA92GC2KH",4,0,2,"BSS-26070941000652",76,6,0,53,-1,2,29],["8ZGOI410C3CX",4,2,0,"BSS-254641000517",123,6,0,26,0,1,29],["8ZGHC5GJOKCH",4,5,0,"251800001447",0,6,1,0,0,1,29],["8ZG6BGZVTYPT",4,0,1,"BSS-255241000379",77,0,0,9,-1,0,29],["8ZG6BEDJQTQ9",4,3,1,"BSS-26063041024782",76,6,0,16,-1,2,29],["8ZG6BCOFNG1T",4,0,2,"BSS-26070941000648",76,6,0,53,-1,2,29],["8ZG3JYA6P7GH",4,7,4,"BSS-26033041020889",72,6,0,25,0,1,29],["8ZG3JVV9T7GH",4,7,4,"BSS-254441000550",9,6,0,25,0,1,29],["8ZFWU6VG5WJL",4,7,4,"252901000142",109,6,1,25,-1,0,29],["8ZFUK1ORKHDT",4,3,1,"BSS-26011641000034",21,6,0,16,0,1,29],["8ZFUJZAM5D6P",4,7,4,"BSS-26020141021010",20,6,0,25,-1,0,29],["8ZFSFNL50AV5",4,7,4,"251201000016",37,4,1,25,0,1,29],["8ZFK1SAG25FL",4,7,4,"BSS-26033041021122",72,6,0,25,0,1,29],["8ZFHRJZ41KW1",4,7,4,"251201000248",34,4,1,25,0,1,29],["8ZFHKMBMDON5",4,7,4,"251201000140",125,4,1,25,0,1,29],["8ZFHF4Z591C1",4,7,4,"BSS-26011641000346",70,6,0,25,0,1,29],["8ZFFDX1Y3QPT",4,7,4,"252631001606",125,7,1,25,0,1,29],["8ZFCHIFYAPZ5",4,3,3,"252631000179",125,0,1,22,-1,0,29],["8ZFCHED3UFB5",4,3,3,"252631000461",125,0,1,22,-1,0,29],["8ZFCHD6B08W1",4,3,3,"252731000021",125,0,1,22,-1,0,29],["8ZEZUYXLE329",4,7,4,"BSS-26031241000606",9,6,0,25,0,1,29],["8ZEZUU2IFHFL",4,9,0,"BSS-254641000924",123,0,0,29,-1,2,29],["8ZEYB74AI7EP",4,7,4,"BSS-26031641020172",72,6,0,25,0,1,29],["8ZEYB1PG05J5",4,7,4,"BSS-254441000530",80,6,0,25,0,1,29],["8ZEY4LTS94OX",4,7,4,"252201000311",0,7,1,25,0,1,29],["8ZEPD2RJFZEP",4,7,4,"BSS-26011541000080",72,6,0,25,0,1,28],["8ZELSSTFR0U9",4,7,4,"BSS-26031641020590",13,6,0,25,0,1,28],["8ZELSQ6C46WW",4,16,2,"BSS-26061241000449",122,6,0,27,0,1,28],["8ZEJHV10LB7L",4,3,3,"BSS-26090741000165",117,3,0,22,-1,0,28],["8ZEHWD5KITXD",4,7,4,"BSS-26022441000431",70,6,0,25,-1,0,28],["8ZEGML5P8SN5",4,10,3,"BSS-255141001659",72,6,0,22,0,1,28],["8ZEG24855LA9",4,16,0,"BSS-254441000516",98,6,0,51,-1,2,28],["8ZEFP6L1ZJ0H",4,7,4,"BSS-26011441000147",0,6,0,25,0,1,28],["8ZEEYHKMW0E9",4,13,4,"BSS-254341000073",123,5,0,15,-1,2,28],["8ZEEYGZ4RH8H",4,7,4,"BSS-260141001119",123,6,0,25,0,1,28],["8ZEEYBBEGSU9",4,7,4,"BSS-260141000962",123,6,0,25,0,1,28],["8ZEE2DLYF8QP",4,0,1,"252901001538",45,6,1,1,0,1,28],["8ZEE1BUDRMKH",4,10,3,"BSS-26031641021665",70,6,0,22,0,1,28],["8ZEB2DDPDJB5",4,15,1,"BSS-26020341000062",70,6,0,17,0,1,28],["8ZEAZ9IQ2J9D",4,3,1,"BSS-26012741000141",98,0,0,16,-1,0,28],["8ZE9OFENHQM9",4,2,0,"BSS-254941001587",77,6,0,26,-1,2,28],["8ZE7K5UBDEYP",4,7,4,"252101000003",0,7,1,25,0,1,28],["8ZE7ENJN203L",4,7,4,"252101000003",0,6,1,25,0,1,28],["8ZE64MXRSSU9",4,3,3,"BSS-26033041021148",72,4,0,22,0,1,28],["8ZE47ERRPF5T",4,7,4,"250301000137",104,7,1,25,0,1,28],["8ZE2IU062LMP",4,3,1,"BSS-254741000556",100,6,0,16,0,1,28],["8ZE16SEPJQWX",4,7,4,"252901000094",103,7,1,25,0,1,28],["8ZE04DU89QTD",4,14,1,"BSS-26070941000401",117,0,0,14,-1,0,28],["8ZDZZLMU9SSG",4,7,4,"252101000438",0,7,1,25,0,1,28],["8ZDY2A4Z7G1T",4,10,3,"BSS-255241020504",0,6,0,22,0,1,28],["8ZDVOV8DGIRL",4,7,4,"252501000462",17,4,1,25,0,1,28],["8ZDV5RY17XTT",4,16,0,"242601000126",125,0,1,51,-1,2,28],["8ZDUW1VSWYRL",4,7,4,"252601000073",0,7,1,25,0,1,28],["8ZDSI8E63669",4,13,4,"BSS-255141020429",123,6,0,44,-1,2,28],["8ZDSA9E0I7SX",4,7,4,"253701000844",61,4,1,25,0,1,28],["8ZDRHDD8G9HD",4,10,3,"BSS-26031441000098",80,6,0,22,0,1,28],["8ZDOLOLXGWZL",4,7,4,"250301000140",62,7,1,25,0,1,28],["8ZDOLLKBXATD",4,7,4,"251201000135",63,7,1,25,0,1,28],["8ZDMDEXTZTA9",4,3,3,"BSS-254941001363",80,6,0,22,0,1,28],["8ZDMBNF8XYBL",4,7,4,"252731000556",1,4,1,25,0,1,28],["8ZDL1H96LA0X",4,2,0,"BSS-26011541000273",13,6,0,26,-1,2,28],["8ZDL17LSY29T",4,7,4,"BSS-26033041020649",72,6,0,25,0,1,28],["8ZDL147S66TD",4,7,4,"BSS-26081351000213",122,6,0,25,0,1,28],["8ZDL10KW85XD",4,14,4,"BSS-26033041020776",13,6,0,19,0,1,28],["8ZDKZHTUM41T",4,7,4,"252731001983",1,4,1,25,0,1,28],["8ZDKXCN4AVWH",4,3,3,"BSS-26061641020215",4,6,0,22,-1,2,28],["8ZDJNAISRDA9",4,7,4,"252731000745",1,4,1,25,0,1,28],["8ZDHV8820IKH",4,7,4,"252731002532",1,4,1,25,0,1,28],["8ZDHOFDMTCSH",4,15,1,"241901000058",25,9,1,7,2,2,28],["8ZDENRWYRN5T",4,10,3,"BSS-26020141022165",70,3,0,22,0,1,28],["8ZDE0HT28KJL",4,7,4,"BSS-254341000019",123,6,0,25,0,1,28],["8ZDDXLMIFHFL",4,15,1,"244500007336",0,4,1,17,0,1,28],["8ZDDW5OQP88X",4,14,4,"BSS-26033041021171",83,6,0,19,0,1,28],["8ZDARZKMZP4X",4,3,1,"BSS-26011941000061",98,6,0,16,-1,0,28],["8ZDA2EJMSYKH",4,7,4,"250301000145",62,7,1,25,0,1,28],["8ZD8T6EIMLFL",4,7,4,"251400000184",0,7,1,25,0,1,28],["8ZD7SCBZO5C1",4,7,4,"251400004328",0,7,1,25,0,1,28],["8ZD7RB78IBR5",4,3,3,"BSS-254641024639",73,3,0,22,0,1,28],["8ZD7R47PQEBL",4,7,4,"BSS-254341000177",123,6,0,25,0,1,28],["8ZD6BKQ5IJGH",4,7,4,"243200002101",37,4,1,25,0,1,28],["8ZD2NYTXM6M9",4,0,2,"BSS-26062341000450",70,6,0,53,0,1,28],["8ZD0BX28P3WH",4,0,1,"BSS-260141000672",72,6,0,56,0,1,28],["8ZCTMLDGCCU9",4,9,0,"244500000316",0,4,1,6,0,1,28],["8ZCNKZEZW2KH",4,14,1,"244500006038",125,4,1,14,-1,2,28],["8ZCLLYC6V4SH",4,0,1,"BSS-254741000748",123,6,0,56,0,1,28],["8ZCLLVBWRL6P",4,3,3,"BSS-26063041021130",87,3,0,22,0,1,28],["8ZCLLQJEA1HC",4,1,2,"BSS-255141000263",21,6,0,41,-1,2,28],["8ZBUDEHBNZ0H",4,7,4,"251301000257",24,4,1,25,0,1,28],["8ZBNT13TDDS1",4,2,0,"BSS-255241000487",21,6,0,52,-1,2,28],["8ZBNS5N2NG8X",4,0,1,"BSS-255141001374",78,6,0,1,0,1,28],["8ZBJMGJBPUYO",4,9,0,"BSS-254941002002",0,4,0,6,0,1,28],["8ZBGVF1HE0OX",4,2,0,"BSS-26071541000087",82,6,0,26,-1,2,28],["8ZB6M7QELWXT",3,13,2,"BSS-26061641020914",77,0,0,47,-1,0,27],["8ZB3OVWQZEV5",3,10,3,"BSS-255241022467",71,6,0,22,0,1,27],["8ZB3C0DMB08X",3,1,4,"243902000563",113,4,1,34,-1,2,27],["8ZAZ8QHGHG5D",3,3,1,"BSS-254641024436",70,6,0,16,-1,0,27],["8ZARR95GG1KX",3,2,2,"BSS-26031641024558",80,6,0,46,0,1,27],["8ZARR7C8V18H",3,3,3,"BSS-26061941000106",117,3,0,22,0,1,27],["8ZARPA8CZR41",3,3,3,"BSS-26091141000251",4,6,0,22,-1,0,27],["8ZARP4ZTNNK1",3,0,2,"BSS-26031641024012",13,6,0,33,0,1,27],["8ZAOTMH9P1C0",3,3,1,"BSS-254441000415",30,6,0,36,0,1,27],["8ZAJP3DS2A69",3,13,2,"BSS-26031641020702",70,6,0,47,0,1,27],["8ZAJ51SZRQ4H",3,16,2,"BSS-26062341000887",122,6,0,27,0,1,27],["8ZAJ46XTO83L",3,3,3,"BSS-26011641000684",13,6,0,22,0,1,27],["8ZAIGGLAWO3L",3,3,1,"BSS-26070841000242",86,6,0,36,-1,0,27],["8ZAG684HGHZ4",3,3,3,"BSS-255141020900",70,6,0,3,0,1,27],["8ZADY9HFZZ7L",3,0,0,"242201000116",62,4,1,50,0,1,27],["8ZAALL8XRH1D",3,3,3,"BSS-255241022476",85,6,0,22,0,1,27],["8ZAAKXCDZ7Y9",3,10,3,"BSS-26013041000221",72,6,0,22,0,1,27],["8ZAAKQ53INSX",3,0,1,"BSS-260141000572",19,5,0,1,0,1,27],["8ZA99Q7QPOU9",3,3,3,"BSS-26091541000326",13,3,0,22,0,1,27],["8ZA99OX4UBY9",3,2,2,"BSS-26072341020010",72,6,0,46,0,1,27],["8ZA99E8U89HD",3,3,3,"BSS-254441000076",101,6,0,22,0,1,27],["8ZA8ES0NFUO1",3,3,3,"BSS-254641000511",0,6,0,22,0,1,27],["8ZA2BA4TW269",3,1,2,"252631000352",1,4,1,21,-1,2,27],["8ZA1K1WR3G8X",3,1,0,"BSS-26061241000316",117,9,0,48,2,0,27],["8ZA1JYWYPMGX",3,1,2,"BSS-255141002216",19,6,0,41,0,1,27],["8ZA1JX3TMIGX",3,2,0,"BSS-255141020678",77,6,0,26,0,1,27],["8ZA1FVJPD88X",3,2,0,"BSS-26072341020526",122,6,0,26,-1,2,27],["8ZA1FIZAR9Q9",3,0,1,"BSS-26062341001096",122,6,0,12,0,1,27],["8ZA1FH7TU5FK",3,2,0,"BSS-255141020828",123,6,0,52,-1,2,27],["8ZA0CFA50PVL",3,11,3,"BSS-26033041020394",98,4,0,22,0,1,27],["8ZA0C1Z8HJB5",3,3,1,"BSS-26032141000190",73,6,0,36,0,1,27],["8ZA06JF4SCU9",3,3,3,"BSS-26063041025407",72,6,0,22,0,1,27],["8ZA06ITWEZNL",3,3,3,"BSS-260141000577",80,6,0,22,0,1,27],["8Z9WIJJ1DCZL",3,2,0,"26061101000110",49,4,1,26,-1,2,27],["8Z9VMFELY96P",3,7,4,"252731001154",1,4,1,25,0,1,27],["8Z9TFZNE6CQP",3,11,3,"BSS-26060541000377",0,6,0,22,0,1,27],["8Z9OTYYGCC1T",3,3,1,"BSS-26020141023104",123,6,0,16,0,1,27],["8Z9OTYCJ8ETD",3,7,4,"BSS-26062541000001",117,3,0,25,-1,0,27],["8Z9NF059D6O1",3,3,3,"BSS-26030541000274",100,6,0,22,0,1,27],["8Z9NEUKIIY9T",3,13,2,"BSS-26011941000233",80,6,0,47,0,1,27],["8Z9NETZCVWU9",3,9,4,"BSS-255341000417",80,4,0,39,0,1,27],["8Z9NEO4JPYWX",3,1,0,"BSS-26020141021886",80,0,0,54,-1,0,27],["8Z93QNJKOBGH",3,3,3,"BSS-255241000364",98,6,0,22,0,1,27],["8Z93HW4YYUBL",3,2,0,"243200003584",65,4,1,26,-1,2,27],["8Z8WDZRNNLKX",3,9,0,"PCVN0823090010",42,4,1,4,-1,2,27],["8Z8VVGISL81T",3,9,0,"BSS-26030941000363",77,6,0,29,-1,2,27],["8Z8VUYUA88OX",3,3,3,"BSS-26020141022161",19,6,0,22,0,1,27],["8Z8PMAMHL729",3,7,4,"253001005208",45,4,1,25,0,1,27],["8Z8IZDJ0R281",3,3,1,"BSS-255141001754",77,9,0,16,2,0,27],["8Z8IZBS1B8CH",3,0,1,"BSS-255241001778",19,6,0,11,0,1,27],["8Z8IZ5WVW83L",3,1,2,"BSS-255141000228",98,6,0,41,-1,2,27],["8Z8IYV5YE0HT",3,2,0,"BSS-255141001856",4,6,0,26,0,1,27],["8Z8IYE26X3WH",3,1,2,"BSS-254441000004",98,4,0,41,0,1,27],["8Z8IWRIIBVUP",3,3,1,"BSS-254841000083",13,6,0,16,0,1,27],["8Z8IWQBD30U9",3,3,3,"BSS-26031941000133",77,3,0,22,0,1,27],["8Z83U2M3PU69",3,3,1,"BSS-255141001671",77,9,0,16,2,0,27],["8Z83RURMTU69",3,3,1,"BSS-26020141023439",83,6,0,16,0,1,27],["8Z83RMDYLATD",3,11,3,"BSS-26060541000349",100,6,0,22,0,1,27],["8Z813H6K5AF5",3,7,4,"26052101000420",61,6,1,25,0,1,27],["8Z7SNR3WU801",3,16,0,"BSS-26031441000288",19,9,0,51,2,0,26],["8Z7PW5704HZ5",3,3,3,"BSS-26063041021220",70,6,0,22,0,1,26],["8Z7PJU1TVLKX",3,9,0,"241701000065",47,0,1,6,0,1,26],["8Z7P6063YSJL",3,7,4,"BSS-26020741000147",72,6,0,25,0,1,26],["8Z7OLGZY5JI9",3,16,0,"BSS-26071741000402",70,4,0,38,0,1,26],["8Z7ND2S86JGH",3,7,4,"BSS-255141000190",19,6,0,25,0,1,26],["8Z7ND09ZCLQ9",3,0,2,"BSS-254841000109",123,6,0,53,0,1,26],["8Z7NCZ0EGV7L",3,10,3,"BSS-26060541000908",99,6,0,22,0,1,26],["8Z7NCX65W8HT",3,0,1,"BSS-254841000084",71,6,0,56,0,1,26],["8Z7NC1BTHRSX",3,7,4,"BSS-254341000010",123,6,0,25,0,1,26],["8Z7NBX2IHOG0",3,16,2,"BSS-26061241000272",122,6,0,27,0,1,26],["8Z7LYUC3E48X",3,7,4,"251400008041",37,4,1,25,0,1,26],["8Z7JBOM7IM81",3,2,0,"242302000032",104,4,1,23,-1,2,26],["8Z7J7DKVMNLT",3,7,4,"252301000554",45,4,1,25,0,1,26],["8Z7IVMBI0POH",3,7,4,"243200000615",42,4,1,25,0,1,26],["8Z7C8R3XX79D",3,7,4,"BSS-254341000047",80,6,0,25,0,1,26],["8Z7C8KI832M9",3,16,2,"BSS-26062241000965",122,6,0,27,0,1,26],["8Z7BXGQ7M1HD",3,7,4,"251201000248",24,4,1,25,0,1,26],["8Z7AMS82BR41",3,9,4,"BSS-26011441000041",70,4,0,39,-1,2,26],["8Z793HVMPZ41",3,2,0,"BSS-254841000677",21,6,0,26,-1,2,26],["8Z78AWVZ0VSX",3,3,3,"BSS-254441000075",123,6,0,22,0,1,26],["8Z78AVK47COX",3,7,4,"BSS-26032241000832",123,6,0,25,0,1,26],["8Z78AUBS9SE9",3,14,1,"BSS-255241001464",4,0,0,31,-1,2,26],["8Z786AG9L0QP",3,2,0,"251601000192",54,7,1,26,-1,2,26],["8Z782HMIJP4X",3,7,4,"243200000877",15,4,1,25,0,1,26],["8Z76BN6TM3GH",3,13,4,"BSS-254341000086",123,6,0,15,-1,2,26],["8Z76BLXBP43L",3,8,3,"BSS-26090541000247",0,6,0,22,0,1,26],["8Z76BJHKRITD",3,7,4,"BSS-255141020967",9,6,0,25,0,1,26],["8Z751U6QQ8LD",3,1,2,"252231000012",1,4,1,57,-1,2,26],["8Z72P5Q9IFI9",3,16,2,"BSS-26031441000011",123,6,0,27,0,1,26],["8Z72P35DJX8H",3,3,1,"BSS-255241020889",123,6,0,16,0,1,26],["8Z72OJCS95HD",3,9,0,"BSS-254641000620",77,0,0,29,-1,0,26],["8Z700PQ4V9XD",3,3,1,"BSS-255141021234",80,6,0,16,0,1,26],["8Z6YI4E55T6P",3,3,3,"BSS-26091541000077",30,6,0,22,0,1,26],["8Z6SMAR9USCH",3,13,4,"BSS-254641001331",70,6,0,15,-1,0,26],["8Z6RMU2TCSG1",3,8,3,"BSS-26063041024575",122,6,0,22,0,1,26],["8Z6RMMLJAUIP",3,16,0,"BSS-26020241000047",21,9,0,51,2,2,26],["8Z6RMJHPUHA8",3,11,3,"BSS-26060541000282",91,6,0,22,0,1,26],["8Z6RMFR7TB0H",3,0,0,"BSS-254841001041",4,6,0,18,-1,2,26],["8Z6Q9DZOSOOX",3,7,4,"253001001774",125,7,1,25,0,1,26],["8Z6PPRGSPKHT",3,9,4,"252301000735",0,4,1,39,0,1,26],["8Z6O3O78SF7L",3,7,4,"243902000686",104,4,1,25,0,1,26],["8Z6N7K38CPHD",3,0,2,"241901000278",104,4,1,33,0,1,26],["8Z6MPARVIQ69",3,7,4,"251400000700",0,4,1,25,-1,2,26],["8Z6MLBGA95VL",3,3,1,"BSS-255241021688",79,6,0,16,0,1,26],["8Z6ML49TRDVL",3,16,0,"BSS-255241000590",13,3,0,51,-1,2,26],["8Z6ML2WARV29",3,3,3,"BSS-260241000182",123,6,0,22,-1,2,26],["8Z6I4EFVUXHD",3,1,4,"243902000563",113,4,1,34,-1,2,26],["8Z6EUC56F4SH",3,3,3,"BSS-254841001108",123,6,0,22,0,1,26],["8Z6EDOF1S3Y9",3,10,3,"251400007416",0,7,1,22,0,1,26],["8Z69DSK6OGLD",3,9,0,"252101000200",113,4,1,6,-1,2,26],["8Z68WFJ7KCN5",3,10,3,"BSS-26031241000523",123,6,0,22,0,1,26],["8Z68WCCJQ58G",3,13,4,"BSS-260141001182",123,6,0,15,-1,2,26],["8Z68UISCXK3L",3,13,4,"BSS-26020141022206",13,6,0,15,-1,2,26],["8Z68U7Y8SG01",3,10,3,"BSS-260141000852",78,6,0,22,0,1,26],["8Z68NS3RSXKX",3,13,4,"BSS-26031941000464",77,6,0,15,-1,2,26],["8Z6559NEYMF5",3,12,3,"BSS-255141001908",70,6,0,22,0,1,26],["8Z5XF00JK35T",3,15,1,"251900002056",0,4,1,16,-1,2,26],["8Z5UYCDVMDC1",3,7,4,"244500005986",0,4,1,25,0,1,26],["8Z5TOBW8XEKH",3,3,1,"BSS-26030741000257",73,3,0,16,-1,0,26],["8Z5SOMEPKZ5S",3,7,4,"251900001612",125,4,1,25,0,1,26],["8Z5H8TMBMPZ5",3,0,1,"BSS-254841000709",132,3,0,56,0,1,26],["8Z5H8HK10P35",3,0,1,"BSS-26032441000758",80,6,0,1,0,1,26],["8Z5H7VMPLRLT",3,3,3,"BSS-260141001147",73,6,0,3,0,1,26],["8Z5H7DZGFDVL",3,3,1,"BSS-26020341000072",73,6,0,16,-1,0,26],["8Z5H6VSD21A9",3,0,0,"BSS-26032641000170",77,6,0,18,0,1,26],["8Z5H6V6D7SAP",3,8,3,"BSS-26020241000113",80,6,0,22,0,1,26],["8Z5H6OTO8W01",3,3,1,"BSS-26020141020027",80,6,0,16,0,1,26],["8Z563U4JGNWH",3,12,3,"BSS-26071741001169",95,6,0,22,0,1,26],["8Z563SDA18N5",3,3,3,"BSS-254641024994",123,6,0,22,0,1,26],["8Z52AHSSDW5D",3,3,3,"BSS-255141020306",30,6,0,22,0,1,26],["8Z4UGFAZ9C01",3,0,1,"BSS-26020141020225",13,6,0,12,0,1,26],["8Z4UFW8XWTTT",3,3,1,"BSS-26030541000251",13,6,0,16,0,1,26],["8Z4UF9JJDFR5",3,3,3,"BSS-255141001661",0,0,0,22,-1,0,26],["8Z4LU3DCSPHD",3,2,0,"BSS-255041002503",123,6,0,52,-1,2,26],["8Z4LTXXVQRCX",3,13,4,"BSS-254741001200",123,6,0,15,0,1,26],["8Z4LTJF7Q22P",3,15,1,"BSS-255141020477",85,6,0,7,0,1,26],["8Z4LSX0R9RSW",3,8,3,"BSS-26071741000782",78,6,0,22,0,1,26],["8Z4LSVSNARCX",3,11,3,"BSS-26033041020091",72,6,0,22,0,1,26],["8Z48BL5W7VNL",3,3,3,"BSS-26031641024482",72,6,0,58,0,1,25],["8Z442PA37XFL",3,3,1,"BSS-26070841000654",13,6,0,36,0,1,25],["8Z3ZM956NTOH",3,10,3,"BSS-260241000363",72,6,0,22,-1,0,25],["8Z3Z5BXZ5HQ9",3,7,4,"243902000699",0,4,1,25,0,1,25],["8Z3WWGC5O45D",3,7,4,"243200003926",15,6,1,25,-1,0,25],["8Z3VEPUZT341",3,3,3,"BSS-254641024955",123,6,0,22,0,1,25],["8Z3VEONNAYGX",3,3,3,"BSS-26072341025010",13,6,0,22,0,1,25],["8Z3VELPSLUYP",3,3,1,"BSS-26063041021736",87,6,0,16,0,1,25],["8Z3VA1ZVYFWH",3,8,3,"BSS-26072141000748",70,6,0,22,0,1,25],["8Z3TM3RXR20X",3,14,4,"BSS-26030741000510",72,6,0,19,0,1,25],["8Z3TLW0O3QBL",3,3,3,"BSS-26072341024265",13,6,0,22,0,1,25],["8Z3TL6OZWAGX",3,3,3,"BSS-254841000991",123,6,0,22,0,1,25],["8Z3TJ9O8EFWH",3,3,1,"BSS-26061641020107",123,3,0,16,-1,0,25],["8Z3QJK3KIYO1",3,2,0,"BSS-26020141022102",123,6,0,26,-1,2,25],["8Z3PP3Q95YPT",3,3,1,"BSS-26061641020311",80,6,0,16,0,1,25],["8Z3PP194AEIP",3,3,1,"BSS-26032441000676",123,6,0,36,0,1,25],["8Z3P46QSU03L",3,9,0,"243902001448",62,4,1,49,-1,2,25],["8Z3OLBLVO1DT",3,0,2,"251301000216",62,6,1,33,0,1,25],["8Z3MNXBPLNNL",3,9,0,"241701000053",125,9,1,6,2,2,25],["8Z3KVXSDJRPD",3,7,4,"252201000292",0,7,1,25,0,1,25],["8Z3KJUBAJPXD",3,15,1,"BSS-254641023276",72,6,0,8,0,1,25],["8Z3DESZ6ONPD",3,7,4,"243902000688",131,4,1,25,0,1,25],["8Z3CNH4MOZK1",3,15,1,"253701000822",0,4,1,16,0,1,25],["8Z3BGECRKB29",3,13,2,"BSS-26032641000153",4,6,0,47,0,1,25],["8Z3BFRZD1CSH",3,8,3,"BSS-26020341000173",123,6,0,22,-1,2,25],["8Z3991FZ1HXD",3,7,4,"253801000216",0,7,1,25,0,1,25],["8Z395K26IVWH",3,9,0,"244500006543",0,4,1,4,0,1,25],["8Z390VEP3BWH",3,15,1,"243902000960",62,7,1,16,-1,2,25],["8Z38KSDMFKLD",3,0,1,"BSS-255141000318",123,6,0,28,0,1,25],["8Z3653KM9PMP",3,9,0,"BSS-254741000161",70,4,0,6,0,1,25],["8Z34UU0ODDZ5",3,14,1,"BSS-26063041020796",70,6,0,14,0,1,25],["8Z33FHOLX5OH",3,12,3,"BSS-255141000243",0,6,0,22,0,1,25],["8Z3367OTOIDD",3,2,0,"BSS-254841000707",13,6,0,26,-1,2,25],["8Z32OF1TXYWX",3,7,4,"BSS-26030941000309",0,6,0,25,0,1,25],["8Z32JWVRZOXT",3,16,2,"BSS-255241003488",0,6,0,27,0,1,25],["8Z32FQ9CWQV5",3,9,0,"BSS-254941002002",0,4,0,6,0,1,25],["8Z32BZ8GI329",3,7,4,"BSS-26011441000222",127,6,0,25,0,1,25],["8Z315L1RNMDD",3,3,3,"BSS-254841001135",70,6,0,22,-1,2,25],["8Z2YJQLICFLT",3,0,1,"252301000657",109,9,1,1,2,2,25],["8Z2XLENARVUP",3,12,3,"BSS-26033041020387",72,6,0,22,0,1,25],["8Z2XBI92JT35",3,3,3,"BSS-254841001334",123,6,0,22,0,1,25],["8Z2R1FO3N8XT",3,0,2,"252731000438",1,6,1,53,0,1,25],["8Z2Q7I88CLJ5",3,3,1,"BSS-254641000732",123,3,0,16,-1,0,25],["8Z2Q72J1BOXT",3,10,3,"BSS-26031641000396",77,0,0,22,-1,0,25],["8Z2Q6TRA5REP",3,2,0,"BSS-254741001070",123,6,0,26,-1,2,25],["8Z2LM1NEKXDT",3,9,0,"252301000762",109,4,1,29,0,1,25],["8Z2LK1DOU801",3,12,3,"BSS-255141000243",0,6,0,22,0,1,25],["8Z2FG8Z4OO3L",3,10,3,"BSS-26020141020064",123,6,0,22,0,1,25],["8Z2FFYHAS0LD",3,10,3,"BSS-26031641001123",80,0,0,22,-1,0,25],["8Z2F9SJHTOU9",3,7,4,"BSS-255141000135",123,6,0,25,0,1,25],["8Z2F9PUNRE9T",3,3,1,"BSS-255141022200",123,6,0,16,0,1,25],["8Z2F6RCGCQ9T",3,3,3,"BSS-26031441000620",77,6,0,22,0,1,25],["8Z2F36566VPD",3,3,1,"BSS-26020141023365",13,6,0,16,-1,2,25],["8Z2BGWR99W5D",3,7,4,"243200001757",39,4,1,25,0,1,25],["8Z2B36WIGXKX",3,7,4,"BSS-26020141021300",80,6,0,25,0,1,25],["8Z2B2YRX4O3L",3,9,0,"BSS-26033041021120",77,9,0,29,2,2,25],["8Z2AOT2PIIO1",3,3,1,"BSS-26031641000939",80,6,0,16,0,1,25],["8Z2AOQOWI329",3,2,2,"BSS-26031941000435",0,3,0,37,0,1,25],["8Z245CDSUZNL",3,0,1,"BSS-255141021805",30,6,0,30,0,1,25],["8Z1ZIDABMZGH",3,7,4,"250301000108",45,4,1,25,0,1,25],["8Z1XRUSHYRCX",3,11,3,"BSS-26031641021163",70,6,0,22,0,1,25],["8Z1KXU8TX0XT",3,3,3,"BSS-26063041021414",122,4,0,22,0,1,25],["8Z1KX46B2FWH",3,0,1,"BSS-254641001078",80,6,0,30,0,1,25],["8Z1KX3L7OVEP",3,3,3,"BSS-254641001069",80,6,0,58,0,1,25],["8Z1CJR6SQUBL",3,10,3,"243502000202",0,6,1,22,-1,2,25],["8Z19JYWQTVR5",3,3,1,"BSS-254441000078",80,6,0,16,0,1,25],["8Z19JYBQ6N0H",3,12,3,"BSS-254641024001",123,6,0,22,0,1,25],["8Z19JNLRVFNL",3,7,4,"BSS-26031641024045",90,6,0,25,-1,2,25],["8Z19H4XYJMRL",3,3,3,"BSS-255141020486",80,6,0,22,0,1,25],["8Z10KQM154OX",3,0,1,"BSS-254641022992",89,6,0,56,0,1,25],["8Z10KEMXEFPD",3,0,2,"BSS-26022841000330",4,5,0,53,0,1,25],["8Z10K81YSRGH",3,3,3,"BSS-254641001409",90,6,0,22,0,1,25],["8Z0PY3FXXN29",3,3,3,"BSS-260141000351",123,6,0,22,0,1,25],["8Z0OSGLN1IPT",3,8,3,"252731002288",125,6,1,22,0,1,25],["8Z0ONN7V162P",3,0,1,"BSS-26020141020192",4,6,0,1,-1,0,25],["8Z0ONAA07BWH",3,0,1,"BSS-26020141020342",4,6,0,1,0,1,25],["8Z0ON9HA4XDT",3,0,1,"BSS-26013041000628",4,6,0,1,-1,0,25],["8Z0ON8OFJKZL",3,0,1,"BSS-26020141020048",4,6,0,1,-1,0,25],["8Z0OLZC3WAGW",3,8,3,"BSS-26071341000309",0,6,0,22,0,1,25],["8Z0N64Q3GG01",3,0,0,"BSS-255241001696",30,6,0,18,0,1,24],["8Z0GZ149I7LT",3,7,4,"251700000002",0,4,1,25,0,1,24],["8Z0GA4WA92PT",3,13,2,"BSS-26061941000302",120,6,0,55,0,1,24],["8Z0G8LRZWU81",3,0,0,"BSS-26063041022905",117,6,0,18,0,1,24],["8Z0ERG6YZ5DT",3,9,0,"BSS-26071441000300",70,4,0,6,0,1,24],["8Z0BWHWOWSG1",3,7,4,"BSS-255041001031",80,6,0,25,-1,0,24],["8Z0B44HPMO01",3,13,4,"BSS-26031641020603",72,6,0,15,-1,2,24],["8Z08R9J3YLFL",3,7,4,"BSS-26031041000152",70,6,0,25,0,1,24],["8Z05792AE7LT",3,0,1,"BSS-26031641001058",70,6,0,1,0,1,24],["8Z0573UIRF9D",3,2,0,"BSS-254741000102",70,6,0,26,-1,2,24],["8Z056SBPE0OX",3,3,1,"BSS-254741000485",70,7,0,16,0,1,24],["8Z02P7LJDX4X",3,13,2,"BSS-26012341000374",70,6,0,55,-1,0,24],["8Z02GILUN94X",3,3,1,"BSS-26020141021504",70,6,0,16,-1,0,24],["8Z01WHWRKB29",3,11,3,"BSS-255141021936",123,6,0,22,0,1,24],["8Z01W4PTDC75",3,3,1,"BSS-26063041024497",18,6,0,16,0,1,24],["8Z01JFV6F01T",3,3,3,"BSS-26063041021635",70,6,0,22,0,1,24],["8Z01BQDP7TVL",3,13,4,"252501000475",37,7,1,15,-1,2,24],["8Z00ZZ41DV5T",3,7,4,"253701000920",125,6,1,25,0,1,24],["8Z005OLNY6F5",3,10,3,"243902000234",125,6,1,22,0,1,24],["8YZYHPWAY9S1",3,3,3,"BSS-26063041025041",117,6,0,22,0,1,24],["8YZXQ1PQICXT",3,2,0,"245301000137",59,3,1,52,-1,2,24],["8YZV9OKCYYO1",3,3,3,"253001000523",14,4,1,22,0,1,24],["8YZV91NBIB5T",3,3,3,"253001000528",14,4,1,22,0,1,24],["8YZPRCDB1REP",3,7,4,"251400006151",125,4,1,25,0,1,24],["8YZPPN8GQV41",3,12,3,"BSS-255141000243",0,4,0,22,0,1,24],["8YZPPI1VBX8H",3,7,4,"251400007154",125,4,1,25,0,1,24],["8YZPCU28DS75",3,7,4,"BSS-26031641020690",0,9,0,25,2,0,24],["8YZOU8TZPUYP",3,12,3,"BSS-26062341000760",70,6,0,22,0,1,24],["8YZM60D0SC1T",3,7,4,"251700000931",125,4,1,25,0,1,24],["8YZM0785TWQP",3,15,1,"252331000961",125,4,1,36,-1,2,24],["8YZJNOMC2YO1",3,7,4,"243302000003",62,4,1,25,0,1,24],["8YZJ6ZULQJ29",3,3,1,"BSS-26020141022674",80,6,0,16,0,1,24],["8YZJ1PJBGZR5",3,9,0,"BSS-254741000161",13,4,0,6,-1,2,24],["8YZIZVL4HC75",3,3,3,"BSS-26062241000845",118,6,0,22,0,1,24],["8YZIZTG1VOQP",3,11,3,"BSS-26062541000378",72,6,0,22,0,1,24],["8YZFJVL8I0OX",3,7,4,"251400002740",125,3,1,25,0,1,24],["8YZC7ZFO64G1",3,12,3,"BSS-26081041024419",0,6,0,22,0,1,24],["8YZBMQTIUVB5",3,0,1,"BSS-255241003249",92,0,0,1,0,1,24],["8YZ3URTYYWOX",3,3,1,"BSS-26063041025796",13,6,0,16,-1,0,24],["8YZ0A7AP1B7L",3,9,0,"251201000481",0,4,1,6,0,1,24],["8YYZDEB8HZ41",3,13,2,"252301000190",0,7,1,47,0,1,24],["8YYZ9L6L65TT",3,0,1,"244500001048",0,0,1,11,-1,0,24],["8YYXL6ORS4CH",3,9,0,"252731000990",1,4,1,6,-1,2,24],["8YYUQT75JQWX",3,11,3,"BSS-254641022216",80,6,0,22,0,1,24],["8YYUK2ZTQZNL",3,7,4,"251400008727",125,4,1,25,0,1,24],["8YYO86IH8ZR4",3,7,4,"251400007132",125,4,1,25,0,1,24],["8YYLZP7HLSE9",3,7,4,"252901000402",109,7,1,25,0,1,24],["8YYKZR1SY5FL",3,12,3,"BSS-254841000780",30,6,0,22,0,1,24],["8YYCIXLDJE9T",3,3,1,"BSS-254441000130",87,6,0,16,0,1,24],["8YYCIRGDISXT",3,11,3,"BSS-255241000304",80,6,0,22,0,1,24],["8YY9KW0ZL1XD",3,11,3,"BSS-26063041024655",70,6,0,22,0,1,24],["8YY0PQ4FO269",3,11,3,"BSS-26060541000250",80,6,0,22,0,1,24],["8YXS8SVPRMKH",3,3,1,"BSS-254641025270",80,6,0,16,-1,0,24],["8YXS80J9IHVL",3,13,4,"BSS-26071741001600",96,6,0,15,0,1,24],["8YXS7P7LTHQ9",3,7,4,"BSS-255141020150",80,6,0,25,0,1,24],["8YXNUWX7TFR5",3,14,1,"252101000468",45,4,1,31,0,1,24],["8YXJHZF7ETJ5",3,7,4,"253501000464",69,4,1,25,0,1,24],["8YXEQSN85LHD",3,0,1,"BSS-26062241001414",117,6,0,28,0,1,24],["8YXEQIIZP1Q9",3,3,3,"BSS-26091141002304",13,3,0,22,0,1,24],["8YXC1U4RTYPT",3,9,0,"253001004495",52,4,1,29,0,1,24],["8YX5O44WGXZ5",3,0,1,"BSS-255041000062",13,6,0,1,0,1,24],["8YX5O08WXCZL",3,9,0,"BSS-26032241000784",89,4,0,6,0,1,24],["8YX2W4QA14OX",3,0,1,"BSS-254741000153",70,6,0,56,0,1,23],["8YX073T986IP",3,7,4,"253001000158",0,4,1,25,0,4,23],["8YWTVTOR1IPT",3,11,3,"BSS-255241020386",9,6,0,22,0,1,23],["8YWTUSPJW075",3,12,3,"BSS-255041000101",73,6,0,22,0,1,23],["8YWT6AVIM1OH",3,3,1,"BSS-26012341000272",70,6,0,16,0,1,23],["8YWRIKM6R85D",3,7,4,"253701000769",61,4,1,25,0,1,23],["8YWP6G4TKNB5",3,13,4,"251931000094",125,7,1,44,-1,2,23],["8YWNSZQDZ37L",3,11,3,"BSS-26051641020583",80,6,0,22,0,1,23],["8YWNSFF27APT",3,2,0,"BSS-26071341000379",77,6,0,26,0,1,23],["8YWN7HXUTR0H",3,0,1,"252631001828",125,9,1,56,2,2,23],["8YWN74UDQ4U9",3,0,1,"262131000361",125,4,1,12,0,1,23],["8YWKG0SEWO3L",3,11,3,"BSS-26051641020197",0,6,0,22,0,1,23],["8YWK9UA0IX35",3,11,3,"BSS-26090941000214",0,6,0,22,0,1,23],["8YWHSX2VLAM9",3,2,0,"BSS-26072341000976",117,6,0,52,-1,2,23],["8YWH5PHMVJSX",3,7,4,"250301000078",45,4,1,25,0,1,23],["8YWDDKHIEGAP",3,11,3,"BSS-254641000598",80,6,0,22,0,1,23],["8YW8DJ5IJPXD",3,7,4,"253001000152",14,4,1,25,0,1,23],["8YW8DHS9S7WH",3,7,4,"253001000053",14,4,1,25,0,1,23],["8YW8DH656LMP",3,7,4,"252501001599",14,4,1,25,0,1,23],["8YW8DGKKBQPT",3,7,4,"253001000101",14,4,1,25,0,1,23],["8YW8DFXJHVCX",3,7,4,"253001000107",14,4,1,25,0,1,23],["8YW8DDWA8MWX",3,7,4,"253001000116",14,4,1,25,0,1,23],["8YW8DB7VE5TT",3,7,4,"253001000076",14,4,1,25,0,1,23],["8YW862VEDN29",3,14,4,"BSS-26062541000573",13,6,0,19,0,1,23],["8YW7Q3VPKOW0",3,3,1,"BSS-26063041020726",78,6,0,36,0,1,23],["8YW1G6G63NK1",3,3,1,"BSS-255141020410",73,6,0,16,0,1,23],["8YW1G5UL8SN5",3,3,3,"BSS-26061641020171",80,6,0,22,0,1,23],["8YW1G3D1DUDD",3,11,3,"BSS-26091141001442",11,6,0,22,0,1,23],["8YW0U0DJR01T",3,16,0,"BSS-255341000308",73,0,0,38,-1,0,23],["8YW0TON6NIM9",3,3,3,"BSS-26031641000649",123,3,0,22,0,1,23],["8YW0TK98C83L",3,3,3,"BSS-26022841000241",4,3,0,22,0,1,23],["8YW0TIZIP4AP",3,3,3,"BSS-26030541000289",77,3,0,22,0,1,23],["8YW0RSIQLXQ9",3,9,0,"243902000131",113,4,1,4,-1,2,23],["8YVZPT1J8WZL",3,7,4,"BSS-255041002062",0,6,0,25,0,1,23],["8YVZOEKZBNR5",3,7,4,"BSS-255041002070",0,6,0,25,0,1,23],["8YVZ2VTWCG01",3,7,4,"251900001612",125,6,1,25,-1,0,23],["8YVXJX1T1U69",3,3,3,"BSS-26030741000665",132,6,0,22,0,1,23],["8YVVQFD08R9D",3,3,1,"BSS-26063041023390",4,6,0,36,0,1,23],["8YVVMIDP1UYP",3,0,1,"BSS-26020141022277",0,6,0,1,0,1,23],["8YVVHIOTI9Z4",3,9,0,"251900001581",0,7,1,29,-1,2,23],["8YVS7UVOU39D",3,11,3,"BSS-254441000496",70,6,0,22,0,1,23],["8YVNVW5BBF29",3,1,0,"243200003021",0,4,1,48,-1,2,23],["8YVMCAYUAUPT",3,11,3,"BSS-26051641020725",70,6,0,22,0,1,23],["8YVJWNCP5TZ5",3,0,2,"244500007591",0,4,1,0,0,1,23],["8YVHINGA4Y69",3,11,3,"BSS-26071741000319",70,6,0,22,0,1,23],["8YVD2O5X5OG1",3,7,4,"243200001132",0,4,1,25,-1,2,23],["8YUZH3ZQ9JB5",3,13,2,"BSS-26063041020253",70,6,0,47,-1,0,23],["8YUT72NG0GLD",3,11,3,"BSS-254341000142",73,6,0,22,0,1,23],["8YUT2AF0K1DT",3,0,2,"251301000242",54,6,1,33,-1,2,23],["8YUQTWOJYB5T",3,7,4,"253801000245",33,4,1,25,-1,2,23],["8YUL9PD088AP",3,7,4,"BSS-254441000552",77,6,0,25,0,1,23],["8YUL9KFCPRLT",3,3,1,"BSS-254641000733",80,6,0,16,0,1,23],["8YUL9IL6ELTT",3,0,1,"BSS-254941001117",80,6,0,11,0,1,23],["8YUL83YL86IP",3,3,1,"BSS-254741000031",80,6,0,16,0,1,23],["8YUL82RDHF5T",3,3,1,"BSS-254941001680",80,6,0,16,0,1,23],["8YUHGQBJ7K01",3,7,4,"243200000808",42,4,1,25,0,1,23],["8YUEZQ98YVI9",3,3,3,"BSS-254941001373",73,3,0,22,-1,2,23],["8YUEZOIGSB9D",3,3,3,"BSS-254841000333",73,6,0,22,0,1,23],["8YUEZKFYQP6P",3,0,1,"BSS-260141000004",4,6,0,1,0,1,23],["8YUEPAX4ZRWH",3,11,3,"BSS-254941000785",73,6,0,22,0,1,23],["8YUEPABADR0H",3,11,3,"BSS-254841001249",73,4,0,22,0,1,23],["8YUC1THDI2V5",3,11,3,"BSS-255141001758",73,6,0,22,0,1,23],["8YUC1QHSDIPT",3,3,3,"BSS-254841001403",80,6,0,58,0,1,23],["8YUC1FYHK54X",3,7,4,"BSS-254941001044",87,4,0,25,0,1,23],["8YUC1DBQN8CH",3,3,3,"BSS-255141020817",9,6,0,22,0,1,23],["8YU2ASR03G1T",3,10,3,"253001005090",52,6,1,22,-1,2,23],["8YTYA9EI2BCX",3,7,4,"PCVN0823090002",42,4,1,25,0,1,23],["8YTXAEF9ZM69",3,7,4,"245301000005",110,1,1,25,0,4,23],["8YTWPV6M1LA9",3,11,3,"243902001366",0,7,1,22,0,1,23],["8YTWBYA4JY81",3,2,0,"BSS-254841000452",90,6,0,52,-1,2,23],["8YTRU7CJ7MDD",3,11,3,"BSS-26071741000642",70,6,0,22,0,1,23],["8YTPB74K2CJL",3,7,4,"BSS-26031641001034",70,6,0,25,0,1,23],["8YTM86F9ZM69",3,11,3,"BSS-26060541000603",70,6,0,22,0,1,23],["8YTLM5UMTON5",3,7,4,"BSS-26061741000111",82,6,0,25,0,1,23],["8YTK0FU909A9",3,7,4,"243902000606",113,7,1,25,0,1,23],["8YTJI2ENXMO1",3,7,4,"251400008078",125,7,1,25,0,1,23],["8YTFBXTWVKZL",3,7,4,"243200003868",0,7,1,25,0,1,22],["8YTF94W8L0XT",3,7,4,"252101000529",0,7,1,25,0,1,22],["8YTBZFI0HYBL",3,7,4,"PCVN0823090014",42,4,1,25,0,1,22],["8YTB0XBU016P",3,0,1,"BSS-26020141021149",73,6,0,1,-1,0,22],["8YTB0BEKUKN5",3,3,3,"BSS-255241000242",13,6,0,58,-1,2,22],["8YTB0ASSYVI9",3,3,1,"BSS-26062241000823",80,6,0,16,-1,0,22],["8YT9EOGHS6BL",3,3,1,"BSS-254941000438",80,6,0,16,0,1,22],["8YT7OFF4I681",3,11,3,"BSS-26062541000367",70,6,0,22,0,1,22],["8YT72V4F0SN5",3,0,1,"242401000021",104,4,1,30,0,1,22],["8YT6TXBI7H1D",3,3,3,"BSS-26063041022728",70,6,0,22,0,1,22],["8YT37MJN356P",3,7,4,"243200003699",15,4,1,25,0,1,22],["8YT2R19O4OAP",3,7,4,"245301000005",110,4,1,25,0,1,22],["8YT2GWLZZV9D",3,11,3,"BSS-26072141000646",53,6,0,22,0,1,22],["8YT2GW0K4T1D",3,7,4,"BSS-26070641000267",53,6,0,25,0,1,22],["8YT2GTEI6VPD",3,11,3,"BSS-26072141000645",53,6,0,22,0,1,22],["8YT1TZLUSFLT",3,11,3,"BSS-26060541000466",0,6,0,22,0,1,22],["8YT1GKS0M7LT",3,7,4,"BSS-26081041022243",70,6,0,25,0,1,22],["8YT1BL05XF5T",3,7,4,"251201000068",14,4,1,25,0,4,22],["8YT128DCBEV5",3,3,3,"BSS-26011441000102",70,6,0,22,0,1,22],["8YT0HYTO5JWH",3,0,1,"BSS-26063041023254",78,6,0,30,0,1,22],["8YT0HB4446WX",3,3,1,"BSS-26031641024338",13,6,0,16,0,1,22],["8YT04P1ZT729",3,3,3,"BSS-255341000164",30,6,0,22,0,1,22],["8YSZLAL4FO5D",3,7,4,"252101000222",0,4,1,25,7,4,22],["8YSY5NY53COX",3,7,4,"252501000628",22,4,1,25,0,1,22],["8YSXO9NVBJ0H",3,4,2,"253501000035",125,4,1,0,0,1,22],["8YSWOAU6EL1D",3,3,3,"BSS-26062341000485",121,6,0,22,0,1,22],["8YSWEZ23IGOX",3,9,0,"252601000242",110,4,1,6,0,1,22],["8YSWBBZO2VI9",3,0,1,"244500002352",0,6,1,30,0,1,22],["8YSU46C3XS75",3,11,3,"BSS-26061641020297",77,6,0,22,0,1,22],["8YSTSIQNYRR5",3,7,4,"253001000078",14,4,1,25,0,1,22],["8YSSY3588JCX",3,9,4,"BSS-26032141000068",80,4,0,39,0,1,22],["8YSSXXNJ9U69",3,0,2,"BSS-255141002622",13,7,0,53,0,1,22],["8YSSVLPSVCAP",3,3,3,"BSS-254741000138",123,6,0,22,0,1,22],["8YSSVL1SUGOX",3,9,0,"BSS-254641000606",89,4,0,6,0,1,22],["8YSSHTVOGU0X",3,11,3,"BSS-26071741001427",70,6,0,22,0,1,22],["8YSS11074M4H",3,7,4,"BSS-26032241000267",70,6,0,25,0,1,22],["8YSMMZ3ZVFNL",3,7,4,"252631001398",0,4,1,25,0,4,22],["8YSM9TWDD0CH",3,7,4,"251400008250",0,4,1,25,-1,2,22],["8YSM9F8A3DA9",3,7,4,"BSS-26033041020426",0,6,0,25,0,1,22],["8YSIPHXS44JL",3,7,4,"243200000659",125,7,1,25,0,1,22],["8YSIPHCC92BL",3,7,4,"243200001440",125,4,1,25,0,1,22],["8YSGC872T5OH",3,7,4,"252501000251",14,6,1,25,-1,0,22],["8YSG0M0H1B7L",3,11,3,"BSS-26031641000100",9,6,0,22,0,1,22],["8YSFI57KE801",3,7,4,"243200000717",125,7,1,25,0,1,22],["8YSCQXBS5B7L",3,9,4,"252001000152",45,4,1,40,0,1,22],["8YS460WXSFSX",3,7,4,"BSS-26030541000340",0,6,0,25,0,1,22],["8YS2XZGK58U9",3,7,4,"252231000058",125,7,1,25,0,1,22],["8YS2XUNP67EP",3,7,4,"252631000643",125,7,1,25,0,1,22],["8YS2XSWAIK1T",3,2,0,"251331000291",125,4,1,26,-1,2,22],["8YS2XOOVEKU9",3,7,4,"251231000061",125,7,1,25,0,1,22],["8YRUMF2M2135",3,11,3,"BSS-26031641021211",0,6,0,22,0,1,22],["8YRTBE2CSV0G",3,11,3,"BSS-26071441000157",70,6,0,22,0,1,22],["8YRSSW04N5KX",3,7,4,"BSS-255041001910",0,6,0,25,0,1,22],["8YRS8VFWIPZ5",3,0,1,"BSS-254641000315",3,6,0,1,0,1,22],["8YRS6J6QE7LT",3,11,3,"BSS-255241000125",78,6,0,22,0,1,22],["8YRQ0Z0ZDRLT",3,7,4,"BSS-26062541000150",70,6,0,25,0,1,22],["8YRMWRBB0HKX",3,7,4,"244500007244",0,7,1,25,0,1,22],["8YRLJAQ0464H",3,7,4,"252901001654",45,7,1,25,0,1,22],["8YRIYBPNK4QP",3,3,3,"BSS-255241022476",30,6,0,22,0,1,22],["8YRHMFJBRCOX",3,7,4,"251700000495",125,7,1,25,0,1,22],["8YRDXUGHKZ5T",3,10,3,"BSS-255241022055",123,6,0,22,0,1,22],["8YRAU1BABDOH",3,0,2,"BSS-260141000119",80,6,0,53,0,1,22],["8YRATQ9TJU2P",3,3,3,"BSS-260141000256",80,6,0,22,0,1,22],["8YRATOZOUJ29",3,2,0,"BSS-255141021499",21,3,0,26,-1,2,22],["8YRATNQ970N5",3,7,4,"BSS-254441000370",123,6,0,25,-1,0,22],["8YRATN387J0H",3,1,2,"BSS-255241000090",80,6,0,41,-1,2,22],["8YRATL6REWOX",3,2,2,"BSS-255141000205",77,9,0,46,2,0,22],["8YR4UQYA3XTT",3,15,1,"BSS-254641000084",87,9,0,7,2,0,22],["8YR4TUX7EIGX",3,3,1,"BSS-255141022636",9,6,0,36,-1,2,22],["8YR4TLNRGGSH",3,7,4,"BSS-255041002538",80,6,0,25,0,1,22],["8YR4S8XRR7Y9",3,3,3,"BSS-255241020341",80,6,0,22,0,1,22],["8YQTQTZJBOJL",3,3,3,"BSS-255141021754",73,6,0,3,0,1,22],["8YQQ9V0NIQYP",3,0,1,"BSS-254641024322",13,6,0,12,0,1,22],["8YQQ86RZLIIP",3,10,3,"BSS-254641000938",78,4,0,22,-1,2,22],["8YQQ864EK0ZL",3,3,3,"BSS-26061641020043",80,6,0,22,0,1,22],["8YQQ848KBAWX",3,11,3,"BSS-26051641020113",73,6,0,22,0,1,22],["8YQOXYDGR0N5",3,2,2,"BSS-26031941000672",4,3,0,37,0,1,22],["8YQOXXR4NPC1",3,3,3,"BSS-26060541000902",80,6,0,22,0,1,22],["8YQOXUM9QUWX",3,11,3,"BSS-255141021936",72,6,0,22,0,1,22],["8YQLSHVZWEF5",3,13,2,"BSS-26060841020529",13,6,0,55,0,1,22],["8YQLSG19M1VL",3,0,1,"BSS-26060541000955",13,6,0,1,-1,2,22],["8YQF8TQI0AO1",3,3,1,"BSS-26020141021509",78,6,0,16,0,1,22],["8YQ7T22HEYO1",3,7,4,"243200001220",0,7,1,25,0,1,22],["8YQ1YYZNKCN5",3,10,3,"BSS-26031641020510",70,6,0,22,0,1,22],["8YQ1SBDZ9SLD",3,7,4,"243502000244",113,6,1,25,0,1,22],["8YQ1QY01YRCX",3,0,2,"BSS-255241021351",70,6,0,53,0,1,22],["8YQ096P51PFL",3,7,4,"BSS-254641022745",30,6,0,25,-1,0,22],["8YPY4YWEUARK",3,7,4,"252101000384",0,4,1,25,0,1,21],["8YPY3LX4INLT",3,3,3,"BSS-255241022503",30,6,0,22,0,1,21],["8YPXN07W6IO1",3,7,4,"253701000923",125,6,1,25,-1,0,21],["8YPW475H0XS1",3,16,2,"BSS-26061941001146",87,6,0,27,0,1,21],["8YPW3F49JSHT",3,2,2,"BSS-260141001110",4,6,0,37,0,1,21],["8YPW37SO9IWW",3,3,3,"BSS-26063041022728",4,6,0,22,-1,2,21],["8YPW1Y7JEBCX",3,3,3,"BSS-255141021275",13,6,0,22,0,1,21],["8YPW0WL0YHA9",3,12,3,"BSS-26033041020098",123,6,0,22,0,1,21],["8YPVH2QC3EGX",3,7,4,"BSS-26071441000128",70,6,0,25,0,1,21],["8YPV3H7T0NI9",3,7,4,"252301000191",113,4,1,25,0,1,21],["8YPUYWLFX62P",3,2,2,"BSS-26060841020589",77,6,0,46,-1,2,21],["8YPSCCSSVW1T",3,11,3,"BSS-260627001227",70,6,0,22,0,1,21],["8YPNOPFGHXJ5",3,7,4,"BSS-26011641000346",70,6,0,25,-1,0,21],["8YPNO9UCQ875",3,2,2,"BSS-26062241001022",121,6,0,46,0,1,21],["8YPM1PUZI77L",3,7,4,"252501000779",24,4,1,25,0,1,21],["8YPKYH6QA680",3,10,3,"BSS-260241000478",0,6,0,22,0,1,21],["8YPJ5R9UENEO",3,12,3,"BSS-26062341000726",70,6,0,22,0,1,21],["8YPIO2BCFUGX",3,7,4,"BSS-26011641000328",0,6,0,25,0,1,21],["8YPIFOHZ6T4X",3,7,4,"BSS-26063041025057",70,6,0,25,0,1,21],["8YPIDV37EQDC",3,7,4,"BSS-26032241000832",0,6,0,25,0,1,21],["8YPI194M5BLT",3,16,0,"BSS-254941001256",80,6,0,38,0,1,21],["8YPI0WJSMS5D",3,3,3,"BSS-255141020718",4,3,0,22,-1,2,21],["8YPHG4B20MIP",3,12,3,"BSS-260141003026",70,6,0,22,0,1,21],["8YPGZ0HPORUP",3,13,4,"BSS-254641023296",70,6,0,44,-1,2,21],["8YPGQUUSW0SH",3,7,4,"BSS-254441000252",70,6,0,25,-1,0,21],["8YPFRVADM3GH",3,2,2,"BSS-26012341000327",70,6,0,46,0,1,21],["8YPF18885R0H",3,0,2,"251301000176",14,4,1,33,0,1,21],["8YPED1P10269",3,14,4,"BSS-255341000193",78,6,0,19,-1,2,21],["8YPDC5HS5VR5",3,0,1,"252501000857",0,4,1,1,-1,2,21],["8YPCINM1LJPD",3,10,3,"BSS-26031241000636",70,6,0,22,-1,0,21],["8YPCAK337N5T",3,11,3,"BSS-254641022715",72,6,0,22,-1,2,21],["8YPBEDV6PCZL",3,10,3,"BSS-26012741000124",70,6,0,22,0,1,21],["8YPAFK6J8PVL",3,0,1,"BSS-26063041024930",117,0,0,12,-1,2,21],["8YPADHAOTREP",3,11,3,"BSS-26020141020141",0,6,0,22,0,1,21],["8YPA9PH530U9",3,12,3,"BSS-26030541000017",70,6,0,22,-1,2,21],["8YPA0SU7APS1",3,7,4,"251400008041",37,6,1,25,0,1,21],["8YP8SNYK0A9T",3,10,3,"252201000338",115,6,1,22,-1,2,21],["8YP8I6IHRYF5",3,9,0,"244500007289",0,4,1,6,0,1,21],["8YP8EA1PBYF5",3,1,2,"BSS-255241000037",118,6,0,41,0,1,21],["8YP8E5MDDXJ5",3,1,0,"BSS-254841000404",80,3,0,54,0,1,21],["8YP8E34GYOE9",3,1,2,"BSS-254841001113",123,6,0,41,-1,0,21],["8YP8E1062C5D",3,10,3,"BSS-26020141020118",9,6,0,22,-1,2,21],["8YP8DXCDI0HT",3,7,4,"BSS-255141020967",80,6,0,25,0,1,21],["8YP8CN4HMWOX",3,0,1,"BSS-254941001394",80,6,0,1,0,1,21],["8YP7SJDY8KJL",3,10,3,"BSS-26012541000479",70,6,0,22,-1,0,21],["8YP7SFO7OA2P",3,11,3,"BSS-254641024620",70,6,0,22,0,1,21],["8YP7B3FO64G1",3,2,2,"241901000014",47,4,1,46,0,1,21],["8YP5DBKQW5XD",3,11,3,"BSS-26063041024136",0,6,0,22,0,1,21],["8YP4MUWTKWSH",3,10,3,"BSS-26012341000657",70,6,0,22,0,1,21],["8YP4C8B4Z11D",3,3,3,"252501000768",115,4,1,22,-1,2,21],["8YP40DKMDEDD",3,11,3,"BSS-254841000784",72,6,0,22,0,1,21],["8YP3W1ZB28SH",3,10,3,"252231000190",1,6,1,22,-1,2,21],["8YP2SHJS1MGX",3,11,3,"BSS-26030241000209",70,6,0,22,-1,0,21],["8YP1NT1X8HKX",3,13,4,"251101000020",115,7,1,15,-1,2,21],["8YOZV42YEIO1",3,7,4,"252101000016",0,4,1,25,0,1,21],["8YOZF511X8U9",3,2,2,"BSS-26012341000037",70,6,0,46,0,1,21],["8YOZ4THLJSHT",3,7,4,"BSS-26081041022266",53,6,0,25,0,1,21],["8YOYBQMFIEBL",3,3,3,"BSS-26063041021871",0,6,0,22,0,1,21],["8YOYBP5I5UKH",3,11,3,"BSS-26062541000363",0,6,0,22,0,1,21],["8YOYBKD9QPDT",3,11,3,"BSS-26031641020160",0,6,0,22,0,1,21],["8YOYBIOKPIWX",3,11,3,"BSS-26051641020203",0,6,0,22,0,1,21],["8YOYAW8Y1E69",3,10,3,"BSS-26081741000184",0,6,0,22,0,1,21],["8YOY4DTB0YYP",3,11,3,"BSS-255241022029",0,6,0,22,0,1,21],["8YOY3T0UJ281",3,12,3,"BSS-255141002192",0,6,0,22,0,1,21],["8YOWMSKTT2PT",3,10,3,"BSS-26011541000010",70,6,0,22,0,1,21],["8YOVYW6CWGLD",3,13,4,"BSS-26063041023420",11,5,0,45,0,1,21],["8YOVYPZ9YWW1",3,16,2,"BSS-26063041023963",72,6,0,27,-1,0,21],["8YOVYO515URL",3,9,0,"BSS-254941002002",13,4,0,6,-1,2,21],["8YOVYNJJ1BLT",3,11,3,"BSS-26060541000458",85,6,0,22,-1,0,21],["8YOVW8V5VLKX",3,9,0,"252501001245",24,6,1,29,0,1,21],["8YOVUC3A0R9D",3,7,4,"253001000155",14,4,1,25,0,1,21],["8YOTNDOVJ20X",3,16,2,"BSS-26061241000244",72,6,0,27,-1,0,21],["8YOTNCUZ5ZWH",3,8,3,"BSS-26020141023172",80,6,0,22,0,1,21],["8YOTJ5W7L4AP",3,11,3,"BSS-26060541001218",71,6,0,22,-1,0,21],["8YOT846U5O8W",3,7,4,"BSS-254941000767",70,6,0,25,-1,0,21],["8YOSZ99PCX6O",3,2,2,"BSS-26060541001107",70,6,0,46,-1,2,21],["8YOSPMBZHATD",3,8,3,"BSS-255241000147",70,6,0,22,-1,2,21],["8YOR5FR9UP6P",3,7,4,"BSS-26011941000135",73,6,0,25,0,1,21],["8YOR5CKJILFL",3,11,3,"BSS-26051641020650",90,6,0,22,0,1,21],["8YOQ49RXBS3L",3,3,3,"BSS-26031641021282",0,6,0,22,0,1,21],["8YOQ436WGMWX",3,12,3,"BSS-254641025596",0,6,0,22,-1,2,21],["8YOQ1YCPTSSH",3,11,3,"BSS-26063041024136",0,6,0,22,0,1,21],["8YOQ1EAOR7R5",3,12,3,"BSS-255241000068",0,6,0,22,0,1,21],["8YOQ0KBP1DKX",3,9,0,"245301000018",0,4,1,29,0,1,21],["8YOPFXPICFLT",3,13,4,"BSS-26062341001046",77,6,0,45,0,1,21],["8YOPFQ4MCYKH",3,16,2,"BSS-26072341021447",72,6,0,27,-1,0,21],["8YOOVF8DXQ81",3,16,2,"BSS-26031941000895",70,6,0,27,-1,0,21],["8YOO05YFPY4H",3,11,3,"BSS-26020541000011",70,6,0,22,0,1,21],["8YONTY8R3JEP",3,1,2,"252231000012",1,4,1,57,-1,2,21],["8YOMONB21RLT",3,12,3,"BSS-255341000135",0,4,0,22,0,1,21],["8YOMN4URQEPT",3,0,1,"BSS-26032441000782",70,6,0,1,-1,2,21],["8YOM0S5TAYV5",3,0,1,"BSS-26012741000488",123,4,0,56,-1,2,21],["8YOLZP738VEP",3,3,3,"BSS-255141001283",90,6,0,3,0,1,21],["8YOIVHRYIZ28",3,12,3,"BSS-255241000137",70,6,0,22,0,1,21],["8YOIQYVBX5A9",3,7,4,"244500007738",0,4,1,25,0,4,21],["8YOI9LPHRPQ9",3,1,2,"244500009535",0,4,1,41,0,1,21],["8YOHL5HGDBLT",3,16,2,"243902001479",22,6,1,27,0,1,21],["8YOGCDBNHSZL",3,7,4,"243200004870",0,4,1,25,0,1,21],["8YOF9O8POG01",3,12,3,"BSS-255141000243",0,6,0,22,-1,2,21],["8YOE1GYWTA0X",3,11,3,"BSS-26020141020585",70,6,0,22,0,1,21],["8YOD2FYBNOQP",3,11,3,"BSS-26060541000195",70,6,0,22,0,1,21],["8YOCZQ19Y60X",3,1,4,"252601000293",0,4,1,34,-1,2,21],["8YOA9X6ZRUV5",3,11,3,"BSS-26031641024455",90,6,0,22,-1,2,21],["8YOA9U9K25FL",3,13,2,"BSS-26032641000184",77,6,0,47,0,1,21],["8YO934WET2IP",3,7,4,"BSS-26032241000222",123,6,0,25,-1,0,21],["8YO8REMJR5KX",3,10,3,"BSS-254641023975",123,6,0,22,-1,0,21],["8YO8NKHWE0W1",3,10,3,"BSS-254441000070",85,6,0,22,0,1,21],["8YO86W0UJ5DT",3,11,3,"BSS-26060541000377",70,6,0,22,0,1,21],["8YO8695TKD1C",3,7,4,"BSS-26062541000594",70,6,0,25,0,1,21],["8YO72UQUO0SH",3,3,3,"BSS-254941001854",30,6,0,22,-1,2,21],["8YO626BHY96P",3,13,2,"BSS-26063041021153",82,6,0,47,-1,0,21],["8YO620GCM22P",3,11,3,"BSS-254741000413",72,6,0,22,0,1,21],["8YO61IDCKPVL",3,8,3,"244500006086",0,4,1,22,0,1,21],["8YO5R4EU8NPD",3,11,3,"BSS-26020141021796",0,6,0,22,0,1,21],["8YO3O6E6GOW1",3,3,3,"BSS-26020141020128",72,6,0,22,0,1,21],["8YO2I53F2KN4",3,12,3,"BSS-254741000828",70,6,0,22,-1,0,21],["8YO2HVEUNUGX",3,9,0,"252301000198",28,4,1,4,0,1,21],["8YNZQUW8Z8XT",3,9,0,"252731001630",1,4,1,6,-1,2,21],["8YNSLYODJRPD",3,7,4,"252101000496",59,4,1,25,0,1,21],["8YNP9JV7IOLD",3,3,3,"BSS-255141002525",78,6,0,22,-1,2,21],["8YNP9FISGE81",3,10,3,"BSS-254641024384",85,4,0,22,-1,2,21],["8YNLR800UJUP",3,13,2,"253001005166",128,4,1,55,-1,2,21],["8YNG8PHXT7GH",3,2,0,"BSS-26033041020494",86,4,0,26,-1,2,21],["8YNG8NH19W5D",3,13,2,"BSS-26063041021775",77,6,0,47,-1,0,21],["8YN0AHKB6M0X",3,10,3,"BSS-26063041020498",0,6,0,22,-1,2,21],["8YMXJRGZ61HD",3,1,2,"BSS-26013041000550",70,6,0,41,-1,2,21],["8YMTL658O2RL",3,9,0,"252331000738",125,6,1,6,0,1,21],["8YMT518JC3K1",3,7,4,"BSS-26072341021972",72,6,0,25,0,1,21],["8YMRW1N1X43L",3,10,3,"BSS-260141000895",123,4,0,22,0,1,21],["8YMP2YH4TGCH",3,7,4,"252601000105",0,4,1,25,0,1,21],["8YMOYABRGN41",3,11,3,"BSS-26062541000320",70,6,0,22,0,1,21],["8YMO5HRWTVCX",3,8,3,"252901000029",111,4,1,22,-1,2,21],["8YMO5H19U1HD",3,3,3,"BSS-26063041021041",70,6,0,22,0,1,21],["8YMIXPMUH69T",3,3,3,"BSS-254641000610",70,6,0,22,0,1,21],["8YMIXIW29N9C",3,0,2,"BSS-26030241000221",4,6,0,53,-1,2,21],["8YMFLMLFN5S1",3,11,3,"BSS-255241021794",30,6,0,22,0,1,21],["8YMENL2853B5",3,9,0,"252301000298",113,4,1,6,0,1,21],["8YME0VLATY4H",2,3,1,"BSS-26011641000034",21,4,0,16,0,1,20],["8YMDRI39SUTD",2,7,4,"243902000606",113,4,1,25,0,1,20],["8YMDL1OEBY81",2,3,3,"BSS-26063041021363",0,6,0,22,-1,2,20],["8YMCQYGMZITD",2,7,4,"251201000298",125,4,1,25,0,1,20],["8YMC50S6NXMP",2,7,4,"251301000341",14,4,1,25,0,1,20],["8YMC3WB0EBY9",2,7,4,"250301000103",47,4,1,25,0,1,20],["8YMC3UF15T6P",2,9,0,"251301000015",57,4,1,29,-1,2,20],["8YMA1VJJGF7L",2,1,2,"BSS-26063041025465",70,6,0,41,0,1,20],["8YM8BZG8F56P",2,12,3,"BSS-26071741000775",70,6,0,22,0,1,20],["8YM4MFYNLIIP",2,3,1,"BSS-26020141022769",73,6,0,16,0,1,20],["8YM4MFBA4J5T",2,12,3,"BSS-26063041020683",87,6,0,22,-1,0,20],["8YM3Y1PIE6TD",2,9,4,"BSS-26011541000119",78,6,0,39,-1,2,20],["8YM3XSZWN401",2,3,3,"BSS-254641000665",123,6,0,22,-1,2,20],["8YM3XCE1D7GG",2,16,2,"BSS-254941000722",80,6,0,27,-1,0,20],["8YM3N702KG01",2,3,1,"BSS-26063041022191",70,6,0,16,0,1,20],["8YM3F57JN6KH",2,11,3,"BSS-26072241000727",70,6,0,22,0,1,20],["8YLYTO6MJ281",2,11,3,"BSS-26051641020682",70,6,0,22,0,1,20],["8YLXZO2ON01T",2,0,1,"BSS-26020141022841",123,4,0,12,-1,2,20],["8YLXZH9ELXQ9",2,16,0,"BSS-255141002482",123,7,0,38,0,1,20],["8YLXYRQFYQ69",2,3,3,"BSS-26013041000407",87,6,0,22,0,1,20],["8YLXYHFOJAIP",2,3,3,"BSS-260241000066",73,6,0,3,-1,2,20],["8YLXYBFQTAF5",2,10,3,"BSS-26020141020008",123,6,0,22,-1,2,20],["8YLXXLVE83Y9",2,2,2,"BSS-26070941000115",13,6,0,46,-1,0,20],["8YLXSZTZA58H",2,2,2,"252301000335",55,6,1,46,-1,0,20],["8YLX6120LAF5",2,16,2,"BSS-26072341020959",70,6,0,27,0,1,20],["8YLVH5D1G4JK",2,7,4,"252901000035",109,4,1,25,-1,2,20],["8YLSKZT9YIO1",2,3,3,"BSS-26090941000987",80,6,0,22,0,1,20],["8YLRN0YHDQF5",2,7,4,"BSS-26031641021613",70,6,0,25,0,1,20],["8YLR5KU3N11D",2,16,0,"BSS-255041001451",70,6,0,38,-1,2,20],["8YLQY6WLSOHT",2,7,4,"251231000077",125,4,1,25,0,1,20],["8YLQN4TK9M2P",2,7,4,"251201000069",0,4,1,25,0,1,20],["8YLQ9HJRRFUP",2,12,3,"BSS-254641025272",0,6,0,22,-1,2,20],["8YLODHNNYEBL",2,11,3,"BSS-254341000001",70,6,0,22,0,1,20],["8YLN8ZCTFAIP",2,7,4,"244500007046",0,4,1,25,0,1,20],["8YLM661W7J0H",2,3,3,"BSS-254841001135",70,6,0,22,0,1,20],["8YLM0A3MDIBL",2,7,4,"251201000106",63,4,1,25,0,1,20],["8YLLZJK67OXT",2,9,4,"BSS-26031641000591",80,4,0,39,0,1,20],["8YLLZH3SVTOH",2,2,2,"BSS-26031441000273",73,6,0,46,-1,0,20],["8YLLZDDAUNEP",2,11,3,"BSS-255141020380",38,6,0,22,0,1,20],["8YLJYODWHMGX",2,11,3,"BSS-26051641020476",80,6,0,22,0,1,20],["8YLJUEEZQ6TD",2,7,4,"251201000290",56,4,1,25,0,1,20],["8YLJCZHOQG3L",2,7,4,"251301000103",62,4,1,25,0,1,20],["8YLJCYWLLB0G",2,1,4,"244002000042",131,4,1,59,-1,2,20],["8YLJ0QGM4MBL",2,13,4,"243902001464",104,8,1,44,8,3,20],["8YLHUT8Z3KZL",2,7,4,"245301000005",110,4,1,25,0,1,20],["8YLHURDOWUTD",2,7,4,"251301000148",56,4,1,25,0,1,20],["8YLHAY1GARY9",2,14,4,"251201000349",22,6,1,19,0,1,20],["8YLH22ON25MP",2,3,3,"BSS-26081041024116",70,6,0,22,0,1,20],["8YLFPGUHT9TT",2,9,0,"243602000113",25,4,1,49,0,1,20],["8YLEZIRVPR0H",2,0,1,"243902000949",113,4,1,9,-1,2,20],["8YLCALRBE0AP",2,8,3,"BSS-255241020952",0,6,0,22,-1,2,20],["8YLC9G0RYSJL",2,12,3,"BSS-260241000092",0,6,0,22,0,1,20],["8YLC97L8DSZK",2,2,2,"BSS-26070641000260",72,6,0,46,0,1,20],["8YLBH18TR56P",2,9,0,"BSS-254941002002",127,6,0,6,-1,2,20],["8YLAC2A8LON5",2,12,3,"BSS-26033041020004",123,6,0,22,-1,2,20],["8YLABXLQY8ZL",2,10,3,"BSS-26012541000491",72,6,0,22,-1,0,20],["8YLABJRK7ABL",2,11,3,"BSS-255241020153",85,6,0,22,0,1,20],["8YLABHUYKHKX",2,16,2,"BSS-26062241000140",121,6,0,27,0,1,20],["8YLA582MWHS1",2,3,1,"BSS-26031441000320",13,6,0,36,-1,2,20],["8YLA50HC0FSX",2,2,2,"BSS-255141022117",119,6,0,46,0,1,20],["8YLA4YLP9ERL",2,0,2,"BSS-26062241000458",11,6,0,53,0,1,20],["8YLA4XZKQLMP",2,8,3,"BSS-254641000445",77,6,0,22,0,1,20],["8YLA4UWSQPKX",2,2,2,"BSS-26020141022755",80,6,0,46,0,1,20],["8YLA4RUI83Y9",2,12,3,"BSS-26031641001084",72,6,0,22,0,1,20],["8YL9BU4M2RY9",2,7,4,"252901002036",125,4,1,25,0,1,20],["8YL8C0BWM8E9",2,3,1,"BSS-26063041021584",86,4,0,36,0,1,20],["8YL8BZ3XBS3L",2,7,4,"BSS-254941001279",80,6,0,25,-1,0,20],["8YL8B1LZXBLT",2,3,3,"BSS-26091141001674",72,6,0,22,0,1,20],["8YL8B0ZB9PFL",2,16,2,"BSS-26072341022941",85,6,0,27,-1,0,20],["8YL8A86CZZ0H",2,1,2,"BSS-254841000909",80,4,0,41,0,1,20],["8YL662741XJ5",2,7,4,"BSS-26011641000067",118,6,0,25,0,1,20],["8YL5KCLD9ATD",2,16,2,"26061101000197",51,4,1,27,0,1,20],["8YL4R7P86OZL",2,12,3,"252901000371",111,4,1,22,-1,2,20],["8YL0U7SVNCW1",2,7,4,"26072001000069",128,4,1,25,0,1,20],["8YKZQF1JTGJL",2,2,2,"BSS-26020141020341",30,4,0,46,0,1,20],["8YKZODIQZJLT",2,12,3,"BSS-255341000330",73,6,0,22,-1,0,20],["8YKX1YNTQ77L",2,7,4,"BSS-254641001338",70,4,0,25,-1,2,20],["8YKWTLIQETQ9",2,1,2,"BSS-254641023451",30,6,0,41,0,1,20],["8YKVWPOLW3R5",2,11,3,"BSS-26031641020186",78,6,0,22,-1,2,20],["8YKVW37BAEPT",2,8,3,"BSS-26072241000777",122,6,0,22,0,1,20],["8YKVW2LGLKOX",2,7,4,"BSS-254641023721",77,6,0,25,0,1,20],["8YKUJENUCBNL",2,7,4,"BSS-26031641024244",30,6,0,25,0,1,20],["8YKOZ71OE5MP",2,9,0,"BSS-26032241000765",80,6,0,6,-1,2,20],["8YKLJ53IRNY9",2,1,2,"252201000289",109,4,1,57,0,1,20],["8YKLBFO98TFL",2,3,1,"BSS-26060541000468",70,6,0,16,0,1,20],["8YKKQO0VRE9T",2,11,3,"26052101000169",58,6,1,22,-1,2,20],["8YKK0CUPTXJ5",2,9,4,"BSS-26031641000665",80,4,0,39,0,1,20],["8YKIASQVC2RL",2,11,3,"252901000016",0,4,1,22,-1,2,20],["8YKEUMKIZ3SX",2,0,2,"BSS-254741001069",70,6,0,53,0,1,20],["8YK858FZX6V5",2,15,1,"243902000066",62,4,1,8,-1,2,20],["8YK10JLSOXKX",2,11,3,"242301000088",0,6,1,22,-1,2,20],["8YJX97S0ISCH",2,7,4,"BSS-26031641024244",30,6,0,25,0,1,20],["8YJTGEQ9QF41",2,1,2,"BSS-255141002269",21,4,0,41,0,1,20],["8YJSH7HP9ERL",2,0,1,"BSS-255241001288",30,6,0,11,0,1,20],["8YJMRNUFQWW1",2,7,4,"BSS-26020141022029",72,6,0,25,-1,0,20],["8YJK9BWYH3WH",2,9,0,"BSS-254941001606",123,6,0,6,0,1,20],["8YJK6GC91M9T",2,10,3,"BSS-255141020822",127,6,0,22,0,1,20],["8YJJRGCQQZGH",2,2,2,"BSS-26072241001176",90,6,0,46,-1,2,20],["8YJG2P6RZ9XD",2,3,1,"BSS-26020141020182",92,6,0,16,0,1,20],["8YJD2LLHFIF5",2,7,4,"253701000920",125,4,1,25,0,1,20],["8YJCX0JH2NEP",2,7,4,"253701000923",125,4,1,25,0,1,20],["8YJBQYVBNBB5",2,3,3,"BSS-255141021485",30,6,0,22,0,1,20],["8YJ8GDGSEI9T",2,2,2,"BSS-26061241000213",13,6,0,46,0,1,20],["8YIZK0DT91C1",2,14,4,"253501001072",52,4,1,19,0,1,20],["8YIVR69I13WH",2,16,0,"BSS-26020141022295",0,6,0,51,-1,2,20],["8YIV9DQ9APDT",2,16,2,"BSS-26072341022339",85,7,0,27,-1,0,20],["8YIV9BP5CI69",2,9,0,"BSS-254641001053",85,4,0,29,-1,2,20],["8YIV3XPFQBK1",2,1,4,"253001005289",45,6,1,34,-1,2,20],["8YIUF6PALVCX",2,11,3,"BSS-254741000416",70,6,0,22,0,1,20],["8YIUAOV3CZY9",2,12,3,"252601000279",110,4,1,22,7,4,20],["8YIU0YRTR5Z5",2,0,1,"BSS-254641002063",30,6,0,1,0,1,20],["8YITX47KG2DD",2,13,2,"252631001016",125,6,1,47,-1,0,20],["8YISOQQOQ5TT",2,0,2,"BSS-26063041022458",13,6,0,53,0,1,19],["8YIONOHMUXOH",2,0,2,"BSS-26070941000995",13,6,0,53,0,1,19],["8YINSI5J6MTD",2,0,2,"BSS-26071341000419",117,6,0,53,0,1,19],["8YINSF2YR8XT",2,0,2,"BSS-26063041023280",13,6,0,53,0,1,19],["8YINSDURZ3LT",2,7,4,"BSS-26081041021102",13,6,0,25,0,1,19],["8YIN1AV19BLT",2,3,1,"BSS-260141000826",70,6,0,16,0,1,19],["8YIL1ZLF55VL",2,2,0,"251301000358",62,4,1,23,-1,2,19],["8YIIMJ24Q0AP",2,2,2,"BSS-26061941000228",121,6,0,46,-1,0,19],["8YIILK41A9KX",2,14,4,"BSS-26011941000235",9,6,0,19,-1,2,19],["8YIF86HCPJPD",2,0,1,"BSS-26060841020521",80,6,0,1,0,1,19],["8YIEGO47KF0H",2,15,1,"243902000967",62,4,1,17,0,1,19],["8YIC9PLUNOXT",2,13,2,"BSS-26020141021949",0,6,0,47,0,1,19],["8YIC7GCTK4CH",2,3,3,"BSS-254941000290",123,6,0,22,-1,2,19],["8YIA9PFJKJR5",2,11,3,"BSS-255241003434",73,6,0,22,-1,2,19],["8YIA9LORGYYP",2,0,2,"BSS-26062341000978",13,6,0,53,0,1,19],["8YI88YLCF9XD",2,16,0,"251400002929",0,7,1,3,0,1,19],["8YI7TMTVA96P",2,7,4,"253001001642",14,4,1,25,0,1,19],["8YI64F3Z5SSH",2,7,4,"250301000103",47,4,1,25,0,1,19],["8YI5ZLA6JBPD",2,2,0,"BSS-26011641000629",70,6,0,26,-1,2,19],["8YI52UM3GCU9",2,12,3,"BSS-255141022576",70,6,0,22,0,1,19],["8YI4RXLMI48X",2,15,1,"252201000333",115,4,1,7,-1,2,19],["8YI3OX2AVF29",2,2,0,"BSS-255241001787",77,6,0,52,0,1,19],["8YI3FYANA6TD",2,10,3,"BSS-255041002388",72,6,0,22,-1,2,19],["8YI39DXZKRNL",2,7,0,"251400004421",0,3,1,25,0,1,19],["8YI35L61B6RL",2,1,2,"BSS-26063041024691",13,6,0,41,0,1,19],["8YI1W2W488AP",2,11,3,"BSS-26060541001175",70,6,0,22,-1,0,19],["8YI07DF4BOCH",2,0,2,"BSS-254641000285",4,6,0,53,-1,2,19],["8YI07C68NCOX",2,3,1,"BSS-255041001247",73,6,0,16,-1,2,19],["8YI00T9JEPKX",2,3,1,"BSS-26071741001565",70,4,0,36,0,1,19],["8YHY3L1GH6O1",2,7,4,"253001002407",0,6,1,25,-1,0,19],["8YHXTWY4G35T",2,3,1,"BSS-255241001891",9,4,0,16,0,1,19],["8YHWTHEW7UV5",2,9,0,"BSS-254941001955",0,6,0,6,-1,2,19],["8YHWRS4CWUTD",2,9,0,"BSS-260141001593",0,6,0,6,-1,2,19],["8YHVUSEVH98H",2,0,1,"243902001426",104,4,1,9,0,1,19],["8YHVDI28MWW1",2,7,0,"251400001370",0,4,1,25,0,4,19],["8YHU4GXM1FR5",2,7,4,"251201000068",63,4,1,25,0,1,19],["8YHU2KZ2EUIP",2,16,2,"252501001367",22,6,1,27,0,1,19],["8YHR1WLV9JWH",2,11,3,"BSS-26063041024937",118,6,0,22,0,1,19],["8YHR1VCX0IRK",2,16,2,"BSS-26031641024577",80,7,0,27,-1,0,19],["8YHR1TGDVMDD",2,16,2,"BSS-26031041000650",80,7,0,27,-1,0,19],["8YHR1SU6S3R5",2,11,3,"BSS-255141001488",72,6,0,22,0,1,19],["8YHPX3T6O6BL",2,0,2,"BSS-26031641024464",70,6,0,33,0,1,19],["8YHNGPX5ZBWH",2,7,4,"251400001121",37,4,1,25,0,1,19],["8YHMG9LKBT35",2,0,2,"BSS-26062341000898",117,6,0,53,0,1,19],["8YHMG7431KAP",2,3,3,"BSS-26072241000060",72,7,0,22,0,1,19],["8YHMCSEAMGOX",2,16,2,"BSS-26061241000449",85,4,0,27,0,1,19],["8YHMCR4XE1HD",2,16,2,"BSS-26072941000085",85,6,0,27,0,1,19],["8YHLU87SCIDD",2,11,3,"BSS-255141001268",0,6,0,22,0,1,19],["8YHLMPMPBEO1",2,0,1,"BSS-254741000393",21,6,0,12,0,1,19],["8YHFXRMA562P",2,9,4,"BSS-255041001523",123,6,0,39,-1,2,19],["8YHC8USG5SLD",2,3,1,"BSS-255141021032",77,6,0,36,0,1,19],["8YHARE8O311D",2,1,0,"BSS-26022841000047",4,6,0,54,-1,2,19],["8YHAR4ME5REP",2,3,3,"BSS-255141021570",118,6,0,22,0,1,19],["8YH8CATYVHFL",2,7,4,"243200003939",0,4,1,25,0,1,19],["8YH6YFTO5GQP",2,2,0,"BSS-26031641021765",123,6,0,26,0,1,19],["8YH6H79W67LT",2,9,4,"253601000705",0,4,1,39,0,1,19],["8YH4P02MC4JL",2,11,3,"252501000868",0,0,1,22,-1,0,19],["8YH0RJJZP43L",2,1,2,"243902000668",0,4,1,57,0,1,19],["8YH0P8X5MFB5",2,11,3,"BSS-26071741000196",70,6,0,22,0,1,19],["8YGYAGQSH6O1",2,0,2,"BSS-26062341000579",121,6,0,53,0,1,19],["8YGYACCAF4SH",2,0,2,"BSS-254641000754",123,6,0,33,0,1,19],["8YGXQ0BM52WX",2,3,3,"BSS-26071441000256",70,6,0,22,0,1,19],["8YGX28TOHBEP",2,3,3,"BSS-254741000367",30,6,0,3,-1,0,19],["8YGVSULUJE2P",2,3,3,"BSS-260241000033",70,6,0,22,0,1,19],["8YGTMSN82SCH",2,0,1,"BSS-26020141022281",80,6,0,12,0,1,19],["8YGS9ELMJ30H",2,9,4,"252101000269",0,4,1,40,0,1,19],["8YGQLQLBAW3L",2,11,3,"BSS-254341000159",70,6,0,22,0,1,19],["8YG4IPBNN2M9",2,2,2,"243302000018",59,4,1,37,0,1,19],["8YG3HJY5NDA8",2,0,1,"252301000098",38,4,1,30,0,1,19],["8YG1PRRVEFB5",2,0,2,"BSS-26012341000193",9,6,0,53,0,1,19],["8YFXC0SJWGSH",2,3,3,"BSS-26030741000156",78,6,0,22,0,1,19],["8YFXBZIZ6CJK",2,15,1,"BSS-255141002317",80,6,0,7,0,1,19],["8YFU5I0ZHPTT",2,16,2,"BSS-26063041026260",117,6,0,27,-1,0,19],["8YFR4ZR6XCLD",2,0,2,"241901000255",104,4,1,33,0,1,19],["8YFQ593TPBLT",2,0,1,"BSS-26062241002339",82,6,0,1,0,1,19],["8YFP5GRA4G01",2,7,4,"253701000824",129,4,1,25,0,1,19],["8YFEFT8VGLJ5",2,2,0,"BSS-26032241000243",77,6,0,26,-1,2,19],["8YFEFOT6Y9S1",2,0,2,"BSS-254641022471",80,6,0,53,0,1,19],["8YFEF5OBGCU9",2,0,2,"BSS-255241021669",38,6,0,53,0,1,19],["8YFDB7ZOR3SX",2,9,4,"242602000065",109,6,1,39,-1,2,19],["8YFBPB7A37R5",2,3,3,"252301000421",61,4,1,3,0,1,19],["8YF8UG0QTPFL",2,7,4,"BSS-254441000734",80,6,0,25,0,1,18],["8YF8OCAX9YIP",2,1,2,"BSS-26082141000437",117,6,0,41,0,1,18],["8YF4D9E4ROCH",2,3,3,"BSS-254841001286",0,6,0,22,0,1,18],["8YF492B2D3B5",2,11,3,"BSS-26031941000050",0,6,0,22,0,1,18],["8YF47QGMVNR5",2,8,3,"BSS-255141021277",72,4,0,22,-1,2,18],["8YF0DKM6X729",2,1,0,"253001004734",26,4,1,35,-1,2,18],["8YEYB30LP2WX",2,0,2,"BSS-260141000208",30,6,0,53,0,1,18],["8YEWSSQWYDC1",2,3,3,"BSS-255241020746",30,6,0,22,0,1,18],["8YEVSZYU08AP",2,3,1,"BSS-255241021300",9,6,0,16,0,1,18],["8YETUPLDBO5D",2,11,3,"BSS-26060541000864",70,6,0,22,0,1,18],["8YETNBPYH341",2,3,1,"BSS-254941001938",30,6,0,16,0,1,18],["8YESPXV4622P",2,1,2,"BSS-26013041000466",86,6,0,41,0,1,18],["8YESMDKFZQIP",2,7,4,"251201000129",24,4,1,25,0,1,18],["8YEMDBFTH5OH",2,3,1,"BSS-254741000556",72,6,0,16,0,1,18],["8YELZCY8Q8ZL",2,3,3,"BSS-26022741000015",70,6,0,22,0,1,18],["8YELH9PTB56P",2,11,3,"BSS-26031641021236",72,6,0,22,0,1,18],["8YEIP6QQBR41",2,2,0,"BSS-260141001376",0,6,0,52,0,1,18],["8YEI3K2RT4OX",2,7,4,"251400006794",125,4,1,25,0,1,18],["8YEHYQTZTWCH",2,7,4,"BSS-26031641023725",70,4,0,25,0,1,18],["8YEHN77ZY5MP",2,1,2,"243902000392",113,4,1,57,-1,2,18],["8YEHN489WLXD",2,7,4,"251700000154",125,4,1,25,0,1,18],["8YEHFTRZH1C1",2,11,3,"BSS-254641023964",0,6,0,22,0,1,18],["8YEH7OG3NC3L",2,7,4,"BSS-26030241000318",0,6,0,25,0,1,18],["8YEH6PY14YDD",2,7,4,"BSS-26031041000289",0,6,0,25,0,1,18],["8YEGJW972XA9",2,13,2,"BSS-254841000792",77,6,0,55,0,1,18],["8YEG4J76ETQ9",2,15,1,"250700000401",0,6,1,36,0,1,18],["8YEFEVIXLGJK",2,15,1,"243902000499",129,4,1,16,0,1,18],["8YEBKOG3IRR5",2,16,2,"BSS-254941000107",30,6,0,27,0,1,18],["8YE8QW7G9RLT",2,7,4,"245301000015",113,4,1,25,0,1,18],["8YE7MQDW1ZWH",2,1,2,"BSS-26011641000056",123,7,0,41,-1,2,18],["8YE7MH86VNR5",2,0,1,"BSS-254641001178",85,6,0,1,0,1,18],["8YE75Y9O3VUO",2,9,0,"BSS-26063041021111",0,4,0,6,0,1,18],["8YE57DVZKGLD",2,2,0,"BSS-254741000102",70,6,0,26,-1,2,18],["8YE4NT8XQ2GW",2,3,1,"BSS-26063041022506",0,6,0,16,0,1,18],["8YE4A78NAHVL",2,9,0,"243902001059",104,4,1,49,0,1,18],["8YE3J8SVZK75",2,7,4,"251201000013",56,4,1,25,0,1,18],["8YE38Q255JPD",2,2,0,"BSS-254841000707",79,6,0,26,0,1,18],["8YE38MVYVFUP",2,3,1,"BSS-26031641021178",72,6,0,16,0,1,18],["8YE37VOSLJ41",2,13,2,"BSS-26061741000032",94,6,0,55,0,1,18],["8YE36JZCZLKX",2,8,3,"BSS-26032441000213",9,6,0,22,0,1,18],["8YE354QZDT6P",2,16,2,"BSS-26072341020141",87,6,0,27,0,1,18],["8YE2SPJNT7UP",2,11,3,"BSS-26062341001141",0,6,0,22,0,1,18],["8YE279OCUKN5",2,0,2,"BSS-26060541001370",70,4,0,53,0,1,18],["8YE08YOP5B0H",2,0,1,"241901000215",129,4,1,30,0,1,18],["8YE044FX4R9D",2,12,3,"BSS-254841001389",70,6,0,22,0,1,18],["8YE02UT4HLOH",2,3,1,"BSS-254841000247",0,6,0,16,0,1,18],["8YDZGP3JRHFL",2,11,3,"BSS-26090941000083",117,6,0,22,0,1,18],["8YDZGLORR5KX",2,3,3,"BSS-26090541000755",0,6,0,22,0,1,18],["8YDVCCXZFL6P",2,15,1,"252331001269",1,4,1,16,-1,2,18],["8YDTX9VHRKZL",2,7,4,"BSS-26031641024244",30,6,0,25,0,1,18],["8YDNQR51I8E9",2,9,0,"BSS-254641022770",0,6,0,6,0,1,18],["8YDJVQ3A7LS1",2,9,0,"252601000244",0,4,1,6,0,1,18],["8YDJQTVW2E4H",2,11,3,"253001002066",115,6,1,22,0,1,18],["8YDHE639Q1OH",2,0,2,"BSS-254641025114",16,6,0,53,-1,2,18],["8YDHDXY7241T",2,11,3,"BSS-254341000148",123,4,0,22,0,1,18],["8YDHDUYQXCLC",2,3,1,"BSS-255141020075",87,4,0,16,0,1,18],["8YDGFPQMQYO1",2,3,3,"BSS-254441000075",70,6,0,22,-1,0,18],["8YDFQOO9CLC1",2,12,3,"252601000279",0,4,1,22,-1,2,18],["8YDCTQFHUNLT",2,13,4,"BSS-254641001331",70,4,0,15,-1,2,18],["8YDAORAO2JNL",2,3,1,"BSS-254641022702",0,6,0,16,0,1,18],["8YDACEFRN85D",2,7,4,"251400000152",0,4,1,25,0,1,18],["8YD93TKB3SW1",2,0,1,"BSS-254641022888",77,6,0,1,-1,2,18],["8YD8T77X4BGH",2,9,0,"243200004233",5,6,1,49,-1,0,18],["8YD50YZ4DYIP",2,7,4,"243200000808",42,4,1,25,0,1,18],["8YD4O0JY0MIP",2,13,4,"251601000087",56,4,1,15,-1,2,18],["8YD2BVU96875",2,11,3,"BSS-26060541000423",70,6,0,22,0,1,18],["8YCYZO4RO64H",2,12,3,"BSS-26060541000930",70,6,0,22,0,1,18],["8YCWJ4C2PCZL",2,1,4,"BSS-26051641020252",30,6,0,34,0,1,18],["8YCUL0W9DGXT",2,11,3,"BSS-26060541000307",70,6,0,22,0,1,18],["8YCLUI170GSH",2,13,4,"253001000459",115,4,1,0,-1,2,18],["8YCLTWPNSGZL",2,7,4,"BSS-26072341022596",72,6,0,25,0,1,18],["8YCLTW3GOYDD",2,10,3,"BSS-26031641000400",80,6,0,22,0,1,18],["8YCLTVHM04CH",2,10,3,"BSS-26031641000494",80,6,0,22,0,1,18],["8YCLSSHUN5Z5",2,10,3,"BSS-26031441000017",77,6,0,22,0,1,18],["8YCLSQDTNLZ5",2,7,4,"BSS-26020141021374",80,6,0,25,0,1,18],["8YCLSPH2ZITD",2,10,3,"BSS-26032641000157",80,6,0,22,0,1,18],["8YCGHYBMQBR5",2,3,3,"BSS-255241021224",77,6,0,22,0,1,18],["8YC4PI3VJYF5",2,11,3,"BSS-26051641020725",85,4,0,22,0,1,18],["8YC2M0MM6F41",2,7,4,"243502000227",129,4,1,25,0,1,18],["8YBZV0NPM6M9",2,2,0,"243902000126",129,4,1,10,0,1,18],["8YBYENIEAUPT",2,2,2,"253001000591",24,4,1,46,-1,2,18],["8YBXJFLML3PD",2,7,4,"245301000101",131,4,1,25,0,1,18],["8YBW1534S3CX",2,3,1,"BSS-26033041020664",123,4,0,16,0,1,18],["8YBSI9LL8TFL",2,10,3,"BSS-26011441000138",123,6,0,22,0,1,18],["8YBSI8AP2MM9",2,9,0,"BSS-26062541000322",77,6,0,29,0,1,18],["8YBPR4OREY9T",2,15,1,"251400006048",0,4,1,16,0,1,18],["8YBNLZJDCXZ5",2,0,2,"BSS-26033041020074",123,6,0,53,0,1,17],["8YBNLRJ0NQ4G",2,11,3,"BSS-254641023964",0,6,0,22,0,1,17],["8YBMMZI0RSAP",2,7,4,"251400008041",37,4,1,25,0,1,17],["8YBGA0EUM03L",2,7,4,"251301000103",62,4,1,25,0,1,17],["8YBFZKBOYX35",2,9,0,"244500009516",0,4,1,49,0,1,17],["8YBFSZLUVLDT",2,7,4,"BSS-254741000106",70,6,0,25,0,1,17],["8YBF7GCTD3I9",2,11,3,"BSS-255141002077",70,6,0,22,0,1,17],["8YBDOWWBKHDS",2,1,2,"241701000073",104,7,1,41,-1,2,17],["8YBAK9YFZFGH",2,3,3,"BSS-254841001077",70,6,0,22,-1,2,17],["8YB9ZGETCPA9",2,9,4,"251700001256",0,4,1,39,0,1,17],["8YB9H2LMTYWX",2,16,2,"BSS-26071441000470",4,7,0,27,-1,0,17],["8YB8L2ULA41T",2,7,4,"253001005247",21,4,1,25,0,1,17],["8YB6WD8BQW3L",2,13,2,"BSS-255041000202",70,6,0,47,0,1,17],["8YB6DVQIJFNL",2,1,2,"BSS-26031041000239",4,6,0,41,-1,2,17],["8YB6DUC361HD",2,1,2,"BSS-26020741000169",4,6,0,41,-1,2,17],["8YB6DOOADGQP",2,1,2,"BSS-26020241000080",4,6,0,41,-1,2,17],["8YB6DJLPSMWX",2,1,2,"BSS-26020741000200",4,6,0,41,-1,2,17],["8YB68TFUVWG1",2,1,2,"BSS-26020141021999",4,6,0,41,-1,2,17],["8YB68MNHBIM9",2,0,2,"BSS-254941000890",72,4,0,53,0,1,17],["8YB68JWCRRI9",2,1,2,"BSS-26022441000394",4,6,0,41,-1,2,17],["8YB68IWABCW1",2,0,1,"BSS-255141001670",9,6,0,1,0,1,17],["8YB68B9DZMYP",2,1,2,"BSS-26022441000152",4,6,0,41,-1,2,17],["8YB687442329",2,7,4,"BSS-26031641020214",80,4,0,25,0,1,17],["8YB2SVXXQXA9",2,9,0,"BSS-260141001593",0,4,0,6,0,1,17],["8YB2L8LB6UPT",2,16,2,"BSS-26071441000056",13,6,0,27,-1,0,17],["8YB0TNQ9L2BL",2,7,4,"251201000129",24,4,1,25,0,1,17],["8YB0TKCT3M68",2,2,2,"26061101000336",57,4,1,46,0,1,17],["8YB0PF4JEGW1",2,12,3,"BSS-254641025272",0,6,0,22,-1,2,17],["8YAXRD249BSX",2,7,4,"241901000151",59,4,1,25,0,1,17],["8YAXD6AOMARL",2,12,3,"252901000226",111,4,1,22,-1,2,17],["8YAWHELXUFPD",2,16,2,"BSS-26063041022883",13,6,0,27,-1,0,17],["8YAWA6DP5Q0X",2,7,4,"243200001767",15,4,1,25,0,1,17],["8YAW69T3AHVL",2,3,1,"BSS-26070641000997",0,6,0,16,0,1,17],["8YAVZH2EXURL",2,0,1,"BSS-255341000733",0,6,0,12,0,1,17],["8YAVYK8WJNY9",2,13,2,"BSS-26031641021654",85,4,0,55,0,1,17],["8YAVX3AB1QM9",2,0,1,"BSS-26031641000780",118,5,0,12,0,1,17],["8YAVPUXRGIDD",2,11,3,"BSS-254941001353",13,6,0,22,0,1,17],["8YAVPTO9DWQP",2,7,4,"BSS-254641023677",72,4,0,25,0,1,17],["8YATPCWD0GE9",2,1,4,"244500003748",0,4,1,34,-1,2,17],["8YAPPSWV5MGX",2,7,4,"241901000142",0,4,1,25,0,1,17],["8YAOPPBRXXQ9",2,3,3,"252901001987",52,6,1,22,-1,0,17],["8YAMP4WUE8E9",2,8,3,"BSS-26063041025134",70,6,0,22,0,1,17],["8YALYPV47TA9",2,7,4,"251400009000",0,4,1,25,0,1,17],["8YALWXU5C1KX",2,11,3,"BSS-26072141000737",13,6,0,22,0,1,17],["8YALWS3AQQRK",2,1,0,"BSS-26061241000109",117,6,0,48,0,1,17],["8YALAC0E9R7L",2,0,1,"BSS-26020141022715",123,3,0,11,-1,2,17],["8YAKDMAXA4U9",2,7,4,"BSS-254841000091",0,6,0,25,0,1,17],["8YAFSSSR6329",2,3,3,"BSS-255241022453",123,6,0,22,0,1,17],["8YAFSO78WA9T",2,2,2,"BSS-26020141020345",4,4,0,46,-1,2,17],["8YAEKE52OT8H",2,7,4,"BSS-26033041020426",70,6,0,25,0,1,17],["8YAEH06EO0SH",2,16,2,"BSS-26031441000130",70,7,0,27,-1,0,17],["8YADEU0UKQ9T",2,2,0,"BSS-254841000456",80,6,0,26,0,1,17],["8YAD46SOSXDT",2,3,3,"243402000085",129,6,1,3,-1,0,17],["8YABXZ8HKPOH",2,12,3,"BSS-26060541000904",77,6,0,22,0,1,17],["8YAAWZ5EF6DD",2,3,1,"BSS-26063041023073",70,4,0,16,0,1,17],["8YA9GGVKLUYP",2,12,3,"BSS-26072341020028",117,6,0,22,0,1,17],["8YA9EID1SOHT",2,2,2,"BSS-26033041020454",77,6,0,46,-1,2,17],["8YA6LX5OZNY9",2,2,2,"BSS-26031641020830",4,6,0,37,0,1,17],["8YA58RYEXBSX",2,7,4,"BSS-26032241000635",80,4,0,25,0,1,17],["8YA57E3ZD9FL",2,3,3,"BSS-254941000259",13,6,0,22,0,1,17],["8YA3R0KV44QP",2,8,3,"252101000369",129,4,1,22,-1,2,17],["8Y9X1YVVY39D",2,7,4,"BSS-26031641000946",70,6,0,25,0,1,17],["8Y9UDSQZD3WH",2,9,0,"251601000121",115,4,1,6,-1,2,17],["8Y9RPGE8AVWH",2,13,4,"242401000116",104,7,1,45,-1,2,17],["8Y9LR9EZYPDT",2,7,4,"BSS-26020141022029",89,4,0,25,0,1,17],["8Y9L60X37OQP",2,2,2,"BSS-26071341000431",117,9,0,46,2,1,17],["8Y9J4BAYVMYP",2,15,1,"BSS-254841000311",72,7,0,8,-1,2,17],["8Y9J4ADJBDHD",2,15,1,"BSS-254741000634",123,6,0,8,-1,2,17],["8Y9GCO6MP14X",2,3,1,"BSS-26011441000168",90,6,0,36,0,1,17],["8Y9GCMY603K1",2,11,3,"BSS-26031641021068",123,4,0,22,0,1,17],["8Y9GCL2VQK8X",2,7,4,"BSS-254641000062",9,6,0,25,0,1,17],["8Y9FSJGKQO01",2,3,3,"BSS-26072341023790",70,6,0,22,0,1,17],["8Y9F957JJO5D",2,1,4,"243902000137",125,4,1,13,-1,2,17],["8Y9AB8EWOSU9",2,9,0,"243902001216",109,4,1,6,-1,2,17],["8Y98L8MMMXA9",2,1,2,"BSS-255241000090",87,4,0,41,0,1,17],["8Y8XWRJXY96P",2,1,0,"BSS-26061241000401",87,4,0,48,-1,2,17],["8Y8TSGP258G1",2,3,3,"251400002467",39,4,1,3,0,1,17],["8Y8R4TZKPJPD",2,12,3,"244002000065",113,4,1,22,7,4,17],["8Y8OBBK7FXTT",2,7,4,"BSS-255241001729",30,6,0,25,0,1,17],["8Y8LUB5I7FGH",2,9,4,"BSS-26031641020798",13,6,0,39,0,1,17],["8Y8GSPEYE60X",2,2,0,"244500006515",125,4,1,26,-1,2,17],["8Y8F5XR5ZGN5",2,7,4,"244500007401",125,4,1,25,0,1,17],["8Y8DV1O27SW1",2,2,0,"BSS-254841000627",77,6,0,52,0,1,17],["8Y88WHBPEA69",2,13,4,"251601000013",56,4,1,15,-1,2,17],["8Y87K0736I2P",2,7,4,"252501000345",24,4,1,25,0,1,17],["8Y80H4MNXMO1",2,7,4,"BSS-254441000554",30,6,0,25,0,1,16],["8Y7Z2PKH4TMP",2,3,1,"BSS-26063041025616",70,6,0,36,0,1,16],["8Y7YNM698Y69",2,3,1,"BSS-26070641000369",70,6,0,16,0,1,16],["8Y7YD7QW6D4X",2,3,3,"251901000073",28,7,1,58,-1,2,16],["8Y7XWZRM9DS1",2,11,3,"BSS-26012741000181",0,4,0,22,0,1,16],["8Y7VTQF84W75",2,7,4,"BSS-26032241000229",0,6,0,25,0,1,16],["8Y7V7SGX23NL",2,14,4,"243902001066",0,4,1,2,-1,2,16],["8Y7UUPLX6N7L",2,3,1,"BSS-255141002072",0,4,0,16,0,1,16],["8Y7UIOUMW8AP",2,3,3,"BSS-254641001465",80,6,0,22,-1,0,16],["8Y7UICFN55VL",2,10,3,"BSS-254441000648",72,6,0,22,0,1,16],["8Y7UB46ZH24H",2,7,4,"BSS-254941000542",70,6,0,25,0,1,16],["8Y7S0V5PIGAP",2,16,2,"BSS-255041001559",80,0,0,27,-1,2,16],["8Y7S0UCI9ZWH",2,7,4,"BSS-255041001839",13,6,0,25,0,1,16],["8Y7S04PDQ2GX",2,7,4,"BSS-254641025244",123,4,0,25,0,1,16],["8Y7N75XYU2V5",2,11,3,"BSS-255141002149",0,6,0,22,0,1,16],["8Y7N6DF52PS1",2,3,3,"BSS-255241020916",123,6,0,22,0,1,16],["8Y7N67QIE60X",2,11,3,"BSS-255141002288",78,6,0,22,0,1,16],["8Y7N65WM2LMP",2,3,3,"BSS-255241022393",80,6,0,22,0,1,16],["8Y7N64N40001",2,7,4,"BSS-255141001975",77,6,0,25,0,1,16],["8Y7KRSRXEOE9",2,0,1,"BSS-26012741000401",70,6,0,56,0,1,16],["8Y7K8SD2YN7L",2,12,3,"BSS-254641025272",0,6,0,22,0,1,16],["8Y7IUV086D4X",2,8,3,"BSS-26071541000494",70,6,0,22,0,1,16],["8Y7ISJ9KSR29",2,11,3,"BSS-254341000129",0,6,0,22,0,1,16],["8Y7IJ8G8RCHU",2,11,3,"BSS-26032441000359",0,6,0,22,0,1,16],["8Y7IANURRWG1",2,12,3,"BSS-254641025272",0,6,0,22,0,1,16],["8Y7I3EPXEWAP",2,3,1,"BSS-26020141023300",0,4,0,16,0,1,16],["8Y7HHYNWAWOX",2,13,2,"BSS-255041000332",70,6,0,47,-1,0,16],["8Y7GV3OXMDQ9",2,11,3,"BSS-26063041024136",0,6,0,22,0,1,16],["8Y7GUYQNV9C0",2,0,2,"BSS-26063041020849",13,6,0,53,0,1,16],["8Y7DPQWDAGOX",2,2,0,"243602000116",22,4,1,23,-1,2,16],["8Y7BMISURHMP",2,13,4,"253601000713",35,4,1,15,0,1,16],["8Y7BDMQG54W1",2,3,3,"BSS-26070941000934",13,6,0,22,-1,2,16],["8Y7BDG7PRG8X",2,7,4,"BSS-26032241000829",72,6,0,25,0,1,16],["8Y7BD6RR2Y2O",2,3,3,"BSS-26070941000411",3,6,0,22,-1,2,16],["8Y77SO9VEDQ9",2,7,4,"BSS-254841001104",0,6,0,25,0,1,16],["8Y77AL29V8XT",2,11,3,"BSS-26060541000077",0,6,0,22,0,1,16],["8Y75NOIPG5C1",2,11,3,"BSS-26060541001218",70,6,0,22,0,1,16],["8Y736IQH2UIP",2,11,3,"BSS-255241020088",70,6,0,22,-1,0,16],["8Y72YYX2FF29",2,11,3,"BSS-26051641020263",0,6,0,22,0,1,16],["8Y72YWWFSW01",2,7,4,"BSS-26031641020690",72,6,0,25,0,1,16],["8Y718VBKYBR5",2,1,2,"251400008764",0,7,1,41,0,1,16],["8Y70LJASN8QP",2,9,4,"243302000029",0,4,1,24,0,1,16],["8Y7057S5WMPT",2,7,4,"253001005079",13,4,1,25,0,1,16],["8Y6YDYYVBQ4H",2,7,4,"BSS-260141000049",70,6,0,25,0,1,16],["8Y6VKAJCX88X",2,7,4,"BSS-26031441000450",123,6,0,25,0,1,16],["8Y6UY97GD6V5",2,7,4,"253001001781",0,6,1,25,0,1,16],["8Y6UWEPCOO3L",2,7,4,"BSS-26031641000461",70,6,0,25,0,1,16],["8Y6UW958BITD",2,7,4,"252101000496",59,4,1,25,0,1,16],["8Y6U3I32FDHD",2,7,4,"BSS-26031241000606",70,4,0,25,0,1,16],["8Y6TT94KCPHD",2,8,3,"BSS-255341000540",0,6,0,22,-1,2,16],["8Y6TMLOFU135",2,10,3,"BSS-255241003129",78,6,0,22,0,1,16],["8Y6T3PH883K1",2,16,0,"251601000111",0,4,1,38,0,1,16],["8Y6SHXEF4M4H",2,0,1,"BSS-26063041024903",11,6,0,11,0,1,16],["8Y6RIRKTXDKX",2,3,3,"BSS-254641001409",123,6,0,22,0,1,16],["8Y6RBBDCF0G1",2,7,4,"BSS-26072341023726",70,6,0,25,0,1,16],["8Y6QBGKFCNB5",2,11,3,"BSS-26062341001110",0,6,0,22,0,1,16],["8Y6PAQQARZSX",2,7,4,"BSS-26030541000044",0,6,0,25,0,1,16],["8Y6O7VPD2Z9D",2,3,3,"BSS-26071641000170",70,6,0,22,0,1,16],["8Y6N6DWLCM4H",2,7,4,"BSS-26070941000807",70,6,0,25,0,1,16],["8Y6MYSYEA29T",2,11,3,"BSS-26060541001397",70,6,0,22,0,1,16],["8Y6MEJU6OBUP",2,3,3,"BSS-254741000138",72,6,0,22,0,1,16],["8Y6L91AMRBB5",2,2,2,"BSS-26022841000091",80,4,0,37,0,1,16],["8Y6L8TOAHLA9",2,0,1,"BSS-255041001071",78,4,0,11,0,1,16],["8Y6JX35JU2O1",2,7,4,"BSS-26032241000841",0,6,0,25,0,1,16],["8Y6JPWSDX79D",2,7,4,"BSS-26031641020782",80,6,0,25,0,1,16],["8Y6JPUVN7SOX",2,1,0,"BSS-26010741000060",123,6,0,48,0,1,16],["8Y6JPNQD6AKI",2,0,2,"243302000135",0,6,1,33,-1,2,16],["8Y6IOOQ1V7CX",2,10,3,"BSS-254641023440",0,6,0,22,-1,2,16],["8Y6I7Q2BZPQ9",2,2,0,"BSS-254641001159",13,6,0,26,-1,2,16],["8Y6FG12UM6F5",2,1,2,"BSS-26020741000299",13,6,0,57,0,1,16],["8Y6EKRWPO075",2,15,1,"252101000257",0,4,1,17,0,1,16],["8Y6DBYHOMO75",2,9,0,"BSS-26070841000121",0,6,0,29,-1,2,16],["8Y6D2FIDM9S1",2,11,3,"BSS-254641023318",70,6,0,22,0,1,16],["8Y691I12RPJ5",2,2,0,"253001000230",115,4,1,52,-1,2,16],["8Y68ZCK2K9OH",2,0,0,"242602000044",0,1,1,50,7,4,16],["8Y679RDG7YTD",2,0,2,"BSS-26060541001165",0,6,0,53,0,1,16],["8Y656WMI5QM9",2,11,3,"BSS-26060541000299",0,6,0,22,0,1,16],["8Y64XGRMX69T",2,11,3,"BSS-26060541001248",70,6,0,22,0,1,16],["8Y62YBRT7EV4",2,9,0,"252901002099",0,4,1,6,-1,2,16],["8Y60K7LBXZB5",2,7,4,"252901000265",109,4,1,25,0,1,16],["8Y602V8020OX",2,2,2,"251400000103",0,7,1,46,0,1,16],["8Y5R7VJ5MGW1",2,1,4,"252901000169",13,2,1,13,-1,2,16],["8Y5MCQUAP3I9",2,13,2,"253001005021",45,4,1,55,0,1,16],["8Y597X1RJ20X",2,10,3,"252301000288",45,4,1,22,-1,2,16],["8Y4Y9RS2B1TT",2,16,0,"26072001000187",55,4,1,38,0,1,16],["8Y4WXXE3T9FL",2,11,3,"BSS-254341000188",21,6,0,22,0,1,16],["8Y4WWCL9FN5T",2,11,3,"BSS-26051641020259",80,6,0,22,0,1,16],["8Y4WWANWBYM8",2,10,3,"BSS-26031641021385",119,6,0,22,0,1,16],["8Y4WW9EO658H",2,1,2,"BSS-260141001600",123,6,0,41,7,4,16],["8Y4RHWLAL2WX",2,11,3,"252501001365",24,4,1,22,0,1,16],["8Y4ODMNS1G5D",2,11,3,"BSS-26071641000281",70,6,0,22,0,1,16],["8Y4NK0YZ1P1D",2,0,2,"BSS-26031441000206",4,4,0,53,0,1,16],["8Y4MIAR520HS",2,7,4,"250301000103",47,4,1,25,0,1,16],["8Y4M07C9BJEP",2,1,2,"253001001343",125,7,1,41,0,1,16],["8Y4KPYSQOCN5",2,7,4,"251301000368",24,4,1,25,0,1,16],["8Y4IQ1FMZ3SW",2,11,3,"BSS-255141001268",123,6,0,22,0,1,15],["8Y4IPYVSPI4H",2,11,3,"BSS-26071541000208",0,6,0,22,0,1,15],["8Y4H3WF19UKH",2,12,3,"BSS-26020141021432",70,6,0,22,0,1,15],["8Y4E6V3HUTXD",2,7,4,"BSS-26031641020202",123,4,0,25,0,1,15],["8Y4E6OTZG0ZL",2,3,3,"BSS-26031441000564",123,6,0,22,0,1,15],["8Y4DBMVJXSZL",2,11,3,"BSS-254641025352",70,6,0,22,-1,0,15],["8Y4CSF8B2U4H",2,1,2,"244500007297",0,7,1,41,0,1,15],["8Y4BPHIBTTZ5",2,3,3,"BSS-26063041023605",70,6,0,22,0,1,15],["8Y4BGOLR2WHT",2,3,3,"BSS-254641025073",0,6,0,22,-1,2,15],["8Y4A6BMMI3GH",2,11,3,"BSS-26013041000109",73,4,0,22,0,1,15],["8Y4A4YVGCKQP",2,7,4,"BSS-26033041020209",123,6,0,25,0,1,15],["8Y4A4TO5VU9T",2,7,4,"BSS-26032241000251",72,6,0,25,0,1,15],["8Y4A4QEIO001",2,13,2,"BSS-26062341000356",117,6,0,55,0,1,15],["8Y4A4NKOVTOH",2,7,4,"BSS-26020141020096",123,6,0,25,0,1,15],["8Y4A4B66GFEP",2,2,2,"BSS-26070641000777",120,6,0,46,-1,0,15],["8Y4941YC29DT",2,3,3,"BSS-26022441000122",70,6,0,3,0,1,15],["8Y48HSKR7BB5",2,11,3,"BSS-26071441000157",70,6,0,22,0,1,15],["8Y445MWNU2O1",2,1,2,"BSS-26032441000303",123,7,0,41,0,1,15],["8Y445E15TMGX",2,7,4,"BSS-26020141021220",80,6,0,25,0,1,15],["8Y42HXV17AWX",2,7,4,"BSS-26032141000008",80,6,0,25,0,1,15],["8Y40R1B1OLJ5",2,2,2,"241901000014",22,6,1,46,0,1,15],["8Y3ZEZ2P38QP",2,3,1,"BSS-254641025228",119,6,0,16,0,1,15],["8Y3ZAC9O9OG1",2,6,0,"253000004868",0,4,1,0,0,1,15],["8Y3YYSHI7S3L",2,7,4,"252101000384",129,4,1,25,0,1,15],["8Y3X70N7TNNL",2,11,3,"BSS-254641025151",0,6,0,22,0,1,15],["8Y3SP5ENUWOX",2,2,2,"BSS-26060841020300",79,6,0,46,0,1,15],["8Y3QHW24B669",2,9,0,"253001001539",115,4,1,6,-1,2,15],["8Y3NCBU8035T",2,12,3,"BSS-255041001721",78,6,0,22,-1,2,15],["8Y3ISVP7NDOH",2,0,2,"BSS-254641024470",80,6,0,53,0,1,15],["8Y3ISMHX46PT",2,11,3,"BSS-255241000304",13,6,0,22,0,1,15],["8Y3GP1LQTC01",2,11,3,"251900001619",0,4,1,22,0,1,15],["8Y3GJQVLX3B5",2,0,2,"BSS-26062241002396",70,6,0,53,0,1,15],["8Y3GFY3SNB41",2,7,4,"BSS-26022441000243",72,6,0,25,0,1,15],["8Y3E0R8DI9Z5",2,11,3,"BSS-26020141020588",70,6,0,22,0,1,15],["8Y3DMKKHAVPD",2,7,4,"243302000006",113,6,1,25,0,4,15],["8Y3DF9FFAQKH",2,11,3,"BSS-26011941000174",0,6,0,22,0,1,15],["8Y3BMRVNLR7L",2,1,4,"BSS-254941001821",77,6,0,13,0,1,15],["8Y3BBVK8AHOH",2,13,4,"244702000240",104,4,1,44,0,1,15],["8Y39TXEKWI69",2,13,2,"BSS-255141020784",30,6,0,47,-1,2,15],["8Y3603V8XLOH",2,3,1,"BSS-254441000688",0,6,0,16,0,1,15],["8Y35QHJXQ03L",2,2,2,"BSS-26072241001097",80,6,0,46,0,1,15],["8Y35QFOL1DKX",2,2,0,"BSS-26011941000062",87,4,0,26,-1,2,15],["8Y33YH5XWZCX",2,10,3,"243200001724",0,7,1,22,0,4,15],["8Y2XGXQE93I9",2,3,3,"BSS-26063041020365",70,6,0,22,-1,0,15],["8Y2WLYHMRY81",2,7,0,"244500008988",42,7,1,25,-1,2,15],["8Y2W1CU9IFI9",2,3,3,"BSS-26081741000174",13,6,0,22,0,1,15],["8Y2W1C82HQ0X",2,7,4,"BSS-26062541000001",117,6,0,25,-1,0,15],["8Y2V4WQIGW01",2,7,4,"BSS-254641000902",70,6,0,25,0,1,15],["8Y2PJDQFABK1",2,3,1,"BSS-26071641000504",80,6,0,36,0,1,15],["8Y2P3YIASIRL",2,3,3,"BSS-254741000788",123,6,0,22,-1,2,15],["8Y2OCQBYNSW1",2,0,1,"253801000108",35,7,1,11,0,1,15],["8Y2JFTX6251D",2,3,3,"BSS-254641023713",38,6,0,22,0,1,15],["8Y2JFS6VIHHD",2,3,3,"BSS-26063041020054",117,6,0,22,0,1,15],["8Y2IKX023RI9",2,2,0,"252101000409",0,4,1,52,0,1,15],["8Y2GM3VSXHQ9",2,13,2,"BSS-254641023764",30,6,0,47,0,1,15],["8Y2DFFV0DA0X",2,9,0,"252501000094",22,4,1,6,-1,2,15],["8Y2AJUCIHDDT",2,1,2,"252101000147",28,7,1,57,-1,2,15],["8Y294JLE26M9",2,7,4,"253701000920",125,4,1,25,0,1,15],["8Y282ZOXTR7L",2,7,4,"253701000923",126,4,1,25,0,1,15],["8Y234Z2C5LHD",2,2,0,"BSS-254641025734",30,6,0,23,-1,2,15],["8Y1RKNYTYH35",2,7,4,"243902001098",54,4,1,25,0,1,15],["8Y1PCD4ZC3K1",2,1,2,"251601000064",115,4,1,21,-1,2,15],["8Y1OV6MQG1Z5",2,7,4,"26072001000069",128,4,1,25,0,1,15],["8Y1OV5BU9V5T",2,9,0,"243200003116",37,4,1,4,-1,2,15],["8Y1HS6ZBR37L",2,8,3,"BSS-255241001942",9,6,0,22,0,1,15],["8Y1FBCMI2XHD",2,9,4,"252901001690",13,6,1,39,0,1,15],["8Y16PCZZX3PD",2,11,3,"BSS-255341000019",78,6,0,22,0,1,15],["8Y15GVWZETJ5",2,3,3,"BSS-254941001854",30,6,0,22,0,1,15],["8Y112OPBL5VL",2,3,3,"241701000075",14,3,1,22,-1,0,15],["8Y10M2QV7C3L",2,2,2,"253001002238",0,4,1,37,0,1,15],["8Y10D6EQZ6YP",2,1,2,"252231000012",1,4,1,57,0,1,15],["8Y0ZMCWZCZ5T",2,9,0,"245301000044",62,4,1,29,-1,2,15],["8Y0VSJB0HXJ5",2,11,3,"BSS-26051641020206",80,6,0,22,0,1,14],["8Y0VS4F3CZY8",2,8,3,"BSS-260141001181",72,6,0,22,0,1,14],["8Y0VS3479M9T",2,12,3,"BSS-255241000245",73,6,0,22,0,1,14],["8Y0PB22M1EYP",2,2,2,"244500004322",0,4,1,46,0,1,14],["8Y0MRJLVL88X",2,12,3,"BSS-255141021047",70,6,0,22,0,1,14],["8Y0MKHX2BZSX",2,0,1,"BSS-254641001342",70,4,0,11,0,1,14],["8Y0LDOEPQ2GX",2,7,4,"BSS-26020141020331",70,4,0,25,0,1,14],["8Y0HIHD3A58H",2,2,0,"BSS-254941001201",123,6,0,26,-1,2,14],["8Y0GY5TMAX35",2,12,3,"BSS-255241003520",70,6,0,22,0,1,14],["8Y0GX8QT4POH",2,7,4,"BSS-26063041026987",0,6,0,25,0,1,14],["8Y0EKYVCU5MP",2,11,3,"BSS-26031641000207",0,4,0,22,0,1,14],["8Y0EKW3EEFI9",2,7,4,"BSS-26012741000163",72,7,0,25,0,1,14],["8Y0D7AUZVGG1",2,2,0,"BSS-254741000102",70,6,0,26,-1,2,14],["8Y0BPZFGB30H",2,8,3,"BSS-260141000737",73,6,0,22,0,1,14],["8Y0BPY5J3H1D",2,10,3,"BSS-255241020316",73,6,0,22,0,1,14],["8Y0BPUJBW075",2,10,3,"BSS-26031941000572",118,6,0,22,0,1,14],["8Y0BHQCXGETD",2,1,2,"252901002140",0,4,1,41,0,1,14],["8Y09EFFIND35",2,12,3,"BSS-254641025272",0,6,0,22,-1,2,14],["8Y08PR60IKG1",2,9,4,"BSS-26013041000230",87,6,0,40,-1,2,14],["8Y08PAYANYF5",2,1,2,"BSS-254741001018",72,6,0,57,0,1,14],["8Y089DM9O4XT",2,8,3,"BSS-26031941000190",70,6,0,22,0,1,14],["8Y07OTHACNI9",2,3,3,"252201000199",55,6,1,3,-1,2,14],["8Y04FKY0IKG1",2,2,0,"251331000401",5,4,1,26,-1,2,14],["8Y03RYZZT2BL",2,7,4,"BSS-26031641021203",70,4,0,25,0,1,14],["8Y03AIWDJ8QP",2,7,4,"243200002101",37,4,1,25,0,1,14],["8Y02PEQ1VQBL",2,7,2,"244500002150",125,4,1,25,0,1,14],["8Y02NA1HLHC1",2,1,2,"252731001423",125,6,1,41,-1,2,14],["8Y02MBOYUZ9D",2,2,2,"252731006018",125,6,1,46,-1,0,14],["8Y02JZ3DQN0H",2,1,2,"252131000825",125,2,1,41,-1,2,14],["8Y02A7LOIZGH",2,1,2,"243302000001",0,7,1,57,0,1,14],["8XZXVWDT7ZEP",2,7,4,"250301000045",62,4,1,25,0,1,14],["8XZVWIK7UFB5",2,7,4,"BSS-26031641021434",9,6,0,25,0,1,14],["8XZVW3UYCXS1",2,1,4,"BSS-26063041026066",117,6,0,34,0,1,14],["8XZVVY3ESNI9",2,1,4,"BSS-254641022792",123,6,0,34,0,1,14],["8XZVVQVWUEBL",2,3,3,"BSS-26063041021939",117,6,0,22,0,1,14],["8XZVVQ8VS3K1",2,10,3,"BSS-26031641022085",123,6,0,22,0,1,14],["8XZV7VR5KW01",2,8,3,"BSS-26071341000270",70,6,0,22,0,1,14],["8XZUSNPRKGLD",2,12,3,"BSS-26071641000300",122,6,0,22,0,1,14],["8XZUSGC5V4ZL",2,8,3,"BSS-26063041027064",78,6,0,22,0,1,14],["8XZTV9LMN18H",2,0,0,"244002000066",0,4,1,50,-1,2,14],["8XZSYW0YBEGX",2,13,2,"BSS-26012341000625",77,6,0,47,-1,0,14],["8XZRBVHDWNI9",2,2,0,"252601000354",109,4,1,26,-1,2,14],["8XZR7H6EKF7L",2,9,4,"251800001306",0,4,1,39,0,1,14],["8XZQFB2412PT",2,3,3,"252501000106",115,4,1,3,-1,2,14],["8XZP35LN8GE9",2,2,0,"244901000050",22,4,1,26,0,1,14],["8XZOOXUCPIWX",2,2,0,"BSS-254841000880",80,6,0,26,-1,2,14],["8XZOM848PURL",2,8,3,"BSS-26063041025854",70,6,0,22,0,1,14],["8XZHRHBB1PTT",2,2,2,"BSS-26072341023735",30,6,0,46,0,1,14],["8XZHK5HP74LD",2,12,3,"BSS-254641024592",0,6,0,22,0,1,14],["8XZFKF6W2XVL",2,0,1,"244500001102",0,9,1,30,2,2,14],["8XZEDSNULMO1",2,1,4,"252501001718",115,4,1,34,-1,2,14],["8XZDA3Q06JGH",2,0,2,"BSS-255141001332",9,6,0,53,0,1,14],["8XZDA1UKX7GH",2,3,1,"BSS-26032441000392",80,6,0,16,0,1,14],["8XZCLRA7BLDT",2,10,3,"243200000873",0,4,1,22,0,1,14],["8XZBWISHPMO1",2,3,1,"BSS-26072341023725",70,6,0,16,0,1,14],["8XZADAKS80E9",2,9,4,"252901001685",52,4,1,39,0,1,14],["8XZ9XY67OETD",2,0,1,"BSS-254641023597",70,4,0,12,0,1,14],["8XZ9TY5DCZK1",2,15,1,"251401000036",0,6,1,16,-1,2,14],["8XZ6PE61ITQ9",2,3,3,"BSS-26071341000284",11,6,0,22,0,1,14],["8XZ6E4TA7K75",2,1,2,"243502000074",125,7,1,57,0,1,14],["8XZ3YI0TV3EP",2,16,2,"26061101000111",12,4,1,27,0,1,14],["8XZ2MWIKVG8W",2,7,4,"243200001658",0,4,1,25,0,1,14],["8XYZCDGJ4741",2,8,3,"253001001886",0,4,1,22,0,1,14],["8XYW10JG4XS1",2,3,1,"BSS-26063041021587",78,6,0,16,0,1,14],["8XYQZH135534",2,7,4,"BSS-254941001836",78,7,0,25,0,1,14],["8XYOX5BH5729",2,3,3,"BSS-26061641020280",30,6,0,22,-1,2,14],["8XYK202ZLCZL",2,0,2,"253001004501",45,4,1,53,-1,2,14],["8XXZFHRKOBGH",2,12,3,"BSS-255141021094",123,6,0,22,0,1,14],["8XXZFH51648X",2,11,3,"BSS-254341000115",78,6,0,22,0,1,14],["8XXZE6PDJKLD",2,11,3,"BSS-26060541000077",0,6,0,22,0,1,14],["8XXRUGFPPIPT",2,3,3,"BSS-26063041020137",87,6,0,22,-1,0,14],["8XXNA1OR5QF5",2,7,4,"BSS-26062541000125",70,4,0,25,0,1,14],["8XXMLN31VZ0H",2,13,4,"252201000203",109,6,1,15,0,1,14],["8XXJH82C4T1D",2,7,4,"252101000384",129,2,1,25,0,1,14],["8XXJG9A2M5MP",2,3,3,"BSS-254841001098",123,6,0,22,0,1,14],["8XXJG0YESOAP",2,3,1,"BSS-26012341000675",123,4,0,16,-1,2,14],["8XXJD6R5UT4X",2,7,4,"252901000064",9,4,1,25,0,1,14],["8XXJD63FQPS1",2,3,3,"BSS-26071341000037",122,6,0,22,0,1,14],["8XXJD2IP1XC1",2,11,3,"BSS-26033041020974",72,6,0,22,0,1,14],["8XXJCZAS6QKG",2,14,1,"BSS-26070641000375",87,6,0,14,0,1,14],["8XXHI58EO8OX",2,1,4,"253701000851",23,6,1,34,0,1,14],["8XXF0EGI3L6P",2,13,4,"253801000037",125,4,1,45,-1,2,14],["8XXDMXH4COOW",1,0,2,"BSS-254641001105",0,4,0,53,0,1,13],["8XXDJD43708X",1,16,0,"26072001000148",35,4,1,38,0,1,13],["8XXA5ON7Z9XD",1,3,1,"BSS-254641000788",80,6,0,16,0,1,13],["8XXA5D29FG1T",1,13,2,"BSS-255041000317",18,4,0,47,0,1,13],["8XXA5C7T60AP",1,3,3,"BSS-26031441000221",80,6,0,22,0,1,13],["8XX5VI6MBV29",1,11,3,"BSS-255041000036",70,6,0,22,0,1,13],["8XX4O1MND69T",1,11,3,"BSS-26060541001405",70,6,0,22,0,1,13],["8XX2VB5ZSKXT",1,11,3,"BSS-26030241000394",0,6,0,22,0,1,13],["8XX2J25W2IV5",1,1,2,"252301000027",115,7,1,57,-1,2,13],["8XX11NSCT98H",1,3,3,"BSS-255041000499",30,6,0,22,-1,2,13],["8XX0MTXAK0ZL",1,1,4,"243902000132",0,4,1,34,0,1,13],["8XWYCQDS4TTT",1,0,2,"BSS-254641000429",80,4,0,53,0,1,13],["8XWYCK76LREP",1,7,4,"BSS-26032241000287",80,6,0,25,-1,0,13],["8XWYBYSO04QP",1,0,2,"BSS-26012341000193",9,4,0,53,0,1,13],["8XWY7Y1GRA4H",1,11,3,"BSS-255241021457",92,6,0,22,0,1,13],["8XWY7G51YARL",1,3,1,"BSS-255041002171",92,6,0,16,0,1,13],["8XWY7E4PE681",1,3,3,"BSS-255141020239",80,6,0,22,-1,0,13],["8XWY35NMLL35",1,15,1,"252101000258",115,4,1,17,0,1,13],["8XWY2PFRR6DD",1,3,3,"BSS-26070841000424",73,6,0,22,0,1,13],["8XWXHM6OENSX",1,11,3,"BSS-255141020745",70,6,0,22,0,1,13],["8XWXBUPOIMTD",1,11,3,"252101000018",48,4,1,22,0,1,13],["8XWX2IR2KTFL",1,1,4,"251601000119",14,4,1,34,0,1,13],["8XWWQC1DKZ5T",1,7,4,"252901000212",109,4,1,25,0,1,13],["8XWW5KY6XMV5",1,3,1,"BSS-255141021738",0,6,0,36,-1,2,13],["8XWVONNXJRPD",1,12,3,"BSS-26020141021828",70,6,0,22,0,1,13],["8XWUY3PGH6O1",1,2,0,"252301000068",115,4,1,26,-1,2,13],["8XWTCJNA6Q69",1,11,3,"BSS-26030241000394",0,6,0,22,0,1,13],["8XWT7D0C89VL",1,3,3,"BSS-26061941000437",70,6,0,22,0,1,13],["8XWRTPIZHREP",1,9,0,"243902001059",104,4,1,49,0,1,13],["8XWQXLBPGE0X",1,7,4,"252501001424",115,4,1,25,0,1,13],["8XWQAXG5GWZL",1,0,2,"BSS-254641001424",30,6,0,53,0,1,13],["8XWP1TW1RTOH",1,2,2,"BSS-26031641022323",77,6,0,46,0,1,13],["8XWOY1XI8E81",1,7,4,"BSS-254641001066",123,4,0,25,0,1,13],["8XWOXWTYOZK1",1,8,3,"BSS-254841000945",123,6,0,22,0,1,13],["8XWOUCIQJH8H",1,0,0,"252731003865",125,1,1,18,7,4,13],["8XWOO0AQFSHT",1,15,1,"262131000218",125,9,1,16,2,2,13],["8XWNSZKWP3WH",1,9,0,"251301000483",125,6,1,29,-1,2,13],["8XWKS7GAWC8X",1,12,3,"BSS-255141001277",70,6,0,22,0,1,13],["8XWKCD3DMLMP",1,7,4,"BSS-255141020150",70,6,0,25,0,1,13],["8XWK3WLL51J5",1,3,3,"BSS-26010741000080",70,6,0,22,0,1,13],["8XWJF74DS741",1,11,3,"243902000910",0,4,1,22,0,1,13],["8XWJBZO68B29",1,8,3,"BSS-254641001442",0,4,0,22,0,1,13],["8XWJ523Y0G74",1,7,4,"253001001642",0,4,1,25,0,1,13],["8XWJ1EVHK4CH",1,7,4,"253001001704",0,4,1,25,0,1,13],["8XWI34JOUJ29",1,9,0,"252631000227",1,2,1,29,-1,2,13],["8XWHK23NSS1T",1,7,4,"251201000016",37,4,1,25,0,1,13],["8XWHJZWNIEBL",1,7,4,"253001001716",0,4,1,25,0,1,13],["8XWDKDW479J5",1,2,2,"BSS-26020141020884",80,4,0,37,0,1,13],["8XWDJTAIUHVL",1,10,3,"BSS-254641001257",13,6,0,22,0,1,13],["8XWAQPI4QJ9D",1,2,0,"241701000064",0,4,1,23,0,1,13],["8XWA1HFJL91D",1,16,2,"BSS-26022441000060",80,7,0,27,0,1,13],["8XW9IRVPTTKX",1,9,0,"BSS-255041001963",0,6,0,29,-1,2,13],["8XW7ODLSMNEP",1,3,3,"BSS-26061941000093",120,6,0,22,0,1,13],["8XW7OCXXLKHT",1,0,0,"BSS-26060541001387",13,4,0,18,0,1,13],["8XW4HKC98N41",1,10,3,"BSS-254441000114",13,6,0,22,-1,2,13],["8XW4HCSOP8N5",1,3,3,"BSS-26081041024101",13,6,0,22,0,1,13],["8XW43OZBZOXT",1,8,3,"BSS-26071741001484",70,6,0,22,0,1,13],["8XW3ULGCADQ9",1,3,1,"BSS-255241000468",127,6,0,16,0,1,13],["8XW21S5ZOZCX",1,14,4,"BSS-255341000193",80,6,0,19,0,1,13],["8XVWSSJ4HN9D",1,3,3,"BSS-26091541000173",122,6,0,22,0,1,13],["8XVTR2C749HD",1,3,1,"BSS-254441000274",70,6,0,16,0,1,13],["8XVQVNN1WXS1",1,13,2,"242301000040",62,7,1,55,0,4,13],["8XVQ5E8PE329",1,7,4,"BSS-254441000681",90,4,0,25,0,1,13],["8XVPGSF86H35",1,9,0,"243902001139",113,4,1,6,-1,2,13],["8XVMCY385IBL",1,14,1,"BSS-255141022379",30,4,0,14,0,1,13],["8XVLICLLJSHT",1,3,3,"BSS-26031641020922",9,6,0,22,0,1,13],["8XVL5LHVE48X",1,0,2,"BSS-26022441000319",70,6,0,53,0,1,13],["8XVHF7CYHWCH",1,12,3,"BSS-26071741001169",76,6,0,22,0,1,13],["8XVHF560PEYP",1,14,4,"BSS-26063041023202",76,6,0,19,0,1,13],["8XVFOTNFQPS1",1,8,3,"BSS-26063041022195",70,6,0,22,-1,2,13],["8XVDMC9R711D",1,13,4,"BSS-26071341000176",76,2,0,45,0,1,13],["8XVCH32P3LDT",1,14,1,"BSS-254841000849",77,6,0,14,0,1,13],["8XVB2PQB7J7L",1,13,4,"BSS-254741001191",0,6,0,15,0,1,13],["8XV87ICJN5S1",1,12,3,"BSS-26063041025622",70,6,0,22,0,1,13],["8XV6BJWVPDKX",1,14,1,"BSS-26071741000084",76,6,0,14,0,1,13],["8XV6BCE7S9VK",1,14,4,"BSS-26063041022250",76,6,0,19,0,1,13],["8XV6B8CR74ZL",1,13,4,"BSS-26063041024710",76,6,0,15,0,1,13],["8XV3I21Z9FY9",1,13,2,"243502000325",47,6,1,55,0,1,13],["8XUY12NF3G8X",1,7,4,"243502000070",34,4,1,25,0,1,13],["8XUXBHFEOYRL",1,3,3,"BSS-26070941000875",117,6,0,22,-1,2,13],["8XUW14Z5CJR5",1,0,0,"252501001075",115,4,1,18,-1,2,13],["8XUSSD6O35S1",1,3,1,"BSS-26063041024497",3,6,0,16,-1,2,13],["8XUSGLGX2D4X",1,7,4,"243200003595",42,4,1,25,0,1,13],["8XUQLVV4LON5",1,9,0,"BSS-255141022492",30,6,0,29,0,1,13],["8XUOSXDP41Z5",1,8,3,"BSS-255141001224",72,6,0,22,-1,0,13],["8XUORBL4OPOH",1,11,3,"BSS-26060541001367",123,6,0,22,0,1,13],["8XUFBVWKSF7L",1,7,4,"253501000039",24,4,1,25,0,1,13],["8XU8LK0235DS",1,7,4,"BSS-26063041024895",117,6,0,25,0,1,13],["8XU8LJECGX6P",1,14,4,"BSS-26070641000309",120,6,0,19,0,1,13],["8XU8LB8XH43L",1,8,3,"BSS-26031941000002",123,6,0,22,0,1,13],["8XU6OM8WWU0X",1,2,0,"26072001000191",0,4,1,26,0,1,13],["8XU6BB85EGHT",1,14,4,"BSS-26062341000388",121,6,0,19,-1,0,13],["8XU6BALQQFPD",1,8,3,"BSS-260141000626",78,6,0,22,0,1,13],["8XU57PBMJE2P",1,7,4,"253701000920",126,2,1,25,0,1,13],["8XU50RHW1TKX",1,7,4,"250901000005",62,4,1,25,0,1,13],["8XU50QVWIT4X",1,2,0,"253701000943",45,2,1,52,-1,2,13],["8XTYRFN1CKJL",1,3,1,"BSS-26060541000581",21,6,0,36,0,1,13],["8XTYHJEP2MM9",1,16,2,"26061701000042",48,6,1,27,0,1,13],["8XTYHIRLIFI9",1,1,0,"251700000589",5,4,1,35,-1,2,13],["8XTYH2W3BKLD",1,3,3,"BSS-255041000499",4,6,0,22,-1,2,13],["8XTWOOZZ7474",1,13,4,"243902000139",125,7,1,44,0,1,13],["8XTUYQH4SR29",1,1,0,"242401000084",62,2,1,54,0,1,13],["8XTSSXGIBR41",1,13,4,"BSS-254641023618",80,6,0,44,0,1,12],["8XTQP7WBRY0X",1,8,3,"BSS-255141001467",0,6,0,22,0,1,12],["8XTQHLB3LS01",1,14,1,"BSS-254641000263",30,4,0,14,0,1,12],["8XTQD7ADUIV5",1,3,3,"BSS-255041000402",4,6,0,22,-1,2,12],["8XTQCR71H4W1",1,0,2,"BSS-254941000461",13,6,0,53,-1,2,12],["8XTQCKF5E1HD",1,10,3,"BSS-254841000368",72,6,0,22,-1,2,12],["8XTQA7TROL4X",1,7,4,"251301000340",24,2,1,25,0,1,12],["8XTQ70B785C1",1,1,4,"BSS-26031641000603",73,6,0,13,0,1,12],["8XTQ6R1JSEM9",1,3,1,"BSS-26020141022744",73,6,0,16,-1,0,12],["8XTQ0GV0A135",1,3,3,"BSS-26072341021760",11,6,0,22,0,1,12],["8XTQ0FKGLC01",1,11,3,"BSS-26012341000436",74,6,0,22,0,1,12],["8XTPZY4A4LJ5",1,2,2,"BSS-26012741000358",123,8,0,46,8,3,12],["8XTNPY9VVEV5",1,3,1,"BSS-260141001220",70,6,0,16,0,1,12],["8XTM99JM0935",1,11,3,"BSS-26060541000520",70,6,0,22,0,1,12],["8XTLTW1FEZUP",1,7,4,"253501000123",125,4,1,25,0,1,12],["8XTLTVFPVKSH",1,7,4,"253501000197",125,4,1,25,0,1,12],["8XTJHTLGBTVL",1,11,3,"252101000188",102,6,1,22,0,1,12],["8XTJGJNOZ3EP",1,10,3,"BSS-26020141022567",80,6,0,22,0,1,12],["8XTJGC1P41Z5",1,3,1,"BSS-26022441000410",73,6,0,16,0,1,12],["8XTJGA5PYCCH",1,3,3,"BSS-26031441000482",72,6,0,3,-1,2,12],["8XTJG6ZJIM80",1,10,3,"BSS-26020141021433",77,6,0,22,-1,2,12],["8XTJG18JXIPT",1,10,3,"BSS-26020141020960",80,6,0,22,-1,0,12],["8XTJFXE3K4QO",1,11,3,"BSS-254341000055",90,6,0,22,0,1,12],["8XTI757VUUBL",1,0,2,"BSS-26060541001386",70,4,0,53,0,1,12],["8XTI2O3F2B5T",1,14,4,"253001000283",115,2,1,19,0,1,12],["8XTHB5SMQX35",1,11,3,"BSS-26060541000195",70,6,0,22,0,1,12],["8XTEJAF9PS75",1,0,0,"243602000159",0,4,1,18,0,1,12],["8XTE22KE835T",1,7,4,"253701000923",126,2,1,25,0,1,12],["8XTCBKQPNCHT",1,9,0,"252901000271",0,4,1,6,-1,2,12],["8XTB1K29ZWG1",1,15,1,"252901000025",0,4,1,17,0,1,12],["8XT90E0ULFK1",1,1,0,"26080601000195",102,0,1,54,-1,0,12],["8XT8KSIDSUTD",1,11,3,"BSS-26060541001167",70,6,0,22,0,1,12],["8XT8BRFMIFB5",1,0,0,"244500005104",37,1,1,18,7,4,12],["8XT7MRFEK83L",1,3,1,"BSS-26062241001600",13,6,0,16,0,1,12],["8XT7DA5OYVI9",1,7,4,"241901000142",129,2,1,25,0,1,12],["8XSXJFW0DS75",1,7,4,"244500009709",0,4,1,25,0,1,12],["8XSX5I4B30G1",1,3,1,"BSS-26062341000370",13,6,0,16,0,1,12],["8XSX5GVCZLKW",1,13,2,"BSS-26063041020230",117,6,0,47,0,1,12],["8XSX5FI6HKHT",1,3,3,"BSS-255141022328",88,6,0,3,0,1,12],["8XSX5B2HWFLT",1,3,1,"BSS-26062241002233",13,6,0,16,0,1,12],["8XSX5279YDXD",1,14,4,"BSS-26032441000615",72,6,0,19,0,1,12],["8XSTUZIA94AP",1,3,1,"BSS-26062341000878",53,6,0,16,0,1,12],["8XSTURM5VPJ5",1,14,1,"BSS-26070841000568",76,6,0,14,0,1,12],["8XSS2P6UH69T",1,15,1,"244500003351",0,6,1,16,-1,2,12],["8XSRGHPSZK01",1,14,1,"BSS-26070841000386",76,6,0,14,0,1,12],["8XSQ0WF6EWW1",1,3,3,"BSS-254741000788",4,6,0,22,-1,2,12],["8XSQ0VR8VXMP",1,14,4,"BSS-26063041023555",76,6,0,19,0,1,12],["8XSP8DMDXLHD",1,14,4,"BSS-26063041022269",76,6,0,19,0,1,12],["8XSP8AXOXWQP",1,3,1,"BSS-26072141000703",122,6,0,16,0,1,12],["8XSP76TK581T",1,14,4,"BSS-26070941000460",76,6,0,19,0,1,12],["8XSOMW0DIPS1",1,16,2,"253001001960",115,6,1,27,0,1,12],["8XSNFKAUYQDD",1,3,1,"BSS-26070841001170",76,6,0,36,-1,2,12],["8XSNF8FPBTOH",1,14,1,"BSS-26063041022963",76,6,0,14,0,1,12],["8XSNDRU2SWZL",1,8,3,"BSS-26033041020318",0,6,0,22,0,1,12],["8XSLXOY2JYM9",1,1,4,"BSS-255141020848",70,6,0,34,0,1,12],["8XSHDPV6ZW8X",1,2,2,"BSS-26031641022202",13,6,0,46,0,1,12],["8XSGIA6J2XA9",1,11,3,"BSS-26060541001295",118,6,0,22,0,1,12],["8XSG7MJVH5A9",1,3,1,"BSS-26020341000077",77,4,0,16,-1,2,12],["8XSDZS12HP8H",1,11,3,"BSS-26011541000258",70,6,0,22,0,1,12],["8XSAO2R03MDD",1,2,2,"BSS-26031241000183",123,7,0,46,0,1,12],["8XSA2LFGOLQ9",1,7,4,"BSS-26031641021571",70,6,0,25,0,1,12],["8XS9DRD61CLD",1,2,0,"BSS-26062241000029",122,4,0,26,0,1,12],["8XS7SQ0YCMPT",1,2,2,"BSS-254641023068",123,6,0,46,0,1,12],["8XS5PR3EWS1T",1,3,3,"BSS-255141002560",73,6,0,22,-1,2,12],["8XS5PNX61YPT",1,0,2,"BSS-26063041023826",117,6,0,53,0,1,12],["8XS219IJOVEP",1,7,4,"244500001734",0,4,1,25,0,1,12],["8XS14HRH454X",1,12,3,"BSS-255241003456",70,6,0,22,0,1,12],["8XS0QZHJN4ZL",1,2,0,"242102000030",110,4,1,52,-1,2,12],["8XRZNXSVRQWX",1,11,3,"BSS-260141001631",0,6,0,22,0,1,12],["8XRZE7919D6P",1,14,4,"BSS-26081041020686",13,4,0,19,0,1,12],["8XRZE6MF6GHT",1,14,4,"BSS-26070641001230",117,6,0,19,0,1,12],["8XRZE49Q1LA9",1,3,1,"BSS-254641024549",80,6,0,36,0,1,12],["8XRXKPO9AEBL",1,14,4,"BSS-26070941000251",117,4,0,19,0,1,12],["8XRXKOEON37L",1,7,4,"BSS-26062541000001",117,4,0,25,0,1,12],["8XRX6LO343Y9",1,14,4,"BSS-26062541000054",117,6,0,19,0,1,12],["8XRX6KG8Z2M9",1,3,1,"BSS-26020141022735",123,6,0,16,-1,2,12],["8XRW5ZNDGD8H",1,10,3,"BSS-26011641000639",72,6,0,22,-1,2,12],["8XRUCVFKXJB5",1,0,2,"BSS-26031641020071",80,4,0,53,0,1,12],["8XRNWVSO1G5C",1,8,3,"252501001477",14,2,1,22,0,1,12],["8XRN4QJIQIV5",1,11,3,"BSS-26060541000891",30,4,0,22,0,1,12],["8XRJ5M8E0MIP",1,16,0,"242201000099",104,6,1,38,-1,2,12],["8XR6DE1R4KJL",1,3,1,"BSS-26070841000396",76,6,0,36,0,1,12],["8XR6DBLV4DFL",1,3,1,"BSS-26062241001191",77,6,0,16,0,1,12],["8XR6DAZY39C1",1,14,4,"BSS-26063041022789",76,6,0,19,0,1,12],["8XR6D8LNIQ69",1,3,1,"BSS-26071641000498",76,6,0,36,0,1,12],["8XR6D805H05D",1,0,1,"BSS-254641001469",3,4,0,12,0,1,12],["8XR6D7EUU60X",1,11,3,"BSS-26020741000218",72,4,0,22,0,1,12],["8XR6D4ZNVRI9",1,3,1,"BSS-26070841000702",76,4,0,36,0,1,12],["8XR6D3S12SXT",1,3,1,"BSS-26062341000637",11,6,0,16,0,1,12],["8XR6CVQCUPDT",1,3,1,"BSS-26063041022740",76,6,0,36,0,1,12],["8XQZG6ECJTHD",1,11,3,"BSS-26020141021876",9,6,0,22,-1,0,12],["8XQZG55GSOOX",1,8,3,"BSS-255041001486",123,6,0,22,0,1,12],["8XQZG2KDKWSH",1,10,3,"BSS-255341000354",21,4,0,22,0,1,12],["8XQS875LO3CX",1,11,3,"BSS-26033041020341",70,4,0,22,0,1,12],["8XQQCCM219FL",1,13,4,"BSS-26072141000038",90,2,0,45,0,1,12],["8XQQCBYVWCU9",1,2,0,"BSS-255041002271",90,6,0,52,-1,2,12],["8XQQBB8WMWW1",1,3,3,"BSS-254641001413",123,4,0,22,0,1,12],["8XQQ2SQ59REP",1,7,4,"245301000005",110,4,1,25,0,1,12],["8XQLUH4OULFL",1,3,3,"BSS-255241022492",30,6,0,22,0,1,12],["8XQHOVF8OGZL",1,10,3,"241901000056",62,4,1,22,0,1,12],["8XQFMI066GOX",1,12,3,"BSS-255141022116",123,6,0,22,0,1,12],["8XQFMABVWRUP",1,12,3,"BSS-255241021106",123,6,0,22,0,1,12],["8XQFM5DC8V7L",1,12,3,"BSS-254641023725",123,6,0,22,0,1,12],["8XQFLPO2Q29T",1,12,3,"BSS-26020141021414",123,6,0,22,0,1,12],["8XQFHJIXFU9T",1,11,3,"BSS-26051641020668",0,6,0,22,0,1,12],["8XQDOF0LCFSX",1,10,3,"BSS-254441000232",123,6,0,22,-1,2,12],["8XQC9SOJJ7K1",1,0,1,"BSS-255241001778",0,6,0,11,0,1,12],["8XQBX2ATWA2P",1,11,3,"BSS-26011941000104",0,6,0,22,0,1,12],["8XQBWF7H6V41",1,0,2,"BSS-254641022206",70,6,0,53,0,1,12],["8XQBWDXJZ94X",1,11,3,"BSS-26072341021417",70,6,0,22,0,1,12],["8XQBUA134PA9",1,11,3,"BSS-26031641021293",0,6,0,22,0,1,12],["8XQAGRQT7LZ5",1,11,3,"BSS-26031641024426",80,6,0,22,0,1,12],["8XQA3Y5BS3K1",1,16,2,"243402000022",104,7,1,27,-1,0,12],["8XQ60NZL9QM9",1,0,1,"BSS-254441000287",70,4,0,12,-1,2,11],["8XQ2IV9A3ITD",1,16,2,"242501000054",104,7,1,27,0,1,11],["8XQ00L6QLREP",1,0,2,"BSS-26031441000049",77,6,0,53,0,1,11],["8XQ00KKTHU69",1,16,2,"BSS-254641000050",123,6,0,27,-1,2,11],["8XQ00HDJ9CSH",1,0,1,"BSS-260141003031",73,6,0,11,0,1,11],["8XQ00AFTBZ7L",1,3,3,"BSS-26091541000631",4,6,0,22,-1,2,11],["8XQ00972NG8X",1,0,1,"BSS-255241000397",73,6,0,11,0,1,11],["8XPYN0DQG935",1,8,3,"244500000462",0,4,1,22,0,1,11],["8XPWA35FC6PT",1,7,4,"242601000135",104,4,1,25,0,1,11],["8XPVQF5JEMF5",1,7,4,"253001000090",0,4,1,25,0,1,11],["8XPTP4E3EY9T",1,14,1,"BSS-26063041021488",117,6,0,14,0,1,11],["8XPTNTANC16P",1,0,1,"BSS-255141001451",73,4,0,11,0,1,11],["8XPTNMWZ64N5",1,12,3,"BSS-26013041000706",123,6,0,22,0,1,11],["8XPTNH6JN11D",1,0,2,"BSS-26020141021932",80,6,0,53,0,1,11],["8XPTNGJSKBNL",1,2,0,"BSS-26031241000097",77,6,0,52,-1,2,11],["8XPTI6QQQUPT",1,10,3,"BSS-26031441000613",73,6,0,22,-1,2,11],["8XPTI6564F7L",1,12,3,"BSS-254641022214",89,6,0,22,0,1,11],["8XPTI3LJCIKH",1,3,1,"BSS-26020541000015",13,6,0,16,0,1,11],["8XPTI2YKUXA9",1,11,3,"BSS-255341000053",13,6,0,22,0,1,11],["8XPRKGY1LWCH",1,7,4,"253701000736",0,4,1,25,0,1,11],["8XPRFUQ3UO01",1,7,4,"251301000115",0,4,1,25,0,1,11],["8XPR7K4SAZUP",1,8,3,"BSS-255241020275",70,6,0,22,0,1,11],["8XPP6S6KAAKH",1,13,1,"BSS-255141021647",30,6,0,42,0,1,11],["8XPNCY5GYKG1",1,1,2,"241701000029",104,2,1,41,-1,2,11],["8XPNCI5IVE9T",1,10,3,"BSS-26091541000340",30,6,0,22,0,1,11],["8XPMO456QDC1",1,7,4,"BSS-26031641024517",70,4,0,25,0,1,11],["8XPK89BC87I9",1,2,4,"244500002035",0,2,1,52,-1,2,11],["8XPK7J196OSH",1,0,1,"BSS-26031641000059",70,4,0,12,-1,2,11],["8XPJXNF92VB5",1,0,1,"BSS-255041001854",73,4,0,11,0,1,11],["8XPJXA5XZCOX",1,0,2,"BSS-26033041020285",13,6,0,33,0,1,11],["8XPJX6RNDI4H",1,11,3,"BSS-254441000685",73,6,0,22,0,1,11],["8XPI7FXXAF41",1,3,3,"BSS-255241021404",30,6,0,22,0,1,11],["8XPI26G6IEIP",1,11,3,"243902000979",129,6,1,22,-1,0,11],["8XPGCMJR7OQP",1,3,3,"BSS-255041000040",72,6,0,58,-1,2,11],["8XPGBMI21IWX",1,16,2,"BSS-254941000147",77,6,0,27,0,1,11],["8XPFUPTD7A4H",1,7,4,"BSS-26031641021208",0,6,0,25,0,1,11],["8XPDT1IU37R4",1,11,3,"BSS-26051641020668",0,6,0,22,0,1,11],["8XPDOIR779Q9",1,2,0,"BSS-254941001833",30,6,0,23,-1,2,11],["8XPDFFCFWKQP",1,3,3,"BSS-255241022337",70,6,0,22,0,1,11],["8XPC7ICFFGG1",1,1,2,"252501001494",115,2,1,41,-1,2,11],["8XPC46R80F0H",1,10,3,"BSS-26031641020216",70,6,0,22,0,1,11],["8XPBVY552HVL",1,3,3,"BSS-26070941000184",70,6,0,22,0,1,11],["8XPBO9HOWXZ4",1,12,3,"BSS-254441000036",70,6,0,22,0,1,11],["8XP9VF6KTCE9",1,8,3,"BSS-260141000990",13,6,0,22,0,1,11],["8XP9VARV9LHD",1,8,3,"BSS-26011541000231",13,6,0,22,0,1,11],["8XP9BO91R6RL",1,12,3,"252731000924",5,4,1,22,-1,2,11],["8XP7LL4RKX6P",1,8,3,"BSS-254641001391",70,6,0,22,0,1,11],["8XP72CA3HHXD",1,8,3,"BSS-26030741000419",80,6,0,22,0,1,11],["8XP5VGDNPXC1",1,9,0,"244500008411",0,4,1,4,0,1,11],["8XP4IH284E0X",1,7,4,"253001000512",14,4,1,25,0,1,11],["8XP4EI9D6875",1,3,3,"BSS-26061641020305",77,6,0,22,0,1,11],["8XP4EFF6TR0H",1,3,3,"BSS-26090541000930",13,6,0,22,0,1,11],["8XP4E8QU0O3L",1,3,3,"BSS-254641025047",80,6,0,22,0,1,11],["8XP4DYPPRXMP",1,2,0,"BSS-260141001605",90,6,0,26,0,1,11],["8XP4DS6PBUGX",1,8,3,"BSS-260141000805",80,6,0,22,0,1,11],["8XP1ZIF9NOCH",1,1,0,"BSS-26031641001162",0,4,0,54,0,1,11],["8XOZ3457ITC1",1,3,3,"BSS-26063041020355",78,6,0,22,0,1,11],["8XOZ33HCHQF5",1,3,3,"BSS-26090541000552",13,6,0,22,0,1,11],["8XOZ30UBCSU9",1,13,4,"BSS-254441000339",123,6,0,15,-1,2,11],["8XOYDSKPWYKH",1,0,1,"242401000021",104,4,1,30,-1,2,11],["8XOVNZWC00SH",1,1,4,"BSS-26031641000543",80,6,0,34,0,1,11],["8XOT7UOT6OSH",1,16,2,"BSS-255141001477",9,6,0,27,0,1,11],["8XORJID3MCJL",1,0,1,"BSS-255141001972",72,4,0,1,0,1,11],["8XORJH2MICXT",1,1,0,"BSS-26012341000258",73,6,0,54,0,1,11],["8XORJDY40741",1,2,0,"BSS-26030741000457",13,6,0,52,-1,2,11],["8XOR5M94GZK1",1,3,1,"BSS-26011641000481",70,6,0,36,0,1,11],["8XOR4K5M57NL",1,14,4,"BSS-26031641000547",77,4,0,19,0,1,11],["8XOR4EFT375T",1,0,2,"BSS-26032441000224",77,6,0,53,0,1,11],["8XOR48YGLZPD",1,11,3,"BSS-255141001609",77,6,0,22,0,1,11],["8XOR451UTR0H",1,16,2,"BSS-26020741000193",13,7,0,27,-1,0,11],["8XOR3XCE3SAP",1,3,1,"BSS-26070841000242",87,6,0,36,0,1,11],["8XOQLCCW32M9",1,16,2,"252001000163",0,4,1,27,0,1,11],["8XOO029OQPKX",1,16,2,"BSS-26020741000142",77,6,0,27,0,1,11],["8XONZZ6U8X6P",1,3,3,"BSS-26071441000286",122,6,0,22,0,1,11],["8XONTU17DT6P",1,2,0,"BSS-26031641022251",72,6,0,26,-1,2,11],["8XONTDRH6Y9T",1,14,4,"BSS-26032141000095",77,4,0,19,0,1,11],["8XONT4980ZK1",1,3,1,"BSS-254741001209",80,6,0,16,0,1,11],["8XOMSJ5NXWXT",1,3,3,"251231000119",1,2,1,3,-1,2,11],["8XOM6S20WYRL",1,7,4,"253001000185",0,6,1,25,0,1,11],["8XOKLSOKCPHD",1,3,3,"BSS-26091541000213",30,6,0,22,0,1,11],["8XOHRFVULW5D",1,11,3,"BSS-26031641024081",78,6,0,22,0,1,11],["8XOH5ZUIGW01",1,12,3,"BSS-254641024162",73,6,0,22,0,1,11],["8XOF4I9ZXUKH",1,0,1,"BSS-254741000153",70,4,0,56,0,1,11],["8XOCED5X81S1",1,0,2,"242601000262",125,4,1,53,-1,2,11],["8XOBG39DW4JK",1,9,0,"243902001288",62,4,1,29,-1,2,11],["8XO9JHVKJBB5",1,0,1,"BSS-254641001386",78,4,0,12,-1,2,11],["8XO99K4MZ9C1",1,0,1,"244500008943",0,4,1,11,0,1,11],["8XO6DMTYWW01",1,2,0,"BSS-26072341020554",9,4,0,26,-1,2,11],["8XO6DJHCE801",1,1,2,"BSS-254941000827",123,6,0,41,0,1,11],["8XO4VFIMFDHD",1,1,4,"BSS-255041001784",9,4,0,13,-1,2,11],["8XO4VEU7HWXT",1,3,3,"BSS-26030541000338",86,6,0,22,0,1,11],["8XO2R375RAPT",1,2,0,"251301000363",62,4,1,23,-1,2,11],["8XO1SV784ZCX",1,11,3,"BSS-254741000689",123,6,0,22,0,1,11],["8XO0HFGB7XFL",1,16,0,"243902000134",129,4,1,38,0,1,11],["8XNYZL4ABCW1",1,3,1,"BSS-255341000295",30,4,0,16,0,1,11],["8XNSWGNY18N5",1,13,4,"252001000009",129,7,1,15,-1,0,11],["8XNLGTIQEH35",1,11,3,"BSS-26031641021057",9,6,0,22,0,1,11],["8XNLGQN8OQGX",1,13,2,"BSS-255241020219",9,4,0,55,0,1,11],["8XNLEYDQNG8X",1,11,3,"BSS-26063041024902",122,6,0,22,0,1,11],["8XNLEWGIJKE9",1,11,3,"BSS-26063041024839",122,6,0,22,0,1,11],["8XNLBHVPX5OH",1,1,0,"251301000482",54,2,1,54,0,1,11],["8XNHAZH2FOJL",1,16,0,"252501001651",115,4,1,38,0,1,11],["8XNCZ7GPKUF5",1,3,3,"252101000348",57,4,1,3,0,1,11],["8XNBYAOQ30N5",1,7,4,"243200000615",42,4,1,25,0,1,11],["8XNB2PTLTPMP",1,10,3,"BSS-254641001309",13,6,0,22,0,1,11],["8XN5096RRJSX",1,2,0,"252601000492",110,2,1,26,-1,2,11],["8XN508KN34E9",1,7,4,"253501000278",27,4,1,25,0,1,11],["8XN4TEFGV6RL",1,7,4,"243200001301",42,4,1,25,0,1,11],["8XN4TD7A5UKH",1,3,3,"251901000093",113,4,1,3,0,1,11],["8XN3179SGRNK",1,1,4,"244500000611",42,2,1,34,0,1,11],["8XN29L29DC75",1,10,3,"BSS-255041002299",78,6,0,22,-1,2,11],["8XN1P763C1Z5",1,16,0,"252501001917",22,2,1,51,-1,2,11],["8XN0CFAC9ZI9",1,16,0,"252201000224",61,4,1,51,0,1,11],["8XN0CEPBPJWH",1,7,4,"251301000103",62,4,1,25,0,1,11],["8XN0CCX3BJSX",1,7,4,"252501001025",24,4,1,25,0,1,11],["8XN0CBRBXUKH",1,7,4,"243200001767",15,4,1,25,0,1,11],["8XN0CAIV8WZK",1,7,4,"243502000070",34,4,1,25,0,1,11],["8XN0C85OPKHT",1,7,4,"242601000244",131,4,1,25,0,1,11],["8XMZHRSPLMV5",1,10,3,"242401000140",29,1,1,22,7,4,11],["8XMYELESLXC1",1,14,1,"BSS-254641022755",30,4,0,14,0,1,11],["8XMXUUKXTKW1",1,8,3,"251601000026",0,2,1,22,0,1,11],["8XMWVVFWUB5T",1,14,4,"242602000058",125,4,1,2,-1,2,11],["8XMT20U80CN5",1,1,4,"BSS-254641000507",80,6,0,34,-1,2,11],["8XMT1YV9H05D",1,1,4,"BSS-254841000029",80,6,0,34,-1,2,11],["8XMS9MPKRSAP",1,7,4,"243200000808",42,4,1,25,0,1,11],["8XMS0PA25ATD",1,3,1,"BSS-255141020572",80,6,0,16,0,1,11],["8XMS0NE0EVPD",1,3,1,"BSS-254641025251",9,3,0,36,0,1,11],["8XMMUADD8Y68",1,13,4,"BSS-26063041023915",30,6,0,45,0,1,10],["8XMLSHSHSIYP",1,2,0,"BSS-26020141022911",85,6,0,26,0,1,10],["8XMKXBOFV9C1",1,1,4,"BSS-254841000568",80,6,0,34,0,1,10],["8XMKWUA4WLC1",1,1,4,"BSS-254841000018",123,4,0,34,0,1,10],["8XMKOOGUD6GX",1,16,0,"252501001367",22,2,1,27,-1,2,10],["8XMFEREM00E9",1,11,3,"BSS-26060541000458",70,6,0,22,0,1,10],["8XMERC4VIVPD",1,7,4,"252501001262",24,4,1,25,0,1,10],["8XMDGJC43NY9",1,7,4,"253001005164",21,4,1,25,0,1,10],["8XMD8QQJ83R5",1,0,1,"BSS-254641022510",13,6,0,56,0,1,10],["8XMD6TFN29KX",1,11,3,"BSS-254641024763",78,6,0,22,0,1,10],["8XMD6RCG4AV5",1,0,1,"BSS-26071741000355",11,6,0,1,0,1,10],["8XMD6L8K4W75",1,10,3,"BSS-255341000334",13,6,0,22,0,1,10],["8XMCEO0LNL6P",1,0,2,"BSS-26063041024150",70,6,0,53,0,1,10],["8XMC8WEBWGSH",1,7,4,"243302000015",59,4,1,25,0,1,10],["8XMBRJIMF0U8",1,7,4,"242601000135",104,4,1,25,0,1,10],["8XM8U42WI1HD",1,2,2,"BSS-26031041000726",4,6,0,46,-1,2,10],["8XM8THIK3MDD",1,3,3,"BSS-26020741000008",72,6,0,3,0,1,10],["8XM72IGO5NUP",1,0,1,"BSS-254641001448",123,4,0,1,0,1,10],["8XM71N40GI69",1,9,4,"BSS-26011941000212",9,6,0,39,0,1,10],["8XM71HERAVB5",1,1,0,"BSS-26031641000933",123,4,0,54,0,1,10],["8XM4BELZP5OH",1,12,3,"BSS-255241020036",0,6,0,22,0,1,10],["8XM3Z60XXVR4",1,9,4,"243902001258",131,2,1,39,0,1,10],["8XM1YAFOTQM9",1,16,0,"252101000460",104,6,1,38,0,1,10],["8XM1KWO593PD",1,0,2,"BSS-26031941000325",70,6,0,53,0,1,10],["8XM0NPW0QY9S",1,7,4,"251400008504",125,6,1,25,0,1,10],["8XM08DOQBVUP",1,8,3,"BSS-26031641000129",77,4,0,22,0,1,10],["8XM0859BL2PT",1,9,0,"BSS-254641000620",77,6,0,29,-1,2,10],["8XLY5P4SPB0H",1,11,3,"BSS-26031641021211",70,6,0,22,0,1,10],["8XLWY03TK54X",1,7,4,"253001001781",24,4,1,25,0,1,10],["8XLWXQ6Q5IPT",1,15,1,"243200003437",0,3,1,7,-1,2,10],["8XLW1IAR0C1T",1,16,2,"252901002429",0,7,1,27,0,1,10],["8XLW0O08U5MP",1,1,2,"251400002047",0,2,1,41,0,1,10],["8XLVTJE2AAYP",1,16,0,"BSS-255041001729",30,6,0,38,0,1,10],["8XLVLOYQ2Z29",1,1,0,"251900001514",0,2,1,48,0,1,10],["8XLU5TOUM1OH",1,7,4,"243200002273",0,4,1,25,0,1,10],["8XLU3OTK6GAO",1,7,4,"252331001615",0,4,1,25,0,1,10],["8XLTH8XNX7NL",1,0,2,"243502000133",22,4,1,33,-1,2,10],["8XLNUW1FEN7L",1,0,2,"BSS-26062341000731",70,6,0,53,0,1,10],["8XLN1DKQRRWH",1,9,4,"252601000377",45,2,1,39,0,1,10],["8XLN1BT4S1S1",1,13,4,"BSS-255141020606",0,6,0,15,0,1,10],["8XLMFT3AZFNL",1,11,3,"253001004489",46,4,1,22,0,1,10],["8XLMC61UQUPT",1,3,1,"BSS-255241020065",70,6,0,16,0,1,10],["8XLLXF9AHX4X",1,7,4,"BSS-26030941000309",0,6,0,25,0,1,10],["8XLL7R5PVSOX",1,11,3,"BSS-254641025070",0,6,0,22,0,1,10],["8XLKQJG49729",1,11,3,"242602000043",0,2,1,22,0,1,10],["8XLJ8BAGF8CH",1,7,4,"251201000021",56,4,1,25,0,1,10],["8XLJ87PKNU2P",1,1,2,"243902000668",62,7,1,57,-1,2,10],["8XLJ872H3MYP",1,1,0,"242201000042",62,4,1,54,0,1,10],["8XLFXW00QC5D",1,10,3,"BSS-26011641000552",72,4,0,22,-1,2,10],["8XLDXEJ0DMO1",1,12,3,"BSS-254641025272",0,6,0,22,0,1,10],["8XLDXCZIPN9D",1,12,3,"BSS-255241020451",0,6,0,22,0,1,10],["8XLCG7D3ZLS1",1,1,4,"BSS-26072641000704",53,6,0,34,0,1,10],["8XLBMI0SCB9D",1,0,2,"BSS-254641022861",70,6,0,53,0,1,10],["8XLAFQW68X6P",1,13,2,"BSS-26070641000315",117,6,0,47,0,1,10],["8XL6YR07AEPT",1,0,2,"BSS-26062341000220",121,6,0,53,0,1,10],["8XL6YKUIATXC",1,10,3,"BSS-255141022050",123,6,0,22,-1,2,10],["8XL6YDQYLZB5",1,7,4,"BSS-26030941000309",0,6,0,25,0,1,10],["8XL6YBK3E7EP",1,1,0,"BSS-26020141023570",77,6,0,54,0,1,10],["8XL48DOP2XOH",1,3,1,"BSS-254441000688",70,6,0,16,0,1,10],["8XL36YVUVTA9",1,13,4,"BSS-255041000146",89,6,0,44,0,1,10],["8XKXQTISETC1",1,11,3,"BSS-255241020984",78,6,0,22,0,1,10],["8XKS0EL33WU9",1,7,4,"243302000015",59,4,1,25,0,1,10],["8XKPZQFG45C1",1,16,2,"252301000310",9,7,1,27,-1,0,10],["8XKK2Y1A3FNL",1,0,2,"BSS-254941000512",78,6,0,53,0,1,10],["8XKJZDGW8IKH",1,7,4,"252901002450",116,4,1,25,0,1,10],["8XKJJBH7K1KX",1,16,0,"242601000028",104,2,1,51,-1,2,10],["8XKJ4RYS5IBL",1,16,2,"BSS-26060541000596",30,6,0,27,0,1,10],["8XKF7MGXDV5T",1,7,4,"252301000399",125,4,1,25,0,1,10],["8XKDDISDREO1",1,1,2,"BSS-26031641023782",123,7,0,41,0,1,10],["8XK914KNBJSX",1,3,3,"BSS-254941000938",87,4,0,22,0,1,10],["8XK23DXAMHHD",1,16,2,"BSS-26061641020351",123,7,0,27,-1,0,10],["8XK21ZOUK45D",1,11,3,"BSS-26020141020495",4,6,0,22,0,1,10],["8XK1VGMGMLTT",1,3,3,"243200002150",39,0,1,22,-1,0,10],["8XK17BL89XXD",1,12,3,"252101000043",45,4,1,22,-1,2,10],["8XK13MM7FZEP",1,9,0,"243902000046",47,2,1,29,0,1,10],["8XK13ITJX5A9",1,2,0,"243902001225",24,2,1,23,0,1,10],["8XJWFDNEI48X",1,3,1,"BSS-26011641000751",21,6,0,16,-1,0,10],["8XJUE5QHF85D",1,9,0,"251301000015",57,2,1,29,0,1,10],["8XJS66VT9VCX",1,0,2,"BSS-255141020100",30,6,0,53,0,1,10],["8XJQEWO0L8U9",1,3,3,"BSS-26020141022691",73,6,0,22,0,1,10],["8XJOBCLBO269",1,1,0,"243602000099",52,6,1,35,-1,2,10],["8XJL4BL9XZPD",1,8,3,"BSS-26020141020348",123,6,0,22,0,1,10],["8XJIYO0QX7UP",1,7,4,"243302000006",113,4,1,25,0,1,10],["8XJGG7MH9IPT",1,3,1,"BSS-254641000437",30,6,0,16,0,1,10],["8XJEY4T66VPD",1,15,1,"243902000760",113,4,1,16,-1,2,10],["8XJDA3XUD2IP",1,16,2,"BSS-26063041026260",117,7,0,27,-1,0,10],["8XJ7NNN8Z6KH",1,3,3,"BSS-26061941000701",122,6,0,22,0,1,10],["8XJ1VVNA1T6P",1,3,1,"BSS-26060541000563",123,6,0,36,-1,2,9],["8XJ0CZJTBSW1",1,7,4,"250301000165",62,4,1,25,0,1,9],["8XIZ0OSL7ITD",1,1,2,"BSS-260241000379",72,6,0,57,-1,2,9],["8XIY4YX1PFK1",1,9,0,"244500003053",0,4,1,6,-1,2,9],["8XIW62VZDCLD",1,1,2,"253801000033",9,2,1,41,0,1,9],["8XIV0TBLQLFL",1,15,1,"243502000208",63,4,1,17,0,1,9],["8XIUB1KXDIIP",1,3,3,"BSS-255141020076",72,6,0,22,0,1,9],["8XIUAZLRCGZL",1,16,0,"BSS-255041001271",4,4,0,38,0,1,9],["8XIUANRZKQ2P",1,0,0,"BSS-26060541001390",13,4,0,18,-1,2,9],["8XITJF199UKH",1,15,1,"243902001477",104,4,1,36,0,1,9],["8XIQXVK3O1DT",1,13,2,"BSS-26063041021407",117,6,0,47,0,1,9],["8XIQVMHNSTMP",1,12,3,"BSS-26063041026964",70,6,0,22,0,1,9],["8XIPU3GZCPOH",1,15,1,"BSS-254841000321",13,4,0,8,-1,2,9],["8XIPU1J2718H",1,16,2,"BSS-254841001306",123,7,0,27,-1,0,9],["8XIPU09HMJ9D",1,1,4,"BSS-254741000259",123,6,0,34,0,1,9],["8XIPQDR1JBWG",1,13,2,"BSS-255241000109",13,6,0,47,-1,2,9],["8XIP88UTJQ4H",1,7,4,"251301000046",0,4,1,25,0,1,9],["8XIOTWZMYEIP",1,7,4,"251301000123",0,4,1,25,0,1,9],["8XIOQ8RLG5C1",1,7,4,"251301000154",0,4,1,25,0,1,9],["8XIOCU5J46BL",1,3,1,"BSS-26020141020182",92,4,0,16,0,1,9],["8XIKK4NU4F7L",1,7,4,"243200002148",0,4,1,25,0,1,9],["8XIKJH78J7CX",1,15,1,"BSS-254741000062",123,6,0,8,0,1,9],["8XIK746I9LOH",1,7,4,"243200001628",0,4,1,25,0,1,9],["8XIIBF98ERR5",1,7,4,"252301000555",67,4,1,25,0,1,9],["8XII7JWT8VSW",1,7,4,"252301000554",67,4,1,25,0,1,9],["8XIFCOQCEGOX",1,8,3,"BSS-26022441000320",70,6,0,22,0,1,9],["8XIEFOQ8WE81",1,13,4,"BSS-254441000723",89,6,0,15,0,1,9],["8XIDYF0X9KAP",1,16,2,"BSS-254941000569",13,7,0,27,-1,0,9],["8XIDT2J8VHTT",1,12,3,"BSS-255041002447",0,6,0,22,0,1,9],["8XICR5XJB0U9",1,7,4,"253701000920",125,4,1,25,0,1,9],["8XICL8UM4HKX",1,0,1,"26080601000118",48,6,1,1,-1,2,9],["8XIAP5Q1JVNL",1,7,4,"243200001163",125,4,1,25,0,1,9],["8XI9MU66UWW1",1,7,4,"243200003595",125,4,1,25,0,1,9],["8XI9I47H5Q0X",1,9,0,"243302000013",110,2,1,6,-1,2,9],["8XI9F2T2R3EP",1,13,2,"BSS-255241000067",13,6,0,47,0,1,9],["8XI9D6SB7R41",1,1,2,"BSS-255041001100",92,6,0,41,-1,2,9],["8XI9D4YYVDHD",1,3,3,"BSS-254441000598",90,6,0,3,0,1,9],["8XI81ZY7U135",1,7,4,"251400005832",125,4,1,25,0,1,9],["8XI7VO8QH8N5",1,7,4,"244500007396",125,4,1,25,0,1,9],["8XI58N9MQMTD",1,7,4,"BSS-254641001002",0,6,0,25,0,1,9],["8XI1Y1EQ2Z29",1,7,4,"BSS-255041002062",0,6,0,25,0,1,9],["8XI1G22JYM81",1,15,1,"243902000821",104,4,1,36,-1,2,9],["8XHYGQ34XMGX",1,1,2,"252901001969",125,2,1,41,0,1,9],["8XHXLREZ4BUP",1,3,1,"BSS-26011441000162",85,6,0,16,-1,2,9],["8XHXLQSMY7EP",1,11,3,"BSS-255241000246",72,6,0,22,0,1,9],["8XHXJ8CVAMM9",1,9,4,"253001000598",0,4,1,39,0,1,9],["8XHWAZQSGX6P",1,0,2,"BSS-26020141022476",123,6,0,33,-1,2,9],["8XHW7KT8D6V5",1,13,2,"250301000073",0,4,1,55,0,1,9],["8XHUVUESGKJL",1,3,3,"BSS-26062541001196",13,6,0,22,0,1,9],["8XHSLGYE1MV5",1,3,3,"BSS-26020141020591",13,6,0,22,0,1,9],["8XHSAZFWKH6O",1,3,1,"BSS-26031941000867",21,4,0,36,-1,2,9],["8XHSAYTWVUGX",1,0,1,"BSS-254941001112",123,4,0,1,0,1,9],["8XHS9HE6KZR5",1,11,3,"BSS-26031641021293",70,6,0,22,0,1,9],["8XHR9ARWVW1T",1,11,3,"BSS-255041000302",70,6,0,22,0,1,9],["8XHR9A5I7V9D",1,8,3,"BSS-255241020092",70,6,0,22,0,1,9],["8XHPEAFYJI0X",1,1,2,"241901000106",129,2,1,41,-1,2,9],["8XHMT0R93X8H",1,3,3,"BSS-26063041020196",89,4,0,22,0,1,9],["8XHLAGKQVDHD",1,16,2,"BSS-26072341000939",85,6,0,27,0,1,9],["8XHKI1YJUHOH",1,2,0,"252301000550",0,4,1,10,0,1,9],["8XHKHOIG3QBK",1,9,0,"243902000476",104,6,1,6,-1,2,9],["8XHK2FXKB0N5",1,3,3,"BSS-254941000446",80,6,0,22,0,1,9],["8XHBIHNYSJK1",1,11,3,"BSS-26020141020514",70,6,0,22,-1,0,9],["8XHBAK73JHTT",1,7,4,"253001000035",0,4,1,25,0,1,9],["8XH8G4GQIGW1",1,2,0,"252731002451",42,2,1,26,-1,2,9],["8XH73YAGUF41",1,7,4,"253001005175",109,4,1,25,0,1,9],["8XH3Y5A48SU9",1,14,4,"BSS-26031641024411",80,6,0,19,0,1,9],["8XH27HGUCQO1",1,9,0,"243902001393",113,2,1,4,-1,2,9],["8XH11T3LJE9T",1,3,3,"BSS-26012341000469",80,6,0,22,0,1,9],["8XH11QO4LEDD",1,8,3,"BSS-254641022306",90,6,0,22,0,1,9],["8XH0YSPR59TS",1,16,2,"BSS-255141001850",30,6,0,27,0,1,9],["8XH0KK5E598H",1,1,4,"BSS-26020141021290",127,6,0,34,0,1,9],["8XGXR6S1K3K1",1,3,1,"BSS-26011641000481",70,6,0,36,0,1,9],["8XGX1WISLXC1",1,9,0,"BSS-255341000532",123,6,0,29,0,1,9],["8XGRMRDVMGHT",1,1,2,"BSS-26020241000179",80,6,0,21,0,1,9],["8XGQ9YUC40LD",1,12,3,"BSS-254841000138",70,6,0,22,0,1,9],["8XGQ5SCHUDC1",1,13,2,"26062701000005",104,4,1,55,-1,2,9],["8XGLFHB9DBEP",1,3,3,"BSS-26062341000946",70,6,0,22,0,1,9],["8XGLBBPQPK3L",1,12,3,"BSS-26031441000477",73,6,0,22,0,1,9],["8XGG3BTH7FNL",1,9,0,"243602000094",0,2,1,29,-1,2,9],["8XGDGQ81VRWH",1,7,4,"BSS-26032241000827",0,6,0,25,0,1,9],["8XGDEVZGBCHT",1,2,0,"BSS-26030941000087",4,6,0,26,-1,2,9],["8XGCKHQ37KSH",1,13,2,"BSS-254641024185",30,6,0,55,0,1,9],["8XGBJNPUNS3L",1,3,3,"251231000428",125,4,1,3,0,1,9],["8XG86M83QUIP",1,3,1,"BSS-26063041024543",3,6,0,16,0,1,9],["8XG86JPUWWSH",1,3,1,"BSS-26070841000850",76,6,0,36,-1,2,9],["8XG86FAVDKHT",1,3,1,"BSS-26063041022740",76,6,0,36,0,1,9],["8XG0SD241YBL",1,7,4,"243200001032",125,4,1,25,0,1,9],["8XG0AHERVL6P",1,1,4,"252601000287",109,2,1,34,-1,2,9],["8XFYS35D4TMP",1,1,0,"BSS-255041000084",30,6,0,48,-1,2,9],["8XFY7OT68ZK1",1,8,3,"BSS-260141000565",78,6,0,22,0,1,9],["8XFY7O7O4GE9",1,2,0,"BSS-26031641021378",4,6,0,26,-1,2,9],["8XFY7JICFFGH",1,8,3,"BSS-26020141020135",77,6,0,22,0,1,9],["8XFY7BA5GVEP",1,2,0,"BSS-255241003146",72,6,0,26,-1,2,9],["8XFW9VUALHXD",1,7,4,"245301000005",110,4,1,25,0,1,9],["8XFVFTK6GNB5",1,7,4,"253001005115",35,4,1,25,0,1,9],["8XFO8YA5IPS1",1,9,0,"243902000317",113,2,1,29,-1,2,9],["8XFNHFNUQZGH",1,0,2,"BSS-254641022624",70,6,0,53,0,1,9],["8XFKR73JKZK1",1,16,2,"251301000219",56,4,1,27,0,1,9],["8XFKR6IGD1C1",1,9,0,"252901000314",35,2,1,6,0,1,9],["8XFKR266AJNL",1,7,4,"251400008480",15,4,1,25,0,1,9],["8XFEQWYJKQV5",1,13,4,"BSS-254641023296",70,6,0,44,0,1,8],["8XFE7NFVJ94X",1,3,3,"BSS-254441000559",77,6,0,22,0,1,8],["8XFE4NG6HM2P",1,2,0,"BSS-254741000900",123,6,0,26,-1,2,8],["8XFE2Q1H260X",1,13,2,"BSS-26032641000306",123,6,0,55,0,1,8],["8XFDILHIUVB5",1,3,1,"BSS-26011641000642",70,6,0,16,-1,0,8],["8XFASX6QM41T",1,13,4,"BSS-26062341000548",122,6,0,15,0,1,8],["8XF8IZ6B0RUP",1,0,1,"BSS-254641022728",30,6,0,1,0,1,8],["8XF8CL7T45XD",1,11,3,"252331000663",125,6,1,22,0,1,8],["8XF5H1LFJDVL",1,0,2,"BSS-26062341000032",117,4,0,53,0,1,8],["8XF3PWDS1535",1,16,0,"BSS-26031641021106",70,6,0,38,0,1,8],["8XF1SIKYC6WX",1,11,3,"BSS-26032441000423",70,6,0,22,0,1,8],["8XF0SBZ0YYO1",1,16,2,"BSS-26013141000116",72,7,0,27,0,1,8],["8XEY89SQV401",1,8,3,"BSS-26020141023451",70,6,0,22,0,1,8],["8XEY6YFB9M9T",1,3,3,"243902000522",0,4,1,58,0,1,8],["8XEX70MVHS75",1,7,4,"251301000257",24,4,1,25,0,1,8],["8XEWVWRVPXC1",1,7,4,"251301000335",34,4,1,25,0,1,8],["8XEWLUVGTFK1",1,0,2,"BSS-26012341000399",123,6,0,53,0,1,8],["8XEWLBIYMOLD",1,12,3,"BSS-26063041023830",122,6,0,22,0,1,8],["8XEWGWUBCG75",1,1,0,"BSS-26031641020985",71,6,0,48,-1,2,8],["8XEVATXA5ZB5",1,11,3,"BSS-26062341001101",70,6,0,22,0,1,8],["8XETWQGBTSE9",1,2,2,"BSS-26032441000256",13,6,0,46,0,1,8],["8XESEXSXGHZ5",1,1,0,"243902000115",29,4,1,20,0,1,8],["8XESEX5EU3NL",1,1,0,"243902000300",62,2,1,48,0,1,8],["8XERGVLASJK1",1,1,4,"BSS-254841000148",123,4,0,34,0,1,8],["8XEQSO9IYAKH",1,0,0,"251301000383",50,1,1,50,7,4,8],["8XEOZEVHI0HT",1,13,4,"BSS-260141001501",123,4,0,15,0,1,8],["8XELELXFJ4E9",1,8,3,"BSS-26062541000441",70,6,0,22,0,1,8],["8XEHHXHY7LS1",1,7,4,"252501001317",0,4,1,25,0,1,8],["8XEGWJEQPZ41",1,1,4,"244002000042",131,4,1,59,0,1,8],["8XEGBG6JRBWH",1,13,4,"BSS-254641023868",80,6,0,15,0,1,8],["8XEGA5P3A8E9",1,7,4,"252501001428",0,4,1,25,0,1,8],["8XEBU39XT7GH",1,14,4,"BSS-26070941000479",13,6,0,19,-1,2,8],["8XEBU0O84CG1",1,3,3,"BSS-255241022597",123,6,0,22,0,1,8],["8XE7I7R23ITD",1,14,1,"BSS-26032641000388",78,4,0,14,0,1,8],["8XE7I74NL4AP",1,16,2,"BSS-26062241000928",80,6,0,27,0,1,8],["8XE602U06JGH",1,0,2,"BSS-254741001069",70,6,0,53,0,1,8],["8XE14UHMLMO1",1,13,2,"BSS-254641022407",30,6,0,55,0,1,8],["8XDWULZI3FNK",1,1,0,"BSS-26013041000742",77,6,0,54,0,1,8],["8XDV7JNRPRSX",1,1,4,"252731001627",125,4,1,13,-1,2,8],["8XDV7IETGQO1",1,2,0,"252731001215",125,2,1,26,0,1,8],["8XDV7GJY9EKH",1,1,4,"252331000513",125,2,1,13,-1,2,8],["8XDV7AYIDDKX",1,1,4,"244500007634",125,2,1,13,0,1,8],["8XDV2KUVDE69",1,2,2,"243200004860",0,4,1,46,0,1,8],["8XDV14S402DC",1,8,3,"BSS-26031441000484",80,6,0,22,0,1,8],["8XDUSQ90AOSH",1,11,3,"BSS-26062541000109",70,6,0,22,0,1,8],["8XDU8IWEOOHT",1,16,2,"26061101000197",108,7,1,27,-1,0,8],["8XDU2IQ5G9A9",1,13,4,"BSS-255141020542",70,6,0,44,0,1,8],["8XDSZ75KJPJ5",1,1,4,"BSS-26020141022269",80,6,0,34,0,1,8],["8XDSFP2KGM4H",1,9,0,"252631000227",125,2,1,29,0,1,8],["8XDR4JN8XS01",1,3,1,"BSS-254641023196",9,6,0,36,0,1,8],["8XDQJIBNOQO0",1,9,0,"243200001145",0,2,1,6,0,1,8],["8XDOTOUHEIV5",1,1,4,"BSS-26051641020214",80,6,0,34,0,1,8],["8XDOPPPOV0G1",1,2,2,"244500009842",125,6,1,46,0,1,8],["8XDKSQE5H81T",1,9,0,"BSS-26071441000186",117,2,0,6,-1,2,8],["8XDG3JGWQ8ZL",1,8,3,"BSS-254641000774",78,6,0,22,0,1,8],["8XDARWNCW9HD",1,11,3,"BSS-26020141023078",80,6,0,22,0,1,8],["8XDAKDRNSOW1",1,9,0,"BSS-254841000535",77,2,0,29,0,1,8],["8XDA78H4EJ29",1,7,4,"242201000102",62,2,1,25,0,1,8],["8XCYGEM6O8OX",1,7,4,"252631000643",0,4,1,25,0,1,8],["8XCN4MPUXCLD",1,9,0,"BSS-26030641000088",80,4,0,29,0,1,8],["8XCN4HB7WZR5",1,1,0,"BSS-26051641020037",80,6,0,54,-1,2,8],["8XCMXIAC6K8X",1,11,3,"BSS-26060541000077",0,6,0,22,0,1,8],["8XC8N074LF5T",1,3,3,"BSS-255241022575",123,6,0,22,0,1,8],["8XC2JGBAYZUP",1,14,4,"242601000009",14,4,1,2,0,1,8],["8XC29MZHY2V5",1,3,1,"BSS-26063041020726",86,6,0,36,-1,2,8],["8XBXIXCOEYV5",1,16,2,"BSS-26072341022299",13,6,0,27,0,1,7],["8XBWTA5HWMPT",1,15,1,"252631001320",125,9,1,16,2,2,7],["8XBUKFYQ445D",1,12,3,"BSS-26030741000701",123,6,0,22,0,1,7],["8XBUJDKGQ2O1",1,3,3,"BSS-254641000454",123,6,0,22,0,1,7],["8XBTWTNQFLDT",1,11,3,"253001000827",24,4,1,22,0,1,7],["8XBM1UOTR20X",1,3,1,"BSS-26032441000676",21,6,0,36,-1,2,7],["8XBM1NH1T7GH",1,13,2,"BSS-26062541000716",117,7,0,47,0,4,7],["8XBLI7YL1IBL",1,15,1,"243902001391",113,2,1,16,-1,2,7],["8XBK6M73XD6P",1,16,2,"BSS-26061941000208",117,7,0,27,-1,0,7],["8XBK6HRZBF29",1,2,2,"BSS-255041002472",13,4,0,46,-1,2,7],["8XBI0ZBRDQTC",1,7,4,"252501000513",0,4,1,25,0,1,7],["8XBGEC0QG0E9",1,1,0,"BSS-26031641000908",73,6,0,54,0,1,7],["8XBGE7G4MW3L",1,11,3,"BSS-26063041024244",122,6,0,22,0,1,7],["8XBDX7TQBRWH",1,0,2,"243502000116",129,2,1,53,0,1,7],["8XBDL4V39HJ5",1,16,2,"BSS-26061241000335",117,6,0,27,0,1,7],["8XBDCVLZC2RL",1,1,2,"BSS-26031641000101",18,6,0,41,-1,2,7],["8XBAHULW0F0H",1,12,3,"BSS-254741000020",0,6,0,22,0,1,7],["8XB9XQ1L8TFK",1,1,2,"244500002434",0,2,1,57,0,1,7],["8XB7WH4LMPKX",1,8,3,"BSS-255141001123",0,6,0,22,0,1,7],["8XB76LA3RY0X",1,10,3,"BSS-255141020739",0,6,0,22,-1,2,7],["8XB6Y9EILZB5",1,7,4,"252501001411",0,4,1,25,0,1,7],["8XB5HIMUQ7SX",1,3,3,"BSS-26063041021621",117,6,0,22,0,1,7],["8XB4FBTFLUDD",1,13,1,"BSS-255141021044",70,6,0,42,0,1,7],["8XB3KTFEYSQP",1,8,3,"BSS-26020141020420",70,6,0,22,0,1,7],["8XB25H6J5GXT",1,3,1,"BSS-26072141000100",82,6,0,36,0,1,7],["8XB25EQAQL8H",1,3,3,"BSS-26063041021309",13,6,0,22,0,1,7],["8XB03G7D0TTT",1,1,2,"252631000242",1,7,1,41,-1,0,7],["8XAZZ0GMPIIP",1,1,2,"244500005258",39,2,1,41,-1,2,7],["8XAXUMNW7E9T",1,11,3,"BSS-26062341001110",0,6,0,22,0,1,7],["8XAX0JRAZFNL",1,2,0,"BSS-254641000192",119,6,0,52,0,1,7],["8XAU42O8SR29",1,13,4,"243902000224",0,2,1,44,0,1,7],["8XAU27GM5L35",1,1,0,"BSS-26031641021678",77,4,0,54,0,1,7],["8XATPGK6794X",1,3,3,"BSS-255241021443",21,6,0,22,0,1,7],["8XASRLIQ4AGX",1,11,3,"BSS-26051641020359",70,6,0,22,0,1,7],["8XARMWGYMADD",1,2,2,"243602000068",14,6,1,46,-1,2,7],["8XAPYIYXRV9D",1,16,0,"BSS-26063041025368",117,6,0,51,-1,2,7],["8XAPY5IRDLA9",1,3,1,"BSS-26072141000190",117,6,0,36,0,1,7],["8XAPTEOOVH1D",1,11,3,"BSS-26011441000117",70,6,0,22,-1,0,7],["8XAKN3AXW64H",1,7,4,"BSS-254841000091",77,6,0,25,0,1,7],["8XAIECWOJVUP",1,3,1,"BSS-254641023222",80,6,0,36,0,1,7],["8XAIEB0MTGQP",1,11,3,"BSS-255341000019",78,6,0,22,0,1,7],["8XAGURO4MD4X",1,1,4,"252901002145",13,6,1,34,0,1,7],["8XAEAPLIV4SG",1,0,2,"BSS-254841001002",70,6,0,53,0,1,7],["8XABIBWMHIWW",1,3,1,"BSS-26070841000960",87,6,0,36,-1,2,7],["8XA8CA41EAYP",1,9,0,"242201000046",47,2,1,49,0,1,7],["8XA7TRAS737L",1,13,4,"244500008235",0,7,1,45,0,1,7],["8XA7CU1CP729",1,11,3,"BSS-26062341001136",122,6,0,22,0,1,7],["8XA5RKT0N2F5",1,0,1,"243902001021",113,4,1,12,-1,2,7],["8XA5QMPL19MP",1,0,2,"BSS-254441000269",70,6,0,53,0,1,7],["8XA3VYQ71HXC",1,1,0,"BSS-255241000100",80,6,0,54,0,1,7],["8XA32RPR2JUP",1,12,3,"BSS-255241000233",0,6,0,22,0,1,7],["8XA27LQWIHA9",1,13,4,"BSS-255241000133",123,6,0,15,-1,2,7],["8XA0VP5IQX35",1,14,4,"BSS-26063041024501",117,4,0,19,0,1,7],["8X9ZGC3S10CH",1,0,1,"BSS-254441000211",30,4,0,12,0,1,7],["8X9WUZZO5C01",1,8,3,"BSS-26010741000038",0,6,0,22,0,1,7],["8X9BKUZVO64H",1,1,4,"BSS-26051641020448",30,6,0,34,0,1,7],["8X97TQVWPHC1",1,7,4,"253701000920",125,4,1,25,0,1,7],["8X8ZML7Q0HS1",1,3,3,"BSS-26063041023354",117,6,0,22,0,1,7],["8X8MWL1G1DS1",1,7,4,"SN241901000152",36,4,1,25,0,1,7],["8X8KZ40MZCHT",1,3,3,"253001005075",110,6,1,3,-1,2,7],["8X8CXO2O8935",0,14,4,"BSS-254641001278",30,6,0,19,0,1,6],["8X8C7203R0U9",0,1,4,"BSS-254641025159",123,6,0,34,0,1,6],["8X8C6YTIEPS1",0,2,2,"BSS-254841000497",79,6,0,46,0,1,6],["8X8C6CCPD4AP",0,13,4,"BSS-26062541000201",117,6,0,15,0,1,6],["8X88MRI3D729",0,15,1,"242302000012",22,7,1,17,0,1,6],["8X88LPQSP69T",0,12,3,"BSS-26063041023018",78,6,0,22,0,1,6],["8X814ZKKOGZL",0,3,1,"BSS-26032241000678",70,6,0,36,-1,0,6],["8X7XYGLSKA2P",0,8,3,"BSS-260141001257",80,6,0,22,0,1,6],["8X7XYBL0WT8H",0,11,3,"BSS-260141000949",80,6,0,22,0,1,6],["8X7W51OVP0XT",0,13,2,"BSS-26031641021172",72,6,0,55,0,1,6],["8X7V77RGKAV5",0,13,4,"BSS-255141020592",30,6,0,44,0,1,6],["8X7UPLO8WCN4",0,12,3,"BSS-254641025272",0,6,0,22,0,1,6],["8X7UJ98OOJCX",0,12,3,"BSS-254441000227",0,6,0,22,0,1,6],["8X7UA8XVR75T",0,3,3,"244901000076",125,4,1,3,-1,2,6],["8X7R8JHXSBUP",0,15,1,"243902001485",104,4,1,36,-1,2,6],["8X7PGAMDZ9J5",0,9,0,"253001002239",115,4,1,6,-1,2,6],["8X7N26TN2XA9",0,8,3,"BSS-26011841000208",80,6,0,22,0,1,6],["8X7N266TL4OX",0,16,2,"BSS-26072341021447",87,6,0,27,0,1,6],["8X7N1Z7XAADD",0,3,3,"BSS-26020341000152",77,6,0,22,0,1,6],["8X7LZBFSZLKX",0,0,2,"BSS-26062341000383",70,6,0,53,0,1,6],["8X7LPPDUWAO1",0,3,3,"BSS-26081041024093",80,6,0,22,0,1,6],["8X7JUCFCJ3EP",0,13,4,"BSS-255241021997",118,6,0,15,0,1,6],["8X7JU9AF4CN5",0,16,2,"BSS-254741001270",80,6,0,27,-1,2,6],["8X7JNPOLWGE9",0,12,3,"252601000291",109,4,1,22,-1,2,6],["8X7CINV3629T",0,2,0,"243602000136",52,6,1,26,0,1,6],["8X7ARBPFZ9XD",0,12,3,"BSS-255041002437",0,6,0,22,0,1,6],["8X7A91WEISQP",0,14,1,"BSS-255241020005",123,6,0,14,0,1,6],["8X78BXTY34LD",0,0,1,"BSS-254741000213",30,4,0,12,0,1,6],["8X750ZEKEF41",0,3,3,"BSS-26020141021916",80,6,0,22,0,1,6],["8X750YSDAWHT",0,0,1,"BSS-26020141021109",80,6,0,1,0,1,6],["8X750Q5OFK75",0,3,3,"BSS-26020141023292",80,6,0,22,0,1,6],["8X71ZKKYT81T",0,3,3,"BSS-26063041022893",122,6,0,22,0,1,6],["8X71ZERWDZB5",0,0,2,"BSS-26063041023261",122,6,0,53,0,1,6],["8X71YRISC6IP",0,15,1,"BSS-26031041000440",78,6,0,7,0,1,6],["8X6YOVKNCC8X",0,15,1,"243902001006",129,2,1,16,-1,2,6],["8X6U1SLH179D",0,3,1,"BSS-26012341000757",70,6,0,16,-1,2,6],["8X6TNGDT0YKH",0,8,3,"BSS-26072141000748",70,6,0,22,0,1,6],["8X6QT11GFFGH",0,7,4,"BSS-26081041022243",70,6,0,25,0,1,6],["8X6QT0ERUMF5",0,7,4,"243902000699",125,4,1,25,0,1,6],["8X6NRI2L2ARL",0,3,3,"BSS-26063041023605",70,6,0,22,0,1,6],["8X6LXA46OZK1",0,0,1,"BSS-254641002054",9,6,0,1,0,1,6],["8X6LX4XXOQ9T",0,13,2,"BSS-255041000317",18,4,0,47,0,1,6],["8X6KPWDF1DZ5",0,0,2,"BSS-26063041021218",0,6,0,53,0,1,6],["8X6KMI2ELH4X",0,7,4,"BSS-254641000178",0,6,0,25,0,1,6],["8X6E8UBWFDVL",0,0,1,"BSS-254641001363",70,4,0,11,0,1,6],["8X6DUWQ8DS75",0,12,3,"BSS-255141002306",0,6,0,22,0,1,6],["8X6CUQWOFUGX",0,3,1,"BSS-254641024958",30,6,0,16,0,1,6],["8X63FU46WD1D",0,3,1,"BSS-254641025251",30,6,0,36,0,1,6],["8X629RN1NGG1",0,1,0,"BSS-26022441000154",70,6,0,54,0,1,6],["8X5Y7FMJO9A9",0,12,3,"BSS-26063041022969",70,6,0,22,0,1,6],["8X5XDGRWIPZ5",0,3,3,"BSS-26062541000008",117,6,0,22,-1,2,6],["8X5XBY30JY81",0,15,1,"BSS-254641000084",87,6,0,7,0,1,6],["8X5XBXG9EFPD",0,16,2,"BSS-26061241000324",78,6,0,27,0,1,6],["8X5XBWU2AX35",0,3,1,"BSS-26071741001478",117,6,0,36,0,1,6],["8X5XB55CEB5T",0,3,3,"BSS-254741001020",123,6,0,22,0,1,6],["8X5ICFJK38XT",0,1,4,"BSS-26051641020688",30,6,0,34,0,1,6],["8X5EAJL0M9Z5",0,9,0,"BSS-26070641000927",117,6,0,29,-1,2,6],["8X5CZDEZRBWH",0,1,0,"BSS-26031041000710",123,4,0,54,0,1,6],["8X5CZBJPHSLD",0,12,3,"BSS-26020141021169",0,6,0,22,0,1,6],["8X5CZ8TJWMBL",0,13,2,"BSS-255241003284",72,4,0,47,0,1,6],["8X5CZ4F6X69T",0,7,4,"BSS-26020741000147",13,6,0,25,0,1,6],["8X5CH4YXDZWH",0,15,1,"253001000328",14,4,1,36,0,1,6],["8X5BZH966J29",0,0,2,"BSS-254441000495",30,6,0,53,0,1,6],["8X597HCV711C",0,3,3,"251231000113",125,2,1,3,0,1,6],["8X53CHJX5MV5",0,11,3,"BSS-26090241000009",70,6,0,22,0,1,6],["8X50RWARYXA9",0,3,1,"BSS-255041000318",77,4,0,36,0,1,6],["8X4WVK1WEDJ5",0,11,3,"BSS-26060541000299",70,6,0,22,0,1,6],["8X4WURS86SXT",0,0,2,"BSS-26031641001063",78,6,0,53,0,1,6],["8X4WSVA6XJPD",0,12,3,"BSS-26031641000637",92,6,0,22,-1,2,6],["8X4VPI48UY2P",0,0,2,"BSS-254941000479",30,6,0,53,0,1,6],["8X4SF0454Z5T",0,0,1,"BSS-255341000062",72,6,0,11,0,1,5],["8X4SEYW0XJB5",0,3,1,"BSS-254641000522",89,6,0,16,0,1,5],["8X4SEY9R9B7L",0,3,1,"BSS-255041001247",123,4,0,16,0,1,5],["8X4RAOIMDJ41",0,2,0,"BSS-26062541000623",117,4,0,52,-1,2,5],["8X4RAMNC3ZSX",0,1,2,"BSS-255041001176",85,6,0,41,0,1,5],["8X4PKLZPC001",0,3,1,"BSS-26070841000475",90,6,0,36,0,1,5],["8X4ONFEPYL1D",0,16,0,"244500000765",37,2,1,38,0,1,5],["8X4H065CGOHT",0,16,2,"BSS-26061241000449",78,4,0,27,0,1,5],["8X4H01O4XS01",0,0,1,"BSS-26020141023256",80,4,0,11,0,1,5],["8X4GATMBC6PT",0,13,2,"BSS-255041000202",70,4,0,47,0,1,5],["8X4F9IPQIMF5",0,3,3,"BSS-26063041025555",70,6,0,22,0,1,5],["8X4F5FS2YKU9",0,14,1,"BSS-26063041023307",122,6,0,14,0,1,5],["8X4F1W0TZU2P",0,12,3,"BSS-254641001072",0,6,0,22,0,1,5],["8X4D2WFX77R5",0,16,2,"BSS-26062341000718",117,6,0,27,0,1,5],["8X4D2V4751XD",0,1,0,"BSS-254641024490",123,4,0,54,0,1,5],["8X4D1RWJ0V0H",0,16,2,"BSS-26060841020440",80,4,0,27,0,1,5],["8X4D1OVMG8AP",0,3,3,"BSS-26031641021289",123,6,0,22,0,1,5],["8X4D1MQMNPQ9",0,7,4,"BSS-26020141021865",80,6,0,25,0,1,5],["8X4C9OGNQ1A9",0,7,4,"BSS-255141000169",13,6,0,25,0,1,5],["8X4C9J9N8W75",0,16,2,"BSS-26063041026205",85,4,0,27,0,1,5],["8X4C7A31JRPD",0,13,4,"BSS-255141020471",30,6,0,15,0,1,5],["8X4B7NJMYUBL",0,16,0,"243200001343",0,2,1,38,0,1,5],["8X46S46B708X",0,7,4,"SN241901000152",36,4,1,25,0,1,5],["8X469HN6FPC1",0,1,0,"252501001425",14,2,1,54,0,1,5],["8X45KXIY5NGH",0,13,2,"BSS-26032441000008",70,4,0,55,0,1,5],["8X44PYWSU801",0,13,2,"BSS-26030541000304",80,6,0,55,0,1,5],["8X43YJNYH4OX",0,16,0,"243902000720",62,2,1,38,0,1,5],["8X43X10NY0W1",0,9,4,"250301000046",62,2,1,39,0,1,5],["8X43WPHAWO3L",0,7,4,"245301000012",131,4,1,25,0,1,5],["8X42275N7KSH",0,1,0,"BSS-255141022095",123,4,0,54,0,1,5],["8X4222IBXLVL",0,0,2,"BSS-26061641020121",123,6,0,53,0,1,5],["8X4221WHBKZL",0,3,1,"BSS-26071741000521",72,6,0,16,-1,2,5],["8X421MED0BNL",0,0,2,"BSS-26022841000330",4,6,0,53,0,1,5],["8X421DX2X2BL",0,3,1,"BSS-26071741000485",80,6,0,16,-1,2,5],["8X40RAETEMTD",0,7,4,"BSS-26031641021996",0,6,0,25,0,1,5],["8X3ZWCY0BW8X",0,14,4,"BSS-26012741000030",73,2,0,19,0,1,5],["8X3ZW9OPOCU9",0,14,4,"BSS-26012341000750",84,2,0,19,0,1,5],["8X3YNXSUK7B5",0,16,2,"243902001167",0,4,1,27,0,1,5],["8X3XOCAOT5A9",0,0,2,"BSS-255141020880",70,6,0,53,0,1,5],["8X3W142F5BEP",0,15,1,"252501001757",22,4,1,16,0,1,5],["8X3VK77P1WJL",0,11,3,"251331000464",125,4,1,22,0,1,5],["8X3VA64WG2DD",0,0,2,"BSS-254641024470",70,6,0,53,0,1,5],["8X3UFNUZ7U9T",0,11,3,"BSS-26031641024011",70,6,0,22,0,1,5],["8X3RMAQN6OE9",0,16,2,"BSS-26071441000065",117,6,0,27,0,1,5],["8X3RM31BGIDD",0,14,4,"BSS-26072341021484",13,2,0,19,0,1,5],["8X3QD0H7VJLT",0,14,4,"BSS-26072341021493",13,6,0,19,0,1,5],["8X3QCTCUDJ41",0,0,2,"BSS-26031641020525",78,4,0,53,0,1,5],["8X3QA0YV7C3L",0,13,2,"245301000035",113,2,1,47,-1,2,5],["8X3PSO58K1DT",0,7,4,"BSS-26031641024517",70,6,0,25,0,1,5],["8X3OKETRRHFL",0,16,2,"BSS-26071441000398",13,6,0,27,0,1,5],["8X3OCZJZSZ5T",0,11,3,"BSS-254741000674",0,6,0,22,0,1,5],["8X3OCVSDW8HT",0,3,3,"BSS-26020141020290",0,6,0,22,0,1,5],["8X3M3KGLON41",0,1,4,"BSS-254841001312",123,4,0,13,-1,2,5],["8X3M3FBQMCQP",0,13,4,"BSS-254641024643",123,6,0,15,0,1,5],["8X3M39K9JYTD",0,16,2,"BSS-26072341000969",117,6,0,27,0,1,5],["8X3LVNEX8JY9",0,7,4,"251201000044",0,4,1,25,0,1,5],["8X3KY8FUQ0OX",0,13,2,"BSS-254741000911",80,4,0,47,0,1,5],["8X3KY51U3RI9",0,0,1,"BSS-26020141022524",72,4,0,12,-1,2,5],["8X3KY2M5O2KH",0,8,3,"BSS-26020141020385",87,4,0,22,0,1,5],["8X3I0IUN8P35",0,7,4,"243502000070",34,4,1,25,0,1,5],["8X3HXHN420OX",0,3,1,"BSS-254641025969",80,6,0,36,-1,2,5],["8X3HWQN32GOX",0,16,2,"BSS-26071541000328",13,6,0,27,0,1,5],["8X3HWOSWRAWX",0,16,2,"BSS-26071741000048",13,6,0,27,0,1,5],["8X3G0EYXZY0X",0,12,3,"BSS-26020141021169",0,6,0,22,0,1,5],["8X3G0DDPQVPD",0,11,3,"BSS-254441000169",0,6,0,22,0,1,5],["8X3F9Q7TD7GH",0,1,0,"BSS-255141020861",80,6,0,54,0,1,5],["8X3F9MI0DTS1",0,13,2,"BSS-255041002427",88,6,0,47,0,1,5],["8X3F9LB51R0H",0,2,0,"BSS-26020241000089",78,6,0,26,0,1,5],["8X3E4KUV5O1T",0,9,0,"251400008619",0,6,1,29,0,1,5],["8X3D048FQYGX",0,1,0,"BSS-255141021401",123,4,0,54,0,1,5],["8X3CD8MDI8E9",0,3,3,"BSS-255141020679",72,6,0,22,-1,2,5],["8X3C2OW96SQP",0,0,2,"BSS-254641000811",0,6,0,33,0,1,5],["8X39RXIJNGU9",0,13,2,"253001004559",52,4,1,55,0,1,5],["8X39IWO6IR5T",0,12,3,"BSS-255341000343",73,6,0,22,-1,2,5],["8X36JVYA35DT",0,1,0,"BSS-26011441000184",72,6,0,48,0,1,5],["8X36JTIE5REP",0,3,3,"BSS-26020341000135",87,6,0,22,0,1,5],["8X35KK7952BL",0,12,3,"BSS-255141002306",0,6,0,22,0,1,5],["8X346FQARK01",0,16,2,"26061101000481",12,2,1,27,0,1,5],["8X343GN4WB29",0,13,4,"BSS-254641024919",9,6,0,44,0,1,5],["8X33X8IBYU4H",0,13,4,"BSS-255241022065",70,6,0,15,0,1,5],["8X3332Z4FPQ9",0,7,4,"253001000016",22,4,1,25,0,1,5],["8X32J3K8PLA9",0,11,3,"BSS-26051641020234",78,6,0,22,0,1,5],["8X32J2FDVDOH",0,3,1,"BSS-26071541000430",9,6,0,16,0,1,5],["8X32IXLHFV29",0,1,0,"BSS-26031641001149",13,6,0,54,0,1,5],["8X30V0JX39J5",0,15,1,"253001004680",113,4,1,16,0,1,5],["8X2YMH3DLJPD",0,15,1,"252301000417",115,4,1,36,-1,2,5],["8X2WX4WP0E0X",0,0,2,"BSS-254441000117",71,6,0,53,0,1,5],["8X2RT5GO4CG1",0,3,3,"BSS-26062341001143",70,6,0,22,0,1,5],["8X2R7MHYOQ2P",0,8,3,"BSS-255141022417",30,6,0,22,0,1,5],["8X2P8C1WAIGW",0,11,3,"BSS-260141000500",70,6,0,22,0,1,5],["8X2ML3UVJG8X",0,7,4,"253001005164",61,4,1,25,0,1,5],["8X2IR9WHU70H",0,15,1,"252301000414",46,2,1,16,0,1,5],["8X25POMJ5WQP",0,0,2,"BSS-255141020307",30,6,0,33,0,1,5],["8X21B1D6TM9T",0,0,1,"BSS-254441000655",30,6,0,30,0,1,5],["8X20WS7VR2F5",0,9,0,"BSS-26031641020827",123,6,0,29,-1,2,5],["8X20VDB0U1OH",0,3,1,"BSS-255341000536",89,6,0,16,0,1,5],["8X20VC1XL7UP",0,12,3,"BSS-26063041022659",122,6,0,22,0,1,5],["8X1VACMBRQ4H",0,3,1,"BSS-26032241000705",123,4,0,36,0,1,5],["8X1RCUWRAQKH",0,11,3,"243502000280",113,4,1,22,0,1,5],["8X1R5RWZJ18H",0,13,4,"BSS-26071541000530",9,6,0,15,0,1,5],["8X1R466PFJ7L",0,3,1,"BSS-26031641021004",123,4,0,36,0,1,5],["8X1R3ULQYIGX",0,16,2,"BSS-26032141000092",80,4,0,27,0,1,5],["8X1R0YJ7OAV5",0,16,2,"BSS-26031641000497",123,6,0,27,0,1,5],["8X1OYH38PYPT",0,7,4,"253701000920",126,4,1,25,0,1,5],["8X1MP3NFITC1",0,3,1,"BSS-26032441000747",90,6,0,36,0,1,5],["8X1MNLV5B56P",0,3,1,"BSS-260141001225",21,4,0,36,0,1,5],["8X1MNIOYVF29",0,3,1,"BSS-254641022702",80,6,0,16,0,1,5],["8X1MLD27H7NL",0,1,2,"BSS-26020741000182",21,6,0,41,-1,2,5],["8X1K4HZIFQ4H",0,0,1,"BSS-26032441000521",90,4,0,1,0,1,5],["8X1K4DM1U5FL",0,8,3,"BSS-26020541000002",123,6,0,22,0,1,5],["8X1K4BSPHRSX",0,13,4,"BSS-254641024824",80,6,0,15,0,1,5],["8X1K0X8JCG75",0,1,0,"252501000066",14,2,1,54,0,1,5],["8X1K0VZL91C1",0,2,0,"243902001225",14,2,1,23,-1,2,5],["8X1JXDRJVVGH",0,11,3,"BSS-26020141021796",73,6,0,22,0,1,5],["8X1HXZIP7GG1",0,11,3,"BSS-26063041022388",90,6,0,22,0,1,5],["8X1HL15E3RI9",0,11,3,"BSS-26071741000889",122,6,0,22,0,1,5],["8X1G92N4N01T",0,10,3,"BSS-26082151000285",0,6,0,22,0,1,5],["8X1G8Z539FY9",0,0,1,"BSS-254641000320",123,6,0,11,0,1,5],["8X1G8XAZG6IO",0,7,4,"BSS-26030941000025",0,6,0,25,0,1,5],["8X1G8PLV7PJ5",0,0,1,"BSS-255241000478",72,6,0,11,0,1,5],["8X1C7V92VB41",0,1,4,"BSS-255241020923",30,6,0,34,0,1,5],["8X17FKS8COOX",0,0,1,"BSS-255241000479",0,4,0,12,-1,2,4],["8X16AZ2JE5TT",0,3,1,"BSS-254441000193",70,6,0,16,0,1,4],["8X164J25WUM9",0,9,0,"252331000714",0,4,1,6,-1,2,4],["8X15RHJIKN41",0,7,4,"252731001083",126,7,1,25,0,1,4],["8X14E0XQ718H",0,7,4,"251331000323",125,4,1,25,0,1,4],["8X148ROG5FY9",0,16,2,"252731002701",125,4,1,27,7,4,4],["8X146R2VGWLD",0,1,0,"251231000175",125,2,1,54,0,1,4],["8X143ERUY0AP",0,16,2,"BSS-26061241000240",87,6,0,27,0,1,4],["8X14373ZQIO1",0,12,3,"BSS-26033041020011",72,6,0,22,0,1,4],["8X13W5L7NN5T",0,13,2,"BSS-255141021895",30,6,0,47,0,1,4],["8X13THMAOB29",0,16,2,"BSS-254641000894",123,4,0,27,0,1,4],["8X11HTGQLJI8",0,16,0,"243602000008",22,4,1,51,0,1,4],["8X10LFARN2M9",0,13,2,"243502000353",104,6,1,55,0,1,4],["8X0YQUJMZZEP",0,3,3,"BSS-255141001661",85,6,0,22,0,1,4],["8X0YQTXSDYIP",0,0,2,"BSS-26070641000244",117,4,0,53,0,1,4],["8X0YQ79CKPVL",0,0,2,"BSS-26060541001374",86,4,0,53,0,1,4],["8X0YQ4RNPYWX",0,11,3,"BSS-26072141000679",13,6,0,22,0,1,4],["8X0YQ45E4JY9",0,13,4,"BSS-254641025752",72,6,0,15,0,1,4],["8X0VXD0QHOG1",0,16,2,"BSS-254941001372",70,4,0,27,0,1,4],["8X0UU3AY7RB5",0,3,1,"BSS-26030241000304",70,4,0,16,0,1,4],["8X0TD71SUZNL",0,11,3,"BSS-255241021422",70,6,0,22,0,1,4],["8X0SKEHJBMYP",0,1,2,"253601000682",52,2,1,41,-1,2,4],["8X0SJC4GGOHT",0,11,3,"BSS-26033041020522",123,6,0,22,0,1,4],["8X0SJ9J39B7L",0,16,2,"BSS-26020141022175",13,6,0,27,0,1,4],["8X0SJ68YHDDT",0,16,2,"BSS-26072341000920",90,6,0,27,0,1,4],["8X0SIZ57GG01",0,12,3,"BSS-254841000993",123,6,0,22,0,1,4],["8X0SIXWT9ERL",0,0,1,"BSS-255141001276",73,6,0,11,0,1,4],["8X0SIVEFFOCH",0,10,3,"BSS-255341000535",21,6,0,22,0,1,4],["8X0SIC2R4WE9",0,0,1,"BSS-260141000165",73,6,0,11,0,1,4],["8X0SI9L9UNLT",0,3,1,"BSS-26062241000992",13,6,0,36,0,1,4],["8X0S87MAJX1D",0,0,1,"BSS-254641000993",30,6,0,11,0,1,4],["8X0S0AKOOJCX",0,0,2,"BSS-26012341000407",70,6,0,53,0,1,4],["8X0RB53GQMF5",0,0,1,"BSS-254641022525",30,6,0,1,0,1,4],["8X0PBEAYRIF5",0,13,2,"BSS-255141021902",30,6,0,55,0,1,4],["8X0O17B2UWW1",0,16,2,"BSS-26072341022282",117,6,0,27,0,1,4],["8X0O161NA7LT",0,13,2,"BSS-26031641020559",123,6,0,55,0,1,4],["8X0NYH5PHKOX",0,1,4,"BSS-255041001784",9,2,0,13,0,1,4],["8X0NXYJCQK1T",0,14,1,"BSS-254941000248",80,6,0,14,0,1,4],["8X0N7UA06Z9D",0,0,1,"252131000258",1,9,1,30,2,2,4],["8X0MSRJXHEDD",0,16,2,"243402000022",104,4,1,27,0,1,4],["8X0MSKDBX0JL",0,8,3,"BSS-254641001176",77,6,0,22,0,1,4],["8X0MDQZTIWW1",0,0,1,"BSS-26020341000033",30,6,0,1,-1,2,4],["8X0M411R1UKH",0,0,2,"BSS-254441000481",0,6,0,53,0,1,4],["8X0KI7RXTIIP",0,0,1,"BSS-26020341000033",30,4,0,1,-1,2,4],["8X0JZ76FKF0H",0,10,3,"BSS-26082151000290",4,4,0,22,0,1,4],["8X0JZ5XYYAKH",0,16,2,"BSS-26072341020608",122,6,0,27,0,1,4],["8X0JVFPZVAWX",0,0,2,"BSS-26071341000180",13,6,0,53,0,1,4],["8X0JUSESWJR5",0,3,1,"BSS-254641023274",123,4,0,16,0,1,4],["8X0GMUA2TFY9",0,8,3,"BSS-255241000635",30,6,0,22,0,1,4],["8X0GLBTPXDKX",0,16,2,"252501000563",125,2,1,27,0,1,4],["8X0FRGZWVW1T",0,0,2,"BSS-26031641024445",123,6,0,53,0,1,4],["8X0FQ07A58G1",0,3,1,"BSS-260141000011",80,6,0,16,0,1,4],["8X0FPYY6Z7R5",0,3,1,"BSS-254741000645",92,6,0,36,0,1,4],["8X0FPV8SWF0H",0,3,3,"BSS-255241001494",123,6,0,3,-1,2,4],["8X0FN2BTKUF5",0,1,0,"BSS-26060541000695",123,6,0,54,0,1,4],["8X0FN0DHFRWH",0,3,1,"BSS-26020341000077",86,4,0,16,0,1,4],["8X0FMZ4E9R7L",0,1,0,"BSS-26060541001349",123,4,0,54,0,1,4],["8X0FKTCFICQP",0,10,3,"BSS-26012341000192",0,6,0,22,0,1,4],["8X0FKCHH6K1T",0,12,3,"BSS-26030941000064",0,6,0,22,0,1,4],["8X0FK9HJKI69",0,12,3,"BSS-255241021525",0,6,0,22,0,1,4],["8X0FK4XP89OH",0,12,3,"BSS-255241022200",0,6,0,22,0,1,4],["8X0EEQA77475",0,12,3,"BSS-26031041000486",123,6,0,22,0,1,4],["8X0DJVQ7A6TD",0,13,4,"252901001522",0,4,1,44,0,1,4],["8X0CXZRCDNGH",0,3,3,"BSS-26063041020137",70,6,0,22,0,1,4],["8X08ISQV0U81",0,7,4,"253001000001",24,4,1,25,0,1,4],["8X07W1OD7KE9",0,7,4,"253001000026",0,4,1,25,0,1,4],["8X07UPNOWGLD",0,7,4,"253001000023",0,4,1,25,0,1,4],["8X07DGAPOR29",0,16,2,"BSS-26072341021933",85,4,0,27,0,1,4],["8X05GVHN2EBL",0,16,2,"BSS-26060541000243",9,4,0,27,0,1,4],["8X05GRSGHAM9",0,13,4,"BSS-26063041021851",78,4,0,15,0,1,4],["8X0464U5FAIP",0,2,0,"BSS-254841000063",123,6,0,26,-1,2,4],["8X046471SA9T",0,11,3,"BSS-26060541000520",72,6,0,22,0,1,4],["8X03LBAV78XT",0,9,0,"243902001139",113,2,1,6,0,1,4],["8X02NLYQUMM9",0,2,2,"BSS-255041002505",123,7,0,46,0,1,4],["8X027G00WNPD",0,0,2,"BSS-26060541000987",86,4,0,53,0,1,4],["8X01H729ACQP",0,16,2,"BSS-26061241000022",87,6,0,27,0,1,4],["8X01DKR8EADD",0,8,3,"BSS-26032441000361",73,6,0,22,0,1,4],["8X01DJJO61A8",0,2,0,"BSS-26031641020226",123,6,0,26,-1,2,4],["8WZZ0P88VAPT",0,3,3,"BSS-26063041020964",70,6,0,22,0,1,4],["8WZYQB767SW1",0,0,1,"BSS-254641023597",70,4,0,12,0,1,4],["8WZYBEW0JHMP",0,12,3,"BSS-26060541000177",70,6,0,22,0,1,4],["8WZXH84YSIRL",0,12,3,"BSS-26060541000350",70,6,0,22,0,1,4],["8WZXA2L59IPT",0,3,3,"BSS-26071441000276",70,6,0,22,0,1,4],["8WZWXAGNLN9D",0,13,4,"BSS-255141020138",123,4,0,44,0,1,4],["8WZWX2XS188X",0,0,1,"BSS-254441000760",123,6,0,30,0,1,4],["8WZWX1QFDHC1",0,12,3,"BSS-26063041025063",78,6,0,22,0,1,4],["8WZV7KHV3O5C",0,0,1,"BSS-254641001342",70,4,0,11,0,1,4],["8WZRC6GAWFEP",0,13,4,"BSS-26032241000884",73,6,0,15,0,1,4],["8WZRC3TC9E69",0,8,3,"BSS-255241003544",123,6,0,22,0,1,4],["8WZRC2KE5ZB5",0,0,1,"BSS-255241000520",123,6,0,1,0,1,4],["8WZRC14ZR75T",0,3,3,"BSS-260141001147",72,6,0,3,0,1,4],["8WZRBZ9PEUPT",0,13,4,"BSS-254741000861",13,6,0,15,0,1,4],["8WZRBYN0U1OH",0,8,3,"BSS-26020341000065",123,6,0,22,0,1,4],["8WZPP7SUN6RL",0,12,3,"BSS-255141021047",70,6,0,22,0,1,4],["8WZORSKJXCE9",0,1,0,"BSS-26031941000479",77,6,0,48,0,1,4],["8WZORPI6ZNK1",0,0,2,"BSS-26031441000146",90,6,0,53,0,1,4],["8WZOHKGAMF41",0,9,0,"252301000762",0,2,1,29,0,1,4],["8WZN7467DP8H",0,3,1,"BSS-254641001039",72,6,0,16,0,1,4],["8WZN7262B9Q9",0,3,1,"BSS-255141022665",73,2,0,16,-1,2,4],["8WZN70XQM4U9",0,7,4,"BSS-254641000170",124,4,0,25,0,1,4],["8WZN6D2324U9",0,3,1,"BSS-26063041020559",11,6,0,36,0,1,4],["8WZMMQHGJK01",0,0,2,"BSS-26032441000407",70,6,0,53,0,1,4],["8WZM1SEBZ9XD",0,1,4,"251400005691",0,4,1,34,0,1,4],["8WZJGM2GPOG1",0,11,3,"BSS-255141001375",70,6,0,22,0,1,4],["8WZJEJYFO0LD",0,12,3,"BSS-254741001077",123,6,0,22,0,1,4],["8WZJEDQ8PA81",0,16,0,"BSS-255341000113",13,6,0,38,0,1,4],["8WZJ7U09QADD",0,13,2,"253801000085",0,4,1,47,0,1,4],["8WZI9W6Q4ZR5",0,8,3,"BSS-26031441000268",123,6,0,22,0,1,4],["8WZI9SGX2SXT",0,12,3,"BSS-255141001945",123,6,0,22,0,1,4],["8WZI9QLHTGXT",0,0,2,"BSS-26031641000690",123,4,0,53,0,1,4],["8WZFPK0S89VL",0,0,1,"BSS-26032441000803",123,6,0,56,0,1,4],["8WZFPJBBOPVL",0,1,2,"BSS-255041002451",123,6,0,41,-1,2,4],["8WZEOLSZC9VL",0,13,4,"252631000047",125,4,1,44,-1,2,4],["8WZDOSXZFL6P",0,1,4,"253000005599",37,2,1,13,0,1,4],["8WZB6WY0XBEP",0,13,2,"BSS-26031041000376",70,6,0,55,0,1,4],["8WZ986EAWTMP",0,0,1,"BSS-255041002425",13,6,0,56,0,1,4],["8WZ82R28VLS1",0,3,1,"BSS-254641024580",123,4,0,16,0,1,4],["8WZ82J61XHJ5",0,3,1,"BSS-26030941000283",123,6,0,16,-1,2,4],["8WZ7VYHT70N5",0,1,2,"251400008379",0,2,1,41,0,1,4],["8WZ523GZXS75",0,0,2,"BSS-254641000721",70,4,0,53,0,1,4],["8WZ48Z7GY329",0,11,3,"BSS-255241022523",70,6,0,22,0,1,4],["8WYV6D1P39J5",0,3,1,"BSS-255241021189",80,6,0,36,0,1,4],["8WYUT70DSA9T",0,0,1,"BSS-254941001394",80,6,0,1,0,1,4],["8WYUSH84IOE9",0,1,2,"BSS-255341000374",80,6,0,57,0,1,4],["8WYUSEQ0OJCX",0,0,2,"BSS-26060541001097",80,6,0,53,0,1,4],["8WYUSE3ELMO1",0,3,3,"BSS-255041000038",123,6,0,22,0,1,4],["8WYMVD1UZ0N5",0,16,2,"BSS-255041002220",77,4,0,27,0,1,4],["8WYMVCFGAZUO",0,3,3,"BSS-26061641020114",123,6,0,22,0,1,4],["8WYMVBSHTEKH",0,3,3,"BSS-26061641020220",123,6,0,22,0,1,4],["8WYMVB60QAKH",0,16,2,"BSS-255141002038",77,6,0,27,0,1,4],["8WYMVAI84AV5",0,3,1,"BSS-255141001407",77,6,0,16,0,1,4],["8WYMV9VC1SSH",0,3,3,"BSS-26061641020228",123,6,0,22,0,1,4],["8WYMV6OQSAV5",0,16,2,"BSS-26060541001022",77,6,0,27,0,1,4],["8WYMV27BUIGX",0,12,3,"BSS-255141002007",77,6,0,22,0,1,4],["8WYMTM6UVU2P",0,3,3,"BSS-26061641020170",123,6,0,22,0,1,4],["8WYMTIZ5NYM9",0,1,0,"BSS-26060541001141",123,6,0,54,0,1,4],["8WYMTHPSFJEO",0,3,1,"BSS-26061641020023",77,6,0,36,0,1,4],["8WYMTF5Y5XQ9",0,0,2,"BSS-26060541001122",77,6,0,53,0,1,4],["8WYMTD7M3OCH",0,1,4,"BSS-255241000063",80,6,0,13,-1,2,4],["8WYMFT0J0OOX",0,16,0,"BSS-254741000941",78,6,0,38,0,1,4],["8WYMFQ3ASOAP",0,2,2,"BSS-255241020503",77,6,0,46,0,1,4],["8WYMFO96WLQ9",0,3,1,"BSS-26060541000886",77,6,0,36,0,1,4],["8WYH0MVQU2V5",0,2,0,"BSS-255241021103",77,6,0,52,-1,2,4],["8WYH0M99TS01",0,1,0,"BSS-26060541001020",77,4,0,54,0,1,4],["8WYH0JTQDVR5",0,9,0,"BSS-26051641020070",4,6,0,29,0,1,4],["8WYGDWURX2WX",0,1,4,"BSS-255241020867",77,6,0,34,0,1,4],["8WYGD6KOVK75",0,3,3,"BSS-255141021673",77,6,0,22,0,1,4],["8WYGAEYGQDQ9",0,11,3,"BSS-26060541000478",73,6,0,22,0,1,4],["8WYG96JANRB5",0,3,3,"BSS-26031641024454",80,6,0,22,0,1,4],["8WYG95ARJQIP",0,0,2,"BSS-255141020717",80,6,0,53,0,1,4],["8WYG90AYUUIP",0,0,2,"BSS-26020141022183",13,6,0,53,0,1,4],["8WYG7Z0IUJGG",0,3,3,"BSS-26020141022726",80,4,0,22,0,1,4],["8WYG7X1WSOOX",0,8,3,"BSS-26020141020329",80,6,0,22,0,1,4],["8WYG7WE99ATD",0,8,3,"BSS-26020141022423",80,6,0,22,0,1,4],["8WYG7VS4KVEP",0,0,1,"BSS-26031641021123",80,4,0,56,0,1,4],["8WYG7V4OJ6KH",0,1,0,"BSS-26031641021175",80,6,0,54,0,1,4],["8WYG7T94CV0H",0,0,1,"BSS-26032241000968",80,6,0,1,0,1,4],["8WYFZWS1NFNL",0,0,1,"BSS-255141001166",30,6,0,11,0,1,4],["8WYFSUB7J7K1",0,11,3,"BSS-26071741000547",70,6,0,22,0,1,4],["8WYCE5Z389A9",0,0,1,"BSS-254941000058",70,4,0,56,0,1,4],["8WYBO53M8BUP",0,16,2,"BSS-26031641021415",77,4,0,27,0,1,4],["8WYBO37RZLS1",0,3,1,"BSS-26013041000238",80,4,0,16,0,1,4],["8WYB2N3BECXT",0,3,3,"BSS-26030641000079",73,6,0,22,0,1,4],["8WYB2MGMWD1D",0,1,0,"BSS-26031441000279",80,6,0,54,0,1,4],["8WY6LZ5MKEF5",0,3,3,"BSS-26011541000090",80,6,0,22,0,1,4],["8WY2W1SEJXTT",0,1,4,"243902001152",113,4,1,13,0,1,4],["8WY1YB4Z1QM9",0,1,0,"BSS-26031641001187",16,6,0,54,0,1,4],["8WY1W8CQHI4H",0,1,4,"BSS-26020141020664",77,4,0,13,-1,2,4],["8WY1W2EY6CQP",0,8,3,"BSS-255041001499",123,4,0,22,-1,2,4],["8WXT9G65JBWH",0,3,3,"BSS-254641022151",70,6,0,22,0,1,4],["8WXSG5Q8L2IP",0,1,2,"BSS-255141002272",21,2,0,41,-1,2,4],["8WXSG4MCMMM9",0,11,3,"BSS-26031641020079",123,6,0,22,0,1,4],["8WXSFZ2NBOJL",0,8,3,"BSS-254641022309",123,6,0,22,0,1,4],["8WXSFTS3KIYP",0,11,3,"BSS-26063041024244",122,6,0,22,0,1,4],["8WXSFS75DV5T",0,2,0,"BSS-26072341021724",120,6,0,52,0,1,4],["8WXSFNVP4JCX",0,11,3,"BSS-255341000169",89,6,0,22,0,1,4],["8WXO8M267TOH",0,12,3,"BSS-255141022576",123,6,0,22,0,1,3],["8WXL5144J475",0,16,0,"BSS-254641022751",13,4,0,38,0,1,3],["8WXL50H3JMKH",0,16,0,"BSS-254641022669",13,4,0,38,0,1,3],["8WXL4XWMQ4N4",0,16,2,"BSS-26061241000243",122,6,0,27,0,1,3],["8WXL4T3F9LHD",0,16,2,"BSS-254641023262",87,6,0,27,-1,0,3],["8WXL4NZ6R7CX",0,1,4,"BSS-26020141023311",4,4,0,13,-1,2,3],["8WXL4LNGNQ4H",0,16,2,"BSS-26061241000369",122,6,0,27,0,1,3],["8WXL4IGXW4JL",0,11,3,"BSS-26031941000418",0,4,0,22,0,1,3],["8WXKNBEDBTOH",0,16,2,"BSS-26051641020717",80,4,0,27,0,1,3],["8WXKLW6H7BPC",0,16,2,"BSS-254941000755",123,4,0,27,0,1,3],["8WXKLQVPYH35",0,12,3,"BSS-26030541000022",0,6,0,22,0,1,3],["8WXKLAAR8269",0,16,2,"BSS-26072341000972",87,6,0,27,0,1,3],["8WXKL8BG77Y9",0,10,3,"BSS-255141021532",123,6,0,22,0,1,3],["8WXK4DD6TM9T",0,13,2,"BSS-26070641001134",70,6,0,55,0,1,3],["8WXHRCSY3281",0,15,1,"252301000330",45,4,1,17,0,1,3],["8WXH419ZMP6P",0,12,3,"BSS-26063041023178",70,6,0,22,0,1,3],["8WXBCQ1PNW8X",0,16,2,"BSS-26072341022339",85,6,0,27,0,1,3],["8WXBCPE24IDD",0,0,2,"BSS-26031641021525",123,6,0,53,-1,2,3],["8WXBCOSHI2V5",0,16,2,"BSS-26072341022941",13,6,0,27,0,1,3],["8WXBCNJ9C9HD",0,3,1,"BSS-254641023466",123,6,0,36,-1,2,3],["8WXBCK3IDCSH",0,0,2,"BSS-26031641021019",80,6,0,53,-1,2,3],["8WXBBKQ5PKAP",0,0,2,"BSS-26031641020032",80,6,0,53,-1,2,3],["8WX7MSOWPMV5",0,0,2,"BSS-255141021393",123,6,0,53,0,1,3],["8WX7MRCMLH4X",0,16,2,"BSS-26072341022286",80,6,0,27,0,1,3],["8WX7MA22HBSX",0,3,3,"BSS-255041000075",123,6,0,22,-1,2,3],["8WX7LOODOV0H",0,16,2,"BSS-26063041027092",85,4,0,27,0,1,3],["8WX7LMRHZNR5",0,13,2,"BSS-255141020784",123,6,0,47,0,1,3],["8WX6XJMO0IYP",0,16,2,"BSS-26072341022393",85,6,0,27,0,1,3],["8WX6XBBMLBLT",0,11,3,"BSS-26062341001133",0,6,0,22,0,1,3],["8WX64XFNI2GX",0,9,0,"253001005279",111,6,1,6,0,1,3],["8WX3CJSCMXOH",0,3,1,"BSS-26031941000798",123,6,0,36,-1,2,3],["8WX3CDQOHGXT",0,16,2,"BSS-26072341022793",80,6,0,27,0,1,3],["8WX3C8ZCG741",0,0,2,"BSS-254741000883",90,6,0,33,0,1,3],["8WX3C5515EYP",0,3,1,"BSS-26031641000845",123,6,0,36,-1,2,3],["8WX3C2NTP5A9",0,12,3,"BSS-254641022476",0,6,0,22,0,1,3],["8WX3BSR7RTA9",0,16,2,"BSS-26072341020972",87,6,0,27,0,1,3],["8WX3BPLVDOG1",0,2,2,"BSS-26070641000798",117,6,0,46,0,1,3],["8WX3BLG3W0ZL",0,12,3,"BSS-260141000889",0,6,0,22,0,1,3],["8WX3BGIQLL35",0,12,3,"BSS-255241020188",0,6,0,22,0,1,3],["8WX30KYAOU0X",0,0,2,"BSS-26063041025422",13,6,0,53,0,1,3],["8WWYK6LK99FL",0,11,3,"BSS-254441000020",70,4,0,22,0,1,3],["8WWWU5D4BPXD",0,0,1,"BSS-26063041022897",13,6,0,11,-1,2,3],["8WWWTZ1GKVEP",0,1,2,"BSS-254941001449",80,4,0,41,0,1,3],["8WWWTVC2I2O1",0,3,1,"BSS-26030741000257",123,6,0,16,-1,2,3],["8WWWTR9ZFUO1",0,16,0,"BSS-254641023857",21,6,0,38,0,1,3],["8WWSEDKNVH8H",0,3,3,"BSS-26020541000063",70,6,0,22,0,1,3],["8WWS6R8QBPJ5",0,12,3,"BSS-26062341000765",70,6,0,22,0,1,3],["8WWS2XT4FXMP",0,16,2,"BSS-260141000445",13,6,0,27,-1,2,3],["8WWRUTWAJITD",0,0,1,"BSS-255141002350",0,4,0,12,-1,2,3],["8WWRUG4J9TDT",0,16,2,"BSS-26080241001566",85,6,0,27,0,1,3],["8WWO3DU1NAWX",0,10,3,"BSS-254641023729",72,6,0,22,-1,2,3],["8WWO3BBL8V0H",0,3,1,"BSS-254641023368",13,6,0,16,-1,2,3],["8WWLHWN377CX",0,16,0,"244500001560",125,4,1,38,0,1,3],["8WWJR31I75Z5",0,12,3,"BSS-254841000663",70,6,0,22,0,1,3],["8WWII9MJQJGH",0,0,2,"BSS-26031641020046",123,6,0,53,0,1,3],["8WWIH385D1XD",0,3,1,"BSS-26022841000360",77,6,0,16,-1,2,3],["8WWIGW7IMQYP",0,3,1,"BSS-26063041022236",122,6,0,16,-1,2,3],["8WWIFL3FZXMP",0,3,1,"BSS-26020141020182",123,6,0,16,-1,2,3],["8WWIFJ8ZRZLT",0,0,1,"BSS-254841000796",118,6,0,28,-1,2,3],["8WWIFG7LQ2GX",0,12,3,"BSS-254441000227",80,6,0,22,0,1,3],["8WWEZ6JZDM2P",0,0,2,"BSS-26032441000402",77,4,0,53,0,1,3],["8WWESNVJAW3L",0,10,3,"BSS-26082151000285",80,4,0,22,0,1,3],["8WWE6DLA9R7L",0,0,2,"243302000113",0,4,1,33,-1,2,3],["8WWDYDIHWYKH",0,16,0,"BSS-254941001362",13,4,0,38,0,1,3],["8WWDYBO1M7EP",0,3,1,"BSS-255141021193",123,6,0,16,-1,2,3],["8WWAWPJH7TVL",0,3,1,"BSS-254741000814",70,6,0,16,0,1,3],["8WW9OPN7K35T",0,7,4,"243902000610",130,4,1,25,0,1,3],["8WW9E63JK0SH",0,13,4,"252301000192",0,2,1,15,0,1,3],["8WW91FG98AGX",0,0,2,"BSS-26062541000843",90,4,0,53,0,1,3],["8WW915TRTBSX",0,7,4,"BSS-254741000123",13,6,0,25,0,1,3],["8WW90RS5V85D",0,1,2,"BSS-255041000043",123,4,0,41,0,1,3],["8WW90IRQJZEP",0,3,3,"BSS-255141021312",13,6,0,3,-1,2,3],["8WW8HF686XOH",0,7,4,"252631000834",0,4,1,25,0,1,3],["8WW6NVEUZSAO",0,3,1,"BSS-26011841000072",123,6,0,16,-1,2,3],["8WW4H56D1ZPD",0,3,1,"BSS-26070841000212",87,6,0,36,-1,2,3],["8WW33LRFSDTT",0,7,4,"252501001147",0,6,1,25,0,1,3],["8WW251OPX4W1",0,3,3,"BSS-26013041000007",9,6,0,22,-1,2,3],["8WW24U32JL6O",0,3,1,"BSS-26012341000255",72,4,0,16,-1,2,3],["8WVYTPIWBZEP",0,13,2,"BSS-254841000423",123,6,0,55,0,1,3],["8WVYAC0KJWN5",0,8,3,"BSS-26020141022829",80,6,0,22,0,1,3],["8WVYAA4IQOE9",0,8,3,"BSS-255241000053",80,6,0,22,0,1,3],["8WVYA9IO7GN5",0,3,1,"BSS-26020141020628",123,6,0,16,-1,2,3],["8WVYA6YEYGW1",0,7,4,"BSS-26020141022447",80,6,0,25,0,1,3],["8WVVH1B5KD1D",0,0,1,"BSS-26032441000758",80,4,0,1,0,1,3],["8WVVH02OSMBL",0,1,0,"BSS-26031641021675",77,4,0,54,0,1,3],["8WVVGVR8M3NL",0,0,1,"BSS-26032241000919",77,6,0,1,-1,2,3],["8WVVGTBK97UP",0,3,1,"BSS-26011841000133",80,6,0,16,0,1,3],["8WVVG2DYO3Y9",0,1,0,"BSS-26032241000374",77,6,0,54,0,1,3],["8WVV9EXHIBK1",0,16,2,"BSS-26031641000602",80,6,0,27,0,1,3],["8WVV9E902YO1",0,1,2,"BSS-26032241000118",80,6,0,41,0,1,3],["8WVUMT3VIN0H",0,3,3,"BSS-254641000573",123,6,0,3,-1,2,3],["8WVUL3B0VMKH",0,0,2,"BSS-26062541001148",122,6,0,53,0,1,3],["8WVUKZKVER5T",0,7,4,"BSS-26032141000165",81,4,0,25,0,1,3],["8WVTNRDMBSOW",0,15,1,"244500008015",0,4,1,17,0,1,3],["8WVRDB72EHVL",0,7,4,"252631001606",125,4,1,25,0,1,3],["8WVR4LP75ZWH",0,1,2,"BSS-26032241000546",77,6,0,41,-1,2,3],["8WVQLDTRN08X",0,13,4,"BSS-26062241000668",70,6,0,15,0,1,3],["8WVMAKR5QF41",0,9,4,"BSS-26020141022341",21,6,0,39,0,1,3],["8WVLFRMZ7NY9",0,8,3,"BSS-26063041024002",70,6,0,22,0,1,3],["8WVJEJ2H0H6P",0,3,1,"BSS-26020141020961",21,6,0,16,-1,2,3],["8WVJEIFQ0KXT",0,10,3,"BSS-26012341000134",72,6,0,22,-1,2,3],["8WVENLIA2Z29",0,3,3,"BSS-255141001088",30,6,0,22,0,1,3],["8WVEKOOYVY0X",0,7,4,"251301000126",63,4,1,25,0,1,3],["8WVEB1TVZ9XD",0,9,4,"243502000032",125,4,1,39,0,1,3],["8WV6NZA6NPQ9",0,14,1,"BSS-26070641001032",76,4,0,31,0,1,3],["8WV6L71RF0N5",0,3,3,"BSS-26090541000931",13,6,0,22,-1,2,3],["8WV6L2KCEF41",0,0,1,"BSS-26063041023290",76,6,0,56,-1,2,3],["8WUZGS61M5TT",0,9,0,"BSS-260141001143",4,4,0,29,-1,2,3],["8WUVT45QJL6P",0,3,3,"BSS-255141000937",123,6,0,22,-1,2,3],["8WUS8U2AKG01",0,1,2,"BSS-255141002486",123,4,0,41,0,1,3],["8WUS7YSWBBPC",0,3,3,"BSS-26063041021871",122,6,0,22,-1,2,3],["8WUS7TPP9ERL",0,3,3,"BSS-254841000217",123,6,0,22,-1,2,3],["8WUNA4IX9S75",0,1,4,"244002000117",13,4,1,34,0,1,3],["8WUJKS1K9VK1",0,12,3,"BSS-255241000122",0,6,0,22,0,1,3],["8WUEZS9GX91D",0,3,1,"BSS-255141020903",30,6,0,36,0,1,3],["8WUEI5QIECCH",0,12,3,"BSS-254641025272",0,6,0,22,0,1,3],["8WUBREN1CNPD",0,11,3,"BSS-26051641020682",70,6,0,22,0,1,3],["8WU9QHH1GQO1",0,12,3,"BSS-255241021895",77,6,0,22,-1,2,3],["8WU9QBR3EXHD",0,2,0,"BSS-254841000723",72,6,0,52,-1,2,3],["8WU9QB33B8QP",0,3,1,"BSS-26071741000851",117,6,0,36,-1,2,3],["8WU9Q0JB905D",0,3,1,"BSS-255141021186",123,6,0,16,-1,2,3],["8WU8N2TEKPHD",0,1,0,"BSS-26063041025453",72,6,0,54,0,1,3],["8WU8MWALMBCX",0,16,2,"BSS-26063041026089",13,6,0,27,0,1,3],["8WU8MO1FP6GX",0,3,1,"BSS-255241000315",123,6,0,16,-1,2,3],["8WU8MJLTOR29",0,2,0,"BSS-26031441000290",123,6,0,10,0,1,3],["8WU87P6UQNLT",0,16,2,"243902000339",125,4,1,27,0,1,3],["8WU70PHA4KQP",0,1,4,"BSS-26051641020688",30,6,0,34,0,1,3],["8WU70K2WY70H",0,9,0,"242602000067",0,4,1,49,0,1,3],["8WU4U50E65MP",0,12,3,"BSS-26031641021683",0,6,0,22,0,1,2],["8WU4SYIDXY4H",0,11,3,"BSS-26060541000077",0,6,0,22,0,1,2],["8WU4N1SKNF29",0,8,3,"BSS-255241020092",70,6,0,22,0,1,2],["8WU07X5OW5J5",0,2,0,"244500007533",0,2,1,52,-1,2,2],["8WU01FDPF475",0,0,1,"BSS-26060541000212",85,3,0,56,7,4,2],["8WU01A0V9B7L",0,15,1,"BSS-254641022250",123,6,0,8,-1,2,2],["8WU0089I3E2P",0,12,3,"BSS-255241000122",0,6,0,22,0,1,2],["8WTZYEDIXOG1",0,9,0,"BSS-26062341001176",117,6,0,29,-1,2,2],["8WTVPD0PPL35",0,12,3,"BSS-254641025848",70,6,0,22,0,1,2],["8WTV4JCAUO75",0,3,3,"BSS-26020141021482",85,4,0,22,-1,2,2],["8WTSW7VRKOHT",0,3,1,"BSS-26070841000223",70,6,0,36,0,1,2],["8WTSN9GNZ2TD",0,13,2,"BSS-254441000661",77,4,0,55,0,1,2],["8WTR593XQ03L",0,7,4,"252501001105",56,4,1,25,0,1,2],["8WTQUGT513B5",0,1,2,"BSS-254941001481",123,6,0,41,0,1,2],["8WTQUATJSKXT",0,0,1,"BSS-254641022860",13,6,0,11,-1,2,2],["8WTQU0YO53B5",0,3,3,"BSS-255141020749",77,6,0,22,-1,2,2],["8WTQTZ9CPMV5",0,0,1,"BSS-254941000156",123,6,0,28,-1,2,2],["8WTPCL49YD4X",0,1,2,"252901001450",0,2,1,41,-1,2,2],["8WTO77WDQVPD",0,3,1,"BSS-26080241000581",0,6,0,16,0,1,2],["8WTO74G0DP1D",0,3,3,"BSS-26011441000115",73,6,0,3,-1,2,2],["8WTO59MT5EYP",0,8,3,"BSS-26020141023698",80,6,0,22,0,1,2],["8WTNOJSFVITD",0,7,4,"250301000070",62,4,1,25,0,1,2],["8WTMWSPEU3NL",0,0,1,"BSS-254641022888",77,6,0,1,-1,2,2],["8WTMWRWCLFY9",0,1,2,"BSS-255041001257",88,6,0,41,0,1,2],["8WTMWQFU5H4X",0,3,3,"BSS-254641000447",123,6,0,58,-1,2,2],["8WTMWNIGXO1T",0,3,1,"BSS-255241001730",13,6,0,16,-1,2,2],["8WTMR6O8HIIP",0,1,2,"BSS-26031241000370",80,6,0,41,0,1,2],["8WTMP498VW1T",0,3,3,"BSS-254641023032",123,6,0,22,-1,2,2],["8WTMNQWULFK1",0,1,0,"BSS-254841001263",13,4,0,48,0,1,2],["8WTMNPKUMHHD",0,3,3,"BSS-255141021559",123,6,0,22,-1,2,2],["8WTMGRKQE96P",0,11,3,"BSS-26060541000262",70,6,0,22,0,1,2],["8WTJYQRN05Q9",0,0,2,"BSS-26060541001401",70,4,0,53,0,1,2],["8WTJFLRRRM69",0,12,3,"BSS-255241000259",0,6,0,22,0,1,2],["8WTF80SQT3B5",0,11,3,"BSS-26031641021211",70,6,0,22,0,1,2],["8WTEYHM0IQRL",0,3,1,"BSS-26061641020284",77,6,0,16,-1,2,2],["8WTEWUOBCEM9",0,11,3,"BSS-26060541001308",0,6,0,22,0,1,2],["8WTEK8DIKV0H",0,11,3,"BSS-26013041000427",70,4,0,22,0,1,2],["8WTEBO6M2WOX",0,0,2,"BSS-26022441000319",70,6,0,53,0,1,2],["8WTC5CAC8HS1",0,12,3,"BSS-254841000732",0,6,0,22,0,1,2],["8WTBUABLJ4SG",0,11,3,"BSS-26060541000492",70,6,0,22,0,1,2],["8WTBRAIZCR9D",0,0,2,"BSS-26063041023396",0,4,0,53,0,1,2],["8WTB84PU88OX",0,12,3,"BSS-26060541000842",70,6,0,22,0,1,2],["8WTB6VLPBS3K",0,3,1,"BSS-26011441000103",9,6,0,16,-1,2,2],["8WTB6RUFTQ0X",0,3,1,"BSS-254841000865",77,6,0,16,-1,2,2],["8WTB6PD5VK01",0,3,3,"BSS-255141002525",73,6,0,22,-1,2,2],["8WT8Y02G07WH",0,11,3,"243902000014",104,4,1,22,0,1,2],["8WT86YI8M7LT",0,12,3,"BSS-26063041024170",70,6,0,22,0,1,2],["8WT721GE8YRL",0,3,1,"BSS-254741000877",77,6,0,36,-1,2,2],["8WT71SQB3EO1",0,1,2,"BSS-26011441000021",72,2,0,57,-1,2,2],["8WT711O76WAP",0,1,2,"BSS-255041002463",123,6,0,41,0,1,2],["8WT70YHQRKSH",0,1,4,"BSS-254641024766",0,6,0,34,0,1,2],["8WT70U83IF41",0,10,3,"BSS-255241022055",123,6,0,22,-1,2,2],["8WT70TKPYMM9",0,0,1,"BSS-255041001189",123,6,0,1,-1,2,2],["8WT6XQ9PUE4H",0,13,4,"BSS-254741000036",123,6,0,44,0,1,2],["8WT6XLSPYSXT",0,0,1,"BSS-255141001516",123,6,0,56,-1,2,2],["8WT6XHE7TXXD",0,3,3,"BSS-26072241000292",122,6,0,22,-1,2,2],["8WT6FHOG9HC1",0,1,0,"242102000028",125,0,1,54,0,1,2],["8WT3T1O96J9D",0,3,3,"BSS-255141020590",132,4,0,22,0,1,2],["8WT3JDS4UVPD",0,1,4,"252601000069",0,2,1,34,0,1,2],["8WT2PNCTSMWX",0,12,3,"BSS-254641022750",21,6,0,22,-1,2,2],["8WT1CU98IPZ5",0,7,4,"252901002450",115,4,1,25,0,1,2],["8WSZ9M8RY39D",0,12,3,"BSS-254641025272",0,6,0,22,0,1,2],["8WSZ7XGCELFL",0,12,3,"BSS-255241000122",0,6,0,22,0,1,2],["8WSY6ETEBKSG",0,11,3,"BSS-26060541000888",70,6,0,22,0,1,2],["8WSXVP8M58G1",0,7,4,"253501000275",14,4,1,25,0,1,2],["8WSXQA3HMUBL",0,9,4,"252901001690",45,2,1,39,0,1,2],["8WSXQ7R2KDMP",0,7,4,"251201000016",37,4,1,25,0,1,2],["8WSXQ4WJT7UP",0,7,4,"251201000094",56,4,1,25,0,1,2],["8WSW0DEEN20X",0,13,4,"BSS-254641025884",123,6,0,44,0,1,2],["8WSVZOAWSEF5",0,1,0,"BSS-255041001812",123,6,0,48,0,1,2],["8WSUVA9FOH6P",0,3,3,"BSS-26071341000368",70,6,0,22,0,1,2],["8WSUGION2UWX",0,3,1,"BSS-26063041023647",70,6,0,16,0,1,2],["8WSU2HH9DVY9",0,1,2,"BSS-254941001014",30,4,0,41,-1,2,2],["8WSU09BK6RCX",0,3,3,"BSS-26063041020526",122,6,0,22,-1,2,2],["8WSU0838ETC1",0,0,2,"BSS-26063041021241",92,6,0,53,0,1,2],["8WSSK5PECGE9",0,3,1,"251400004053",0,2,1,22,0,1,2],["8WSRG5RTIH35",0,3,3,"BSS-26070841001041",122,6,0,22,-1,2,2],["8WSRG4JMT4W1",0,0,2,"BSS-26062541001176",73,4,0,53,0,1,2],["8WSRG2LAO2DD",0,3,1,"BSS-26032441000210",80,6,0,16,0,1,2],["8WSRF3QY5NGH",0,3,3,"BSS-255141001564",123,6,0,22,-1,2,2],["8WSRF33ULGCH",0,11,3,"BSS-254441000290",13,6,0,22,-1,2,2],["8WSQ0HQOXZ41",0,11,3,"BSS-26051641020647",70,6,0,22,0,1,2],["8WSO1RVBLGXT",0,9,4,"252901001462",0,2,1,39,0,1,2],["8WSNV920PURL",0,13,4,"BSS-255041000314",77,6,0,15,0,1,2],["8WSNV47A8QV5",0,11,3,"BSS-26031941000538",80,6,0,22,0,1,2],["8WSNU7TXOWLD",0,10,3,"BSS-255041001016",13,6,0,22,-1,2,2],["8WSNU0SLWT1D",0,1,0,"BSS-255141022651",13,4,0,54,0,1,2],["8WSMD4M60W01",0,9,4,"242602000029",24,2,1,40,0,1,2],["8WSM1KHAZKE9",0,11,3,"BSS-26051641020631",70,6,0,22,0,1,2],["8WSL7U9F1NGH",0,15,1,"243200001115",0,4,1,16,0,1,2],["8WSL3IXLXEDD",0,1,0,"BSS-254641022628",30,6,0,48,0,1,2],["8WSJVKP7C1Z5",0,0,2,"BSS-26071341000422",117,6,0,53,0,1,2],["8WSJVK0D9L35",0,3,3,"BSS-26011641000329",80,6,0,22,0,1,2],["8WSJVIS6N20X",0,3,3,"BSS-260141000894",123,6,0,22,-1,2,2],["8WSJVEIEBAIP",0,1,0,"BSS-26060541000685",78,4,0,54,0,1,2],["8WSJVDX19D6P",0,15,1,"BSS-254741000468",123,6,0,8,-1,2,2],["8WSH7MOQV401",0,3,3,"BSS-255141020318",73,6,0,22,-1,2,2],["8WSDK9TDF08X",0,11,3,"BSS-254641000304",70,6,0,22,0,1,2],["8WSBNDEFS54X",0,0,2,"244500008545",42,4,1,33,0,1,2],["8WS8I29E14OW",0,1,0,"BSS-26030941000147",0,4,0,54,0,1,2],["8WS7H5B8AC5D",0,1,4,"252901001563",115,4,1,13,0,1,2],["8WS726HCDLVL",0,1,2,"244500003442",37,2,1,21,-1,2,2],["8WS5JY46XEYP",0,1,0,"BSS-255141002506",72,6,0,48,-1,2,2],["8WS5JWST9XQ9",0,8,3,"BSS-26031441000230",80,6,0,22,0,1,2],["8WS58Z8DAJUP",0,3,1,"BSS-26063041023822",70,4,0,16,0,1,2],["8WS519LYHCLD",0,3,3,"BSS-255241020156",30,6,0,22,-1,2,2],["8WS13FAGGMWX",0,3,3,"BSS-255241021755",30,6,0,22,-1,2,2],["8WS0WG5F1WXT",0,12,3,"BSS-26060541000137",70,6,0,22,0,1,2],["8WRZJKPYRJ7L",0,12,3,"BSS-255241000122",0,6,0,22,0,1,2],["8WRZ23JZH1C1",0,0,1,"BSS-254641001116",70,6,0,1,0,1,2],["8WRX2HJIKZR5",0,3,3,"BSS-255241021228",70,6,0,22,0,1,2],["8WRWGRBFRUV5",0,13,4,"BSS-254641023296",70,4,0,44,0,1,2],["8WROU143B7Y9",0,10,3,"BSS-255041000205",123,6,0,22,-1,2,2],["8WROTYPSWB29",0,13,4,"BSS-254641024635",123,6,0,15,0,1,2],["8WRH0482K6IP",0,7,4,"253701000920",126,4,1,25,0,1,2],["8WRCHU09FR41",0,1,0,"BSS-26030741000134",78,4,0,54,0,1,2],["8WRAHVN31O8X",0,3,3,"BSS-26020141021729",90,6,0,22,-1,2,2],["8WRAFZI5R8CH",0,16,0,"BSS-254641022634",77,6,0,38,0,1,2],["8WR4B6VSOG75",0,0,1,"BSS-254641001469",18,6,0,12,-1,2,2],["8WR4B535B20X",0,16,0,"BSS-255041001491",80,6,0,38,-1,2,2],["8WQXY0O1DC75",0,0,1,"BSS-255041001949",119,4,0,1,-1,2,2],["8WQTVMGT65TT",0,10,3,"BSS-254641000667",0,6,0,22,0,1,2],["8WQN5BMFZV9D",0,0,2,"BSS-254641000241",78,6,0,33,0,1,2],["8WQM6IQPXPFL",0,3,3,"BSS-26063041020787",92,6,0,22,-1,2,2],["8WQLM0S6ULTT",0,7,4,"250301000087",62,4,1,25,0,1,2],["8WQLM06OQ2O1",0,1,2,"251201000077",14,2,1,57,-1,2,2],["8WQF2IVPQEBL",0,3,3,"BSS-255241022052",30,6,0,22,-1,2,1],["8WQEXVU5LP8H",0,8,3,"BSS-255141021007",119,6,0,22,-1,2,1],["8WQEXV6I54HT",0,1,0,"BSS-26031641020977",123,6,0,48,-1,2,1],["8WQEIGEEF2F5",0,3,3,"BSS-255141021310",84,6,0,22,-1,2,1],["8WQEI3G6VB41",0,3,3,"BSS-26020141020186",13,6,0,22,-1,2,1],["8WQDXP8UV6DD",0,3,1,"BSS-26070641001347",122,6,0,36,-1,2,1],["8WQB5FL03BB5",0,0,2,"244500001854",15,4,1,33,0,1,1],["8WQA6R08T6V5",0,12,3,"BSS-255141001390",70,6,0,22,0,1,1],["8WQ8GGBRP8U9",0,3,3,"BSS-26022441000124",9,6,0,22,-1,2,1],["8WQ8G62486PT",0,0,1,"BSS-254941000019",123,6,0,1,-1,2,1],["8WQ833HDS35T",0,16,2,"BSS-255341000207",77,4,0,27,0,1,1],["8WQ82XWWXG5D",0,3,1,"BSS-26070641001095",122,6,0,36,-1,2,1],["8WQ82VF0L05D",0,3,1,"BSS-254841000216",13,6,0,16,-1,2,1],["8WQ824FOKFLT",0,7,4,"BSS-255041001709",80,7,0,25,0,1,1],["8WQ81K92OJR5",0,1,2,"BSS-254841000494",80,4,0,57,0,1,1],["8WQ711S9QTC1",0,13,4,"BSS-255041000144",30,6,0,44,0,1,1],["8WQ6C0C3BU2P",0,8,3,"BSS-26011641000043",70,6,0,22,0,1,1],["8WQ63X5YZYM9",0,3,1,"BSS-26031641000953",70,6,0,16,0,1,1],["8WQ3XNF3XGCH",0,3,3,"BSS-26063041020702",70,6,0,22,0,1,1],["8WQ37AY6WEM9",0,16,0,"252101000460",104,2,1,38,-1,2,1],["8WQ106VKMQKH",0,16,0,"BSS-255141022578",30,6,0,38,0,1,1],["8WPWHAU9FSOX",0,9,0,"244500007858",125,2,1,29,-1,2,1],["8WPW5G4AW5XD",0,3,1,"BSS-26072141000631",0,4,0,36,0,1,1],["8WPW5AMTHYWX",0,13,2,"BSS-26033041020328",80,4,0,55,0,1,1],["8WPW58JTYW3L",0,12,3,"BSS-26011541000341",0,6,0,22,-1,2,1],["8WPVTQS5JQ4H",0,9,4,"253701000871",0,4,1,39,0,1,1],["8WPVTIGP54OX",0,11,3,"BSS-254941000183",0,2,0,22,0,1,1],["8WPVSOFF69DT",0,9,4,"253701000843",0,4,1,39,0,1,1],["8WPVJACZTE69",0,0,1,"BSS-26030241000341",9,6,0,11,-1,2,1],["8WPVIJF9BAPT",0,1,4,"BSS-254941001123",13,6,0,34,0,1,1],["8WPS2708IAYP",0,7,4,"BSS-255241001729",31,4,0,25,0,1,1],["8WPO48IU2Y9T",0,1,0,"BSS-26011841000177",72,6,0,48,-1,2,1],["8WPO2J1X1AF5",0,0,0,"BSS-26020141021446",73,6,0,18,-1,2,1],["8WPNLNFQ7IM9",0,3,1,"BSS-26011841000149",72,6,0,16,-1,2,1],["8WPNFPQGXO1T",0,7,4,"253701000923",126,4,1,25,0,1,1],["8WPN9N1TVIF5",0,7,4,"252901001943",126,4,1,25,0,1,1],["8WPJ391Y3QPT",0,12,3,"BSS-254841000732",0,6,0,22,0,1,1],["8WPJ2ACVGF7L",0,7,4,"BSS-26031641021996",0,6,0,25,0,1,1],["8WPIPIM6QCJK",0,12,3,"BSS-254641025351",70,6,0,22,0,1,1],["8WPHPMMTBAPS",0,0,2,"BSS-26011541000349",123,6,0,53,0,1,1],["8WPHMIJSEVPD",0,3,3,"BSS-26090941000319",13,4,0,22,-1,2,1],["8WPHMF738P35",0,3,3,"BSS-26013041000322",13,6,0,22,-1,2,1],["8WPHMEB1MEIP",0,7,4,"BSS-26032141000133",123,6,0,25,0,1,1],["8WPHMBORYCQP",0,3,3,"BSS-26091141001363",13,4,0,22,-1,2,1],["8WPHMAVPK2RL",0,3,3,"BSS-26090741000426",13,4,0,22,-1,2,1],["8WPH8BHGSLJ5",0,13,2,"BSS-254641022733",30,6,0,47,0,1,1],["8WPG5Q0IM77L",0,8,3,"BSS-254641001442",0,6,0,22,0,1,1],["8WPFD0GO3DOH",0,3,3,"BSS-255141021485",80,6,0,22,0,1,1],["8WPFCZ7XC1KX",0,3,3,"BSS-255141021463",13,6,0,22,-1,2,1],["8WPFCTOFISJL",0,3,3,"BSS-255141022565",73,6,0,22,-1,2,1],["8WPFCQKLZM69",0,13,4,"BSS-255041000323",85,2,0,45,0,1,1],["8WPFCPAWFBI9",0,3,3,"BSS-255141022031",123,6,0,22,-1,2,1],["8WPFCNB8RDA9",0,3,3,"BSS-255241020963",123,6,0,22,-1,2,1],["8WPFCM233G8X",0,3,3,"BSS-254641024078",123,6,0,22,-1,2,1],["8WPFCJEZGMBL",0,13,2,"BSS-26063041020157",117,6,0,47,0,1,1],["8WPF94OPN1FL",0,3,3,"BSS-255141020516",123,6,0,22,-1,2,1],["8WPDJT40KW75",0,16,0,"251700000679",37,2,1,38,-1,2,1],["8WP95ATUJ7R5",0,3,3,"BSS-255241020913",72,6,0,22,-1,2,1],["8WP954DYJDA9",0,3,1,"BSS-26062241000665",13,6,0,36,-1,2,1],["8WP951B8YKG1",0,3,3,"BSS-255141021359",123,6,0,22,-1,2,1],["8WP9503ETJ41",0,1,0,"BSS-26020141021531",78,6,0,48,0,1,1],["8WP94SOK385D",0,16,2,"BSS-26063041023585",122,4,0,27,0,1,1],["8WP94QUNRNR5",0,0,2,"BSS-26062241000327",122,6,0,53,0,1,1],["8WP3MU5QE58H",0,9,0,"244500004780",125,2,1,29,-1,2,1],["8WP1AFHWLU68",0,7,4,"252501000499",0,4,1,25,0,1,1],["8WP1AD3H74LD",0,7,4,"252501000773",0,4,1,25,0,1,1],["8WP1AAPLLZI9",0,7,4,"252501000937",0,4,1,25,0,1,1],["8WOZV32FMYO1",0,16,0,"253001001731",14,4,1,38,0,1,1],["8WOYMUFDP24H",0,9,4,"252301000635",128,2,1,39,-1,2,1],["8WOX60KIU0HT",0,9,0,"244500003932",0,2,1,49,0,1,1],["8WOVH1NCWVLT",0,14,1,"BSS-26063041023569",76,4,0,31,0,1,1],["8WOS4JCMZITD",0,13,2,"243902001241",125,6,1,47,0,1,1],["8WOQL2SX6XHD",0,1,4,"251601000142",115,4,1,34,0,1,1],["8WOOD8CTIPS1",0,11,3,"BSS-26060541000925",70,6,0,22,0,1,1],["8WOL0HDTD5VL",0,3,3,"BSS-26060541000544",30,6,0,22,-1,2,1],["8WOJ55DFJ7K1",0,9,4,"BSS-26020141022341",21,6,0,39,0,1,1],["8WOJ54P80MWX",0,0,2,"BSS-26062241000368",122,6,0,53,0,1,1],["8WOH2ITKH5VL",0,15,1,"252131000763",125,9,1,16,2,2,1],["8WOFWH3YLYIP",0,0,2,"BSS-254641000563",30,6,0,53,0,1,1],["8WOCHPFZC16P",0,12,3,"BSS-26011441000104",70,6,0,22,0,1,1],["8WO1WRBM7MKH",0,2,2,"BSS-26070941000259",0,6,0,46,0,1,1],["8WNZXXMHDWQP",0,11,3,"253000004611",125,6,1,22,0,1,1],["8WNX9UD2OA9T",0,1,0,"BSS-26020141022324",80,6,0,54,-1,2,1],["8WNVD2ZO05J5",0,16,0,"252301000196",115,5,1,51,0,1,1],["8WNTJSUX7RI9",0,1,2,"BSS-254641000213",77,6,0,41,0,1,1],["8WNTJRUPOR29",0,3,3,"BSS-254941001347",72,6,0,22,-1,2,1],["8WNNC22OU77L",0,7,4,"250301000165",59,4,1,25,0,1,1],["8WNI7QHNSGZL",0,10,3,"BSS-254441000197",73,4,0,22,-1,2,1],["8WNI7M5B2GOX",0,3,3,"BSS-254841000945",80,6,0,22,0,1,1],["8WNI7K9GWJR5",0,9,4,"BSS-254641022695",80,6,0,39,-1,2,1],["8WNI7EJ67MKH",0,0,2,"BSS-254641000545",80,6,0,53,-1,0,1],["8WNHP0CTAZNL",0,7,4,"252601000460",128,4,1,25,0,1,1],["8WNEDA8PK1Z5",0,9,4,"251400008473",0,4,1,39,0,1,1],["8WND84A4AZUP",0,7,4,"253001005115",10,4,1,25,0,1,1],["8WND6Q6J4BUP",0,7,4,"252301000447",125,4,1,25,0,1,1],["8WNBV18Y2CXT",0,11,3,"BSS-26031641021067",80,6,0,22,0,1,1],["8WNBUVMEARK1",0,1,2,"BSS-26013041000466",87,2,0,41,-1,2,1],["8WN6713HX43L",0,16,2,"BSS-255041002135",4,6,0,27,0,1,1],["8WMZQWSZRGN5",0,16,2,"BSS-255341000186",4,6,0,27,0,1,0],["8WMV0JNSVK75",0,12,3,"BSS-26063041020360",70,6,0,22,0,1,0],["8WMUHN2XBMKH",0,10,3,"BSS-255241020223",13,2,0,22,-1,2,0],["8WMUHIIE0EM9",0,10,3,"BSS-255141021812",13,2,0,22,-1,2,0],["8WMU14QQN5Z5",0,3,3,"BSS-26031641024482",70,6,0,58,0,1,0],["8WMS948Q016P",0,12,3,"BSS-26072341020002",70,6,0,22,0,1,0],["8WMR23AH7BPD",0,11,3,"BSS-26063041024151",70,6,0,22,0,1,0],["8WMQ9M8T8G01",0,2,0,"BSS-255041001255",30,9,0,10,2,0,0],["8WMPVPOQNTOH",0,3,3,"BSS-26032641000103",9,6,0,22,-1,2,0],["8WMPV550T4HT",0,3,3,"BSS-255241001744",70,6,0,22,0,1,0],["8WMPUHTHCVLT",0,7,4,"252501000499",0,4,1,25,0,1,0],["8WMPUDX5K8AP",0,9,0,"BSS-255041001181",123,2,0,29,0,1,0],["8WMPU8F93U2P",0,10,3,"BSS-255241020566",89,6,0,22,-1,2,0],["8WMP4TZRCC8X",0,0,2,"BSS-254441000393",123,4,0,53,0,1,0],["8WMP4S3320W1",0,16,2,"BSS-26071641000209",3,6,0,27,0,1,0],["8WMP4QUEY7EP",0,16,2,"BSS-26070941000375",4,6,0,27,0,1,0],["8WMP4MS1WE0X",0,0,2,"BSS-26070641000397",122,6,0,53,0,1,0],["8WMP4M62AKG1",0,16,2,"BSS-26070941000549",3,6,0,27,0,1,0],["8WMP4IG95KHS",0,0,2,"BSS-26020141020423",80,6,0,53,0,1,0],["8WMP4DQQ1NNL",0,1,0,"BSS-26062341000533",122,6,0,54,0,1,0],["8WMLGY2ZC1Z5",0,12,3,"BSS-26071741001579",70,6,0,22,0,1,0],["8WMJSHDQO8OX",0,11,3,"BSS-260141001601",0,6,0,22,0,1,0],["8WMGIDT1RD35",0,0,1,"BSS-26063041022637",120,6,0,12,-1,2,0],["8WMGID6FR9J5",0,7,4,"BSS-26011441000054",4,4,0,25,0,1,0],["8WMGI1V98B9D",0,1,2,"BSS-254741001024",123,6,0,41,0,1,0],["8WMGAPE7C16P",0,8,3,"BSS-26033041020955",70,4,0,22,0,1,0],["8WMG232IDN29",0,13,2,"BSS-26061641020848",77,6,0,55,0,1,0],["8WMG1K0W8YDD",0,3,1,"BSS-26020141020911",4,6,0,16,-1,2,0],["8WMFDAGB45J5",0,11,3,"BSS-26020141020588",70,6,0,22,0,1,0],["8WMDDE7FS16P",0,0,1,"BSS-26030741000764",80,6,0,1,0,1,0],["8WMCQUOXBXMP",0,9,0,"253501000235",0,6,1,29,-1,2,0],["8WMCI3CGQ2O0",0,13,2,"243902001256",129,6,1,47,0,1,0],["8WMBV25V7MDD",0,0,2,"253001005206",9,4,1,53,0,1,0],["8WMA3KBDRS3L",0,1,0,"BSS-26061241000242",117,4,0,48,0,1,0],["8WMA30P3EJ9D",0,3,3,"244500003096",37,4,1,3,0,1,0],["8WM8KGORKKJL",0,2,0,"252901001826",61,4,1,10,0,1,0],["8WM8JPH8T62P",0,3,3,"BSS-254641024955",77,6,0,22,-1,2,0],["8WM5K7NXBCAP",0,3,1,"BSS-26062341000469",122,6,0,36,-1,2,0],["8WM5EY7KMWW1",0,3,1,"BSS-260141000008",30,6,0,36,-1,2,0],["8WM3QUF82SCH",0,3,3,"BSS-255041001399",70,6,0,58,0,1,0],["8WM0NDNFA7LT",0,10,3,"BSS-255141001995",0,6,0,22,0,1,0],["8WM0N8UU7YF5",0,0,2,"BSS-26060541001084",78,6,0,53,0,1,0],["8WLZ3TODI3NL",0,3,3,"BSS-255141002524",78,6,0,22,-1,2,0],["8WLY9WPFFVGH",0,2,2,"BSS-26031641020777",80,6,0,37,0,1,0],["8WLY9UR3ASXT",0,10,3,"BSS-26020141020485",80,6,0,22,0,1,0],["8WLY9TF0TYIP",0,3,3,"BSS-26031641020362",78,6,0,22,-1,2,0],["8WLY9S2VSEM9",0,13,2,"BSS-26012341000625",77,4,0,47,0,1,0],["8WLY9RFN8ETD",0,3,1,"BSS-254941000959",123,6,0,36,-1,2,0],["8WLY9P7XW8HT",0,13,2,"BSS-254641024482",80,6,0,47,0,1,0],["8WLY6XE5K4CH",0,3,1,"BSS-255241020975",80,4,0,16,0,1,0],["8WLY6UR9EZGH",0,12,3,"BSS-26033041020098",80,6,0,22,0,1,0],["8WLY6RJHJLDT",0,12,3,"BSS-255141000245",9,6,0,22,0,1,0],["8WLY6OBIC4JL",0,14,1,"BSS-26060541000932",77,6,0,14,0,1,0],["8WLSMC213ZLT",0,7,4,"253001005079",55,4,1,25,0,1,0],["8WLPNSKJDOG1",0,0,1,"BSS-254641022545",13,6,0,1,-1,2,0],["8WLPNOX0NBWH",0,0,2,"BSS-260141001438",123,4,0,53,0,1,0],["8WLPN801WH6P",0,8,3,"BSS-26012341000634",80,6,0,22,0,1,0],["8WLPN4TE29S1",0,0,1,"BSS-254641023101",77,6,0,12,-1,2,0],["8WLOF0LT7T35",0,7,4,"242601000135",104,7,1,25,0,1,0],["8WLKWYXKMOZL",0,1,4,"244500009817",37,4,1,59,0,1,0],["8WLKWYC2FCOX",0,7,4,"244500007488",6,4,1,25,0,1,0],["8WLKQSOYCMPT",0,0,2,"BSS-26033041020665",70,6,0,53,0,1,0],["8WLGDZAYM5MP",0,3,3,"BSS-255141020640",30,6,0,22,-1,2,0],["8WLEU88I7SW1",0,3,3,"BSS-26020141020835",0,6,0,22,0,1,0],["8WLELD3GQMF5",0,0,2,"BSS-26033041020618",123,4,0,53,0,1,0],["8WLEDI7ESKCH",0,0,2,"BSS-26031641020050",70,6,0,53,0,1,0],["8WLE2VSQBMDD",0,1,0,"BSS-26020141020764",4,6,0,54,0,1,0],["8WLATE7NB4SH",0,11,3,"BSS-26062341000200",70,6,0,22,0,1,0],["8WL6YT1JCS1T",0,7,4,"243302000025",44,4,1,25,0,1,0],["8WL6MZ9AFTA9",0,3,3,"BSS-26033041021019",77,6,0,22,-1,2,0],["8WL6MX4ZMA69",0,16,0,"BSS-26031941000364",80,6,0,38,0,1,0],["8WL61O8FYOLD",0,1,0,"BSS-26031941000402",80,6,0,48,0,1,0],["8WL60X0UPDS1",0,1,0,"BSS-254941000431",78,6,0,54,0,1,0],["8WL5LAFGZR41",0,12,3,"BSS-26063041021711",70,6,1,22,0,1,0],["8WL42WJ8PP8H",0,1,0,"253801000157",0,4,1,54,0,1,0],["8WL41CUK7B41",0,1,0,"251400008556",125,2,1,48,0,1,0],["8WL2U9YE641T",0,0,2,"BSS-26060541001386",70,6,0,53,0,1,0],["8WL2N85F2YV5",0,0,2,"BSS-254641022408",30,6,0,53,0,1,0],["8WL0MTVCK269",0,1,0,"BSS-26031041000065",4,4,0,48,0,1,0],["8WKZMW1XWGE9",0,11,3,"BSS-254741000414",70,6,0,22,0,1,0],["8WKW91WNKOHT",0,8,3,"BSS-260241000089",70,6,0,22,0,1,0],["8WKU3VJFDMV5",0,7,4,"262231000037",5,4,1,25,0,1,0],["8WKRKGGCWLC0",0,13,2,"BSS-255141021944",30,6,0,43,-1,2,0],["8WKP7OUQJX1D",0,3,3,"BSS-254641023462",123,6,0,22,-1,2,0],["8WKP6XU85VR5",0,7,4,"BSS-255241001664",78,4,0,25,0,1,0],["8WKNHI3MP3I9",0,0,1,"BSS-254741000176",30,6,0,1,-1,2,0],["8WKK43VPZFUP",0,1,4,"BSS-255041001012",80,6,0,34,0,1,0],["8WKI1LV5AFWH",0,9,4,"243902001352",129,6,1,39,0,1,0],["8WKHLJ0DVG1T",0,7,4,"250301000035",129,4,1,25,0,1,0],["8WKG45BC1JB5",0,2,2,"BSS-26061941000359",117,6,0,46,-1,2,0],["8WKEXDSZI8SH",0,7,4,"241901000151",60,4,1,25,0,1,0],["8WK9J7V6FPC1",0,1,0,"BSS-26061941000955",117,6,0,54,0,1,0],["8WK9J43PD534",0,3,3,"BSS-26031641021282",78,6,0,22,-1,2,0],["8WK7Z57TWLXD",0,3,1,"BSS-255141021490",30,6,0,16,-1,2,0],["8WK581AXOYYP",0,0,2,"BSS-255041000430",90,6,0,53,0,1,0],["8WK4W52NS0E9",0,2,0,"BSS-255141022656",30,6,0,23,0,1,0],["8WK3RRFR2RR5",0,9,4,"243902001352",129,6,1,39,0,1,0],["8WK3CWGXXPFL",0,3,3,"BSS-254641024967",30,6,0,22,-1,2,0],["8WK13BAA5FK1",0,8,3,"252101000404",109,4,1,22,0,1,0],["8WJWH3971YIP",0,7,4,"BSS-26012741000163",70,4,0,25,0,1,0],["8WJUEGJ391Q9",0,9,0,"243902000077",113,2,1,29,0,1,0],["8WJUDVAJBVNL",0,0,2,"BSS-254741001065",0,6,0,53,0,1,0],["8WJRSXJ2DCSH",0,3,1,"BSS-254641024378",123,6,0,16,-1,2,0],["8WJRSWX2RJ7L",0,1,0,"BSS-255241020464",78,4,0,54,0,1,0],["8WJRSWB0NTA9",0,3,3,"BSS-26071341000205",122,6,0,22,-1,2,0],["8WJOPOFEUO75",0,12,3,"BSS-26030541000017",70,6,0,22,0,1,0],["8WJM225LP8G1",0,3,1,"BSS-255141022665",80,6,0,16,0,1,0],["8WJJX5FJYY2P",0,3,1,"BSS-26063041025649",72,6,0,16,0,1,0],["8WJJX46LPWXT",0,3,3,"BSS-255141020827",123,6,0,22,-1,2,0],["8WJJX1OMYDQ9",0,3,1,"BSS-26063041025108",117,6,0,16,0,1,0],["8WJHWV8GW4QP",0,3,3,"BSS-26072141000781",70,6,0,22,0,1,0]],
+  "rows": [["91E9EP01TXJ5",6,3,3,"BSS-26062241000963",121,3,0,22,-1,0,48],["91E9EOAQTU69",6,3,3,"BSS-26091141002094",71,3,0,22,-1,0,48],["91E2983O8R9D",6,7,4,"BSS-26030941000025",71,8,0,25,8,3,48],["91E27GPBIPDT",6,2,2,"253501001077",108,3,1,46,-1,2,48],["91E0XNCTN0N5",6,2,0,"252901000115",110,8,1,26,8,3,48],["91DZPDWMYK1T",6,7,4,"252101000384",0,7,1,25,0,1,48],["91DZ3WL9301T",6,1,2,"BSS-255241022612",122,5,0,41,-1,2,48],["91DZ3OTHHJ41",6,16,0,"BSS-26011541000262",77,8,0,38,8,3,48],["91DZ3M3OXIIP",6,3,3,"BSS-255141020608",13,3,0,22,-1,0,48],["91DZ3KN1KK5D",6,3,3,"BSS-255041002385",99,3,0,3,-1,0,48],["91DZ3ITORBPD",6,7,4,"BSS-26080241001797",11,3,0,25,-1,2,48],["91DWBY9JSO3L",6,0,1,"BSS-254741000171",77,0,0,56,-1,0,48],["91DWBWIAD8U9",6,1,0,"BSS-26030241000139",4,0,0,54,-1,0,48],["91DWBU7E8JR5",6,2,2,"BSS-26031641000422",76,3,0,37,-1,0,48],["91DRKGXZQH35",6,1,4,"BSS-255241000042",122,6,0,34,-1,2,48],["91DRKDZLJ1MP",6,3,3,"BSS-255041001496",4,3,0,22,-1,0,48],["91DRK554Z2M9",6,16,0,"BSS-260141001476",97,0,0,38,-1,2,48],["91DRK28GQ8ZL",6,0,0,"BSS-260141001219",122,3,0,18,-1,2,48],["91DNWYLMDGQP",6,1,2,"243200002304",0,9,1,41,2,2,48],["91DNHTXWEZNL",6,1,2,"BSS-254941000979",79,8,0,41,8,3,48],["91DLHO8GBBPD",6,7,4,"SN241701000024",46,3,1,25,-1,0,48],["91DHA3VCJJ7L",6,3,1,"BSS-26063041020635",93,0,0,36,-1,2,48],["91DH6SYWJG1T",6,16,0,"BSS-254941001413",79,0,0,38,-1,2,48],["91DGLUXN0DMP",6,2,2,"BSS-26031641000446",13,3,0,37,-1,0,48],["91DGLN8E8YRL",6,2,2,"BSS-255341000338",122,8,0,37,8,3,48],["91DGLJQPCWE9",6,16,0,"BSS-26071441000594",84,0,0,38,-1,2,48],["91DGL5Z5181T",6,16,0,"BSS-26031641020938",71,3,0,51,-1,2,48],["91DGKX6WUUWX",6,16,0,"BSS-26012341000062",122,3,0,51,-1,2,48],["91DGKUW2R7CX",6,9,0,"BSS-26031941000355",13,0,0,29,-1,0,48],["91DGKLCX7DA9",6,1,0,"BSS-26060841020528",13,6,0,54,-1,2,48],["91DGKDPGWGLD",6,7,4,"BSS-254441000220",122,3,0,25,-1,0,48],["91DGKCSQP88X",6,16,2,"BSS-26072341000866",121,0,0,27,-1,2,48],["91DGGXHFOQO1",6,1,0,"BSS-26062241002203",121,0,0,48,-1,0,48],["91DGGUJIYLMP",6,16,2,"BSS-26063041026994",116,0,0,27,-1,0,48],["91DFNJE0JSOX",6,11,3,"BSS-26010741000058",69,3,0,22,-1,0,48],["91DE5DET3U2P",6,3,1,"BSS-26012341000391",69,0,0,16,-1,0,48],["91DDGT10ALMP",6,2,2,"251700000808",0,3,1,46,-1,0,48],["91DBZMY5TFCX",6,11,3,"252731001618",0,3,1,22,-1,0,48],["91D7XC7KKZCX",6,1,0,"252601000070",108,8,1,48,8,3,48],["91D5UTFEH8N5",6,14,1,"243200004599",39,0,1,14,-1,2,48],["91D5SZX2VHFL",6,9,0,"252601000138",0,0,1,6,-1,2,48],["91D49U6ZQPS1",6,11,3,"BSS-254641022314",0,3,0,22,0,1,48],["91D3ZDLVSS1T",6,16,0,"BSS-26071741000109",69,0,0,38,-1,0,48],["91D3457OQUBL",6,3,1,"BSS-26012341000288",82,3,0,16,-1,0,48],["91D33WU8GUTD",6,0,1,"BSS-26013041000637",122,0,0,12,-1,0,48],["91CR0ZF5PD6P",6,12,3,"BSS-254641000461",122,3,0,22,-1,2,48],["91CR0X3KLON5",6,3,3,"BSS-26090741000575",79,3,0,22,-1,0,48],["91CR0PUW75KX",6,0,1,"BSS-26030241000129",71,3,0,30,0,1,48],["91CMVXXPFWN5",6,3,3,"BSS-26020141023200",9,3,0,22,-1,0,48],["91CMVVZPBH1D",6,3,3,"BSS-26020341000226",76,3,0,22,-1,0,48],["91CHZK4U50JL",6,2,0,"253001004684",0,6,1,52,0,1,48],["91CE58IDON41",6,7,4,"252301000472",44,3,1,25,-1,0,48],["91CDRPW0TREP",6,7,4,"252101000469",0,6,1,25,0,1,48],["91CDMSVHV6KH",6,16,0,"252601000438",0,6,1,38,0,1,48],["91CDH7U2169T",6,0,1,"251900001899",0,0,1,12,-1,0,48],["91CCU3FGOS1T",6,13,4,"243200004905",0,0,1,15,-1,2,48],["91C99L2NRNR5",6,10,3,"BSS-254441000276",71,6,0,22,0,1,48],["91C99FRW1YBL",6,3,1,"BSS-26020141020098",9,0,0,16,-1,0,48],["91C99EMC8R9D",6,3,3,"BSS-255241000606",99,3,0,3,-1,0,48],["91C8ZGDSHAM9",6,0,1,"BSS-26020141020236",0,0,0,12,-1,0,48],["91C5846UBAIP",6,0,1,"244500002476",0,6,1,56,0,1,48],["91C4PQQRRDHD",6,14,1,"243200001430",0,0,1,14,-1,0,48],["91C4B6VZE1VL",6,0,1,"251400006946",0,0,1,12,-1,0,48],["91C39OUOI681",6,13,4,"BSS-26062341000150",116,0,0,15,-1,0,48],["91C1KIK4RGG1",6,2,2,"BSS-26072341023125",77,0,0,46,-1,0,48],["91C1KHEUGZY9",6,3,3,"BSS-254641001261",99,3,0,22,-1,0,48],["91C1KEINPGQP",6,9,0,"BSS-255141002447",38,6,0,29,0,1,48],["91C1K7MR943L",6,13,4,"BSS-254641024208",9,6,0,45,0,1,48],["91C1K4OMKF7L",6,11,3,"BSS-26071741000106",13,3,0,22,-1,0,48],["91C1JX7CIHA9",6,10,3,"BSS-254641025252",77,6,0,22,0,1,48],["91BTMB553GN5",6,3,3,"BSS-255241020076",30,3,0,22,-1,0,48],["91BK2O7HXGQP",6,14,1,"241901000161",46,0,1,31,-1,2,48],["91BJHWZNF9C1",6,3,1,"BSS-255041000099",71,0,0,16,-1,0,48],["91B32PDHDXJ5",6,14,4,"BSS-254741000631",13,3,0,19,0,1,48],["91AVIW34GXZ5",6,0,1,"BSS-26020341000123",122,0,0,12,-1,0,48],["91AVIT36UW3L",6,11,3,"BSS-26060541001179",98,6,0,22,0,1,48],["91ATDADV8UM9",6,0,1,"241901000236",0,6,1,9,0,1,48],["91APPSPCWX6P",6,10,3,"BSS-26090741000577",77,6,0,22,0,1,47],["91AO37I0H91D",6,16,0,"BSS-255141000172",122,0,0,38,-1,0,47],["91AN64N45M9T",6,3,3,"BSS-26090541000193",71,3,0,22,-1,0,47],["91AN5ZEBAS5D",6,14,4,"BSS-26063041027017",13,0,0,19,0,1,47],["91AN5WY5DSSH",6,7,4,"BSS-26031641020739",19,6,0,25,0,1,47],["91AKB848A1VL",6,7,4,"BSS-26072341023726",69,6,0,25,-1,2,47],["91AK3UWWCAGX",6,16,0,"253001000276",0,9,1,51,2,0,47],["91AGXT3BQTQ9",6,7,4,"BSS-26030241000380",71,6,0,25,-1,2,47],["91AGXE8NY41T",6,3,3,"BSS-26013041000007",9,3,0,22,-1,0,47],["91AGX9H1X8U9",6,3,3,"BSS-26091141001098",79,3,0,22,-1,0,47],["91AGL223HHXD",6,7,4,"253501001128",0,7,1,25,0,1,47],["91AGG6Y18Q9T",6,0,1,"BSS-26012741000401",69,6,0,56,0,1,47],["91AGD55FDRLT",6,3,3,"BSS-26020141021809",84,3,0,22,-1,0,47],["91AGA56FDX4X",6,3,3,"BSS-26090941000989",121,3,0,22,-1,0,47],["91AGA3042IV5",6,2,0,"BSS-254641022130",4,6,0,52,-1,2,47],["91AG8SX2JGG1",6,2,0,"BSS-255141020095",4,6,0,52,-1,2,47],["91AF8ILH6N7L",6,0,1,"BSS-26070841000668",69,6,0,11,0,1,47],["91ABQ634UGOX",6,2,0,"BSS-255341000456",97,3,0,52,0,1,47],["91ABPJ7YT2IP",6,0,1,"BSS-260141000672",71,0,0,56,-1,0,47],["91ABPHFAYTJ5",6,0,0,"BSS-254841001041",4,3,0,18,-1,2,47],["91ABPGUKS0ZL",6,8,3,"BSS-26033041021036",4,3,0,22,-1,0,47],["91ABP951K5XD",6,0,1,"BSS-260141003067",79,0,0,11,-1,0,47],["91AAOM3HCNPD",6,1,2,"BSS-26020341000022",98,9,0,41,2,0,47],["91AA77W4854X",6,2,2,"BSS-26020141022588",71,0,0,46,-1,0,47],["91AA730WTERL",6,7,4,"BSS-26022441000053",122,3,0,25,-1,0,47],["91A917T4H5VL",6,14,1,"BSS-254941000640",69,3,0,31,-1,2,47],["91A8BUJQW3K1",6,16,0,"BSS-26031641023919",69,3,0,51,-1,2,47],["91A5THKT7X1D",6,3,3,"BSS-255141020687",100,3,0,22,-1,0,47],["91A5TECOXUDD",6,9,0,"BSS-255141002579",71,6,0,6,0,1,47],["91A5TAE4RL6P",6,7,4,"BSS-26022741000091",122,3,0,25,-1,0,47],["91A5SS0SNDHD",6,2,2,"BSS-26031241000493",13,3,0,37,-1,0,47],["91A5SO747Q4H",6,2,2,"BSS-26020141021599",13,3,0,37,-1,0,47],["91A3PUZIWHS1",6,14,4,"252101000177",0,0,1,19,-1,0,47],["91A2Y9Z2K0ZL",6,7,4,"BSS-26032141000165",82,6,0,25,0,1,47],["91A2W9PKB0N5",6,11,3,"BSS-26010741000031",71,6,0,22,-1,2,47],["91A2W6LQDSLD",6,7,4,"BSS-255141001584",97,6,0,25,0,1,47],["91A2W50Q639D",6,9,0,"BSS-255141021974",99,0,0,29,-1,0,47],["91A2W24QW935",6,16,0,"BSS-26020141020261",71,0,0,38,-1,0,47],["91A1DPPMWS1T",6,0,0,"BSS-254641022620",86,0,0,18,-1,2,47],["91A1DIG21KHT",6,2,0,"BSS-255141020266",122,6,0,52,0,1,47],["91A1D28OR9C1",6,3,3,"BSS-255041002041",85,3,0,22,-1,0,47],["919XV6FTGW75",6,7,4,"252901002450",0,3,1,25,-1,0,47],["919WVSW26NSX",6,7,4,"BSS-255141022392",122,6,0,25,0,1,47],["919U4MO4RPXD",6,3,3,"242301000088",51,3,1,22,-1,0,47],["919TIREYAHA9",6,2,0,"BSS-26062541001044",121,6,0,52,0,1,47],["919TAIFYVFUP",6,9,0,"252101000156",111,0,1,6,0,1,47],["919S515FMJNL",6,1,0,"244500006415",0,7,1,48,0,1,47],["919QAZ3PM0AP",6,9,0,"244500005930",0,7,1,29,0,1,47],["919PEXTVACCH",6,7,4,"250301000111",43,7,1,25,0,1,47],["919O6KHYTGQP",6,7,4,"BSS-255141020196",86,6,0,25,-1,2,47],["919O6JBXZU2P",6,9,0,"BSS-26031641000613",71,3,0,29,0,1,47],["919O6DHYK8W1",6,11,3,"BSS-254841001275",99,6,0,22,0,1,47],["919O5TCC0ZK1",6,11,3,"BSS-26031641021311",71,6,0,22,0,1,47],["919NBSZKIYO1",6,14,1,"244500000370",0,0,1,31,-1,2,47],["919MXR3XADJ5",6,14,1,"252501000119",55,6,1,31,-1,2,47],["919KZE28MK8X",6,2,0,"BSS-26020141020276",122,0,0,10,-1,0,47],["919KZ85AA70H",6,0,0,"BSS-260141000229",91,6,0,18,0,1,47],["919KZ6D7CUF5",6,2,2,"BSS-26031641020413",13,6,0,37,0,1,47],["919KYZJDCLC1",6,2,2,"BSS-26031641000865",122,6,0,37,0,1,47],["919KYRRJ981S",6,7,4,"BSS-26020141021865",82,6,0,25,0,1,47],["919HAA7PVU9T",6,0,1,"244500005162",0,6,1,12,0,1,47],["919EMK99NMRL",6,7,4,"244002000096",9,6,1,25,0,1,47],["919EAB73KA9T",6,16,0,"BSS-26031641001163",76,0,0,51,-1,2,47],["919EA5KRADXD",6,11,3,"BSS-26031641024480",99,6,0,22,0,1,47],["919BGRTQADC1",6,0,1,"243902000027",0,0,1,28,-1,0,47],["919BGQZFHL35",6,0,1,"243902000262",0,0,1,28,-1,0,47],["9198KXM26FWH",6,3,3,"BSS-254641001067",99,3,0,22,-1,0,47],["9198KV0C0Q2P",6,3,1,"BSS-26030741000093",79,0,0,16,-1,0,47],["9197QJAR2PDT",6,11,3,"241701000011",55,6,1,22,0,1,47],["9196HG6EBDOH",6,0,0,"BSS-254841001251",30,6,0,18,0,1,47],["9195IMT401KX",6,14,4,"BSS-26012341000799",13,6,0,19,0,1,47],["9195IC8NFOCH",6,16,2,"BSS-26061741000037",121,6,0,27,0,1,47],["9195I3PWFOXT",6,14,1,"BSS-254641025145",122,3,0,31,-1,2,47],["9195HXKTX79D",6,11,3,"BSS-26022441000095",71,3,0,22,-1,0,47],["9191VZ3BSEM9",6,11,3,"BSS-26072241000727",69,6,0,22,0,1,47],["9191MKR4ENSX",6,11,3,"BSS-26090741000424",69,6,0,22,0,1,47],["918ZSNJ3BY0X",6,7,4,"244500007667",0,3,1,25,-1,0,47],["918Y8382914X",6,0,1,"BSS-254641001411",30,3,0,12,0,1,47],["918WKNTCHGXT",6,14,1,"BSS-26020141021154",0,0,0,14,-1,2,47],["918SX4MZVGG1",6,3,1,"BSS-254641025586",0,0,0,16,-1,0,47],["918S9SAF4FSX",6,7,4,"BSS-254641000254",82,6,0,25,0,1,47],["918S9RP9HEDD",6,10,3,"BSS-255241022095",99,3,0,22,-1,0,47],["918S9LCP9VCX",6,3,1,"BSS-254741000031",100,6,0,16,0,1,47],["918S9KQQ4WLD",6,11,3,"BSS-255241002092",9,6,0,22,0,1,47],["918S9J1OM8E9",6,1,0,"BSS-26060841020301",4,6,0,54,0,1,47],["918P5T66OBUP",6,13,2,"BSS-255041000202",69,6,0,47,0,1,47],["918H0XTYJMRL",6,0,1,"BSS-260141000039",30,6,0,28,0,1,47],["918GMS7ITF5T",6,10,3,"BSS-254641022816",69,3,0,22,0,1,47],["918EQF16ZBPD",6,2,0,"BSS-26011941000040",88,6,0,23,-1,2,47],["918DEZHUQ29T",6,10,3,"BSS-26020141022890",86,3,0,22,-1,0,47],["917Z8OPW4PVK",6,11,3,"253501001039",110,0,1,22,-1,0,47],["917WIG2151J5",6,10,3,"BSS-26090541000667",0,3,0,22,-1,0,47],["917U5PXW43R5",6,14,1,"BSS-26062241002257",3,9,0,31,2,0,47],["917U4PL3S8AP",6,11,3,"BSS-255241000246",99,6,0,22,0,1,47],["917U4LEFWPHD",6,3,3,"BSS-26090941000319",121,3,0,22,-1,0,47],["917PL40HGL4X",6,3,3,"BSS-26070641000673",69,3,0,22,-1,0,47],["917KAO6MMXA9",6,7,4,"253001005115",9,7,1,25,0,1,47],["917IC8RRWMBL",6,3,3,"BSS-254841000617",0,6,0,22,0,1,47],["917I98JLTBEP",6,9,0,"251601000197",22,6,1,6,-1,2,47],["917G1CVYGIKH",6,1,0,"BSS-26031641001198",4,6,0,54,0,1,47],["917G1CABC6PT",6,10,3,"BSS-254941001078",122,6,0,22,0,1,47],["917G1835IIO1",6,11,3,"BSS-26051641020389",122,6,0,22,0,1,47],["917F4YEOGLC1",6,13,2,"253801000035",26,7,1,47,0,1,47],["917EYKNLOB9D",6,9,0,"244500007289",0,0,1,6,0,1,47],["917C7K0751XD",6,2,2,"252501000754",125,6,1,46,0,1,47],["9179GI5QBOQP",6,0,1,"BSS-255241000479",99,6,0,12,0,1,47],["91776N7TAB5T",6,14,1,"243502000185",125,0,1,31,-1,0,47],["913TZOOLO45D",6,11,3,"BSS-255241020563",71,6,0,22,0,1,47],["9175E0Y5ZX8H",6,1,0,"BSS-26031941000352",13,8,0,54,8,3,46],["9175DZ5UN5Z5",6,2,0,"BSS-26061941001129",4,6,0,52,-1,2,46],["9175DYKK0BUP",6,9,0,"BSS-26031641024373",77,6,0,29,0,1,46],["9175DPK76ZGH",6,3,3,"BSS-26063041021952",121,6,0,22,0,1,46],["9173HFELDJB5",6,14,1,"243502000213",0,0,1,42,-1,0,46],["9173HETX7SAP",6,14,1,"243502000305",0,0,1,42,-1,0,46],["91714TJ9648W",6,13,1,"253001000976",0,0,1,0,-1,0,46],["91712VAKYIV5",6,3,1,"BSS-26061641020311",79,0,0,16,-1,0,46],["91702V7BMP6P",6,0,1,"BSS-26060541000212",69,6,0,56,0,1,46],["916ZS6DGR0N5",6,11,3,"BSS-26062341001101",121,6,0,22,0,1,46],["916ZRXZSIHA9",6,10,3,"BSS-26031241000737",99,3,0,22,-1,0,46],["916ZREW5YQKH",6,16,0,"BSS-26061941000462",4,6,0,51,-1,2,46],["916Z2SD7TIWX",6,7,4,"251301000034",40,7,1,25,0,1,46],["916XOD8J1KAP",6,3,1,"BSS-255241021575",69,0,0,16,-1,0,46],["916W2AW7Z2TD",6,1,0,"BSS-26013041000060",4,6,0,54,0,1,46],["916W0H9TI60X",6,13,4,"BSS-26063041022170",71,6,0,45,-1,2,46],["916W0G41QF41",6,2,2,"BSS-26031641021736",122,3,0,37,-1,0,46],["916TWIZJSSU9",6,10,3,"251231000111",125,6,1,22,-1,2,46],["916TN4XY0O3L",6,1,4,"251400001545",125,6,1,34,-1,2,46],["916SEH021NNL",6,3,1,"BSS-255141020084",69,0,0,16,-1,0,46],["916PRANML5A9",6,2,0,"BSS-26030241000353",4,3,0,10,0,1,46],["916PR8VW5AF5",6,16,0,"BSS-26031641021563",71,3,0,51,-1,2,46],["916PR66I3T35",6,1,4,"BSS-26071341000175",13,4,0,13,-1,2,46],["916PR1LRAW3L",6,2,0,"BSS-26020141023535",4,6,0,10,0,1,46],["916PQMXEA329",6,3,1,"BSS-26020141023093",79,0,0,16,-1,0,46],["916OVXWJUJ9D",6,3,3,"BSS-255141021754",86,3,0,3,-1,2,46],["916OVQCZDXXD",6,2,0,"BSS-254841000080",13,6,0,26,-1,2,46],["916OVH18KE0X",6,3,3,"BSS-26020341000233",122,3,0,22,-1,0,46],["916OGEMJS7I9",6,10,3,"BSS-254641024601",69,3,0,22,-1,0,46],["916MGC07P2IP",6,9,0,"244500008918",0,6,1,29,0,1,46],["916LKQ6ERPJ5",6,7,4,"BSS-26031641024565",69,3,0,25,0,1,46],["916KJQVEI7EP",6,7,4,"BSS-26011541000022",79,6,0,25,0,1,46],["916KJEUP3F29",6,3,3,"BSS-254641023000",9,6,0,22,0,1,46],["916KI77EYSQP",6,9,0,"BSS-26030741000423",13,0,0,29,-1,0,46],["916KI4SUYC5D",6,3,1,"BSS-26011641000034",122,0,0,16,-1,0,46],["916KI3ABP9MP",6,16,0,"BSS-255241021124",122,8,0,38,8,3,46],["916GF2MUTQ81",6,12,3,"BSS-254741000828",69,6,0,22,0,1,46],["916BQOQM6BY9",6,9,0,"BSS-255241001325",122,6,0,29,-1,2,46],["916A1KYABU9T",6,16,0,"BSS-255041000223",72,6,0,51,0,1,46],["916A0WK40XZ5",6,3,1,"BSS-26031241000341",71,0,0,16,-1,0,46],["9169ULUX8Q9T",6,7,4,"SN241701000024",46,7,1,25,0,1,46],["9165LD42V2F5",6,13,1,"251900002926",0,6,1,0,0,1,46],["9162SEU56OSH",6,10,3,"BSS-255241020016",99,6,0,22,0,1,46],["9162QBDK42YP",6,1,0,"BSS-26031641024094",79,0,0,54,-1,0,46],["9162Q9L1QHHD",6,0,0,"BSS-255241022493",122,6,0,18,0,1,46],["9162Q8EIYPKX",6,0,0,"BSS-26060841020542",99,6,0,18,0,1,46],["9162Q56CNLDT",6,0,2,"BSS-254941002072",4,6,0,53,0,1,46],["9162PX4EFWG1",6,11,3,"BSS-26090741000487",88,6,0,22,0,1,46],["9162NVH87KLD",6,13,4,"252331001218",125,7,1,15,0,1,46],["9162FVI8NJ0H",6,0,0,"BSS-255141022234",122,6,0,18,0,1,46],["9162FSDDQOLD",6,0,1,"BSS-26063041022864",121,3,0,56,0,1,46],["9162FPEZ2EBL",6,0,1,"BSS-26063041022815",121,3,0,56,0,1,46],["9162FH684NI9",6,7,4,"BSS-26030541000269",76,3,0,25,-1,0,46],["9162FGBUTYWX",6,0,1,"BSS-26063041022069",121,3,0,56,0,1,46],["9160KZ3V1YIP",6,7,4,"251400000980",0,7,1,25,0,1,46],["915Z41M6Z7R5",6,2,0,"BSS-260141000548",0,0,0,10,-1,0,46],["915XWM0ENMKH",6,2,0,"253001002089",55,6,1,10,0,1,46],["915XWLGKXIIP",6,9,0,"243902000143",44,0,1,6,0,1,46],["915XWKWNRSHT",6,2,0,"252101000419",44,7,1,26,-1,2,46],["915WB16KGIYP",6,16,0,"BSS-254641000790",79,6,0,51,0,1,46],["915WAXFUGSU9",6,2,2,"BSS-26061941000461",13,6,0,37,0,1,46],["915WAW9C5VR5",6,3,1,"BSS-254641023222",79,8,0,36,8,3,46],["915WAEU9NITD",6,0,1,"BSS-26020141023505",122,6,0,9,0,1,46],["915WAD48PEYP",6,1,4,"BSS-255141020412",13,4,0,34,-1,2,46],["915WA8HTYXOH",6,9,0,"BSS-254641024553",71,6,0,29,0,1,46],["915W83SB6YO1",6,3,3,"BSS-255041001457",72,6,0,3,0,1,46],["915W7WY6Q9DT",6,2,0,"BSS-26031641000319",82,6,0,26,0,1,46],["915W7OUN2WHT",6,0,1,"BSS-26031641001135",97,0,0,1,-1,0,46],["915W7NO2A329",6,1,2,"BSS-254641022940",122,6,0,41,0,1,46],["915W7LCJ7G1T",6,12,3,"BSS-260141001383",71,6,0,22,0,1,46],["915W7H8PPREP",6,11,3,"BSS-26060541000922",99,3,0,22,0,1,46],["915W7EWZMA69",6,13,2,"BSS-255141021049",13,3,0,55,0,1,46],["915W7BC3UVWH",6,2,0,"BSS-254841000881",79,6,0,26,0,1,46],["915W790BQD4X",6,9,0,"BSS-26031641000718",122,0,0,29,-1,0,46],["915W6XMDEA69",6,14,1,"BSS-26013041000067",122,0,0,14,-1,0,46],["915W6U2IMI9T",6,12,3,"BSS-26031441000174",71,6,0,22,0,1,46],["915VXXJ96TJ5",6,7,4,"BSS-255141020150",69,6,0,25,-1,2,46],["915UP6EXC5J5",6,14,1,"253901000259",0,0,1,14,-1,2,46],["915T5V0TZX8H",6,16,0,"252601000194",108,7,1,51,0,1,46],["915PMDGOSKQP",6,1,0,"BSS-26022441000428",132,6,0,54,0,1,46],["915NV6XE9QF5",6,16,0,"BSS-26063041024498",69,6,0,38,0,1,46],["915KYKFYLFK1",6,16,0,"252301000719",0,6,1,51,0,1,46],["915JXA6TTK3L",6,10,3,"BSS-255241020379",0,7,0,22,0,1,46],["915JLXRWZHMP",6,10,3,"BSS-255141020317",0,7,0,22,0,1,46],["915IUBWYCJK1",6,9,0,"BSS-255241001352",0,0,0,49,-1,0,46],["915IBQ6BGNWH",6,11,3,"BSS-26051641020647",69,3,0,22,0,1,46],["915H8769TKW1",6,3,1,"BSS-26012741000293",71,6,0,16,0,1,46],["915H7VV5VC3L",6,1,0,"BSS-26031441000325",13,6,0,54,-1,2,46],["915H7PVPMMF5",6,11,3,"BSS-254641024620",122,6,0,22,0,1,46],["915CHWD2JW8X",6,16,0,"253001001993",0,0,1,38,-1,0,46],["915CHLQ1LA81",6,9,0,"251400000081",2,0,1,29,0,1,46],["91592UQVRCOX",6,13,2,"BSS-26063041021165",86,6,0,47,0,1,46],["9157993E92PT",6,2,0,"244500002798",0,0,1,26,-1,2,46],["9156UZTPUX35",6,7,4,"243200000964",41,7,1,25,0,1,46],["9155KK437G1T",6,10,3,"BSS-255141022659",79,3,0,22,-1,0,46],["9154TOMTGQO0",6,3,1,"BSS-254941000861",69,6,0,16,0,1,46],["9153RNZ2V37L",6,11,3,"BSS-26051641020259",69,6,0,22,0,1,46],["9153QM0UV9J5",6,9,0,"253501001190",108,8,1,6,8,3,46],["914WZE5M1VK1",6,1,0,"BSS-26022441000154",69,6,0,54,0,1,46],["9147MHSEKN41",6,7,4,"PCVN0823090014",41,7,1,25,0,1,46],["9143TVT3FXTT",6,13,4,"BSS-255141020555",122,6,0,15,0,1,46],["9143TU17JFGH",6,9,0,"BSS-255041002527",122,6,0,6,-1,2,46],["9142LCV34KJK",6,7,4,"BSS-26061641020857",69,6,0,25,0,1,46],["913UPI8RU875",6,1,4,"243902000706",26,6,1,13,-1,2,46],["913RLJ6HB9XD",6,9,0,"26052101000129",57,6,1,6,0,1,46],["913QY4K3X2WX",6,9,0,"252731000990",125,3,1,6,-1,2,46],["913NTLWUJRI9",6,16,0,"BSS-26063041020466",79,6,0,38,0,1,46],["913MQXU96EIP",6,3,3,"BSS-26070941000179",69,6,0,22,0,1,46],["913M504AB3EP",6,3,1,"BSS-255141020339",0,0,0,16,-1,0,46],["912AHQDH2YGX",6,3,3,"26052101000358",26,6,1,22,0,1,46],["910OJGCEOXZ5",6,7,4,"BSS-254441000336",89,6,0,25,0,1,46],["913KCK8APR7L",6,1,0,"BSS-26072341021554",84,7,0,48,0,1,45],["913I6ZKIWK5D",6,3,1,"BSS-26011941000188",122,0,0,16,-1,0,45],["913I6X6AFVNK",6,3,1,"BSS-26033041020544",71,6,0,16,0,1,45],["913I6QRV9Y4H",6,1,0,"BSS-26031641000440",4,0,0,54,-1,0,45],["913GKWPBNZ0H",6,11,3,"BSS-26062341001141",69,6,0,22,0,1,45],["913CEJYW0KJL",6,16,0,"BSS-26071441000594",116,7,0,38,0,1,45],["913BJB2Q6XA9",6,1,0,"BSS-26031441000114",4,6,0,54,0,1,45],["913B2C14VQIP",6,9,0,"26052101000156",112,7,1,6,-1,2,45],["9136WSDUNYF5",6,0,1,"BSS-26032441000803",122,3,0,56,0,1,45],["9136WPZ7OQO1",6,10,3,"BSS-254641022979",71,6,0,22,0,1,45],["9136WPEOISCH",6,10,3,"BSS-26031641000713",122,3,0,22,-1,0,45],["9134FRFIQ681",6,0,1,"BSS-26032241000725",122,3,0,56,0,1,45],["9134E6MOCJY8",6,3,1,"BSS-254641024193",13,0,0,16,-1,0,45],["91332601HJWH",6,0,1,"BSS-26031641021123",122,3,0,56,0,1,45],["912ZMYCSJRWH",6,0,1,"BSS-254741000757",76,0,0,56,-1,0,45],["912ZMX7G89VL",6,10,3,"BSS-26012541000491",97,3,0,22,-1,0,45],["912ZMTZ9X5OH",6,10,3,"BSS-26020141022212",82,6,0,22,0,1,45],["912ZME98XGXT",6,16,0,"BSS-254441000087",79,0,0,38,-1,0,45],["912YN55V4JR5",6,2,2,"BSS-26020141023482",76,3,0,37,-1,0,45],["912YN2E759TT",6,3,3,"BSS-254841000801",83,3,0,22,-1,0,45],["912YMRM2YCXT",6,1,0,"BSS-26060841020368",4,6,0,54,0,1,45],["912YM7NXNA4H",6,3,1,"BSS-254641023940",122,6,0,16,0,1,45],["912YBM94RITD",6,3,3,"BSS-254841000546",79,3,0,22,-1,0,45],["912YBIL4MOZL",6,13,4,"BSS-254741000846",79,6,0,15,-1,2,45],["912YB5W2PJB5",6,12,3,"BSS-254841001367",122,3,0,22,-1,0,45],["912YAKXMWOW1",6,3,1,"BSS-26061641020039",79,0,0,16,-1,0,45],["912YAJRC3GU9",6,3,1,"BSS-26061641020132",79,0,0,16,-1,0,45],["912TL0J9FC3L",6,1,2,"243502000083",125,9,1,41,2,0,45],["912RKDDHEA69",6,2,0,"244500005875",125,3,1,26,-1,2,45],["912QZRRWO2RL",6,9,0,"243902000503",26,7,1,6,-1,2,45],["912QX0W1DIIP",6,1,0,"BSS-26031641024176",13,6,0,48,0,1,45],["912QWYINCGZL",6,2,2,"BSS-26031641021735",13,6,0,37,0,1,45],["912QWTD3UV41",6,3,1,"BSS-254641024491",79,6,0,16,0,1,45],["912QWJL2O0SH",6,9,0,"BSS-26031641000432",79,0,0,29,-1,0,45],["912QWI0BZ20X",6,16,2,"BSS-26081351000415",121,0,0,27,-1,0,45],["912M8DWGJ4ZL",6,9,0,"244500002408",0,0,1,6,-1,2,45],["912IQJ2MBIF5",6,16,2,"251201000214",125,0,1,27,-1,0,45],["912INXMF3QIP",6,16,2,"26061701000042",125,0,1,27,-1,0,45],["912H82A27BI9",6,3,3,"BSS-26011541000333",71,3,0,22,-1,0,45],["912H806FT3WH",6,3,1,"BSS-26022441000372",122,0,0,16,-1,0,45],["912H7Y02GO3L",6,3,3,"BSS-254841001248",79,3,0,22,-1,0,45],["912H7EOJ8HZ5",6,0,1,"BSS-255041001725",122,6,0,56,0,1,45],["912H7DZMQXVL",6,11,3,"BSS-26063041024937",121,6,0,22,0,1,45],["912H7BW5TDS0",6,14,4,"BSS-26070841001092",116,6,0,19,-1,2,45],["912H78D0HG5D",6,10,3,"BSS-26020141021089",79,3,0,22,-1,0,45],["912H77N22K1T",6,3,1,"BSS-26022841000026",122,0,0,16,-1,0,45],["912H75GGRKE9",6,10,3,"BSS-26020141023454",79,3,0,22,-1,0,45],["912H70K4XLOH",6,1,0,"BSS-26061241000401",86,0,0,48,-1,0,45],["912H6D11U329",6,11,3,"BSS-26032441000351",4,6,0,22,0,1,45],["912H6ASG41DT",6,11,3,"BSS-26032241000586",4,6,0,22,0,1,45],["912H693BMM0X",6,1,0,"BSS-26031641020716",13,3,0,54,0,1,45],["912DRK6Y83Y9",6,1,2,"BSS-255141002471",79,9,0,41,2,2,45],["912DR919ISXT",6,13,2,"BSS-26063041021112",86,0,0,47,0,1,45],["912DQZMESOAP",6,3,3,"BSS-254841000734",79,3,0,22,-1,0,45],["912CZZ9RPQ81",6,9,0,"251301000004",0,0,1,29,-1,2,45],["9125KPOER1TT",6,13,2,"BSS-26030541000311",76,7,0,47,-1,2,45],["911ZO86AEK8X",6,7,4,"BSS-26031641020590",69,6,0,25,0,1,45],["911XXGV6MN0H",6,11,3,"BSS-26071741000319",69,6,0,22,0,1,45],["911XXBFI2ZUP",6,3,1,"BSS-255141021829",13,3,0,16,-1,0,45],["911XX5WF6BR5",6,3,3,"BSS-255141001745",89,3,0,22,-1,0,45],["911XX23Z7ZSX",6,3,1,"BSS-254641023435",13,3,0,16,-1,0,45],["911XX1J1JI81",6,3,1,"BSS-26031641020609",122,3,0,16,-1,0,45],["911W0K67AJGH",6,3,1,"BSS-26031641000142",13,3,0,16,-1,0,45],["911QFYITTZWH",6,0,1,"BSS-254941000712",30,0,0,12,-1,0,45],["911NJG424TFL",6,0,1,"BSS-254641001469",4,0,0,12,-1,0,45],["911NJCPTMTJ5",6,7,4,"BSS-26071741000392",75,6,0,25,0,1,45],["911NHA2NU135",6,1,0,"251800001256",37,0,1,35,-1,2,45],["911NFO8UGIKH",6,3,3,"244500003851",0,7,1,3,0,1,45],["911INIO6UVB5",6,8,3,"BSS-255041002430",79,6,0,22,0,1,45],["911INEJIXJPD",6,1,0,"BSS-26063041024768",75,6,0,54,0,1,45],["911IM0OHD91D",6,7,4,"243602000212",38,7,1,25,0,1,45],["911F3SZY0Z5T",6,16,0,"BSS-26020741000178",69,6,0,51,0,1,45],["911C9JS70B9D",6,1,4,"BSS-26070941000315",75,6,0,13,0,1,45],["911C8ZS5T4AP",6,1,0,"BSS-26063041024544",75,6,0,54,0,1,45],["911C8XHZ49HD",6,1,4,"BSS-26070941000289",75,6,0,13,0,1,45],["911C8WWO0KJL",6,1,4,"BSS-26070941000429",75,6,0,13,0,1,45],["911C8WBIUDXD",6,16,0,"BSS-26063041024690",75,6,0,38,0,1,45],["91199ZZOXS01",6,1,4,"BSS-26070941000292",75,6,0,13,0,1,45],["91199SEY0WSH",6,1,4,"BSS-26070941000293",75,6,0,13,0,1,45],["91199RSGXSSH",6,2,0,"BSS-26071341000131",75,6,0,26,0,1,45],["91199QEJFQPT",6,1,4,"BSS-26071341000164",75,6,0,13,0,1,45],["91199KS4NY0X",6,1,4,"BSS-26070941000275",75,6,0,13,0,1,45],["91199D4XVRWH",6,7,4,"BSS-26071441000209",75,6,0,25,0,1,45],["91199AF2TUYP",6,11,3,"BSS-26031641024460",99,6,0,22,0,1,45],["911992RW1OU9",6,10,3,"BSS-26031241000523",99,3,0,22,-1,0,45],["911989J9SXZ5",6,11,3,"BSS-255341000545",99,3,0,22,-1,0,45],["9117OQ21BW1T",6,9,4,"252601000177",108,4,1,39,0,1,45],["911385NA9CZK",6,16,0,"252301000719",26,6,1,51,0,1,45],["910ZHKVJYOLD",6,7,4,"250301000163",125,7,1,25,0,1,45],["910ZH6A6BIF5",6,2,0,"252601000492",109,7,1,26,0,1,45],["910OJWMZBFUP",6,11,3,"BSS-255241003413",72,6,0,22,0,1,45],["910LHU3A0XKX",6,7,4,"251301000123",129,7,1,25,0,1,45],["910IEB98S45D",6,9,4,"253801000190",108,4,1,39,0,1,45],["910B1O5H0HZ5",6,11,3,"BSS-26060541000279",99,6,0,22,0,1,45],["910B1NK0X0CH",6,1,0,"BSS-26030741000617",79,6,0,54,0,1,45],["91082QO8RCHT",6,11,3,"BSS-26062541000442",69,6,0,22,0,1,45],["9103ZTZX4KXT",6,10,3,"BSS-26031641000698",86,3,0,22,-1,0,45],["9103ZSSKUVPD",6,1,2,"BSS-255241000054",79,9,0,41,2,0,45],["9103ZQAT1DKX",6,1,0,"BSS-26031641000678",117,6,0,54,0,1,45],["9103ZM8VFT35",6,10,3,"BSS-260141000496",122,6,0,22,0,1,45],["90ZBPUXNMUPT",6,1,0,"BSS-26060541001045",30,6,0,54,0,1,45],["90WV13TS4QO1",6,3,3,"BSS-26071641000136",120,6,0,22,0,1,45],["9100ZDO94S1T",6,11,3,"BSS-26013041000109",77,6,0,22,0,1,44],["9100ZD3LFVUP",6,2,0,"BSS-254841000944",79,6,0,26,0,1,44],["90ZXGI6ULATD",6,9,0,"BSS-26011441000113",71,6,0,49,-1,2,44],["90ZXGF83WDMP",6,3,1,"BSS-26020541000015",71,3,0,16,-1,0,44],["90ZVNDBEJ30H",6,0,2,"253001004481",51,7,1,53,0,1,44],["90ZV9E4NDTZ5",6,16,2,"BSS-26030741000520",13,0,0,27,-1,0,44],["90ZV8XCBY6F5",6,13,2,"BSS-254741000575",122,6,0,43,0,1,44],["90ZPB70RNN5T",6,11,3,"BSS-26060541001239",71,6,0,22,-1,2,44],["90ZPAESUF75T",6,2,2,"BSS-26031641001057",79,6,0,37,0,1,44],["90ZP9X4EBOQP",6,3,3,"BSS-255241021011",38,3,0,22,-1,0,44],["90ZN6P8LGAV5",6,9,0,"BSS-254741000737",71,6,0,49,-1,2,44],["90ZIY6Y3BVNK",6,13,2,"BSS-254641023779",122,6,0,43,0,1,44],["90ZG0LBZ2ADD",6,10,3,"BSS-255241022378",122,6,0,22,0,1,44],["90ZG0JLJLN9D",6,13,2,"BSS-255141020831",13,6,0,55,0,1,44],["90ZG0HDCUZNL",6,3,3,"BSS-255041002404",122,3,0,22,-1,0,44],["90ZG0GRS8K5D",6,3,1,"BSS-26063041025890",121,3,0,16,-1,0,44],["90ZCM8G12Z9D",6,2,2,"BSS-26031641021719",13,0,0,37,-1,0,44],["90ZA4GO4E77L",6,1,0,"BSS-26031641000596",0,9,0,48,2,0,44],["90Z9397UIQDD",6,3,1,"BSS-255241021767",122,6,0,16,0,1,44],["90Z76CY7277L",6,1,0,"BSS-26020141021441",122,0,0,54,-1,0,44],["90Z76C5W7M69",6,3,1,"BSS-26030941000367",9,6,0,36,-1,2,44],["90Z5SMUHOVSX",6,14,1,"BSS-26063041026001",76,3,0,14,-1,0,44],["90Z3634S308X",6,1,2,"BSS-255141002165",122,9,0,41,2,2,44],["90Z33TVQIKU9",6,2,0,"252301000523",114,0,1,10,-1,0,44],["90Z1D9RL6KU9",6,14,1,"242201000034",46,0,1,31,-1,2,44],["90YY0LA4CB9D",6,13,2,"BSS-254641023172",76,0,0,47,0,1,44],["90YY0K1QM4U9",6,3,1,"BSS-26020341000245",82,6,0,36,-1,2,44],["90YY09P8R8JL",6,13,4,"BSS-26062541001122",116,3,0,15,-1,2,44],["90YVJ59TXM9T",6,0,1,"BSS-254641001090",122,6,0,12,0,1,44],["90YVJ34MKLJ5",6,13,4,"BSS-26031641020594",13,6,0,15,-1,2,44],["90YVIWJ485XD",6,14,4,"BSS-26032241000991",76,6,0,19,0,1,44],["90YUSKP68DFL",6,3,1,"BSS-254641001215",0,3,0,16,-1,0,44],["90YP2H7AARK1",6,1,0,"BSS-26031641021693",122,0,0,54,-1,0,44],["90YP2EDGWMWX",6,16,0,"BSS-255141002158",79,0,0,38,-1,0,44],["90YP1VI8IM0X",6,1,0,"BSS-26020141022236",122,0,0,54,-1,0,44],["90YP186K5DKX",6,3,3,"BSS-26081041024122",121,3,0,22,-1,0,44],["90YP13K2G54X",6,14,1,"BSS-26012341000002",71,3,0,14,0,1,44],["90YOISHSWNPD",6,7,4,"BSS-26063041026292",121,6,0,25,0,1,44],["90YN1UGF5VY8",6,3,1,"BSS-26020141020983",69,6,0,16,0,1,44],["90YI9I75B8CH",6,11,3,"242601000152",51,7,1,22,0,1,44],["90YH9VBXNW8X",6,2,2,"BSS-26031441000533",13,6,0,37,0,1,44],["90YH9UN664U9",6,11,3,"BSS-26060541000308",99,6,0,22,0,1,44],["90YH9Q05FF9D",6,3,1,"BSS-26012341000675",72,3,0,16,-1,0,44],["90YH9PD9CX6P",6,10,3,"BSS-26060541000851",99,3,0,22,0,1,44],["90YES21X6AKH",6,13,4,"BSS-26032641000220",76,0,0,2,-1,0,44],["90YD41T7W8W1",6,7,4,"251301000331",125,7,1,25,0,1,44],["90YB05P41MGX",6,7,4,"251301000034",40,7,1,25,0,1,44],["90Y7FP244269",6,15,1,"252301000417",114,3,1,36,0,1,44],["90Y4ELMQGHS1",6,3,3,"BSS-26063041020268",11,3,0,22,-1,0,44],["90Y2NEZU2XHD",6,1,0,"BSS-26022441000353",4,6,0,54,0,1,44],["90Y2N9XE11J5",6,3,3,"BSS-26031941000412",71,6,0,22,0,1,44],["90Y2N8PRAW3L",6,11,3,"BSS-26060541000066",98,6,0,22,0,1,44],["90Y2N22V0HKX",6,16,0,"BSS-254441000085",117,0,0,38,-1,0,44],["90Y2MYBBZOXT",6,16,0,"BSS-26063041026049",121,6,0,38,0,1,44],["90Y2MOYRO7PD",6,11,3,"BSS-26051641020212",98,6,0,22,0,1,44],["90XZ9SQDO45D",6,14,1,"252501000732",0,0,1,14,0,1,44],["90XXMG1QX0QP",6,14,1,"242401000037",49,0,1,14,-1,2,44],["90XWA95IR9Q9",6,1,0,"252501001328",17,0,1,54,-1,0,44],["90XJWFTDIOZL",6,12,3,"BSS-255141002525",71,6,0,22,0,1,44],["90WV165I87WH",6,11,3,"BSS-260141000191",122,3,0,22,0,1,44],["90WLWS0AI7EP",6,9,0,"242501000050",45,7,1,29,0,1,44],["90WKVPWKSY69",6,3,3,"BSS-26071641000136",120,6,0,22,0,1,44],["90WKML8BQW3L",6,16,0,"251400009573",0,7,1,38,0,1,44],["90WHVE1D97NL",6,14,1,"BSS-255141000290",0,0,0,14,-1,0,44],["90WHMJ0HLXXD",6,3,3,"BSS-26063041025527",69,0,0,22,0,1,44],["90WGXOX7J94W",6,7,4,"252901001929",60,6,1,25,0,1,44],["90VWLD3NALTT",6,7,4,"BSS-255141001975",13,6,0,25,0,1,44],["90VU8PM9VV29",6,3,3,"BSS-26071641000136",120,6,0,22,0,1,44],["90WFKR7CLGQP",6,10,3,"BSS-260141000884",77,3,0,22,-1,0,43],["90WCUVOUTY4H",6,10,3,"BSS-254641024432",118,6,0,22,0,1,43],["90WAA5Y8OEM9",6,1,0,"BSS-26020141023570",76,0,0,54,-1,0,43],["90WAA0H8OOW1",6,10,3,"BSS-254341000138",84,3,0,22,-1,0,43],["90W6SF6H258H",6,14,4,"BSS-254641022616",76,0,0,19,-1,0,43],["90W4ZH9ATON5",6,11,3,"BSS-260141000887",79,3,0,22,-1,0,43],["90W4ZG4102YP",6,3,3,"BSS-26022841000199",77,6,0,22,0,1,43],["90W4Z9L2L1C1",6,13,2,"BSS-26063041021086",116,6,0,47,0,1,43],["90W4X5ABPFY9",6,16,0,"BSS-26063041026454",116,0,0,51,-1,0,43],["90VZZRBBSXKX",6,16,0,"BSS-255141002514",79,3,0,38,-1,2,43],["90VZZOAJR8QP",6,11,3,"BSS-255141021709",77,6,0,22,0,1,43],["90VZZK5YSOAP",6,10,3,"BSS-26031241000540",79,6,0,22,0,1,43],["90VZ80EM330H",6,15,1,"BSS-255141020381",30,6,0,17,0,1,43],["90VYB1H7JIM9",6,11,3,"BSS-26071641000113",69,6,0,22,0,1,43],["90VXU3ZTEYO1",6,3,1,"BSS-254741001086",69,3,0,16,-1,0,43],["90VXDBJ8I29T",6,2,0,"242201000076",51,7,1,23,-1,2,43],["90VWLETV9JWH",6,0,1,"BSS-254441000605",99,0,0,12,-1,0,43],["90VWL1L4581T",6,9,0,"BSS-26061941000365",116,9,0,29,2,2,43],["90VWK22CMJGH",6,11,3,"BSS-26060541000387",99,6,0,22,0,1,43],["90VVQOAN1L35",6,11,3,"BSS-260141000899",69,6,0,22,0,1,43],["90VU9MITRJEP",6,10,3,"BSS-26031941000310",71,3,0,22,-1,0,43],["90VU8V6DS5J5",6,9,0,"BSS-255141001420",97,0,0,29,-1,0,43],["90VT4ZM50T1D",6,7,4,"244500005020",0,6,1,25,0,1,43],["90VRL96KOYDC",6,7,4,"251900001483",0,7,1,25,0,1,43],["90VQWGBYSW75",6,13,2,"BSS-26030541000304",100,3,0,55,0,1,43],["90VQUVNA96O1",6,16,2,"BSS-26020141022801",97,3,0,27,0,1,43],["90VOB5F7CJCX",6,3,3,"BSS-26063041020957",69,6,0,22,0,1,43],["90VKNLQK0ZK1",6,3,1,"BSS-26012341000573",122,3,0,16,-1,0,43],["90VJKXGYA9DT",6,2,2,"BSS-26031641020766",0,0,0,37,0,1,43],["90VIHA5DHWJK",6,15,1,"243200001544",0,6,1,16,0,1,43],["90VHF4BJ711D",6,11,3,"BSS-254941001184",4,6,0,22,-1,2,43],["90VGZPQPZJSX",6,7,4,"245301000029",9,7,1,25,0,1,43],["90VF68W3GB9D",6,7,4,"252901002013",0,6,1,25,0,1,43],["90VDJU7CHC75",6,13,2,"242201000025",125,0,1,43,-1,0,43],["90VBP1IHPXQ9",6,13,2,"242201000032",125,6,1,43,0,1,43],["90VBL9O907PD",6,3,3,"BSS-255341000021",13,6,0,22,0,1,43],["90VBKO6TG1DT",6,16,2,"BSS-254641000047",79,6,0,27,0,1,43],["90VBIVW7RM69",6,10,3,"BSS-26030741000763",79,3,0,22,-1,0,43],["90VB6BUX9LVL",6,1,2,"BSS-26011541000254",13,3,0,41,-1,2,43],["90VB698AVMYP",6,2,0,"BSS-26061641020543",13,6,0,26,-1,2,43],["90VB5TH6603L",6,0,1,"BSS-254841001137",122,0,0,28,-1,0,43],["90VB5EQ691XD",6,1,2,"BSS-254941001374",79,3,0,41,0,1,43],["90VB53BNXS75",6,9,0,"BSS-254441000510",122,0,0,29,-1,2,43],["90VB4N9MXNNL",6,1,0,"BSS-255341000004",72,6,0,54,0,1,43],["90VB4LMT3B41",6,1,0,"BSS-255241000167",72,6,0,54,0,1,43],["90VB2EKSIJNL",6,10,3,"BSS-26031641021385",122,6,0,22,0,1,43],["90VA2XOEV9J5",6,3,3,"BSS-255241021749",69,3,0,22,-1,0,43],["90V2FI3Q4075",6,10,3,"BSS-26012541000479",69,3,0,22,-1,0,43],["90UYWUJJZ4E9",6,2,0,"252101000419",44,7,1,26,-1,2,43],["90UX9WY4696P",6,1,4,"243200003698",0,4,1,13,0,1,43],["90UWHNWBI41T",6,7,4,"252631001622",0,7,1,25,0,1,43],["90UTHHPL69S1",6,0,1,"252601000407",113,6,1,11,0,1,43],["90UT7J8D9HXD",6,8,3,"253501001021",60,7,1,22,0,1,43],["90UPVA4GMH35",6,2,0,"BSS-255241001262",122,6,0,26,0,1,43],["90UPUSJWU4U9",6,11,3,"BSS-26051641020085",71,6,0,22,0,1,43],["90UOEFJIL62P",6,11,3,"243200001492",0,6,1,22,0,1,43],["90UO5KSCS45D",6,9,0,"244500001110",0,0,1,4,0,1,43],["90UNRR7QF2F5",6,9,0,"244500005930",0,6,1,29,0,1,43],["90UKVK3ZGY69",6,1,0,"243200003021",0,0,1,48,-1,0,43],["90UF3299M1VL",6,14,1,"BSS-254941001826",30,0,0,14,-1,2,43],["90UD7KNZSG75",6,10,3,"BSS-254641022410",100,3,0,22,-1,0,43],["90UBJWPMK83L",6,11,3,"BSS-26071641000264",69,6,0,22,0,1,43],["90TW45KK385D",6,3,3,"BSS-26090541000770",11,3,0,22,-1,0,43],["90TW43BEMF41",6,7,4,"BSS-26031641020231",79,6,0,25,0,1,43],["90TW41N1UAYP",6,10,3,"BSS-254641025173",99,3,0,22,-1,0,43],["90TW3ZE8UZNL",6,3,3,"BSS-255241001999",99,3,0,22,0,1,43],["90TW3UBT1J41",6,10,3,"BSS-255241021562",98,3,0,22,-1,0,43],["90TW3OP4A51D",6,11,3,"BSS-26063041024943",77,6,0,22,0,1,43],["90TW3FJRWJ5T",6,8,3,"BSS-254641000540",82,6,0,22,0,1,43],["90TW3EZ60935",6,11,3,"BSS-255241000125",99,6,0,22,0,1,43],["90THHZ02HA80",6,3,3,"242301000088",51,7,1,22,0,1,43],["90TH556T1WJL",6,16,0,"241701000076",106,7,1,38,-1,2,43],["90TDPBK19ATD",6,16,0,"BSS-254641025009",0,0,0,38,-1,0,43],["90TABM5LEP6P",6,7,4,"242601000184",45,7,1,25,0,1,43],["90T6QLAILPTT",6,10,3,"BSS-254341000053",0,6,0,22,0,1,43],["90T6QDWD5MV5",6,3,1,"BSS-26061641020028",0,3,0,16,0,1,43],["90T3CRXE1X4X",6,7,4,"253501000464",68,7,1,25,0,1,43],["90T3COJII9S1",6,7,4,"245301000110",67,7,1,25,0,1,43],["90SWS7DD02YP",6,11,3,"252731006273",5,7,1,22,0,1,43],["90SWOPVRDHC1",6,11,3,"BSS-26051641020560",77,3,0,22,-1,0,43],["90SVRID24YYP",6,10,3,"BSS-26031641000684",99,6,0,22,0,1,42],["90SSPLPYPC75",6,1,0,"BSS-26061241000301",77,7,0,48,0,1,42],["90SSPJOUOBUP",6,11,3,"BSS-254941001338",71,3,0,22,0,1,42],["90SSOTMJJV9D",6,2,0,"BSS-254641024201",19,6,0,52,0,1,42],["90SSOOVCIE4H",6,11,3,"BSS-26012541000244",72,6,0,22,0,1,42],["90SSODADYK8W",6,3,1,"BSS-255041001247",79,3,0,16,-1,0,42],["90SR3MZZLOU8",6,11,3,"BSS-26011441000091",69,6,0,22,0,1,42],["90SPRB9V8UM9",6,2,0,"BSS-26012341000541",76,3,0,26,-1,2,42],["90SPPWEJ6SCH",6,3,3,"BSS-26062241000858",120,3,0,22,-1,0,42],["90SME88KEGOX",6,11,3,"BSS-254841000646",79,3,0,22,0,1,42],["90SLE4BYF75T",6,9,0,"252501000130",58,7,1,6,0,1,42],["90SK6EX6NH1D",6,7,4,"252501000251",14,7,1,25,0,1,42],["90SK6B1RBI81",6,16,2,"26061101000536",47,7,1,27,0,1,42],["90SJLPP7GJ5T",6,3,1,"BSS-26063041024543",3,6,0,16,0,1,42],["90SGP4MFFEV5",6,8,3,"BSS-26031641021245",71,6,0,22,0,1,42],["90SG8OGWH14X",6,13,2,"243902001256",125,3,1,47,-1,2,42],["90SG7E9ALIPT",6,3,3,"252201000275",131,7,1,3,0,1,42],["90SG1ALK1JB4",6,14,1,"252731001399",41,4,1,14,0,1,42],["90SFQLVUIWOX",6,11,3,"BSS-26031641021163",69,6,0,22,0,1,42],["90SF2JDHBNCX",6,3,3,"BSS-26031641021523",77,6,0,22,0,1,42],["90SF2GZYAT4W",6,10,3,"BSS-26031641001105",79,3,0,22,-1,0,42],["90SF2GEL62O1",6,16,0,"BSS-255141001081",122,6,0,38,0,1,42],["90SEXRRXXQ81",6,11,3,"251400001468",5,0,1,22,-1,0,42],["90SCGE3IMB5T",6,11,3,"BSS-255241021275",79,3,0,22,-1,0,42],["90SCGAOO42YP",6,10,3,"BSS-26031241000035",79,3,0,22,-1,0,42],["90SCFKION01T",6,10,3,"BSS-26031641024071",79,3,0,22,-1,0,42],["90SCE4XEMWHT",6,9,0,"BSS-26031641023921",79,6,0,29,-1,2,42],["90SCAG5V6QRL",6,3,1,"BSS-254441000688",69,3,0,16,0,1,42],["90S9A4BTMFB5",6,3,3,"BSS-26090541000134",116,3,0,22,-1,0,42],["90S9A34M43CX",6,1,0,"BSS-26020141020327",82,6,0,54,0,1,42],["90S8QDYHECJL",6,16,0,"BSS-254941001075",69,6,0,38,0,1,42],["90S8BLA7WHKX",6,10,3,"BSS-254641023440",71,6,0,22,-1,2,42],["90S8BGHF6X35",6,11,3,"BSS-255241020386",77,6,0,22,0,1,42],["90S8BCKOEVPD",6,12,3,"BSS-255241021405",13,6,0,22,0,1,42],["90S6DVSM8HDT",6,10,3,"BSS-26031641021390",79,3,0,22,-1,0,42],["90S49ILIUOZL",6,2,0,"253001004607",63,7,1,52,-1,2,42],["90S1KMCFHKAP",6,3,1,"BSS-26072141000463",75,3,0,16,-1,0,42],["90S0I3LP301T",6,16,0,"253001001657",14,7,1,38,0,1,42],["90RVMIYPB20X",6,7,4,"252301000619",0,7,1,25,0,1,42],["90RTVJ9PKGZL",6,3,1,"BSS-26063041024497",3,3,0,16,0,1,42],["90RP8267X6V5",6,8,3,"BSS-26081741000007",11,6,0,22,0,1,42],["90RL5Q1F73EP",6,13,4,"BSS-254641023757",30,6,0,15,-1,2,42],["90RHMXR67JEP",6,3,1,"BSS-26032441000210",79,6,0,16,0,1,42],["90RHMU94LJWH",6,3,1,"BSS-26020141020944",4,6,0,16,-1,2,42],["90RHMTOSXAM9",6,3,1,"BSS-26020141020915",4,6,0,16,-1,2,42],["90RHMJIHJSHT",6,3,1,"BSS-26030241000173",4,6,0,16,-1,2,42],["90RHMIXVNIF5",6,3,1,"BSS-26020141020911",4,6,0,16,-1,2,42],["90RHMH8CVZ7L",6,3,1,"BSS-26020141020920",4,6,0,16,-1,2,42],["90RHMDSQWV7L",6,10,3,"BSS-255241021052",99,6,0,22,0,1,42],["90RHMC2Q76RL",6,7,4,"BSS-26031641024437",71,3,0,25,-1,0,42],["90RHM4GJ2VPD",6,3,3,"BSS-26063041021321",72,6,0,22,0,1,42],["90RF9G6PCWE9",6,3,1,"BSS-260141001220",69,3,0,16,-1,0,42],["90RF94K5DEKH",6,13,4,"BSS-26062341001011",116,6,0,45,0,1,42],["90R7UDCVRE9T",6,3,3,"BSS-26063041021939",116,3,0,22,-1,0,42],["90R7TX21UL8H",6,3,3,"BSS-26030541000202",71,6,0,22,0,1,42],["90R4P76Y1IWX",6,3,1,"BSS-255141001774",122,0,0,16,-1,0,42],["90R3EVXTMQDD",6,2,2,"BSS-26061941000690",69,0,0,37,-1,0,42],["90R2BL09PO8X",6,2,0,"243902000978",0,7,1,23,0,1,42],["90R12ZF80XZ5",6,14,4,"252101000013",114,7,1,19,-1,2,42],["90QXZ3C3N5S1",6,10,3,"252601000312",131,7,1,22,0,1,42],["90QVLRQ1KR9C",6,7,4,"253001005164",0,3,1,25,0,1,42],["90QUFRR55SE9",6,16,0,"243200005342",0,0,1,51,0,1,42],["90QSZVI3DWCH",6,2,0,"243200005409",0,0,1,26,-1,2,42],["90QNHELLBJEP",6,3,3,"BSS-254941001890",99,6,0,22,0,1,42],["90QNHCVAM9KX",6,0,1,"BSS-26070641000486",71,6,0,1,0,1,42],["90QNH6N8YKG1",6,3,3,"BSS-254941001634",99,6,0,3,0,1,42],["90QJ9QJDGJK0",6,7,4,"251400008041",37,7,1,25,0,1,42],["90QJ4WBMO1KX",6,11,3,"262131000226",125,7,1,22,0,1,42],["90QGZDJ25MO1",6,11,3,"BSS-255241021684",0,6,0,22,0,1,42],["90Q36IB5FPJ5",6,2,0,"252601000484",51,7,1,26,0,1,42],["90PWXQJB01S1",6,13,4,"252331001373",41,7,1,15,-1,2,42],["90PVXUL6LZB4",6,16,0,"BSS-26063041023805",13,6,0,38,0,1,42],["90PVXN2V3K75",6,11,3,"BSS-254741000347",99,6,0,22,0,1,42],["90PVXKKW0SG1",6,10,3,"BSS-260141000952",71,3,0,22,-1,0,42],["90PKKYB57ZEP",6,10,3,"BSS-255041002299",69,3,0,22,-1,0,42],["90PJLESIDIBL",6,3,1,"BSS-260141000826",69,6,0,16,0,1,42],["90PGMA4OMS5D",6,3,1,"BSS-26011941000061",97,3,0,16,-1,0,42],["90PGM8CXHN29",6,0,1,"BSS-26070841000832",116,6,0,11,0,1,42],["90PGM63PAI9T",6,3,3,"BSS-26062241001000",116,3,0,22,-1,0,42],["90PDQAPAG935",6,1,0,"BSS-26030941000121",69,3,0,54,-1,2,42],["90PDHCIUX5HD",6,1,2,"BSS-254641023815",72,6,0,41,0,1,42],["90PC4E1GU39D",6,11,3,"BSS-26051641020109",98,6,0,22,0,1,42],["90PA3DQ9BEO1",5,1,2,"BSS-254941001477",79,3,0,41,0,1,41],["90P9OQEYZ5DT",5,16,0,"251301000325",34,7,1,51,-1,2,41],["90P5EYJ2B5S1",5,12,3,"BSS-255141000159",71,3,0,22,-1,0,41],["90P3D1RY00E9",5,11,3,"BSS-26051641020394",30,3,0,22,-1,0,41],["90OXROOBOIRL",5,3,3,"BSS-26090941000445",79,6,0,22,0,1,41],["90OXRL0E1LA9",5,3,3,"BSS-26090941000221",79,3,0,22,-1,0,41],["90OVF4IDY4G1",5,11,3,"BSS-255141002077",69,0,0,22,-1,0,41],["90OTQHOA9IIP",5,2,0,"BSS-26071441000072",116,6,0,26,-1,2,41],["90OSY5VX3M69",5,3,3,"BSS-255341000122",79,6,0,22,0,1,41],["90OPMLN63RI9",5,3,1,"BSS-260141000424",69,3,0,36,-1,0,41],["90OPDJDJSHS1",5,3,3,"BSS-26091141000477",13,3,0,22,0,1,41],["90OPCRBZLFCX",5,13,1,"BSS-254741000957",97,6,0,42,0,1,41],["90OPCOXK3WN5",5,3,3,"BSS-26091141001996",79,3,0,22,0,1,41],["90OM3V1EF9J5",5,9,0,"252901000382",108,7,1,29,0,1,41],["90OLX4Q70MBK",5,11,3,"BSS-26060541000478",98,6,0,22,-1,0,41],["90OLLO4ETC01",5,3,1,"BSS-254941001938",100,3,0,16,-1,0,41],["90OLKBQ2N18H",5,7,4,"243200004884",0,3,1,25,0,1,41],["90OJ06RPC35T",5,9,0,"252001000142",63,0,1,6,0,1,41],["90OIR9CDYVB5",5,3,1,"BSS-26012741000269",82,6,0,16,0,1,41],["90OIR2X73MKH",5,8,3,"BSS-26010741000090",71,8,0,22,8,3,41],["90OA2BDKKXS1",5,13,2,"BSS-255141021902",30,6,0,55,0,1,41],["90O9WVXHCYRL",5,3,3,"BSS-26091141001142",79,3,0,22,-1,0,41],["90O6PFS0DVCX",5,7,4,"BSS-255141020053",38,6,0,25,0,1,41],["90O6P3BU3PXD",5,3,3,"BSS-26062241001029",79,6,0,22,0,1,41],["90O6OZR3KJR5",5,3,3,"BSS-26090541000497",4,3,0,22,-1,0,41],["90O6CPK1XPFL",5,3,3,"BSS-26062341000011",120,3,0,22,-1,0,41],["90O6CIIIZ5DT",5,13,2,"BSS-254941001407",122,6,0,55,0,1,41],["90O6C08SPNNL",5,2,0,"BSS-26033041020607",122,3,0,26,-1,2,41],["90O6BTRAYWOX",5,3,1,"BSS-26030941000222",99,6,0,16,0,1,41],["90O6BO271HXD",5,3,3,"BSS-26072241000406",79,3,0,22,-1,0,41],["90O5FJC99FK1",5,11,3,"BSS-260141000128",69,3,0,22,0,1,41],["90O36Q40TXQ9",5,14,1,"BSS-26063041021194",0,6,0,14,0,1,41],["90O34H5C1O1T",5,14,1,"BSS-26063041021126",0,6,0,14,0,1,41],["90O0VVB717NL",5,1,0,"BSS-26030541000271",13,0,0,48,0,1,41],["90O0VRC5M3GH",5,11,3,"BSS-26032441000309",71,6,0,22,0,1,41],["90O0F3S9PXQ9",5,16,0,"251400002446",0,3,1,51,-1,2,41],["90NX44LEWZY9",5,11,3,"BSS-26071741000672",69,6,0,22,0,1,41],["90NV9OOQOM4H",5,0,1,"BSS-260141000672",71,6,0,56,0,1,41],["90NS8IXIN20X",5,3,3,"BSS-26091141001952",71,6,0,22,0,1,41],["90NP41PB711D",5,3,3,"BSS-26081041024116",69,3,0,22,-1,0,41],["90NOS1CVDP8H",5,9,0,"BSS-255141020755",13,7,0,29,-1,2,41],["90NOS0SR74ZL",5,11,3,"BSS-26060541000380",99,6,0,22,-1,2,41],["90NNBV2AAVI9",5,16,0,"26080801000112",56,7,1,51,-1,2,41],["90NMMZHYCP35",5,13,2,"BSS-254641023953",30,6,0,55,0,1,41],["90NKJCNV4LC1",5,7,1,"244500001426",125,0,1,25,0,1,41],["90NJBONIKN41",5,8,3,"252501001682",0,7,1,22,0,1,41],["90NC6I3WLJ41",5,2,0,"BSS-26072341020123",11,6,0,26,0,1,41],["90NB2UVNWQ9S",5,14,4,"BSS-26063041025235",76,6,0,19,0,1,41],["90N6UDGIIFB5",5,3,3,"BSS-255141020239",30,8,0,22,8,3,41],["90N0NQ9W114W",5,11,3,"BSS-254641022118",79,6,0,22,0,1,41],["90N0N85KS1S1",5,3,1,"BSS-26063041023390",4,6,0,36,-1,0,41],["90N0N4UW3QBL",5,3,1,"BSS-254641000788",122,3,0,16,0,1,41],["90MYB4PO2NLT",5,16,0,"252601000147",44,6,1,51,-1,2,41],["90MJY49O4RGH",5,13,2,"BSS-260141000740",30,6,0,55,0,1,41],["90M8IGWHHAF5",5,3,3,"BSS-26062541000008",116,3,0,22,-1,0,41],["90M8ICCCX14X",5,10,3,"BSS-26020141022971",82,6,0,22,0,1,41],["90M8I9HCU77L",5,1,0,"BSS-26061241000401",71,3,0,48,0,1,41],["90M8I8WTFTHD",5,3,3,"BSS-26063041025625",116,6,0,22,0,1,41],["90M5SG6ACGE9",5,0,1,"252301000445",108,9,1,1,2,2,41],["90M0LPBVEY9T",5,11,3,"BSS-26051641020631",0,6,0,22,0,1,41],["90LR4AFR5BEP",5,9,0,"BSS-26031641020191",71,3,0,29,0,1,40],["90LR470K5LHC",5,3,3,"BSS-26082441000505",81,6,0,22,0,1,40],["90LR3X9RWXDT",5,10,3,"BSS-26010741000041",99,3,0,22,-1,0,40],["90LO21RJBI80",5,7,4,"SN241901000152",46,7,1,25,0,1,40],["90LG2LUW87I9",5,3,1,"BSS-26072341023725",69,3,0,16,-1,0,40],["90LBXCK0WKJL",5,7,4,"244500004648",0,6,1,25,0,1,40],["90LBOIOEUH35",5,11,3,"BSS-26051641020159",99,3,0,22,0,1,40],["90LBO83T1VR5",5,16,2,"BSS-26061941000815",4,0,0,27,-1,0,40],["90LBO6F1ADJ5",5,7,4,"BSS-26032141000165",82,6,0,25,0,1,40],["90LBNCHKTJI9",5,2,0,"BSS-254841000269",4,6,0,52,-1,2,40],["90LBMVIIXB0H",5,13,4,"BSS-26081841000166",116,6,0,15,-1,2,40],["90LBMSMCE77L",5,3,3,"BSS-26081041024420",77,6,0,22,0,1,40],["90LA4BDEXYPT",5,13,1,"BSS-255141020957",30,0,0,42,-1,2,40],["90L9AR94X1XD",5,9,0,"243602000084",21,3,1,29,0,1,40],["90L90X60BDA9",5,13,4,"BSS-255141020117",69,6,0,15,-1,2,40],["90L50N8MZYM9",5,13,4,"BSS-26063041022423",69,6,0,15,-1,0,40],["90L2ACVQYGW1",5,11,3,"251201000464",61,6,1,22,0,1,40],["90L22UBWN401",5,2,2,"BSS-26031641001112",13,6,0,37,0,1,40],["90L22OVJCWSH",5,10,3,"BSS-255041001951",122,3,0,22,-1,0,40],["90L22FM0WYRL",5,2,0,"BSS-26062341000502",79,6,0,26,0,1,40],["90L22DJBGAGX",5,11,3,"BSS-255141021178",0,6,0,22,0,1,40],["90L21M5ESLXD",5,3,1,"BSS-26070841000849",0,6,0,36,0,1,40],["90L21KA4J2M9",5,2,0,"BSS-26072241000449",121,6,0,26,0,1,40],["90L21ISUXGJL",5,1,0,"BSS-26030741000185",76,0,0,54,-1,0,40],["90L208Z1RBI9",5,0,0,"BSS-255241000624",19,6,0,18,0,1,40],["90KZKK2KQJ9D",5,9,0,"251400008619",0,7,1,29,-1,2,40],["90KZ1VCZFLZ5",5,3,1,"BSS-26063041020982",69,6,0,16,0,1,40],["90KU2Y2CQ1VL",5,3,1,"BSS-255141021234",79,6,0,16,-1,0,40],["90KU21AFOPVL",5,0,1,"BSS-26031241000392",79,6,0,11,0,1,40],["90KU1R8TNGG1",5,3,3,"BSS-26090541000580",13,6,0,22,0,1,40],["90KU1Q34UGOX",5,11,3,"BSS-26051641020594",71,6,0,22,0,1,40],["90KPDNAV670H",5,7,4,"252601000125",44,7,1,25,0,1,40],["90KPB94EAA69",5,11,3,"253001001889",125,7,1,22,0,1,40],["90KNJXSATFY9",5,10,3,"BSS-26091541000340",30,3,0,22,-1,0,40],["90KN5I2157UP",5,2,2,"BSS-26072341020286",116,3,0,46,0,1,40],["90KN5HGO8WSH",5,2,2,"BSS-26061941000273",120,6,0,46,0,1,40],["90KN2I4KBKE9",5,0,1,"BSS-254741000202",0,6,0,1,0,1,40],["90KMPKFO2IV5",5,10,3,"BSS-26030241000394",0,3,0,22,-1,0,40],["90KMFLZMUGAP",5,10,3,"BSS-26082151000285",0,6,0,22,0,1,40],["90KM1BJHXZPD",5,16,0,"BSS-255041000465",16,6,0,38,0,1,40],["90KM11G8G0SH",5,9,0,"BSS-260141001547",13,6,0,29,0,1,40],["90KLWLBCS83L",5,16,2,"BSS-26062241000485",11,6,0,27,0,1,40],["90KLWK4OS83L",5,10,3,"BSS-26031641001104",71,6,0,22,0,1,40],["90KLWEJQGAO0",5,3,1,"BSS-260241000476",99,3,0,16,-1,0,40],["90KLNJCCAZUP",5,11,3,"BSS-26012341000410",69,6,0,22,0,1,40],["90KJSW4MRJ7L",5,16,0,"252901000146",0,7,1,38,0,1,40],["90KIZYAPMGW1",5,16,2,"BSS-26062241001312",13,6,0,27,0,1,40],["90KIE71BKDFL",5,7,4,"253001000059",67,7,1,25,0,1,40],["90KI0C65D0CH",5,2,0,"243200003453",0,7,1,26,0,1,40],["90KI06MAZGG1",5,3,1,"BSS-254641022172",122,3,0,16,-1,2,40],["90KI0615CF0H",5,3,1,"BSS-255141020867",122,3,0,16,-1,2,40],["90KI018ALSZL",5,3,1,"BSS-254941001108",122,3,0,16,-1,2,40],["90KHZZH5XR0H",5,3,1,"BSS-255241000141",122,3,0,16,-1,2,40],["90KHTSXBCK5D",5,9,0,"242601000178",0,0,1,29,-1,0,40],["90KEP7D10HZ5",5,11,3,"BSS-26051641020115",72,6,0,22,0,1,40],["90KEL8VM97GH",5,1,0,"BSS-26061941000686",38,0,0,54,0,1,40],["90KEK5HZDQTD",5,3,1,"BSS-255141021543",79,3,0,16,-1,0,40],["90KEK4D4JJ7L",5,1,0,"BSS-26031941000453",18,3,0,54,0,1,40],["90KAVX6WIKG1",5,15,1,"252601000254",108,9,1,36,2,2,40],["90K9I66GPLA9",5,10,3,"BSS-255041001758",13,3,0,22,-1,0,40],["90K9GGDRDM2P",5,10,3,"BSS-260141000636",79,3,0,22,-1,0,40],["90K8YUV0GIYP",5,3,3,"243902000590",13,7,1,3,0,1,40],["90K78V2BF9C1",5,3,3,"BSS-26020141022691",72,7,0,22,0,1,40],["90K6YO1QI9S1",5,2,0,"244500006272",0,7,1,26,0,1,40],["90K5KGK7T729",5,7,4,"251900001662",0,7,1,25,0,1,40],["90K31QK5PIPT",5,16,0,"253001005354",0,3,1,38,0,1,40],["90K24PEQ4DMP",5,13,4,"BSS-255041000400",21,6,0,45,0,1,40],["90K1ZXTJ7Y81",5,7,4,"252731000772",125,6,1,25,0,1,40],["90K1XA4QIK1T",5,7,4,"251301000353",61,7,1,25,0,1,40],["90K16W5S6L1D",5,16,0,"252301000343",0,7,1,38,0,1,40],["90K0JLGDIZ9D",5,3,3,"BSS-26063041021058",69,6,0,22,0,1,40],["90JYL0GD7H8H",5,16,2,"252731001096",0,7,1,27,0,1,40],["90JWZMWZMZGH",5,0,1,"243902000646",125,0,1,1,-1,0,40],["90JWLJWH3BWH",5,14,1,"253001004563",0,0,1,14,-1,0,40],["90JVWWCCXDS1",5,9,0,"BSS-254641025330",71,6,0,6,0,1,40],["90JTHOJ0WF0H",5,16,0,"253001001760",58,6,1,38,0,1,40],["90JP7780YOE9",5,1,2,"BSS-254941000650",79,9,0,41,2,0,40],["90JISC3Y9R7L",5,16,0,"251301000275",40,7,1,51,-1,2,40],["90JH0C8WFG8X",5,2,0,"BSS-26020141022369",82,0,0,52,0,1,40],["90J8SWT3DE69",5,3,3,"BSS-26063041020196",89,6,0,22,0,1,40],["90J8SQI9LBSX",5,11,3,"BSS-26061641020251",98,6,0,22,0,1,40],["90ILIW3PM9S1",5,11,3,"BSS-26060541000888",98,6,0,22,0,1,40],["90IHKHQY5H4X",5,7,4,"BSS-26031241000231",71,6,0,25,0,1,40],["90IG94PWR6YP",5,7,4,"BSS-260141000537",79,6,0,25,0,1,40],["90ICMW92IXHD",5,3,3,"252101000267",0,6,1,3,0,1,40],["90IBHS1T4DTT",5,11,3,"BSS-26010741000058",99,6,0,22,0,1,40],["90I290N09URL",5,11,3,"BSS-26051641020647",69,6,0,22,0,1,39],["90I0T605V85D",5,7,4,"253001000081",0,7,1,25,0,1,39],["90I0DFHH5XXD",5,0,1,"251201000445",40,6,1,11,-1,0,39],["90I02KUR1H4X",5,12,3,"BSS-26063041026390",0,6,0,22,0,1,39],["90HZKIBP9ZB5",5,16,2,"BSS-254941000107",71,6,0,27,0,1,39],["90HZKDJJICQP",5,9,0,"BSS-26072941000269",4,6,0,29,0,1,39],["90HZK7NRM9DT",5,2,2,"BSS-260141001110",4,0,0,37,-1,0,39],["90HZK04M524H",5,9,0,"BSS-26072241000788",4,6,0,29,0,1,39],["90HZJX6YXNNL",5,3,3,"BSS-254941000475",71,6,0,22,0,1,39],["90HZ9VXDLRLT",5,10,3,"BSS-26031641024070",0,6,0,22,0,1,39],["90HYQYYCE41T",5,7,4,"26052101000102",60,7,1,25,0,1,39],["90HYNAVNEGW1",5,12,3,"BSS-26063041026393",0,3,0,22,0,1,39],["90HYI0PU6HHD",5,13,4,"BSS-26062341000092",116,6,0,45,0,1,39],["90HYHX7DL3WH",5,16,2,"BSS-26080241001566",121,0,0,27,-1,0,39],["90HYHI8OHFCX",5,3,3,"BSS-26030741000007",77,6,0,22,0,1,39],["90HYHGZ6KG01",5,11,3,"BSS-26020341000036",82,6,0,22,0,1,39],["90HY6SH18R29",5,11,3,"BSS-255241003440",69,6,0,22,0,1,39],["90HV70U5MBCX",5,3,1,"BSS-26061641020089",0,3,0,16,-1,0,39],["90HUPQ1UHQ0X",5,7,4,"244500004287",0,6,1,25,0,1,39],["90HUL7J5L2BL",5,9,0,"251301000483",0,7,1,29,0,1,39],["90HSCGVLMDQ8",5,0,1,"BSS-26060541000212",98,6,0,56,0,1,39],["90HSC93FQSXT",5,0,1,"BSS-26031641021932",76,6,0,11,0,1,39],["90HQMN4UQ681",5,7,4,"244500007667",0,7,1,25,0,1,39],["90HOMF6ZXATD",5,3,1,"BSS-260141001651",69,0,0,16,-1,0,39],["90HOLVYXSHDT",5,11,3,"BSS-255241021843",69,6,0,22,0,1,39],["90HNL0G3Q58H",5,13,4,"BSS-254641001331",79,6,0,15,0,1,39],["90HNKTH55TZ5",5,1,0,"BSS-26060841020448",122,6,0,54,0,1,39],["90HNKS4XMDQ9",5,14,1,"BSS-26012741000033",122,6,0,14,-1,2,39],["90HNKPOMH69T",5,14,4,"BSS-255041001319",79,6,0,19,-1,2,39],["90HMDEKTJF29",5,7,4,"253001000075",125,7,1,25,0,1,39],["90HMCQXADYWW",5,7,4,"252631001389",125,7,1,25,0,1,39],["90HL161D97NL",5,10,3,"BSS-26020141021924",97,6,0,22,0,1,39],["90HL0X12XRLT",5,11,3,"BSS-26031641021289",71,6,0,22,0,1,39],["90HL0N2LQSJL",5,13,4,"BSS-255041001479",122,6,0,45,0,1,39],["90HL0LC8S1S1",5,1,0,"BSS-255141000348",13,6,0,54,0,1,39],["90HL0JLTBEO1",5,1,0,"BSS-254741001218",13,3,0,54,0,1,39],["90HKZDU37HMP",5,3,1,"BSS-255241021951",72,3,0,16,-1,0,39],["90HJ4G9EK9OH",5,7,4,"244500007226",0,7,1,25,0,1,39],["90HJ2ZU89X4X",5,7,4,"BSS-255141002197",0,6,0,25,-1,0,39],["90HHVOVOW0SG",5,7,4,"243200003699",125,7,1,25,0,1,39],["90HHVOBPXON5",5,7,4,"243200002190",125,7,1,25,0,1,39],["90HHVN2CS2KG",5,7,4,"243200003595",125,7,1,25,0,1,39],["90HFVIB3BI81",5,15,1,"26071401000081",47,9,1,36,2,0,39],["90HFP25Q1I4H",5,7,4,"243200001890",125,7,1,25,0,1,39],["90HFP1KCWRNL",5,7,4,"243200001344",125,7,1,25,0,1,39],["90HFP10KZ9Q9",5,7,4,"243200001489",125,7,1,25,0,1,39],["90HFOZVV4UTD",5,7,4,"243200001304",125,7,1,25,0,1,39],["90HFOZ5ZX5A9",5,7,4,"243200001018",125,7,1,25,0,1,39],["90HEYR9EPMGX",5,3,3,"252601000035",44,7,1,22,0,1,39],["90HDPV3BS1Z5",5,13,2,"BSS-26020141021928",122,6,0,47,0,1,39],["90HDPAXYRJ7L",5,3,3,"BSS-26063041022367",84,6,0,22,0,1,39],["90HDP7DMQWAP",5,11,3,"BSS-255241021684",69,6,0,22,0,1,39],["90HDB5BISW75",5,13,4,"BSS-26081141000214",121,6,0,15,-1,2,39],["90HDB2SIQI2P",5,13,4,"BSS-26072141000038",121,6,0,45,0,1,39],["90HDB27HUTXD",5,2,2,"BSS-26020141022746",79,9,0,46,2,0,39],["90HD65HXON41",5,7,4,"243200002155",125,7,1,25,0,1,39],["90HD645XEGHT",5,9,0,"252201000300",60,7,1,29,0,1,39],["90HD63H654HT",5,7,4,"252901000122",60,7,1,25,0,1,39],["90HAD7EB0LJ5",5,7,4,"253501000938",0,7,1,25,0,1,39],["90H8YHX742DD",5,9,0,"244500002991",0,0,1,29,0,1,39],["90H8S22FO3R5",5,0,1,"252631001893",125,5,1,56,-1,0,39],["90H8JKYSNBWG",5,15,1,"252331000302",125,0,1,36,-1,2,39],["90H8JJ4TTV5T",5,15,1,"252731003760",125,9,1,16,2,2,39],["90H6GTON8WZL",5,16,0,"BSS-254641000538",30,0,0,38,-1,0,39],["90H68RQX19MP",5,1,0,"BSS-255241021133",30,0,0,48,0,1,39],["90H41TT3DB0H",5,0,1,"252601000052",0,0,1,1,-1,2,39],["90H3JAWKSV0H",5,1,0,"BSS-254741001256",13,6,0,54,0,1,39],["90H3JA9OQCXT",5,13,2,"BSS-26062241001229",116,0,0,55,0,1,39],["90H3J6KWW7WH",5,3,3,"BSS-26063041025062",116,6,0,22,0,1,39],["90H24FEW8DTT",5,12,3,"BSS-255141001613",0,6,0,22,0,1,39],["90H1VWS96J9D",5,2,0,"BSS-26061941000010",121,6,0,52,-1,2,39],["90H1VQP4L79D",5,7,4,"BSS-254641023126",21,3,0,25,-1,0,39],["90H1VL9ZSBGH",5,10,3,"BSS-26033041020972",69,6,0,22,0,1,39],["90H1VDVZ3LS1",5,16,2,"BSS-26061941000897",77,6,0,27,0,1,39],["90H1VA050OAP",5,16,2,"BSS-26060841020147",79,6,0,27,0,1,39],["90H1V5RQPOU9",5,3,3,"BSS-26022441000125",21,3,0,22,-1,2,39],["90H1V42Z6M0W",5,11,3,"BSS-26011641000063",79,6,0,22,0,1,39],["90H0MX3FNZSX",5,7,4,"BSS-26032241000293",0,6,0,25,0,1,39],["90H0AOXB1BLT",5,1,0,"BSS-254841000484",79,3,0,54,0,1,39],["90H0ALAEMFWH",5,3,1,"BSS-26012341000424",79,3,0,16,-1,0,39],["90H09XYE054X",5,9,0,"BSS-26030641000088",13,6,0,29,0,1,39],["90GWEWHAWR9D",5,3,1,"BSS-26031241000359",0,6,0,16,0,1,39],["90GUUV1DOXDT",5,1,2,"BSS-255141002198",79,9,0,41,2,2,39],["90GUUQUIBPJ5",5,11,3,"BSS-26011541000063",79,6,0,22,0,1,39],["90GN6BD4464H",5,3,3,"BSS-26090741000282",71,3,0,22,-1,0,39],["90GN691GA5TT",5,3,3,"BSS-26013041000329",77,6,0,22,0,1,39],["90GN64MGQTJ5",5,2,0,"BSS-26061241000434",116,6,0,52,-1,2,39],["90GMV1CRRF29",5,13,2,"26062701000078",22,7,1,55,0,1,39],["90GMRFMMLLVL",5,3,3,"BSS-26070841001001",13,6,0,22,0,1,39],["90GMR66L6RY9",5,3,1,"BSS-26060541000840",4,6,0,36,0,1,39],["90GMQESRHUKH",5,3,1,"BSS-254741000246",79,3,0,36,-1,2,39],["90GMQDMKZ4ZL",5,10,3,"BSS-26011941000231",99,6,0,22,0,1,39],["90GM985B2ZNL",5,2,0,"BSS-254741001228",122,6,0,23,0,1,39],["90GLO132YRY9",5,1,2,"252901000290",0,9,1,41,2,0,39],["90GKXT21PBLT",5,3,3,"BSS-26090741000429",11,3,0,22,-1,0,39],["90GJPG2PXCSH",5,7,4,"BSS-254641000030",99,6,0,25,0,1,39],["90GHW4A1HUYP",5,9,0,"244500004710",0,0,1,49,-1,0,39],["90GDH93Y2N7L",5,13,2,"BSS-26063041020897",42,0,0,47,-1,0,39],["90GDH7VHM51D",5,2,2,"BSS-26031641022136",79,9,0,46,2,0,39],["90GDFUR003Y8",5,2,0,"BSS-255041001797",122,3,0,26,0,1,39],["90GCA6CPF1TT",5,3,3,"BSS-254641001261",71,6,0,22,0,1,39],["90GBTT91ZVNL",5,3,3,"BSS-255141001568",30,3,0,22,-1,0,39],["90G8ZVQF4IYP",5,16,0,"243902001287",125,7,1,38,0,1,39],["90G531OJ17NL",5,16,2,"BSS-26072241000851",9,6,0,27,0,1,39],["90FYQZYKGSG1",5,15,1,"253001005084",109,6,1,36,0,1,39],["90FW3MEKBP4X",5,0,1,"252901001797",51,3,1,11,-1,0,39],["90FT7QEPUT4X",5,9,0,"244500005952",0,7,1,6,0,1,39],["90FH9ULR20W1",5,1,0,"BSS-26031641024176",122,6,0,48,0,1,39],["90FH1CDIY7EP",5,10,3,"BSS-254441000182",69,6,0,22,0,1,39],["90F6W3NM0C8X",5,3,3,"BSS-26020141020154",99,6,0,22,0,1,39],["90F6W1UWDH4X",5,3,3,"BSS-26090941000319",79,6,0,22,0,1,39],["90F6W02IR8XT",5,11,3,"BSS-254741000689",79,6,0,22,0,1,39],["90F6VV7DDK3L",5,7,4,"BSS-254641025936",87,6,0,25,0,1,39],["90EY4XWTMR5T",5,7,4,"253001005139",44,7,1,25,0,1,39],["90EWCK800VLT",5,11,3,"BSS-26060541000603",98,6,0,22,0,1,39],["90ETMZ38U03L",5,12,3,"BSS-26063041021418",69,6,0,22,0,1,39],["90EJ6AP9JY0X",5,16,0,"BSS-254941001592",69,3,0,38,0,1,38],["90EJ0S7L0S8X",5,11,3,"BSS-26033041020907",77,6,0,22,0,1,38],["90EG2K1OHKW0",5,16,0,"BSS-254941001480",79,4,0,38,0,1,38],["90EFWJ2S8BGH",5,9,0,"BSS-254941000420",76,9,0,29,2,1,38],["90EFWG0TYS5D",5,11,3,"BSS-255041000302",77,6,0,22,0,1,38],["90EFW57JSG75",5,16,2,"BSS-26020141021061",76,0,0,27,-1,0,38],["90EBBWAF4SG1",5,16,0,"BSS-254741000245",79,4,0,38,0,1,38],["90EBBS7D3ZLT",5,11,3,"BSS-254341000159",71,6,0,22,0,1,38],["90E70NJ8LKOX",5,2,0,"BSS-26032441000296",86,6,0,52,0,1,38],["90E70JRZ3IM9",5,0,1,"BSS-26012741000401",100,6,0,56,0,1,38],["90E70AIBW7B5",5,13,4,"BSS-26063041022825",13,6,0,45,0,1,38],["90E6NIT3LZWH",5,10,3,"BSS-26031041000295",69,3,0,22,-1,0,38],["90E65KEWSNWH",5,12,3,"BSS-254641025342",0,6,0,22,0,1,38],["90E5LG7LBBI9",5,11,3,"BSS-255141002288",122,6,0,22,0,1,38],["90E3X1CQGD1D",5,3,3,"BSS-254941001237",69,6,0,22,0,1,38],["90E3LXWDI9Z5",5,12,3,"BSS-26063041026964",0,3,0,22,0,1,38],["90E3EZGSHHQ9",5,13,4,"BSS-255141020183",122,6,0,45,-1,2,38],["90E3EQMGXBEP",5,10,3,"BSS-255041002306",76,6,0,22,0,1,38],["90E2TGLYW6PS",5,11,3,"BSS-26062341001110",0,6,0,22,0,1,38],["90E1GGID7FNL",5,8,3,"BSS-26072341024267",0,3,0,22,0,1,38],["90DV3ITWPVK1",5,14,4,"BSS-26091541000092",30,6,0,19,0,1,38],["90DQS71255A9",5,3,3,"BSS-26020341000240",122,7,0,22,0,1,38],["90DQMRK7OPVL",5,9,0,"252331000714",125,7,1,6,0,1,38],["90DO4UFOEN0H",5,0,1,"BSS-254641000380",30,0,0,5,-1,0,38],["90DM7QLYGK5D",5,15,1,"243902000896",0,6,1,16,-1,2,38],["90DM6G6ZYM81",5,15,1,"252301000055",0,3,1,16,-1,2,38],["90DJV6LWZJ7L",5,2,0,"BSS-255041002337",79,8,0,26,8,3,38],["90DJUZOW6RCX",5,2,0,"BSS-26071441000351",0,6,0,26,-1,2,38],["90DIAPH5B3LT",5,16,0,"251201000147",0,7,1,38,0,1,38],["90DH5J7QF2F5",5,14,4,"BSS-255141020721",122,6,0,19,0,1,38],["90DH5GPWHPMP",5,0,1,"BSS-255141022472",100,6,0,56,0,1,38],["90DF7IIMKQ9T",5,3,3,"BSS-26062341000485",117,6,0,22,0,1,38],["90DF7G7DYJGH",5,3,3,"BSS-254641023319",89,3,0,22,0,1,38],["90DF7BRCYPZ5",5,10,3,"BSS-26031641001109",100,3,0,22,-1,0,38],["90DF7175ZWG1",5,2,0,"BSS-26071541000087",81,6,0,26,-1,2,38],["90DD2CVTT0CH",5,9,0,"251800000254",0,7,1,29,0,1,38],["90DBX4GG5VR5",5,11,3,"BSS-26051641020113",0,6,0,22,0,1,38],["90DBK7DYQHA9",5,10,3,"BSS-26020141023399",122,6,0,22,0,1,38],["90D93U92D4W1",5,2,2,"BSS-26060841020589",76,6,0,46,-1,0,38],["90D5OQ9CJR41",5,3,1,"BSS-255241021215",69,0,0,16,-1,0,38],["90D497RDGMPT",5,11,3,"BSS-26072241000162",69,6,0,22,0,1,38],["90D3UXATQEBL",5,3,3,"BSS-26081041024018",4,7,0,22,0,1,38],["90D3UW2X0NI9",5,11,3,"BSS-26032441000351",79,6,0,22,0,1,38],["90D2PJ1TM135",5,10,3,"BSS-26020141022935",122,6,0,22,0,1,38],["90D1DPE0H5VL",5,14,1,"BSS-26063041022930",69,6,0,14,0,1,38],["90D0MEIFARCX",5,1,0,"26080701000152",114,0,1,54,-1,0,38],["90CZ6K4Y0FEP",5,3,1,"BSS-26020141021277",122,3,0,36,0,1,38],["90CZ6I7IEUIP",5,7,4,"BSS-26072341022033",76,6,0,25,0,1,38],["90CZ37P2U96P",5,11,3,"26052101000057",0,7,1,22,0,1,38],["90CYV3FCGQ2P",5,10,3,"BSS-254641022656",99,6,0,22,0,1,38],["90CYU6ZZHTS1",5,7,4,"SN241901000152",51,7,1,25,0,1,38],["90CYE4DEO1KX",5,3,3,"251231000372",1,6,1,3,-1,2,38],["90CYD840DLVL",5,7,4,"253701000999",44,7,1,25,0,1,38],["90CY9OVP55HD",5,9,0,"BSS-255141002142",79,0,0,29,0,1,38],["90CY9MVWHEKH",5,9,0,"BSS-26032241000822",72,6,0,29,-1,2,38],["90CX4QUOPDDT",5,7,4,"BSS-26031641000375",132,7,0,25,0,1,38],["90CWVRFB01S1",5,9,0,"BSS-26020141021613",30,0,0,29,0,1,38],["90CWH00JKSG1",5,9,0,"BSS-254941000833",76,0,0,6,-1,0,38],["90CW4IYCSV0H",5,7,4,"253001001774",0,7,1,25,0,1,38],["90CV7Y2KLFY9",5,7,4,"BSS-26012741000210",0,3,0,25,-1,0,38],["90CSTCSTF7CX",5,7,4,"251301000366",8,7,1,25,0,1,38],["90CR5UJPCM4H",5,2,2,"244500006347",0,7,1,46,0,1,38],["90COV6VDW2YP",5,13,4,"BSS-260141001428",71,6,0,15,0,1,38],["90CO5DD11DKX",5,7,4,"253001000059",67,4,1,25,0,1,38],["90CLL3WC6CCH",5,13,4,"BSS-260141001200",71,6,0,15,0,1,38],["90CLCYA49RLT",5,8,3,"BSS-26031641020340",122,3,0,22,-1,0,38],["90CJZA0Y8RNL",5,9,0,"243602000105",7,7,1,29,0,1,38],["90C7TNMYDTDT",5,11,3,"253001000901",27,3,1,22,0,1,38],["90C7HUEW2I2P",5,8,3,"BSS-255041001305",77,6,0,22,0,1,38],["90BXDAUWDQM9",5,13,4,"252901001568",0,6,1,15,-1,2,38],["90BUF48FBUV5",5,7,4,"251201000004",32,7,1,25,0,1,38],["90BQF09OADQ9",5,7,4,"244500006073",125,4,1,25,0,1,38],["90BQE9AORAWX",5,7,4,"244500008736",125,7,1,25,0,1,38],["90BQDTVOTH4X",5,7,4,"244500005807",125,4,1,25,0,1,38],["90BQCCJMSFLT",5,7,4,"244500006398",125,4,1,25,0,1,38],["90BCZVPI6ZNL",5,2,2,"BSS-255041002053",79,9,0,46,2,2,38],["90BBXE0PWIRL",5,10,3,"BSS-255241001718",69,6,0,22,0,1,38],["90BAOBOT2DXC",5,9,0,"242601000061",23,3,1,29,-1,2,38],["90B9W9VMAVI9",5,15,1,"241901000147",25,9,1,7,2,2,38],["90B6TKLO6YGX",5,11,3,"BSS-26090941000627",69,6,0,22,-1,0,38],["90B5OHHGP9FL",5,0,1,"BSS-26020141022531",69,0,0,1,-1,2,38],["90B488L6603L",5,2,0,"251400005080",0,7,1,26,0,1,38],["90B1SR2870U9",5,9,0,"252501000787",0,7,1,29,0,1,37],["90B1PUL9KQGX",5,3,3,"BSS-254741000389",71,3,0,22,-1,0,37],["90B1POXTCGLD",5,10,3,"BSS-26020141022253",82,3,0,22,-1,0,37],["90B1PLWRS16P",5,1,4,"BSS-26061241000233",13,4,0,34,0,1,37],["90AY07147LDT",5,3,3,"BSS-255241020400",84,6,0,22,0,1,37],["90AY010MIEIP",5,2,0,"BSS-254641025095",4,6,0,52,-1,2,37],["90AXZW702HA9",5,10,3,"BSS-26020141022890",118,6,0,22,-1,2,37],["90AXZMC9ESCH",5,3,3,"BSS-254841000776",82,6,0,22,0,1,37],["90AWSQHZ4VLT",5,7,4,"242601000106",33,4,1,25,0,1,37],["90ASCLDKRSAP",5,11,3,"241901000256",106,7,1,22,0,1,37],["90ARYGR2I6M9",5,8,3,"BSS-26063041025592",69,6,0,22,0,1,37],["90ARJDDC6EPT",5,13,4,"BSS-254641022136",69,6,0,15,-1,2,37],["90ARAH0E2AKH",5,10,3,"BSS-26020141021982",82,3,0,22,0,1,37],["90ARAF429GXT",5,10,3,"BSS-26020141020039",122,6,0,22,0,1,37],["90ARA6KMRCW1",5,8,3,"BSS-26031641020351",4,6,0,22,-1,2,37],["90ARA5BELJI9",5,8,3,"BSS-26031641021805",4,6,0,22,-1,2,37],["90ARA1OKWZK1",5,8,3,"BSS-26031641021173",4,6,0,22,-1,2,37],["90ARA128WHDT",5,8,3,"BSS-26031641020307",4,6,0,22,-1,2,37],["90AQC0LVQRCX",5,3,1,"BSS-254741000814",69,6,0,16,0,1,37],["90AMVPP15OG1",5,10,3,"BSS-26031641022309",122,3,0,22,-1,0,37],["90AMQTHX0269",5,7,4,"BSS-255041001312",0,6,0,25,0,1,37],["90AL7TCZRQ4H",5,11,3,"BSS-255141022622",82,6,0,22,0,1,37],["90AJFDHUJ7R5",5,8,3,"BSS-26063041022478",0,6,0,22,0,1,37],["90AHNC2Y8741",5,14,4,"252101000105",0,7,1,19,0,1,37],["90AGMJVX0ZCX",5,3,3,"BSS-26070841001147",0,6,0,22,0,1,37],["90ADID0JXCE9",5,10,3,"BSS-26031641000746",71,3,0,22,-1,0,37],["90ADI1XZ4M4H",5,10,3,"BSS-26011441000138",13,3,0,22,-1,0,37],["90ADHOV1RRB4",5,3,1,"BSS-26020241000091",79,6,0,36,0,1,37],["90ADA5JOB4LD",5,3,1,"BSS-260141000424",122,6,0,36,0,1,37],["90AD9IAZBJ0H",5,13,4,"BSS-26063041020748",121,6,0,45,0,1,37],["90AD8XNXLP8H",5,3,1,"BSS-26070641000310",79,6,0,16,0,1,37],["90AD8TB5Z401",5,10,3,"BSS-255041000205",87,3,0,22,0,1,37],["90ACDUDRYI9T",5,0,1,"BSS-254941000058",69,9,0,56,2,1,37],["90A81HDYB7CX",5,10,3,"BSS-26031441000298",71,6,0,22,0,1,37],["90A52AN2MB5T",5,9,0,"243200003503",0,7,1,49,-1,2,37],["90A4K8N3W4XT",5,16,2,"243902001167",21,0,1,27,-1,0,37],["90A4GGLXGKCH",5,7,4,"BSS-26031641022393",0,6,0,25,0,1,37],["90A3TMJHVMDD",5,10,3,"BSS-26011941000199",71,6,0,22,-1,2,37],["90A3KO2Q9N9D",5,7,4,"252301000172",125,7,1,25,0,1,37],["909YOGM0NQWX",5,2,0,"BSS-254641022387",79,6,0,26,-1,2,37],["909YO93K8C8W",5,0,1,"BSS-254941000708",86,6,0,56,0,1,37],["909XCJ2N9XC1",5,8,3,"BSS-254641001437",88,3,0,22,-1,2,37],["909XCHX3GQ9T",5,3,3,"BSS-255341000470",99,6,0,22,0,1,37],["909XCD57J2TD",5,7,4,"BSS-26031641023725",71,6,0,25,0,1,37],["909W5J58K4JL",5,10,3,"BSS-255241021956",71,6,0,22,0,1,37],["909VXA23B6DD",5,3,1,"BSS-26063041024497",18,6,0,16,-1,0,37],["909UETPHJMYP",5,14,4,"BSS-26032441000596",132,6,0,19,-1,2,37],["909U3M602UPT",5,11,3,"BSS-254641023884",122,6,0,22,0,1,37],["909TYWJ7TE69",5,10,3,"BSS-26031241000636",71,6,0,22,0,1,37],["909TQ8EY2BCX",5,13,2,"BSS-26051641020519",16,6,0,55,0,1,37],["909TPQR7EN7L",5,16,0,"244500005596",125,0,1,38,-1,0,37],["909TPPREV0U9",5,16,0,"244500005641",125,0,1,38,-1,0,37],["909TFTKT0JK1",5,7,4,"253001005164",125,7,1,25,0,1,37],["909T0BNKJNY8",5,7,4,"243902000753",67,7,1,25,0,1,37],["909R3YF66NSX",5,10,3,"BSS-26031641001123",0,3,0,22,-1,0,37],["909R1HP7IN0H",5,3,1,"BSS-26070641000133",0,6,0,16,0,1,37],["909QXVBMB4ZL",5,11,3,"BSS-26051641020668",122,6,0,22,0,1,37],["909QSWEF7V29",5,11,3,"BSS-26031641024456",69,6,0,22,0,1,37],["909QCGTUETQ9",5,11,3,"BSS-26013041000409",82,6,0,22,0,1,37],["909QCCA9ZDHD",5,7,4,"BSS-254441000386",99,6,0,25,0,1,37],["909KW3AST7NL",5,13,2,"BSS-26063041021153",121,6,0,47,0,1,37],["909KVG3MOKJL",5,2,0,"BSS-26011641000664",122,6,0,26,0,1,37],["909KVCDW4A2P",5,11,3,"BSS-254641022513",122,6,0,22,0,1,37],["909KVAYAAM0X",5,2,0,"BSS-26012341000777",122,6,0,26,0,1,37],["909KU6IKGVLT",5,3,3,"BSS-26031641001037",99,3,0,22,-1,0,37],["909KU3VYBC3L",5,7,4,"BSS-26031641021411",79,6,0,25,0,1,37],["909IS2AV2RR5",5,13,4,"BSS-254641002021",79,6,0,15,0,1,37],["909IRW5ZZ5Z5",5,13,2,"BSS-26061241000381",121,6,0,47,-1,2,37],["909IFTHHNOCH",5,2,0,"BSS-254841000432",0,6,0,26,-1,2,37],["909I4AG0XVY9",5,9,0,"244500001907",0,0,1,6,-1,2,37],["909HV1VFP4W1",5,10,3,"BSS-255241020316",0,6,0,22,0,1,37],["909H7AKKTTS1",5,11,3,"BSS-254641023964",0,6,0,22,0,1,37],["909H461QEXOG",5,1,0,"BSS-26063041026240",0,6,0,54,-1,2,37],["909GW8PSGOHT",5,12,3,"BSS-254741001244",132,0,0,22,-1,0,37],["909GPVLGTWXT",5,3,3,"BSS-254741000490",79,6,0,22,0,1,37],["909GPTPCISCH",5,1,0,"BSS-26031641022304",71,0,0,54,-1,0,37],["909GPPVIMHHD",5,16,0,"BSS-255041001616",79,6,0,38,0,1,37],["909GM22J07B5",5,7,4,"252601000134",108,6,1,25,-1,0,37],["909EUZ20UY2P",5,3,1,"BSS-26031041000118",69,6,0,16,0,1,37],["909E0LMMGIKH",5,13,2,"253801000085",0,7,1,47,0,1,37],["909DHNHWOAO1",5,8,3,"252331001814",1,3,1,22,0,1,37],["90991KEOU41T",5,3,3,"241901000208",125,7,1,3,0,1,37],["90989Z698IDD",5,10,3,"BSS-254441000213",71,6,0,22,0,1,37],["9097XB6U0HS1",5,7,4,"253001000059",0,7,1,25,0,1,37],["90961TMGW001",5,7,4,"251700001458",15,4,1,25,0,1,37],["90960AAMCTTT",5,1,4,"251700001045",0,4,1,34,0,1,37],["909569X3XL35",5,10,3,"BSS-26063041024955",69,6,0,22,0,1,37],["908ZNWL2BZSX",5,2,0,"252501001175",22,7,1,52,-1,2,37],["908YZX9S6RCX",5,7,4,"26072001000069",128,7,1,25,0,1,37],["908YMBBARCW1",5,7,4,"251301000353",61,6,1,25,0,1,37],["908YBZC8IQRL",5,11,3,"BSS-255241000246",99,6,0,22,0,1,37],["908WE69W34ZL",5,11,3,"BSS-26060541000968",0,6,0,22,0,1,37],["908TNQDX4Z5T",5,11,3,"BSS-255141001128",122,6,0,22,0,1,37],["908KSVYPZWG1",5,11,3,"252901000279",105,7,1,22,0,1,37],["908H33D903R5",5,11,3,"BSS-254741000997",99,6,0,22,0,1,37],["908B4RQKE5MP",5,0,1,"242301000129",22,7,1,12,-1,2,37],["9089SLNJXPTT",5,7,4,"241901000142",129,6,1,25,0,1,37],["9088SPURTTZ5",5,12,3,"BSS-255041000403",99,6,0,22,0,1,37],["9088SNZ2NPQ9",5,3,3,"BSS-255241022510",71,6,0,22,0,1,37],["90835DTAWEM9",5,3,1,"BSS-26072141000970",86,6,0,36,-1,2,37],["90835CMN4U0X",5,11,3,"BSS-26060541000349",98,6,0,22,0,1,37],["90833SQQWZY9",5,7,4,"252501000630",58,4,1,25,0,1,37],["90824F523NK1",5,10,3,"BSS-26062541000495",77,3,0,22,-1,0,37],["9080ADHHIEPT",5,15,1,"252501000056",68,6,1,16,0,1,37],["907XSFNZ629T",5,7,4,"252731003715",125,4,1,25,0,1,37],["907SN9WO75KW",5,7,4,"251400007930",0,4,1,25,0,1,37],["907S94519D6P",5,10,3,"243200001724",0,3,1,22,-1,0,37],["907R8ZN4SVSX",5,13,2,"BSS-26063041021113",116,6,0,47,0,1,37],["907IB4O6XI4H",5,11,3,"BSS-26063041024902",81,6,0,22,0,1,37],["907HKB4WDIPT",5,10,3,"BSS-254641022684",82,6,0,22,0,1,37],["907G63JANO5D",5,11,3,"BSS-26081741000189",69,6,0,22,0,1,36],["907AXWUL0GE9",5,3,1,"BSS-26062241002347",69,6,0,16,-1,0,36],["90795UBVBPC1",5,10,3,"BSS-26031641021657",79,3,0,22,-1,0,36],["90795TOKCMBL",5,11,3,"BSS-26032441000216",122,6,0,22,0,1,36],["90795NJ59TS1",5,10,3,"BSS-26031641021653",122,3,0,22,-1,0,36],["90795LPE0V7L",5,10,3,"BSS-26082151000265",121,6,0,22,0,1,36],["90795L3EF1MP",5,10,3,"BSS-26020141021848",79,3,0,22,-1,0,36],["90795GQHPUKH",5,10,3,"BSS-26031641001122",71,3,0,22,-1,0,36],["90795G59KWSH",5,10,3,"BSS-26031641000495",76,6,0,22,0,1,36],["90795EVU07I9",5,0,1,"BSS-26013041000258",122,6,0,56,0,1,36],["907958RIYLMP",5,7,4,"BSS-26022441000066",122,6,0,25,-1,2,36],["9079583SUI9T",5,12,3,"BSS-255141001036",77,6,0,22,0,1,36],["90794ZGF2ZNL",5,11,3,"BSS-26071541000212",121,6,0,22,0,1,36],["90794Y88AUBL",5,10,3,"BSS-26082151000076",79,6,0,22,0,1,36],["9076UZJSRFNL",5,0,1,"BSS-26032241000984",79,6,0,1,0,1,36],["9076UL0FJBI9",5,3,3,"BSS-254841001342",84,6,0,22,0,1,36],["9076UESNPLHD",5,11,3,"BSS-26051641020117",122,0,0,22,-1,0,36],["9076UDL3EJ9D",5,11,3,"BSS-26060541000534",98,3,0,22,0,1,36],["9074ZA2WA51D",5,9,0,"252101000156",111,7,1,6,0,1,36],["9070QUI73S3L",5,2,0,"253501001063",114,6,1,52,-1,2,36],["906ZNCN9WGE9",5,0,1,"BSS-26031641021310",69,6,0,30,0,1,36],["906WERUNWHKX",5,13,4,"BSS-260141001182",69,6,0,15,-1,2,36],["906UP70LH05D",5,0,2,"BSS-26032641000225",99,6,0,53,0,1,36],["906UP5UMLLVK",5,3,3,"BSS-254441000598",88,3,0,3,-1,2,36],["906UP42J7EGX",5,10,3,"BSS-26031241000799",118,6,0,22,0,1,36],["906UO3IGA51D",5,10,3,"BSS-26031241000800",71,6,0,22,0,1,36],["906RXB9AFGN5",5,7,4,"BSS-26031441000450",71,6,0,25,0,1,36],["906RW0S6FUV5",5,0,1,"BSS-26032641000140",122,6,0,56,0,1,36],["906RVNSIG8AP",5,11,3,"BSS-26060541000380",99,6,0,22,0,1,36],["906QMARH41Z5",5,7,4,"243200002346",0,7,1,25,0,1,36],["906O6G9Z10JK",5,11,3,"253001004489",0,7,1,22,0,1,36],["906LCCP3SKXT",5,3,1,"BSS-26070641001013",69,6,0,16,0,1,36],["906K2VA9IYGX",5,10,3,"BSS-255141001659",0,6,0,22,0,1,36],["906JKV9QQM0X",5,9,0,"243602000143",125,7,1,49,0,1,36],["906G6LG3CPOH",5,15,1,"244500001514",0,9,1,36,2,2,36],["906DGN2GA51D",5,7,4,"BSS-255241003556",118,6,0,25,0,1,36],["906CE8P1MZ29",5,0,0,"BSS-26063041022026",76,6,0,18,0,1,36],["906CDA796ZUO",5,7,4,"BSS-26031941000328",82,6,0,25,0,1,36],["90699JCGNM69",5,7,4,"245301000097",7,7,1,25,0,1,36],["90699IRDFNY9",5,7,4,"245301000086",7,4,1,25,0,1,36],["9068DF278LXD",5,3,3,"BSS-26063041025460",0,6,0,22,0,1,36],["90682H2CSY68",5,11,3,"BSS-254841000784",77,6,0,22,0,1,36],["9068035E14OX",5,7,4,"244500009709",0,7,1,25,0,1,36],["9067FHPFYQYP",5,7,4,"BSS-254841000701",19,6,0,25,0,1,36],["9065ZVNHI3NL",5,9,4,"BSS-26063041025418",13,4,0,39,-1,2,36],["9065YVGPYJGH",5,0,1,"BSS-26032241000581",122,6,0,1,0,1,36],["9065YMVU3DA9",5,10,3,"BSS-26020141022567",122,6,0,22,0,1,36],["9065YLNPVXFL",5,16,0,"BSS-254741000301",122,8,0,51,8,3,36],["905YCOQY4V0H",5,10,3,"BSS-255241020773",99,6,0,22,0,1,36],["905Y9JF3WEF5",5,7,4,"250901000005",7,4,1,25,0,1,36],["905XKX3VHL35",5,0,0,"243302000137",61,6,1,50,-1,2,36],["905VRKKMMYV5",5,3,1,"BSS-26063041020635",116,6,0,36,-1,2,36],["905TQJIAVLDT",5,2,2,"BSS-26061941000441",89,6,0,37,0,1,36],["905TQGHQSGE9",5,11,3,"BSS-26031641024081",97,6,0,22,0,1,36],["905ROZGIH729",5,0,2,"BSS-254741000458",30,6,0,53,0,1,36],["905RGZMQOE81",5,7,4,"BSS-254341000158",0,6,0,25,0,1,36],["905RDZZGS7B5",5,3,1,"BSS-26011441000180",0,3,0,16,-1,0,36],["905P8SWKMPS1",5,11,3,"BSS-26030241000394",0,6,0,22,0,1,36],["905OYXJV2HHD",5,10,3,"BSS-255141022429",122,6,0,22,0,1,36],["905OKW2UCFLT",5,11,3,"BSS-26060541000477",69,6,0,22,0,1,36],["905ODQZIZNK1",5,3,3,"BSS-26063041022802",121,6,0,22,0,1,36],["905ODMARCMIP",5,3,3,"BSS-26012341000173",9,6,0,22,0,1,36],["905JXRJMBBB5",5,11,3,"252901000404",0,7,1,22,0,1,36],["905IX6OSVG8X",5,10,3,"BSS-255241020898",122,6,0,22,0,1,36],["905EQ5M9AFWH",5,15,1,"251601000092",62,7,1,8,0,1,36],["905DXUGIA9DS",5,0,2,"244500001854",5,0,1,33,0,1,36],["9057YZIPCQ2P",5,10,3,"BSS-255141001273",99,6,0,22,0,1,36],["9057YWOE0G75",5,11,3,"BSS-254441000568",99,6,0,22,0,1,36],["904QIVP2LH4X",5,3,3,"BSS-26090741000282",77,6,0,22,-1,2,36],["9047DJ2RPPFL",5,3,3,"244702000174",10,7,1,3,0,1,36],["903YCQ8AP88X",5,3,3,"BSS-26013041000007",9,6,0,22,0,1,36],["903THTESWT8H",5,14,1,"BSS-26031641020944",79,6,0,14,0,1,35],["903THSSLTAM9",5,10,3,"BSS-255141020282",99,6,0,22,0,1,35],["903THMU4GCN5",5,3,1,"BSS-254741000351",13,6,0,36,0,1,35],["903THJ7SBW8X",5,3,3,"BSS-260141000551",77,6,0,22,0,1,35],["903THI19HB7L",5,16,0,"BSS-26020141020846",4,6,0,51,0,1,35],["903THB7UJ9C1",5,16,0,"BSS-254941000595",117,4,0,38,0,1,35],["903TH89KRYM9",5,10,3,"BSS-26020141023696",4,3,0,22,-1,0,35],["903ODPS42FPC",5,3,3,"BSS-26031441000565",69,6,0,22,0,1,35],["903O6EY0RVGH",5,0,1,"BSS-254641001242",30,6,0,56,0,1,35],["903JBZ44JN5T",5,7,4,"244500006708",0,7,1,25,0,1,35],["903JAP2MCE0X",5,7,4,"244500008736",0,7,1,25,0,1,35],["903J9AP921A9",5,7,4,"244500005703",0,7,1,25,0,1,35],["903J8H7LPMO1",5,7,4,"244500005845",0,7,1,25,0,1,35],["903J6N97B37L",5,7,4,"244500006579",0,7,1,25,0,1,35],["903GNBX6X7UP",5,9,4,"251800002242",0,7,1,39,7,4,35],["903F4VFVCKXT",5,3,3,"BSS-254941000475",72,6,0,22,0,1,35],["903F4Q6FJSW1",5,0,1,"BSS-26011941000143",71,6,0,30,0,1,35],["903F4N978ZCX",5,3,3,"BSS-26062241002239",77,6,0,22,0,1,35],["903EH8MKEUWX",5,10,3,"BSS-255241003061",71,3,0,22,-1,0,35],["903EF070M58H",5,3,3,"BSS-255241022614",79,3,0,22,-1,0,35],["903E9QEXU29T",5,3,3,"BSS-255241001873",122,3,0,22,0,1,35],["903CYG3HYYGX",5,11,3,"BSS-254641000326",0,6,0,22,0,1,35],["903CETYRB4SH",5,10,3,"BSS-255141020463",0,7,0,22,0,1,35],["903CCOUV5BEP",5,7,4,"BSS-26071741000197",69,6,0,25,0,1,35],["903BSQ1HGWZL",5,1,0,"244500003418",0,0,1,54,-1,0,35],["903AYXMQB85D",5,3,3,"BSS-254841001098",69,6,0,22,0,1,35],["9038PY2KGIYP",5,3,3,"BSS-26091541000520",69,6,0,22,0,1,35],["9035NERDP5A9",5,11,3,"BSS-26071441000219",69,6,0,22,0,1,35],["90354P6IBMDD",5,7,4,"BSS-255041001547",13,6,0,25,0,1,35],["90354K7YKWLD",5,0,1,"BSS-254641001182",122,4,0,56,-1,2,35],["902ZDNCQO9HD",5,3,1,"BSS-26022441000411",0,6,0,16,0,1,35],["902YXOSVDSE9",5,8,3,"BSS-26013041000623",72,6,0,22,0,1,35],["902YXAB168ZL",5,0,1,"BSS-255041002425",13,6,0,56,0,1,35],["902YX23E42KH",5,11,3,"BSS-254341000139",99,6,0,22,0,1,35],["902YWHWZPVR5",5,13,4,"BSS-26032441000733",122,6,0,45,0,1,35],["902U7H600HDT",5,8,3,"BSS-26012341000459",71,6,0,22,0,1,35],["902TYS5THAF5",5,11,3,"BSS-255141000237",69,6,0,22,0,1,35],["902RXSJG9I4G",5,8,3,"BSS-26013041000516",79,6,0,22,0,1,35],["902QBXMVUC5D",5,11,3,"BSS-26062341001133",121,6,0,22,0,1,35],["902Q68EK696P",5,0,1,"252901000409",0,9,1,1,2,2,35],["902PL53BC2RL",5,14,4,"BSS-26030741000200",122,6,0,19,-1,2,35],["902PETRUHLA9",5,7,4,"253001005250",60,4,1,25,0,1,35],["902ORQ9XS8OX",5,10,3,"BSS-255141001721",0,3,0,22,0,1,35],["902KM20FUTJ5",5,13,2,"BSS-26032441000008",69,8,0,55,8,3,35],["902KHPM756O1",5,3,1,"BSS-26020141021620",0,3,0,16,0,1,35],["902IYNJWQCXT",5,13,2,"BSS-254641022936",30,6,0,47,-1,2,35],["902IY5PI9MGX",5,9,0,"BSS-26063041024232",13,3,0,29,-1,2,35],["902IX8G40OHT",5,16,0,"BSS-26063041024872",79,0,0,38,-1,0,35],["902DXIRUIWOX",5,7,4,"252101000513",108,7,1,25,0,1,35],["902BHCU6718H",5,7,4,"BSS-26011641000444",71,6,0,25,-1,0,35],["902BH954LQ81",5,7,4,"BSS-26031641001031",71,6,0,25,-1,0,35],["902BH66PXFY9",5,7,4,"BSS-26013041000203",71,6,0,25,-1,0,35],["902BH4E025FK",5,7,4,"BSS-26011641000445",71,6,0,25,-1,0,35],["902ACWSMIKU9",5,0,1,"BSS-26031641020029",122,8,0,56,8,3,35],["902ACW7TA801",5,13,4,"BSS-26070941000459",121,6,0,45,0,1,35],["9029LVIHANSX",5,3,3,"251201000389",56,7,1,3,0,1,35],["9029HHRW4L4X",5,3,3,"BSS-26081041024498",69,6,0,22,0,1,35],["90284ST3DQTD",5,7,4,"252901000179",108,6,1,25,-1,0,35],["9026P4H592WX",5,7,4,"BSS-26063041022901",0,6,0,25,0,1,35],["9025LB963JLT",5,12,3,"BSS-255041001497",9,6,0,22,0,1,35],["9024EKNU54HT",5,0,1,"BSS-255341000684",9,6,0,12,0,1,35],["90210M9IYGW1",5,2,2,"BSS-26012341000356",69,0,0,46,-1,0,35],["9020NE3HRRB5",5,7,4,"251900001483",0,7,1,25,0,1,35],["901YH4GNGJY9",5,0,1,"242201000079",46,0,1,12,-1,2,35],["901VEMY6N9XD",5,7,4,"253001002177",55,6,1,25,0,1,35],["901NXUGDG2YP",5,3,3,"BSS-26091141002296",69,6,0,22,0,1,35],["901NVSYOKJK1",5,3,1,"BSS-26010741000074",85,3,0,36,0,1,35],["901NQ88LT14X",5,3,1,"BSS-26070641000829",69,6,0,16,-1,0,35],["901JILQ36IV5",5,7,4,"BSS-26061641020850",84,6,0,25,0,1,35],["901JIJ3TFNY9",5,3,1,"BSS-26030541000150",77,6,0,16,0,1,35],["901C95LSOEM9",5,3,3,"BSS-254641023833",30,6,0,3,0,1,35],["901B46ML4O3L",5,2,0,"BSS-26031641021997",19,5,0,26,-1,2,35],["901B42Z4Z11D",5,0,1,"BSS-254441000764",97,6,0,30,-1,0,35],["9013K96O7Q4H",5,3,3,"253001000516",125,3,1,3,0,1,35],["90127ESOEJ29",5,10,3,"BSS-255141020076",97,3,0,22,-1,0,35],["90127DICD5A9",5,3,1,"BSS-26020341000213",71,3,0,16,0,1,35],["900TJ8KNOJK1",5,13,4,"BSS-255241021647",9,6,0,44,-1,2,35],["900N7W6L4HS1",5,14,4,"BSS-26070641000573",121,6,0,19,0,1,35],["900MTLU7AZ9D",5,10,3,"BSS-255241020613",100,3,0,22,-1,2,35],["900MPYEBKPA9",5,10,3,"BSS-255141001721",0,0,0,22,-1,2,35],["900MAG2XOJ5T",5,3,1,"BSS-254441000281",0,0,0,16,-1,0,35],["900L9AO6QNLT",5,0,1,"241801000022",129,3,1,9,-1,2,35],["900JOJN0GYRL",5,3,1,"BSS-260141001506",69,3,0,16,-1,2,35],["900FNNWMN56P",5,10,3,"BSS-254441000767",122,6,0,22,0,1,35],["900FNHRF21OH",5,3,3,"BSS-26031441000062",71,6,0,22,0,1,35],["900CT1A0A875",5,11,3,"241901000301",24,7,1,22,-1,2,35],["9006BVLLEYO1",4,0,1,"BSS-26070641000631",85,6,0,1,0,1,34],["9006BT7PWMPT",4,13,2,"BSS-254641022514",79,6,0,47,0,1,34],["9003V6562O01",4,16,0,"252301000750",26,3,1,38,0,1,34],["9002FNB6Z3SX",4,3,1,"BSS-26072141000463",86,6,0,16,-1,0,34],["9001UD0AD79D",4,10,3,"BSS-254641024601",122,6,0,22,0,1,34],["8ZZZ34Z5LOG1",4,7,4,"251400007885",0,7,1,25,0,1,34],["8ZZX67AD6AKH",4,7,4,"252301000015",112,7,1,25,0,1,34],["8ZZX1DUNH7NL",4,7,4,"251700001458",15,4,1,25,0,1,34],["8ZZWGA09F1TT",4,7,4,"BSS-26030941000189",69,6,0,25,0,1,34],["8ZZW9PM0CRUP",4,3,3,"BSS-254641000279",71,6,0,22,0,1,34],["8ZZU0IU7K0SH",4,12,3,"BSS-255141020441",69,6,0,22,0,1,34],["8ZZTFIZM5FK1",4,3,3,"BSS-26062341001115",116,3,0,22,-1,0,34],["8ZZS8AFSE9KX",4,3,1,"BSS-255241021165",69,6,0,16,0,1,34],["8ZZMWW6ZFNK1",4,15,1,"252301000417",114,4,1,36,0,1,34],["8ZZMC0UWX88X",4,7,4,"BSS-26032241000572",76,3,0,25,-1,0,34],["8ZZM46QGURR5",4,10,3,"BSS-26031641000871",69,3,0,22,-1,0,34],["8ZZM43J1JOJL",4,3,3,"BSS-26091141002311",69,6,0,22,0,1,34],["8ZZM0S0JFVGH",4,2,0,"251301000271",40,6,1,23,-1,2,34],["8ZZ9Z7YMCWZL",4,7,4,"243902001283",112,7,1,25,0,1,34],["8ZZ6ZOB9MJ9D",4,7,4,"BSS-254641000366",82,6,0,25,0,1,34],["8ZZ6VME3NWN5",4,2,0,"BSS-254941001853",122,3,0,52,-1,2,34],["8ZZ6VEH2O741",4,8,3,"BSS-26013041000210",79,6,0,22,0,1,34],["8ZZ6VB16SAV5",4,3,3,"BSS-255241022476",122,6,0,22,0,1,34],["8ZZ6ME6EQNLT",4,8,3,"BSS-26063041022161",0,6,0,22,-1,2,34],["8ZZ5773ZFA4H",4,3,3,"BSS-26091541000574",69,6,0,22,0,1,34],["8ZYYSY8LLTZ5",4,3,3,"BSS-255141020749",4,6,0,22,0,1,34],["8ZYYSX0EZAWX",4,16,0,"BSS-26070941000395",121,5,0,38,-1,0,34],["8ZYWUTWQQGHT",4,14,4,"BSS-254641024887",97,6,0,19,0,1,34],["8ZYWTU4YKYYP",4,3,3,"BSS-26063041020196",71,6,0,22,0,1,34],["8ZYWTJ82JX1D",4,16,2,"BSS-26020141020692",122,0,0,27,-1,2,34],["8ZYVPOJ5Z0U9",4,7,4,"252101000268",0,7,1,25,0,1,34],["8ZYS5WLZEG3L",4,7,4,"BSS-254641000498",69,6,0,25,0,1,34],["8ZYR2MDLYJGH",4,7,4,"26052101000107",60,4,1,25,0,1,34],["8ZYP8W6WL43L",4,8,3,"BSS-26011841000114",79,6,0,22,0,1,34],["8ZYOZXOC4L4X",4,7,4,"BSS-26031641020016",71,6,0,25,0,1,34],["8ZYOZRQYQ0OX",4,2,0,"BSS-254941001381",79,6,0,23,0,1,34],["8ZYGAP94T0JL",4,7,4,"BSS-254641000787",30,6,0,25,0,1,34],["8ZYBZN7YUTQ9",4,8,3,"BSS-254441000295",122,6,0,22,0,1,34],["8ZY91I8IWK5D",4,7,0,"244500009321",64,7,1,25,0,1,34],["8ZY2BXSOO3K1",4,2,0,"BSS-26081541000002",116,6,0,52,0,1,34],["8ZY2BWBTQN0H",4,3,3,"BSS-255241020099",21,0,0,3,-1,2,34],["8ZY0X9UZS16P",4,3,3,"BSS-26071741000668",69,6,0,22,0,1,34],["8ZXZN11HGNI9",4,3,3,"252201000199",54,3,1,3,0,1,34],["8ZXXT31KIQRL",4,10,3,"252231000190",1,6,1,22,-1,2,34],["8ZXXDW4WFJEP",4,9,0,"242102000017",0,7,1,29,-1,2,34],["8ZXUFLELT5VL",4,15,1,"243402000156",125,0,1,7,-1,0,34],["8ZXQO6DTBBI9",4,16,0,"252101000460",103,7,1,38,0,1,34],["8ZXOFW1XGNI9",4,7,4,"PCVN0823090002",41,4,1,25,0,1,34],["8ZXJM9NQNO5D",4,8,3,"BSS-255241020683",71,6,0,22,0,1,34],["8ZXJM5XB4E81",4,0,2,"BSS-26020141022476",77,0,0,33,-1,2,34],["8ZXIJJ8BB9J5",4,10,3,"262131000030",125,7,1,22,0,1,34],["8ZXIJHK8R669",4,14,1,"252731002681",125,4,1,14,0,1,34],["8ZXCB54YJNK1",4,0,1,"BSS-254641000751",30,6,0,1,0,1,34],["8ZXA0EAEB475",4,13,4,"BSS-254641001365",0,9,0,44,2,0,34],["8ZX71O2TC9HD",4,2,0,"243902000737",103,6,1,26,-1,2,34],["8ZX3S7WSBVGH",4,0,1,"BSS-26062541000905",69,6,0,12,0,1,34],["8ZWRYUDERDOH",4,7,4,"243200001706",125,4,1,25,0,1,33],["8ZWN1Z75CJR5",4,7,4,"BSS-255141002080",71,6,0,25,0,1,33],["8ZWMHOZTEVI9",4,3,3,"BSS-26063041021858",13,6,0,22,0,1,33],["8ZWMHJT82QRL",4,8,3,"BSS-26063041025100",116,6,0,22,0,1,33],["8ZWMGJ545R0H",4,3,3,"BSS-26063041020268",38,6,0,22,0,1,33],["8ZWMGIJ9MJ9C",4,3,3,"BSS-26063041021600",76,6,0,22,0,1,33],["8ZWL5281181T",4,3,3,"BSS-26081041024481",69,6,0,22,0,1,33],["8ZWHPQJGW5J5",4,3,3,"BSS-254941000446",69,6,0,22,0,1,33],["8ZWHNV51IXOH",4,10,3,"BSS-26020141022177",76,3,0,22,-1,0,33],["8ZWESXL1NOCH",4,16,0,"BSS-255141002495",79,6,0,51,0,1,33],["8ZWD5UM7SMIP",4,9,4,"253001000634",22,4,1,39,0,1,33],["8ZW8YTWI6U4H",4,7,4,"BSS-26031641000258",70,6,0,25,0,1,33],["8ZW8OKJN76KH",4,10,3,"BSS-26063041020498",0,6,0,22,-1,2,33],["8ZW87G2KWUTD",4,16,2,"BSS-26061741000131",121,6,0,27,-1,2,33],["8ZW65MB955HD",4,10,3,"BSS-254641022701",122,6,0,22,0,1,33],["8ZW64X0M5REP",4,13,4,"BSS-254441000383",82,6,0,15,0,1,33],["8ZW5Y22G49A9",4,3,3,"BSS-26091541000578",30,3,0,22,-1,0,33],["8ZW35D1LTMGX",4,10,3,"BSS-26020141022464",69,3,0,22,0,1,33],["8ZW1Z1YVNR41",4,9,0,"252601000242",110,4,1,6,-1,2,33],["8ZW0872M4U81",4,7,4,"243902000512",112,4,1,25,0,1,33],["8ZW07R6HGW74",4,2,2,"BSS-26012341000327",69,0,0,46,-1,0,33],["8ZVZQOAI7EO1",4,7,4,"252501001338",14,4,1,25,0,1,33],["8ZVZELH00F0H",4,3,3,"BSS-26020341000240",69,6,0,22,0,1,33],["8ZVZEC5TMWOX",4,0,2,"BSS-254441000392",4,6,0,53,0,1,33],["8ZVZARUNWHKX",4,10,3,"BSS-26020141023253",122,6,0,22,0,1,33],["8ZVZAH9PGS8W",4,3,1,"BSS-26020141022964",79,3,0,16,0,1,33],["8ZVXEYRU4IDD",4,7,4,"251400005963",0,7,1,25,0,1,33],["8ZVX0PTLRLS0",4,3,3,"BSS-255241021755",79,6,0,22,0,1,33],["8ZVQXVLQL2WW",4,0,1,"BSS-254841000718",69,6,0,1,0,1,33],["8ZVOJXXZUY9T",4,3,1,"BSS-255241001608",71,3,0,16,0,1,33],["8ZVOJR9X1GQP",4,3,3,"BSS-260241000107",71,3,0,58,0,1,33],["8ZVOJQOHETXD",4,8,3,"BSS-255141001753",38,6,0,22,0,1,33],["8ZVN585POC1T",4,16,0,"BSS-255241021173",16,6,0,51,0,1,33],["8ZVK78HIG7I9",4,9,0,"BSS-254741000474",122,0,0,29,-1,2,33],["8ZVK73MI2BCX",4,13,4,"BSS-26071741000564",121,6,0,15,0,1,33],["8ZVK70LVEGW1",4,7,4,"BSS-26061741000111",81,6,0,25,0,1,33],["8ZVJ8R8JV8JL",4,9,0,"26082801000029",65,0,1,6,-1,2,33],["8ZVJ86QCVHTT",4,0,1,"251400003690",0,7,1,3,0,1,33],["8ZVBD9LP2TQ9",4,3,3,"BSS-26070641000183",121,6,0,22,0,1,33],["8ZVBD7Q9THQ9",4,3,3,"BSS-26081041024122",121,6,0,22,0,1,33],["8ZVBD6IALUKH",4,3,3,"BSS-254941001550",122,6,0,22,0,1,33],["8ZVBD59JUIGX",4,3,3,"BSS-254441000076",82,6,0,22,0,1,33],["8ZV9286G8K5D",4,16,0,"BSS-26063041022959",71,6,0,38,0,1,33],["8ZV6T7UVUC5D",4,13,4,"BSS-254341000184",122,6,0,15,-1,2,33],["8ZV6T6MP7T35",4,2,0,"BSS-26031641021767",122,6,0,26,0,1,33],["8ZV6RGKOY70H",4,11,3,"BSS-26051641020115",98,6,0,22,0,1,33],["8ZV5NVGJFLZ5",4,2,0,"253001005001",13,6,1,52,-1,2,33],["8ZV507HEP3I9",4,15,1,"243902000925",112,7,1,16,-1,2,33],["8ZV258AXPERL",4,3,3,"BSS-254641000528",77,6,0,22,0,1,33],["8ZV257PKKOAP",4,3,3,"BSS-254641000262",71,6,0,22,0,1,33],["8ZV256G2F9J5",4,0,1,"BSS-26031641021123",89,6,0,56,0,1,33],["8ZUWZAZHKDTS",4,0,1,"252301000369",26,9,1,30,2,2,33],["8ZUV3026WKXT",4,3,3,"BSS-26071441000136",69,6,0,22,0,1,33],["8ZUURNZK5CSH",4,7,4,"253001005208",44,7,1,25,0,1,33],["8ZUM9UD7E8ZL",4,7,4,"253501001168",108,7,1,25,0,1,33],["8ZUM1VKM31FL",4,7,4,"26072001000069",128,4,1,25,0,1,33],["8ZUIS5AM7NCX",4,9,0,"BSS-26051641020070",4,9,0,29,2,1,33],["8ZUINKSA1341",4,3,3,"BSS-26063041024413",84,6,0,22,0,1,33],["8ZUINJHSUADD",4,16,0,"BSS-260241000484",9,6,0,51,0,1,33],["8ZU8ZOQ3H5A9",4,11,3,"BSS-26060541000579",98,6,0,22,0,1,33],["8ZU5P0K89P8H",4,0,1,"BSS-26033041021180",122,6,0,1,0,1,33],["8ZU41A8VZTOG",4,13,4,"BSS-254741000016",0,9,0,44,2,0,33],["8ZTU4UAJXDZ5",4,7,4,"245301000005",109,7,1,25,0,1,33],["8ZTS5JUWLDKX",4,7,4,"243200001376",15,4,1,25,0,1,33],["8ZTRN9PV79Q9",4,11,3,"BSS-26060541000542",98,6,0,22,0,1,33],["8ZTRN110X2PS",4,9,0,"BSS-254941001829",19,6,0,6,-1,2,33],["8ZTQTGQKYFPD",4,7,4,"252631002305",125,4,1,25,0,1,33],["8ZTKWN4I7Z7L",4,7,4,"BSS-26011641000067",89,6,0,25,-1,0,33],["8ZTKWMHTN669",4,11,3,"BSS-26060541000143",92,6,0,22,0,1,33],["8ZTKWF8SR5DT",4,13,2,"BSS-26032241000144",79,6,0,55,0,1,33],["8ZTD4VKMSOAP",4,12,3,"BSS-26011541000373",71,6,0,22,0,1,33],["8ZT4NSNOYNLT",4,12,3,"BSS-26072141000781",119,6,0,22,0,1,32],["8ZT4NS15DN9D",4,1,2,"BSS-254641024449",4,6,0,41,0,1,32],["8ZT4NQV6L24H",4,3,1,"BSS-26020141020375",122,6,0,16,0,1,32],["8ZT4NNSVZNCX",4,12,3,"BSS-26033041020107",71,6,0,22,0,1,32],["8ZT4M1ML4EM9",4,0,1,"BSS-26063041023410",77,6,0,1,0,1,32],["8ZT4LZPFIF41",4,11,3,"BSS-255241022436",100,6,0,22,0,1,32],["8ZT357EMAJNL",4,12,3,"BSS-255141001613",0,6,0,22,0,1,32],["8ZT29DUL6C5D",4,12,3,"BSS-26013041000699",69,6,0,22,0,1,32],["8ZSZ9URMJAWX",4,16,0,"BSS-260141001476",79,6,0,38,0,1,32],["8ZSZ86I7ASXT",4,11,3,"BSS-255241022435",98,6,0,22,0,1,32],["8ZSZ5UP9CX6P",4,11,3,"BSS-26060541000798",127,6,0,22,0,1,32],["8ZSZ51HBMAYP",4,3,1,"BSS-254641022689",122,6,0,16,0,1,32],["8ZSZ4QMPZWG1",4,16,0,"BSS-26071741000305",79,6,0,38,0,1,32],["8ZSZ2DK2KJ5T",4,3,1,"BSS-26011641000533",117,6,0,16,0,1,32],["8ZSZ2CCFRKLD",4,7,4,"BSS-26031641024054",71,6,0,25,0,1,32],["8ZSSIAFSX88X",4,10,3,"BSS-26031641000494",13,6,0,22,0,1,32],["8ZSSI7IPP0JL",4,3,1,"BSS-26012341000186",76,6,0,16,0,1,32],["8ZSSI5OTDG5D",4,3,3,"BSS-255241001744",71,6,0,22,0,1,32],["8ZSQ6T51TAM9",4,3,3,"BSS-26072341025093",119,6,0,22,0,1,32],["8ZSOVDQEW9VL",4,11,3,"BSS-26031641024243",71,6,0,22,0,1,32],["8ZSN7PJ3J56P",4,11,3,"BSS-254841001320",30,6,0,22,-1,2,32],["8ZSMX31ZTDDT",4,2,0,"BSS-26030941000087",79,6,0,26,0,1,32],["8ZSLN4F33IM9",4,16,0,"BSS-255041000325",0,6,0,51,0,1,32],["8ZSLEB2OZQBL",4,7,4,"BSS-254641022745",30,6,0,25,0,1,32],["8ZSLDEKWJKSH",4,12,3,"BSS-26033041020695",82,6,0,22,0,1,32],["8ZSL4N22COAP",4,13,2,"253001004629",44,7,1,55,-1,2,32],["8ZSIVFECOZY9",4,13,4,"BSS-260141001182",69,6,0,15,-1,2,32],["8ZSI9982AYO1",4,16,2,"BSS-26020141022801",72,6,0,27,0,1,32],["8ZSE737D4S1T",4,14,1,"BSS-26063041021096",116,0,0,14,0,1,32],["8ZSE71CHUMTD",4,0,1,"BSS-254941000022",4,6,0,11,0,1,32],["8ZSE6AVVZUGX",4,3,3,"BSS-26090941000223",13,6,0,22,0,1,32],["8ZSE65URUVWG",4,3,1,"BSS-255241003060",82,3,0,16,-1,0,32],["8ZSDPZXIIEIO",4,9,0,"BSS-26063041022372",13,4,0,29,0,1,32],["8ZSDPY1BPDKW",4,0,1,"BSS-254941000485",78,6,0,1,0,1,32],["8ZSDPVD4464H",4,7,4,"BSS-254941001809",97,6,0,25,0,1,32],["8ZSDPS4KXIIP",4,14,1,"BSS-26062341000125",116,0,0,14,-1,0,32],["8ZSDPLF4622P",4,3,1,"BSS-26013041000688",76,6,0,16,0,1,32],["8ZSD7SCNSKXT",4,7,4,"244500005754",125,4,1,25,0,1,32],["8ZSBN465FGU9",4,0,1,"BSS-260141003071",0,6,0,56,0,1,32],["8ZSB9YXOVG8X",4,12,3,"BSS-255241000198",0,6,0,22,0,1,32],["8ZSAJ2PMTVR5",4,12,3,"BSS-255241021177",30,6,0,22,0,1,32],["8ZS9DHZF162P",4,3,3,"BSS-254441000138",122,6,0,22,0,1,32],["8ZS9DEU54XKX",4,12,3,"BSS-26063041020264",121,6,0,22,0,1,32],["8ZS9D9SYKVSX",4,3,3,"BSS-26090541000884",121,6,0,22,0,1,32],["8ZS9D985FC3L",4,12,3,"BSS-26063041020691",121,6,0,22,0,1,32],["8ZS9D4YX2RCX",4,3,1,"BSS-254841001150",122,6,0,16,0,1,32],["8ZS9D1RZBRPD",4,12,3,"BSS-26063041020935",121,6,0,22,0,1,32],["8ZS8L8RIORNL",4,9,0,"241901000060",0,6,1,4,0,1,32],["8ZS6Q4YUEW3L",4,7,4,"BSS-254641000630",122,6,0,25,0,1,32],["8ZS6Q3N9CIYP",4,3,3,"BSS-26031441000055",122,6,0,22,0,1,32],["8ZS6PZYA94AP",4,3,1,"BSS-26012341000681",122,6,0,16,0,1,32],["8ZS690V8F94X",4,2,0,"252501000237",56,6,1,52,0,1,32],["8ZS5GV0DKWSH",4,3,1,"BSS-255241021575",69,6,0,16,0,1,32],["8ZS5GSQDZPC1",4,7,4,"BSS-26080241000379",13,6,0,25,0,1,32],["8ZS5GS1HFC3L",4,11,3,"BSS-26030541000200",79,6,0,22,0,1,32],["8ZS4BPSHNYM9",4,0,1,"BSS-254641000384",99,6,0,1,0,1,32],["8ZS4BK6WXR7L",4,14,4,"BSS-26033041020957",122,6,0,19,0,1,32],["8ZS4BB42598H",4,0,1,"BSS-26062241001414",116,6,0,28,-1,0,32],["8ZS4AU69IFI9",4,7,4,"BSS-26080241001805",79,6,0,25,0,1,32],["8ZS31G8A0GZL",4,3,1,"BSS-26031441000250",118,6,0,16,0,1,32],["8ZS0X6KGYEWW",4,7,4,"243200001440",125,6,1,25,0,1,32],["8ZRZ4DW1MK1T",4,3,3,"BSS-255041001293",122,6,0,22,0,1,32],["8ZRZ44FGGYRL",4,13,2,"BSS-255241020119",122,6,0,55,-1,2,32],["8ZRYLM2FJ6RL",4,13,4,"243402000011",61,7,1,44,0,1,32],["8ZRYA37WOV7L",4,9,0,"244500007564",0,3,1,4,0,1,32],["8ZRWUOJ9XY4H",4,12,3,"BSS-26031641021224",71,6,0,22,0,1,32],["8ZRQG2S6H341",4,7,4,"253000005791",125,4,1,25,0,1,32],["8ZRPOU13OPVL",4,3,3,"BSS-255241020474",122,3,0,22,0,1,32],["8ZRPORCJOTTT",4,3,3,"BSS-26063041021168",121,6,0,22,0,1,32],["8ZRPOO5LV11D",4,11,3,"BSS-255241022346",122,6,0,22,0,1,32],["8ZRPOKCTCE81",4,3,1,"BSS-26012341000250",13,6,0,16,0,1,32],["8ZRPNCCU8CN5",4,7,4,"BSS-26012741000049",79,6,0,25,0,1,32],["8ZRLQZ8QXHC1",4,12,3,"BSS-255241000198",0,6,0,22,0,1,32],["8ZRLK7ZEWS1T",4,3,3,"BSS-254441000649",122,7,0,3,0,1,32],["8ZRLK54R30G1",4,10,3,"BSS-255141001995",99,3,0,22,-1,0,32],["8ZRLJXE3TYPT",4,3,3,"BSS-255141001745",122,6,0,22,0,1,32],["8ZRLJV6M2AKH",4,11,3,"BSS-26031641024081",122,6,0,22,0,1,32],["8ZRLJUGVLYBL",4,11,3,"BSS-26012341000627",122,7,0,22,0,1,32],["8ZRLJOHCVCAP",4,11,3,"BSS-26033041020988",79,6,0,22,0,1,32],["8ZRLJJYTZ6DD",4,13,4,"BSS-26061641020789",76,6,0,45,-1,2,32],["8ZRLIN15R2TD",4,12,3,"BSS-26011541000076",71,6,0,22,0,1,32],["8ZRLI6T0ZVUP",4,10,3,"BSS-26072941000091",79,3,0,22,-1,0,32],["8ZRKTOI2N4E9",4,2,0,"251400006137",0,7,1,52,0,1,32],["8ZRGTRG7HFK1",4,1,2,"242601000220",125,9,1,41,2,0,32],["8ZREFAO55RLT",4,3,3,"BSS-26091141001355",0,6,0,22,0,1,32],["8ZRDOVQS854X",4,0,2,"243200002891",0,7,1,53,0,1,32],["8ZRD227FG3CX",4,11,3,"BSS-26012341000562",71,6,0,22,0,1,32],["8ZRD1VRBVQPT",4,0,1,"BSS-26020141022501",82,6,0,5,0,1,32],["8ZRD1V3LRNCX",4,11,3,"BSS-26011541000042",71,6,0,22,0,1,32],["8ZRD1UE0B3SX",4,3,1,"BSS-254941000959",99,6,0,36,0,1,32],["8ZRD1T4S83K1",4,11,3,"BSS-26031641024455",122,6,0,22,0,1,32],["8ZRD1R7WIWAP",4,0,1,"BSS-254641022261",79,6,0,1,0,1,32],["8ZRCN098IWAP",4,16,0,"251900000956",0,6,1,38,-1,0,32],["8ZR6AMHGLB7L",4,9,0,"BSS-255041002235",30,9,0,29,2,1,32],["8ZR4M5B31REP",4,16,2,"BSS-26072141000815",77,6,0,27,0,1,32],["8ZR4M4Q4Z85D",4,3,3,"BSS-26063041022728",4,6,0,22,0,1,32],["8ZR208VUYSQP",4,7,4,"253001005136",44,4,1,25,0,1,32],["8ZQXP1TXD535",4,0,1,"BSS-254941002021",30,6,0,1,0,1,32],["8ZQWGQ8QW5XD",4,7,4,"250301000056",58,4,1,25,0,1,32],["8ZQSNUHBZWU9",4,11,3,"BSS-26033041020545",122,6,0,22,0,1,32],["8ZQM2M18HHQ9",4,3,3,"BSS-26063041023354",116,3,0,22,-1,0,32],["8ZQM2JMXZRPD",4,0,1,"BSS-254941000099",118,6,0,1,0,1,32],["8ZQILCS7NEGW",4,9,0,"252601000071",102,4,1,6,0,1,32],["8ZQ1MF923KE9",4,2,0,"BSS-254641025164",79,6,0,26,0,1,32],["8ZQ1L459J5KX",4,0,2,"BSS-255141001685",11,6,0,53,0,1,32],["8ZPXOHA1FBB5",4,7,4,"252501000851",68,4,1,25,0,1,32],["8ZPVFZ7DEM0X",4,14,4,"251901000101",112,7,1,2,0,1,32],["8ZPU3T42YKU9",4,12,3,"252731000701",41,7,1,22,0,1,32],["8ZPPN8LXLTZ5",4,9,0,"252731000990",1,4,1,6,0,1,32],["8ZPNK1EQRK01",4,8,3,"BSS-255041002238",122,6,0,22,0,1,32],["8ZPNJWY37U9T",4,10,3,"BSS-26031441000017",76,0,0,22,-1,0,32],["8ZPMYWA0L79D",4,8,3,"252301000225",114,4,1,22,0,1,31],["8ZPMM2HSUQ69",4,7,4,"252731001805",125,4,1,25,0,1,31],["8ZPMLMFHV08X",4,7,4,"252731002659",125,4,1,25,0,1,31],["8ZPMKW63PNUP",4,7,4,"251231000045",125,4,1,25,0,1,31],["8ZPGB7AJHHXD",4,13,2,"BSS-255341000183",82,6,0,47,-1,0,31],["8ZPGAE6P2W3L",4,11,3,"BSS-26060541000534",98,6,0,22,0,1,31],["8ZPFGESHN669",4,13,4,"BSS-255141021041",69,6,0,15,0,1,31],["8ZPELH011HJ5",4,10,3,"BSS-26031641021385",82,6,0,22,0,1,31],["8ZPELDWMNBI9",4,3,1,"BSS-26020141020483",122,8,0,16,8,3,31],["8ZPEL8XVC3K1",4,7,4,"BSS-254441000526",118,6,0,25,0,1,31],["8ZPEL89GBTVL",4,3,3,"BSS-26062341000574",119,6,0,22,0,1,31],["8ZPE1NGUPK3L",4,11,3,"BSS-26071641000113",69,6,0,22,0,1,31],["8ZPC8NE4ML1D",4,3,1,"BSS-26020141023103",9,6,0,16,0,1,31],["8ZPC7OORWV0H",4,7,4,"BSS-254641023677",97,5,0,25,0,1,31],["8ZPC7LNDUXVL",4,11,3,"BSS-26051641020614",98,6,0,22,0,1,31],["8ZPC7GMC7VNL",4,3,1,"BSS-255141001028",71,7,0,16,0,1,31],["8ZPC71SFI03L",4,7,4,"BSS-255141002318",13,6,0,25,0,1,31],["8ZPC6RIHYJGH",4,3,3,"BSS-26090941000976",116,3,0,22,-1,0,31],["8ZPBV0MAW4CH",4,1,2,"BSS-255041002543",19,3,0,41,0,1,31],["8ZPBUWZW45C1",4,3,1,"BSS-254441000637",19,9,0,36,2,2,31],["8ZPBUUJV9RSX",4,3,1,"BSS-255241020104",122,7,0,16,0,1,31],["8ZP3LQ1USYKH",4,7,4,"243602000005",61,4,1,25,0,1,31],["8ZP2JEIHLA81",4,13,4,"BSS-26063041023915",30,6,0,45,0,1,31],["8ZP1DGU4QPKX",4,3,1,"BSS-26013141000246",0,6,0,36,0,1,31],["8ZP15HTCUADD",4,14,1,"BSS-255241003101",19,0,0,14,-1,2,31],["8ZP15FQUVB41",4,10,3,"BSS-26020141022234",79,6,0,22,0,1,31],["8ZP15DSNN85D",4,13,2,"BSS-26063041020176",71,6,0,47,0,1,31],["8ZP15A89D4AP",4,0,1,"BSS-26020141023607",122,4,0,1,0,1,31],["8ZOVQOBTQADC",4,3,3,"BSS-26063041021041",69,6,0,22,0,1,31],["8ZOUXSF50CG1",4,8,3,"BSS-26063041023885",71,6,0,22,0,1,31],["8ZOUXJ81YUIP",4,3,3,"BSS-26063041025867",13,6,0,22,0,1,31],["8ZOUUBEIYG3L",4,7,0,"251400000377",0,4,1,25,0,1,31],["8ZOUNQCCADQ9",4,0,1,"BSS-26020141022715",0,6,0,11,0,1,31],["8ZOUD2WMEGAP",4,11,3,"BSS-254841001285",0,6,0,22,0,1,31],["8ZOSES3HFN5T",4,7,4,"BSS-26072341022609",69,6,0,25,0,1,31],["8ZOSD8XJ5UDD",4,2,0,"250700000122",0,7,1,26,0,1,31],["8ZOS43FSEVPD",4,3,1,"BSS-26062241002206",11,6,0,16,0,1,31],["8ZORXY9QKDMP",4,7,4,"BSS-26080241000207",121,6,0,25,0,1,31],["8ZORXUZOD5A9",4,3,3,"BSS-26082041000002",116,0,0,22,-1,0,31],["8ZORXUDERQBL",4,13,2,"BSS-26063041021143",121,6,0,47,0,1,31],["8ZORF11YV4SH",4,8,3,"BSS-26031641020351",79,6,0,22,0,1,31],["8ZOREZSLSBUP",4,16,0,"BSS-26051641020733",79,3,0,38,0,1,31],["8ZORDHBRHS75",4,7,4,"BSS-26020141022400",122,6,0,25,0,1,31],["8ZORDG1MSH6P",4,11,3,"BSS-254841000784",122,6,0,22,0,1,31],["8ZOP7TPUG8AP",4,11,3,"250700000526",37,3,1,22,0,1,31],["8ZONQ5NBVNK1",4,1,0,"244500001498",0,7,1,48,0,1,31],["8ZON728MBGU9",4,11,3,"BSS-255341000160",0,6,0,22,0,1,31],["8ZOLRZCKT7NL",4,7,4,"252331001615",125,4,1,25,0,1,31],["8ZOL0SC9YZ9D",4,11,3,"BSS-255241021216",69,6,0,22,0,1,31],["8ZOK0E727K75",4,13,4,"BSS-255041001462",122,6,0,32,0,1,31],["8ZOK07G2L5A9",4,14,1,"BSS-26061641020150",122,6,0,31,-1,2,31],["8ZOK04JTBPQ9",4,0,0,"BSS-255141002603",19,6,0,18,0,1,31],["8ZOJCXG9E329",4,3,1,"BSS-26031041000502",122,6,0,16,0,1,31],["8ZOJCVZ6YXHD",4,16,2,"BSS-26063041023497",79,6,0,27,0,1,31],["8ZOJCV3MTXC1",4,0,0,"BSS-254941002016",79,6,0,18,0,1,31],["8ZOJCHIQPCZL",4,13,2,"BSS-254641024376",79,6,0,47,0,1,31],["8ZOI2HMBWWLD",4,7,4,"BSS-260141000808",74,6,0,25,0,1,31],["8ZOH18IBW0ZL",4,11,3,"BSS-26062541001010",72,6,0,22,0,1,31],["8ZOGG8M01Z41",4,12,3,"BSS-254741001289",69,6,0,22,0,1,31],["8ZOFZ5RCBDA9",4,7,4,"253001005208",0,4,1,25,0,1,31],["8ZOE0TQKP7UP",4,12,3,"BSS-254641023930",0,6,0,22,0,1,31],["8ZODIIP7MEWX",4,10,3,"BSS-255241003129",0,6,0,22,0,1,31],["8ZOCTD5A7NCX",4,10,3,"BSS-26020141022464",100,7,0,22,0,1,31],["8ZOBMCJQED4X",4,7,4,"BSS-254841000911",118,8,0,25,8,3,31],["8ZOBMBXOAN7L",4,0,1,"BSS-26020141022531",76,6,0,1,0,1,31],["8ZOBM758DSZL",4,10,3,"BSS-26082151000343",121,6,0,22,0,1,31],["8ZOBLZE65D6P",4,8,3,"BSS-26011641000590",122,6,0,22,0,1,31],["8ZOBLWZGO935",4,10,3,"BSS-26082151000067",79,6,0,22,0,1,31],["8ZOBLV5WWZK1",4,10,3,"BSS-26031641021635",71,6,0,22,0,1,31],["8ZOBLRZ1I9Z5",4,13,4,"BSS-26071341000403",121,6,0,45,0,1,31],["8ZO8R9OFDVK1",4,11,3,"244500007422",0,7,1,22,0,1,31],["8ZO877B4WNPD",4,10,3,"BSS-26020141022212",69,6,0,22,0,1,31],["8ZO6LBK9ANSX",4,3,1,"BSS-26020141023408",13,4,0,16,0,1,31],["8ZO6LABQ10QP",4,7,4,"BSS-26031641022197",72,6,0,25,0,1,31],["8ZO6L7S8BPXD",4,10,3,"BSS-26020141022251",122,6,0,22,0,1,31],["8ZO6L5VA1T6P",4,2,0,"BSS-26072341021879",121,6,0,52,-1,2,31],["8ZO6L3D67O5D",4,9,0,"BSS-254641001038",122,0,0,29,-1,2,31],["8ZO6HEMOJ85D",4,10,3,"BSS-26020141020960",122,6,0,22,0,1,31],["8ZO6HB1SRTVL",4,1,0,"BSS-254641023429",19,0,0,35,-1,2,31],["8ZO3RSNJT8N5",4,11,3,"BSS-26091141001401",0,6,0,22,0,1,31],["8ZO3RNYAOX6P",4,14,1,"BSS-254641022842",0,0,0,14,-1,0,31],["8ZO2MJZ2VSHT",4,3,3,"BSS-254441000448",99,3,0,3,0,1,31],["8ZNXDNUQM41T",4,16,0,"BSS-26031641021937",97,7,0,51,-1,2,31],["8ZNWHO3HKK5D",4,10,3,"BSS-254641000711",0,6,0,22,0,1,31],["8ZNVR3JSD1C1",4,3,3,"BSS-255041002013",79,6,0,22,0,1,31],["8ZNTEJGZ02KH",4,9,0,"252601000071",104,4,1,6,-1,2,31],["8ZNT7SCZ6QRL",4,0,1,"BSS-254641024322",79,6,0,12,0,1,31],["8ZNPFWD513B5",4,7,4,"251800002482",0,7,1,25,0,1,31],["8ZNKTM47R9J5",4,3,1,"BSS-26063041025009",0,6,0,36,0,1,31],["8ZNK3W735G5D",4,7,4,"251400007764",0,7,1,25,0,1,31],["8ZNK2E8ROLXD",4,7,4,"251700000475",0,7,1,25,0,1,31],["8ZN9CXY2GPOH",4,0,1,"BSS-254641000411",30,6,0,11,0,1,31],["8ZN7MBMHB9XD",4,3,3,"BSS-255241022555",30,6,0,22,0,1,31],["8ZN48YBIREGX",4,3,3,"BSS-260141000239",122,4,0,22,0,1,31],["8ZMNH50QQT4X",4,11,3,"252731003582",125,4,1,22,0,1,31],["8ZMJXGD2BGU9",4,0,1,"BSS-254641001117",97,3,0,56,0,1,31],["8ZMJX41GXFCX",4,0,1,"BSS-254841000672",97,6,0,28,0,1,31],["8ZMAG4ZJEKU9",4,10,3,"BSS-254741000080",0,6,0,22,0,1,31],["8ZM6R2BVG9OH",4,8,3,"BSS-26020141021958",84,6,0,22,0,1,31],["8ZM6R1PBV9C1",4,11,3,"BSS-26051641020456",98,6,0,22,0,1,31],["8ZM33QBIEEPT",4,11,3,"BSS-255141000437",122,6,0,22,0,1,31],["8ZM2IAOY05XD",4,7,4,"BSS-254641001338",69,6,0,25,0,1,30],["8ZM1QBBUQJNL",4,3,3,"BSS-255141021643",0,6,0,22,0,1,30],["8ZM08N566FWH",4,11,3,"BSS-255241003343",77,6,0,22,0,1,30],["8ZM08HP2Q7SX",4,8,3,"BSS-254641000540",122,6,0,22,0,1,30],["8ZLZE3W5DKW1",4,16,0,"252301000188",112,6,1,51,-1,2,30],["8ZLV6MWUKQ9T",4,7,4,"BSS-26030241000296",122,6,0,25,0,1,30],["8ZLV6FCV7K01",4,3,1,"BSS-254841000150",122,0,0,16,-1,0,30],["8ZLV64IEKY69",4,7,4,"BSS-26081041020078",116,6,0,25,0,1,30],["8ZLV5ZK9TMGX",4,3,3,"BSS-26011541000333",122,6,0,22,0,1,30],["8ZLV5YC5M6M9",4,10,3,"BSS-254441000648",122,6,0,22,0,1,30],["8ZLV5XQ3FNK1",4,10,3,"BSS-26031041000575",99,6,0,22,-1,0,30],["8ZLPTH4CLVR5",4,0,1,"BSS-26020141020525",79,7,0,12,0,1,30],["8ZLPSZQGJSOX",4,7,4,"BSS-26031641020578",79,6,0,25,0,1,30],["8ZLPBR7L416P",4,8,3,"BSS-26063041027218",69,6,0,22,0,1,30],["8ZLOOQN6P3I9",4,13,4,"244702000240",103,6,1,44,0,1,30],["8ZLNDR1WK2YP",4,2,0,"242102000002",46,7,1,52,-1,2,30],["8ZLJXDPNOIRL",4,2,0,"BSS-26063041025914",121,6,0,26,-1,2,30],["8ZLJX4QTSXZ5",4,1,0,"BSS-26030541000267",76,3,0,54,0,1,30],["8ZLJX41KR30H",4,7,4,"BSS-26031641020622",122,6,0,25,0,1,30],["8ZLITN86IUBL",4,3,3,"243902000889",61,4,1,3,0,1,30],["8ZLI6QJYTY4H",4,7,4,"243902001222",14,4,1,25,0,1,30],["8ZLGZ6BZNMDD",4,3,1,"BSS-254641024670",100,3,0,16,-1,0,30],["8ZLGY02G07WH",4,0,0,"BSS-254841001041",4,6,0,18,-1,2,30],["8ZLGXE40PQ0X",4,10,3,"BSS-26031641001134",99,6,0,22,0,1,30],["8ZLGEUPTD5VL",4,0,1,"BSS-26063041024516",116,6,0,1,0,1,30],["8ZLG5KRRH62P",4,11,3,"BSS-26031641024234",76,6,0,22,0,1,30],["8ZLG5JJS9IWX",4,14,1,"BSS-26020141023487",19,6,0,14,-1,2,30],["8ZLG5ENBIKN5",4,9,0,"BSS-26070641000063",121,4,0,29,0,1,30],["8ZLG5DGDREO1",4,0,1,"BSS-26020141023062",70,0,0,11,-1,0,30],["8ZLG5357CKXT",4,9,0,"BSS-26070641000094",121,4,0,29,0,1,30],["8ZLEBI1CJKSH",4,8,3,"BSS-255341000540",0,6,0,22,0,1,30],["8ZL92D7YF75T",4,3,1,"BSS-26031041000226",99,3,0,16,-1,0,30],["8ZL91Y0IOB29",4,1,0,"BSS-254641022667",122,4,0,48,0,1,30],["8ZL8HUSI0V7L",4,11,3,"BSS-26051641020647",69,6,0,22,0,1,30],["8ZL839LG31TT",4,7,4,"250301000051",61,4,1,25,0,1,30],["8ZL7H6OSR8JL",4,11,3,"251400000029",125,4,1,22,0,1,30],["8ZL67G7B9M9T",4,7,4,"252731002665",125,4,1,25,0,1,30],["8ZL3A0RNUJ9D",4,7,4,"242601000209",103,4,1,25,0,1,30],["8ZKYJKA1XNUP",4,2,0,"BSS-26031641020431",122,6,0,26,-1,2,30],["8ZKYJB9U1B0H",4,7,4,"BSS-254641000178",84,6,0,25,-1,0,30],["8ZKYJ9WL46PT",4,3,1,"BSS-254441000272",77,6,0,16,0,1,30],["8ZKXKKEJ3Z7L",4,13,4,"BSS-255141021426",69,6,0,15,-1,2,30],["8ZKXJA6FOD8H",4,10,3,"BSS-255141022115",0,6,0,22,0,1,30],["8ZKXIT9VZPQ9",4,10,3,"BSS-255141022115",0,6,0,22,0,1,30],["8ZKWQX1ZYTC1",4,13,4,"BSS-26071741001531",121,6,0,45,-1,2,30],["8ZKROJQM39C1",4,16,0,"252201000225",108,8,1,51,8,3,30],["8ZKQM41WDBLT",4,13,4,"BSS-254641025971",122,6,0,45,-1,2,30],["8ZKQ9AQC1AM9",4,16,0,"BSS-26031641021117",122,6,0,51,-1,2,30],["8ZKQ8ZYZS4CH",4,14,4,"BSS-26091541000196",81,6,0,19,0,1,30],["8ZKQ50YCZPJ5",4,11,3,"BSS-26061641020297",100,6,0,22,0,1,30],["8ZKQ0A65WUM9",4,11,3,"BSS-26031641021258",0,6,0,22,0,1,30],["8ZKPG8QDQ801",4,14,4,"252101000105",112,7,1,19,0,4,30],["8ZKNB97BY41T",4,7,4,"242601000039",125,7,1,25,0,1,30],["8ZKLTN3UHLA9",4,7,4,"251201000020",14,4,1,25,0,1,30],["8ZKLTMHPVZ0H",4,7,4,"251201000066",14,4,1,25,0,1,30],["8ZKKCMVXXQ81",4,11,3,"BSS-260141000245",0,6,0,22,0,1,30],["8ZKITEJ12WW1",4,2,2,"BSS-26012341000037",69,0,0,46,-1,0,30],["8ZKHB1P38TTT",4,3,1,"BSS-254841000239",13,6,0,16,0,1,30],["8ZKHAZTNZHTT",4,3,1,"BSS-255241022373",122,3,0,16,-1,2,30],["8ZKER3XDM48X",4,7,4,"253001001781",68,7,1,25,0,1,30],["8ZKCKD4Z29KX",4,11,3,"BSS-26031641024011",122,6,0,22,0,1,30],["8ZKCGK38JDOH",4,11,3,"BSS-26051641020083",98,6,0,22,0,1,30],["8ZKCGC94L0XT",4,11,3,"BSS-26051641020206",99,6,0,22,0,1,30],["8ZKA4WTB94W0",4,7,4,"241701000045",14,4,1,25,0,1,30],["8ZK8OEO26B5T",4,10,3,"BSS-254641000711",0,6,0,22,0,1,30],["8ZK79BU65PTT",4,16,0,"BSS-255041000582",69,6,0,51,0,1,30],["8ZK5HF9G701T",4,7,4,"251400008181",125,7,1,25,0,1,30],["8ZK3HOQVGZR5",4,7,4,"BSS-26031941000429",69,8,0,25,8,3,30],["8ZJW0IZYNZ7K",4,7,4,"252101000091",112,6,1,25,-1,0,30],["8ZJRZY7FQZ9D",4,9,0,"251601000121",53,4,1,6,-1,2,30],["8ZJOZ3OOJ3EO",4,2,0,"242201000033",46,6,1,23,-1,2,30],["8ZJFBB9LNAWX",4,11,3,"BSS-26051641020234",99,6,0,22,0,1,30],["8ZJE89IZRY0X",4,7,4,"BSS-26072341022415",121,6,0,25,0,1,30],["8ZJDDY0H5IWX",4,3,3,"BSS-255141022369",30,3,0,22,-1,0,30],["8ZIZGGQ3YCQP",4,10,3,"BSS-254641025765",97,6,0,22,0,1,30],["8ZIZ1BR2VM69",4,11,3,"BSS-255041001288",99,6,0,22,0,1,30],["8ZIYPFNSU5MP",4,0,1,"252901001489",44,6,1,12,0,1,30],["8ZIYJX3REG3L",4,10,3,"BSS-254741000080",0,6,0,22,0,1,30],["8ZIW9CU2YG3L",4,11,3,"BSS-26060541000321",98,6,0,22,0,1,30],["8ZIVVV5IOZK1",4,0,1,"252901001524",51,6,1,1,-1,2,30],["8ZITW1Y1ESCH",4,14,4,"BSS-255341000193",99,6,0,19,0,1,30],["8ZISSETYBGU9",4,7,4,"252331001884",125,4,1,25,0,1,30],["8ZILWMVX00LD",4,7,4,"BSS-26072341021848",96,6,0,25,0,1,30],["8ZILWM9AZX1D",4,2,0,"BSS-26012341000718",13,6,0,26,-1,2,30],["8ZILWIO7O0LD",4,11,3,"BSS-26060541000827",98,6,0,22,0,1,30],["8ZILWI1Y2LMP",4,11,3,"BSS-26060541000579",99,6,0,22,0,1,30],["8ZILW8WLGKCH",4,11,3,"BSS-255141000437",82,6,0,22,0,1,30],["8ZILVXZ318G1",4,3,3,"BSS-26022441000122",71,6,0,3,0,1,30],["8ZILVW3DSB29",4,10,3,"BSS-254641025636",86,6,0,22,0,1,30],["8ZILVT92G16P",4,7,4,"BSS-26061641020868",98,6,0,25,0,1,30],["8ZILR5OFL91D",4,2,0,"BSS-260141001527",69,6,0,26,-1,2,30],["8ZIFGNEEW0E9",4,11,3,"BSS-26051641020682",69,3,0,22,0,1,29],["8ZIF4GVV6IV4",4,11,3,"BSS-255141001823",71,6,0,22,0,1,29],["8ZIF4G8MJPXC",4,7,4,"BSS-260141001367",99,6,0,25,0,1,29],["8ZI9L0POHR7L",4,2,0,"242302000032",103,4,1,23,-1,2,29],["8ZI8WIKEWO3L",4,11,3,"BSS-26031641021068",82,6,0,22,0,1,29],["8ZI8W9W4LNUP",4,7,4,"BSS-26031441000063",98,6,0,25,0,1,29],["8ZI7FPKFAGAP",4,3,1,"BSS-260141001666",69,6,0,16,0,1,29],["8ZI6NSN5APDT",4,9,0,"BSS-26042041020149",91,0,0,29,-1,2,29],["8ZI6NLTXRJEP",4,1,0,"BSS-26032441000494",97,6,0,54,0,1,29],["8ZI6NHMFX8G1",4,1,0,"BSS-26031441000510",122,8,0,54,8,3,29],["8ZI6NA7IRU9T",4,1,0,"BSS-26030741000187",76,5,0,54,-1,0,29],["8ZI6N555RIM9",4,13,2,"BSS-26063041020163",13,6,0,47,0,1,29],["8ZI6MYA7SW01",4,2,0,"BSS-254941001452",122,6,0,23,-1,2,29],["8ZI6MQD6VZLT",4,1,2,"BSS-26020141020283",20,9,0,41,2,0,29],["8ZI6JTW0S075",4,0,1,"BSS-26020141023029",122,6,0,1,0,1,29],["8ZI4D4RYP14X",4,10,3,"BSS-254941000964",69,6,0,22,0,1,29],["8ZI09YMIECCH",4,3,1,"BSS-26011641000642",69,6,0,16,0,1,29],["8ZHYVNDVCMIP",4,9,0,"243902001139",112,4,1,6,0,1,29],["8ZHYGCGI562P",4,12,3,"BSS-26063041026660",69,6,0,22,0,1,29],["8ZHY78YCBTVL",4,0,1,"BSS-26063041022853",0,0,0,11,-1,0,29],["8ZHXNPL7M8LD",4,3,3,"BSS-254641025192",9,6,0,22,0,1,29],["8ZHU2CBCJVUP",4,7,4,"253601000694",0,7,1,25,0,1,29],["8ZHTXJG0Y5FL",4,10,3,"BSS-26020141022982",13,6,0,22,0,1,29],["8ZHTXGVKA9S1",4,14,1,"BSS-26013041000692",76,9,0,14,2,2,29],["8ZHTXECYW16P",4,7,4,"BSS-26081141000704",116,0,0,25,-1,0,29],["8ZHTXD4S9I4H",4,11,3,"BSS-26060541000253",98,6,0,22,0,1,29],["8ZHTXAKSXAM9",4,11,3,"BSS-26061641020251",98,6,0,22,0,1,29],["8ZHRWRDS3C3L",4,11,3,"BSS-254741001249",0,6,0,22,0,1,29],["8ZHQG2XFEGW1",4,7,4,"BSS-26072341022212",121,6,0,25,0,1,29],["8ZHQG2BN7J7K",4,3,3,"BSS-260241000439",99,6,0,3,0,1,29],["8ZHQDO2QZZEP",4,15,1,"252301000714",0,9,1,16,2,2,29],["8ZHPIFSXNP4X",4,15,1,"251901000066",112,4,1,17,0,1,29],["8ZHPD7KF7475",4,7,4,"26072001000151",60,7,1,25,0,1,29],["8ZHO8EZI7K75",4,7,4,"BSS-26072341022070",117,6,0,25,0,1,29],["8ZHO8DKGD2WX",4,1,0,"BSS-26031641024126",79,6,0,54,0,1,29],["8ZHO89WB5N9D",4,7,4,"BSS-26072341023706",121,6,0,25,0,1,29],["8ZHO7Q53N85D",4,10,3,"BSS-26032141000138",76,0,0,22,-1,0,29],["8ZHK3R12Q7SX",4,3,3,"BSS-254941000041",122,6,0,22,0,1,29],["8ZHK3PHSH4AP",4,7,4,"BSS-26071441000170",116,6,0,25,0,1,29],["8ZHK3MX1QU4H",4,11,3,"BSS-26060541001203",99,6,0,22,0,1,29],["8ZHK3LOSJLKX",4,12,3,"BSS-255041000030",97,4,0,22,0,1,29],["8ZHDWYAW0HDT",4,9,0,"243302000021",103,4,1,49,0,1,29],["8ZHDWRN39EDD",4,0,2,"BSS-254941000461",122,6,0,53,0,1,29],["8ZHDWR09OSN5",4,12,3,"BSS-255141002525",77,6,0,22,0,1,29],["8ZHDVKRMI2O1",4,7,4,"BSS-254341000194",99,6,0,25,-1,0,29],["8ZHDVCD4AR5T",4,3,3,"BSS-254641025725",76,6,0,58,0,1,29],["8ZHCO9GLXON5",4,13,2,"BSS-254841000022",13,0,0,43,-1,0,29],["8ZHC9CVJ5VY9",4,8,3,"BSS-255141001123",0,6,0,22,0,1,29],["8ZHC3GYAPJB5",4,10,3,"BSS-26063041020498",0,3,0,22,0,1,29],["8ZHA35DTSM4H",4,2,2,"244500007745",0,7,1,46,0,1,29],["8ZH9NVKJVOCH",4,11,3,"BSS-26031641020391",69,6,0,22,0,1,29],["8ZH9NG7UCHZ5",4,11,3,"BSS-26013041000109",77,6,0,22,0,1,29],["8ZH9MWQJRY0X",4,7,4,"BSS-254741000123",79,6,0,25,-1,0,29],["8ZH9MR15PBLT",4,3,3,"BSS-254841001187",79,6,0,22,0,1,29],["8ZH9MQ67VSAP",4,0,1,"BSS-254641000766",97,9,0,30,2,2,29],["8ZH9H4048EM9",4,11,3,"BSS-26060541000864",99,6,0,22,0,1,29],["8ZH9GZL4P2BL",4,7,4,"BSS-26080241001869",13,6,0,25,0,1,29],["8ZH9GX21WCG1",4,11,3,"BSS-255241022455",9,6,0,22,0,1,29],["8ZH6W1VGQPKX",4,7,4,"BSS-26011441000222",0,6,0,25,0,1,29],["8ZH58ANQD1Q9",4,3,3,"BSS-26011941000115",69,6,0,22,0,1,29],["8ZH0J8Y7277L",4,11,3,"251400001229",1,6,1,22,-1,0,29],["8ZGZN5ZG7NR5",4,15,1,"253601000779",33,9,1,36,2,0,29],["8ZGZCS83356P",4,3,1,"BSS-26070841000960",121,6,0,36,0,1,29],["8ZGY27DLJ01T",4,7,4,"BSS-26032241000829",0,6,0,25,0,1,29],["8ZGY19JBGZR5",4,7,4,"BSS-26012741000163",0,6,0,25,0,1,29],["8ZGXYW4BJOXT",4,7,4,"BSS-26032241000631",0,6,0,25,0,1,29],["8ZGQXHGTXZPD",4,0,0,"BSS-254941002015",30,6,0,18,0,1,29],["8ZGQAGOG9X4X",4,0,0,"BSS-254941001488",86,6,0,18,0,1,29],["8ZGQA9UW99FL",4,3,3,"BSS-26071641000423",116,0,0,22,0,1,29],["8ZGQA92GC2KH",4,0,2,"BSS-26070941000652",75,6,0,53,-1,2,29],["8ZGOI410C3CX",4,2,0,"BSS-254641000517",122,6,0,26,0,1,29],["8ZGHC5GJOKCH",4,5,0,"251800001447",0,6,1,0,0,1,29],["8ZG6BGZVTYPT",4,0,1,"BSS-255241000379",76,6,0,9,0,1,29],["8ZG6BCOFNG1T",4,0,2,"BSS-26070941000648",75,6,0,53,-1,2,29],["8ZG3JYA6P7GH",4,7,4,"BSS-26033041020889",71,6,0,25,0,1,29],["8ZG3JVV9T7GH",4,7,4,"BSS-254441000550",9,6,0,25,0,1,29],["8ZFWU6VG5WJL",4,7,4,"252901000142",108,6,1,25,-1,0,29],["8ZFUK1ORKHDT",4,3,1,"BSS-26011641000034",21,6,0,16,0,1,29],["8ZFUJZAM5D6P",4,7,4,"BSS-26020141021010",20,6,0,25,-1,0,29],["8ZFSFNL50AV5",4,7,4,"251201000016",37,4,1,25,0,1,29],["8ZFK1SAG25FL",4,7,4,"BSS-26033041021122",71,6,0,25,0,1,29],["8ZFHRJZ41KW1",4,7,4,"251201000248",34,4,1,25,0,1,29],["8ZFHKMBMDON5",4,7,4,"251201000140",125,4,1,25,0,1,29],["8ZFHF4Z591C1",4,7,4,"BSS-26011641000346",69,6,0,25,0,1,29],["8ZFFDX1Y3QPT",4,7,4,"252631001606",125,7,1,25,0,1,29],["8ZFCHIFYAPZ5",4,3,3,"252631000179",125,0,1,22,-1,0,29],["8ZFCHED3UFB5",4,3,3,"252631000461",125,0,1,22,-1,0,29],["8ZFCHD6B08W1",4,3,3,"252731000021",125,0,1,22,-1,0,29],["8ZEZUYXLE329",4,7,4,"BSS-26031241000606",9,6,0,25,0,1,29],["8ZEZUU2IFHFL",4,9,0,"BSS-254641000924",122,0,0,29,-1,2,29],["8ZEYB74AI7EP",4,7,4,"BSS-26031641020172",71,6,0,25,0,1,29],["8ZEYB1PG05J5",4,7,4,"BSS-254441000530",79,6,0,25,0,1,29],["8ZEY4LTS94OX",4,7,4,"252201000311",0,7,1,25,0,1,29],["8ZEQTPPFXCE9",4,16,2,"BSS-254841001306",122,6,0,27,0,1,28],["8ZEPKZT2TGQP",4,16,2,"BSS-26061241000167",121,6,0,27,0,1,28],["8ZEPDFZBLQF5",4,1,2,"BSS-255141001447",13,6,0,41,0,1,28],["8ZEPD2RJFZEP",4,7,4,"BSS-26011541000080",71,6,0,25,0,1,28],["8ZELSSTFR0U9",4,7,4,"BSS-26031641020590",13,6,0,25,0,1,28],["8ZELSQ6C46WW",4,16,2,"BSS-26061241000449",121,6,0,27,0,1,28],["8ZEJHV10LB7L",4,3,3,"BSS-26090741000165",116,3,0,22,-1,0,28],["8ZEHWD5KITXD",4,7,4,"BSS-26022441000431",69,6,0,25,-1,0,28],["8ZEGML5P8SN5",4,10,3,"BSS-255141001659",71,6,0,22,0,1,28],["8ZEG24855LA9",4,16,0,"BSS-254441000516",97,6,0,51,-1,2,28],["8ZEG1PV5LBSX",4,16,2,"BSS-26072341020196",123,6,0,27,0,1,28],["8ZEFP6L1ZJ0H",4,7,4,"BSS-26011441000147",0,6,0,25,0,1,28],["8ZEEYHKMW0E9",4,13,4,"BSS-254341000073",122,5,0,15,-1,2,28],["8ZEEYGZ4RH8H",4,7,4,"BSS-260141001119",122,6,0,25,0,1,28],["8ZEEYBBEGSU9",4,7,4,"BSS-260141000962",122,6,0,25,0,1,28],["8ZEE2DLYF8QP",4,0,1,"252901001538",44,6,1,1,0,1,28],["8ZEE1BUDRMKH",4,10,3,"BSS-26031641021665",69,6,0,22,0,1,28],["8ZEB2DDPDJB5",4,15,1,"BSS-26020341000062",69,6,0,17,0,1,28],["8ZEAZ9IQ2J9D",4,3,1,"BSS-26012741000141",97,0,0,16,-1,0,28],["8ZE9OFENHQM9",4,2,0,"BSS-254941001587",76,6,0,26,-1,2,28],["8ZE9ODKERHMP",4,16,2,"BSS-26071641000178",121,6,0,27,0,1,28],["8ZE7K5UBDEYP",4,7,4,"252101000003",0,7,1,25,0,1,28],["8ZE7ENJN203L",4,7,4,"252101000003",0,6,1,25,0,1,28],["8ZE64NK8T3PC",4,16,2,"BSS-26061241000282",121,6,0,27,0,1,28],["8ZE64MXRSSU9",4,3,3,"BSS-26033041021148",71,4,0,22,0,1,28],["8ZE47ERRPF5T",4,7,4,"250301000137",103,7,1,25,0,1,28],["8ZE2IU062LMP",4,3,1,"BSS-254741000556",99,6,0,16,0,1,28],["8ZE16SEPJQWX",4,7,4,"252901000094",102,7,1,25,0,1,28],["8ZE04DU89QTD",4,14,1,"BSS-26070941000401",116,0,0,14,-1,0,28],["8ZDZZLMU9SSG",4,7,4,"252101000438",0,7,1,25,0,1,28],["8ZDY2A4Z7G1T",4,10,3,"BSS-255241020504",0,6,0,22,0,1,28],["8ZDVOV8DGIRL",4,7,4,"252501000462",17,4,1,25,0,1,28],["8ZDV5RY17XTT",4,16,0,"242601000126",125,0,1,51,-1,2,28],["8ZDUW1VSWYRL",4,7,4,"252601000073",0,7,1,25,0,1,28],["8ZDUCNP9MBCW",4,16,0,"252901002411",22,6,1,38,-1,0,28],["8ZDSI8E63669",4,13,4,"BSS-255141020429",122,6,0,44,-1,2,28],["8ZDSA9E0I7SX",4,7,4,"253701000844",60,4,1,25,0,1,28],["8ZDRHDD8G9HD",4,10,3,"BSS-26031441000098",79,6,0,22,0,1,28],["8ZDOLOLXGWZL",4,7,4,"250301000140",61,7,1,25,0,1,28],["8ZDOLMT014AP",4,16,2,"26061101000718",102,6,1,27,-1,0,28],["8ZDOLLKBXATD",4,7,4,"251201000135",62,7,1,25,0,1,28],["8ZDMDEXTZTA9",4,3,3,"BSS-254941001363",79,6,0,22,0,1,28],["8ZDMBNF8XYBL",4,7,4,"252731000556",1,4,1,25,0,1,28],["8ZDL1H96LA0X",4,2,0,"BSS-26011541000273",13,6,0,26,-1,2,28],["8ZDL17LSY29T",4,7,4,"BSS-26033041020649",71,6,0,25,0,1,28],["8ZDL147S66TD",4,7,4,"BSS-26081351000213",121,6,0,25,0,1,28],["8ZDL10KW85XD",4,14,4,"BSS-26033041020776",13,6,0,19,0,1,28],["8ZDKZHTUM41T",4,7,4,"252731001983",1,4,1,25,0,1,28],["8ZDKXCN4AVWH",4,3,3,"BSS-26061641020215",4,6,0,22,-1,2,28],["8ZDKX0IXSQV5",4,1,0,"BSS-26040341000012",122,6,0,54,0,1,28],["8ZDJNAISRDA9",4,7,4,"252731000745",1,4,1,25,0,1,28],["8ZDHV8820IKH",4,7,4,"252731002532",1,4,1,25,0,1,28],["8ZDHOFDMTCSH",4,15,1,"241901000058",25,9,1,7,2,2,28],["8ZDENRWYRN5T",4,10,3,"BSS-26020141022165",69,3,0,22,0,1,28],["8ZDE0HT28KJL",4,7,4,"BSS-254341000019",122,6,0,25,0,1,28],["8ZDDXLMIFHFL",4,15,1,"244500007336",0,4,1,17,0,1,28],["8ZDDW5OQP88X",4,14,4,"BSS-26033041021171",82,6,0,19,0,1,28],["8ZDARZKMZP4X",4,3,1,"BSS-26011941000061",97,6,0,16,-1,0,28],["8ZDA2EJMSYKH",4,7,4,"250301000145",61,7,1,25,0,1,28],["8ZD8T6EIMLFL",4,7,4,"251400000184",0,7,1,25,0,1,28],["8ZD7SCBZO5C1",4,7,4,"251400004328",0,7,1,25,0,1,28],["8ZD7RB78IBR5",4,3,3,"BSS-254641024639",72,6,0,22,0,1,28],["8ZD7R47PQEBL",4,7,4,"BSS-254341000177",122,6,0,25,0,1,28],["8ZD6BKQ5IJGH",4,7,4,"243200002101",37,4,1,25,0,1,28],["8ZD2NYTXM6M9",4,0,2,"BSS-26062341000450",69,6,0,53,0,1,28],["8ZD0BX28P3WH",4,0,1,"BSS-260141000672",71,6,0,56,0,1,28],["8ZCTMLDGCCU9",4,9,0,"244500000316",0,4,1,6,0,1,28],["8ZCNKZEZW2KH",4,14,1,"244500006038",125,4,1,14,-1,2,28],["8ZCLLYC6V4SH",4,0,1,"BSS-254741000748",122,6,0,56,0,1,28],["8ZCLLVBWRL6P",4,3,3,"BSS-26063041021130",86,3,0,22,0,1,28],["8ZCLLQJEA1HC",4,1,2,"BSS-255141000263",21,6,0,41,-1,2,28],["8ZBUDEHBNZ0H",4,7,4,"251301000257",24,4,1,25,0,1,28],["8ZBNT13TDDS1",4,2,0,"BSS-255241000487",21,6,0,52,-1,2,28],["8ZBNS5N2NG8X",4,0,1,"BSS-255141001374",77,6,0,1,0,1,28],["8ZBJMGJBPUYO",4,9,0,"BSS-254941002002",0,4,0,6,0,1,28],["8ZBGVF1HE0OX",4,2,0,"BSS-26071541000087",81,6,0,26,-1,2,28],["8ZB6M7QELWXT",3,13,2,"BSS-26061641020914",76,0,0,47,-1,0,27],["8ZB3OVWQZEV5",3,10,3,"BSS-255241022467",70,6,0,22,0,1,27],["8ZB3C0DMB08X",3,1,4,"243902000563",112,4,1,34,-1,2,27],["8ZAZ8QHGHG5D",3,3,1,"BSS-254641024436",69,6,0,16,-1,0,27],["8ZARR95GG1KX",3,2,2,"BSS-26031641024558",79,6,0,46,0,1,27],["8ZARR7C8V18H",3,3,3,"BSS-26061941000106",116,6,0,22,0,1,27],["8ZARQB9B1L35",3,16,2,"BSS-26030941000127",79,6,0,27,-1,0,27],["8ZARPA8CZR41",3,3,3,"BSS-26091141000251",4,6,0,22,-1,0,27],["8ZARP4ZTNNK1",3,0,2,"BSS-26031641024012",13,6,0,33,0,1,27],["8ZAOTMH9P1C0",3,3,1,"BSS-254441000415",30,6,0,36,0,1,27],["8ZANQ7XDCA9T",3,16,0,"251201000254",103,6,1,38,-1,0,27],["8ZAJP3DS2A69",3,13,2,"BSS-26031641020702",69,6,0,47,0,1,27],["8ZAJ51SZRQ4H",3,16,2,"BSS-26062341000887",121,6,0,27,0,1,27],["8ZAJ46XTO83L",3,3,3,"BSS-26011641000684",13,6,0,22,0,1,27],["8ZAIGGLAWO3L",3,3,1,"BSS-26070841000242",85,6,0,36,-1,0,27],["8ZAG684HGHZ4",3,3,3,"BSS-255141020900",69,6,0,3,0,1,27],["8ZADY9HFZZ7L",3,0,0,"242201000116",61,4,1,50,0,1,27],["8ZAALL8XRH1D",3,3,3,"BSS-255241022476",84,6,0,22,0,1,27],["8ZAAKXCDZ7Y9",3,10,3,"BSS-26013041000221",71,6,0,22,0,1,27],["8ZAAKQ53INSX",3,0,1,"BSS-260141000572",19,5,0,1,0,1,27],["8ZA99Q7QPOU9",3,3,3,"BSS-26091541000326",13,6,0,22,0,1,27],["8ZA99OX4UBY9",3,2,2,"BSS-26072341020010",71,6,0,46,0,1,27],["8ZA99E8U89HD",3,3,3,"BSS-254441000076",100,6,0,22,0,1,27],["8ZA8ES0NFUO1",3,3,3,"BSS-254641000511",0,6,0,22,0,1,27],["8ZA2BA4TW269",3,1,2,"252631000352",1,4,1,21,-1,2,27],["8ZA1K1WR3G8X",3,1,0,"BSS-26061241000316",116,9,0,48,2,0,27],["8ZA1JYWYPMGX",3,1,2,"BSS-255141002216",19,6,0,41,0,1,27],["8ZA1JX3TMIGX",3,2,0,"BSS-255141020678",76,6,0,26,0,1,27],["8ZA1FVJPD88X",3,2,0,"BSS-26072341020526",121,6,0,26,-1,2,27],["8ZA1FIZAR9Q9",3,0,1,"BSS-26062341001096",121,6,0,12,0,1,27],["8ZA1FH7TU5FK",3,2,0,"BSS-255141020828",122,6,0,52,-1,2,27],["8ZA0LUT2WD1D",3,0,1,"BSS-26031641001150",0,3,0,1,0,1,27],["8ZA0CFA50PVL",3,11,3,"BSS-26033041020394",97,4,0,22,0,1,27],["8ZA0CDF2HB0H",3,2,2,"BSS-26030241000210",13,6,0,46,0,1,27],["8ZA0C1Z8HJB5",3,3,1,"BSS-26032141000190",72,7,0,36,0,1,27],["8ZA06JF4SCU9",3,3,3,"BSS-26063041025407",71,6,0,22,0,1,27],["8ZA06ITWEZNL",3,3,3,"BSS-260141000577",79,6,0,22,0,1,27],["8Z9WIJJ1DCZL",3,2,0,"26061101000110",48,4,1,26,-1,2,27],["8Z9VMFELY96P",3,7,4,"252731001154",1,4,1,25,0,1,27],["8Z9TFZNE6CQP",3,11,3,"BSS-26060541000377",0,6,0,22,0,1,27],["8Z9OTYYGCC1T",3,3,1,"BSS-26020141023104",122,6,0,16,0,1,27],["8Z9OTYCJ8ETD",3,7,4,"BSS-26062541000001",116,6,0,25,0,1,27],["8Z9NF059D6O1",3,3,3,"BSS-26030541000274",99,6,0,22,0,1,27],["8Z9NEUKIIY9T",3,13,2,"BSS-26011941000233",79,6,0,47,0,1,27],["8Z9NETZCVWU9",3,9,4,"BSS-255341000417",79,4,0,39,0,1,27],["8Z9NEO4JPYWX",3,1,0,"BSS-26020141021886",79,6,0,54,0,1,27],["8Z9EHSDMJFNL",3,16,2,"BSS-26032141000119",122,6,0,27,0,1,27],["8Z9EHQF5EKG1",3,16,2,"BSS-254641024648",79,6,0,27,-1,0,27],["8Z93QNJKOBGH",3,3,3,"BSS-255241000364",97,3,0,22,0,1,27],["8Z93HW4YYUBL",3,2,0,"243200003584",64,4,1,26,-1,2,27],["8Z8WDZRNNLKX",3,9,0,"PCVN0823090010",41,4,1,4,-1,2,27],["8Z8VVGISL81T",3,9,0,"BSS-26030941000363",76,6,0,29,-1,2,27],["8Z8VUYUA88OX",3,3,3,"BSS-26020141022161",19,6,0,22,0,1,27],["8Z8PMAMHL729",3,7,4,"253001005208",44,4,1,25,0,1,27],["8Z8IZDJ0R281",3,3,1,"BSS-255141001754",76,9,0,16,2,0,27],["8Z8IZBS1B8CH",3,0,1,"BSS-255241001778",19,6,0,11,0,1,27],["8Z8IZ5WVW83L",3,1,2,"BSS-255141000228",97,6,0,41,-1,2,27],["8Z8IYV5YE0HT",3,2,0,"BSS-255141001856",4,6,0,26,0,1,27],["8Z8IYE26X3WH",3,1,2,"BSS-254441000004",97,4,0,41,0,1,27],["8Z8IWRIIBVUP",3,3,1,"BSS-254841000083",13,6,0,16,0,1,27],["8Z8IWQBD30U9",3,3,3,"BSS-26031941000133",76,6,0,22,0,1,27],["8Z8EYSQ2M8SH",3,16,0,"244500009711",0,7,1,51,0,1,27],["8Z83U2M3PU69",3,3,1,"BSS-255141001671",76,9,0,16,2,0,27],["8Z83RURMTU69",3,3,1,"BSS-26020141023439",82,6,0,16,0,1,27],["8Z83RMDYLATD",3,11,3,"BSS-26060541000349",99,6,0,22,0,1,27],["8Z813H6K5AF5",3,7,4,"26052101000420",60,6,1,25,0,1,27],["8Z7XE2AP35KX",3,16,2,"BSS-254841000361",19,6,0,27,-1,0,27],["8Z7SNR3WU801",3,16,0,"BSS-26031441000288",19,9,0,51,2,0,26],["8Z7PW5704HZ5",3,3,3,"BSS-26063041021220",69,6,0,22,0,1,26],["8Z7PJU1TVLKX",3,9,0,"241701000065",46,0,1,6,0,1,26],["8Z7P62NSTJI8",3,1,0,"BSS-26031641000550",122,6,0,54,0,1,26],["8Z7P6063YSJL",3,7,4,"BSS-26020741000147",71,6,0,25,0,1,26],["8Z7OLGZY5JI9",3,16,0,"BSS-26071741000402",69,4,0,38,0,1,26],["8Z7ND2S86JGH",3,7,4,"BSS-255141000190",19,6,0,25,0,1,26],["8Z7ND09ZCLQ9",3,0,2,"BSS-254841000109",122,6,0,53,0,1,26],["8Z7NCZMQSLXD",3,1,0,"BSS-26031641000617",122,6,0,54,0,1,26],["8Z7NCZ0EGV7L",3,10,3,"BSS-26060541000908",98,6,0,22,0,1,26],["8Z7NCX65W8HT",3,0,1,"BSS-254841000084",70,6,0,56,0,1,26],["8Z7NCVCLTQF4",3,1,0,"BSS-26031641000544",122,6,0,54,0,1,26],["8Z7NCU18HHQ9",3,1,0,"BSS-26060841020063",122,6,0,54,0,1,26],["8Z7NC1BTHRSX",3,7,4,"BSS-254341000010",122,6,0,25,0,1,26],["8Z7NBYW9TG5D",3,1,0,"BSS-26031641000741",79,6,0,54,0,1,26],["8Z7NBX2IHOG0",3,16,2,"BSS-26061241000272",121,6,0,27,0,1,26],["8Z7LYUC3E48X",3,7,4,"251400008041",37,4,1,25,0,1,26],["8Z7JBOM7IM81",3,2,0,"242302000032",103,4,1,23,-1,2,26],["8Z7J7DKVMNLT",3,7,4,"252301000554",44,4,1,25,0,1,26],["8Z7IVMBI0POH",3,7,4,"243200000615",41,4,1,25,0,1,26],["8Z7C8R3XX79D",3,7,4,"BSS-254341000047",79,6,0,25,0,1,26],["8Z7C8PXWEADD",3,16,2,"BSS-26031641021415",20,6,0,27,0,1,26],["8Z7C8KI832M9",3,16,2,"BSS-26062241000965",121,6,0,27,0,1,26],["8Z7BXGQ7M1HD",3,7,4,"251201000248",24,4,1,25,0,1,26],["8Z7AMS82BR41",3,9,4,"BSS-26011441000041",69,4,0,39,-1,2,26],["8Z793HVMPZ41",3,2,0,"BSS-254841000677",21,6,0,26,-1,2,26],["8Z78J5MCSIDD",3,16,0,"252501001917",37,7,1,51,0,1,26],["8Z78AWVZ0VSX",3,3,3,"BSS-254441000075",122,6,0,22,0,1,26],["8Z78AVK47COX",3,7,4,"BSS-26032241000832",122,6,0,25,0,1,26],["8Z78AUBS9SE9",3,14,1,"BSS-255241001464",4,0,0,31,-1,2,26],["8Z789PZVSGZL",3,16,2,"BSS-26012341000350",122,6,0,27,0,1,26],["8Z788SJC969T",3,1,0,"BSS-26060841020432",122,6,0,54,0,1,26],["8Z786AG9L0QP",3,2,0,"251601000192",53,7,1,26,-1,2,26],["8Z782HMIJP4X",3,7,4,"243200000877",15,4,1,25,0,1,26],["8Z76BN6TM3GH",3,13,4,"BSS-254341000086",122,6,0,15,-1,2,26],["8Z76BLXBP43L",3,8,3,"BSS-26090541000247",0,6,0,22,0,1,26],["8Z76BJHKRITD",3,7,4,"BSS-255141020967",9,6,0,25,0,1,26],["8Z751U6QQ8LD",3,1,2,"252231000012",1,4,1,57,-1,2,26],["8Z72P5Q9IFI9",3,16,2,"BSS-26031441000011",122,6,0,27,0,1,26],["8Z72P35DJX8H",3,3,1,"BSS-255241020889",122,6,0,16,0,1,26],["8Z72ON2DL7UP",3,16,2,"BSS-26082441000148",77,6,0,27,0,1,26],["8Z72OJCS95HD",3,9,0,"BSS-254641000620",76,0,0,29,-1,0,26],["8Z7071KBPXC1",3,16,2,"BSS-255141001930",122,6,0,27,0,1,26],["8Z700PQ4V9XD",3,3,1,"BSS-255141021234",79,6,0,16,0,1,26],["8Z700KSCLFY9",3,16,2,"BSS-26060841020243",122,6,0,27,0,1,26],["8Z6ZYHGR33LT",3,16,2,"BSS-254841001254",122,6,0,27,0,1,26],["8Z6ZYFLTB20X",3,16,2,"BSS-26060541001309",122,6,0,27,0,1,26],["8Z6YI4E55T6P",3,3,3,"BSS-26091541000077",30,6,0,22,0,1,26],["8Z6XMO41M7EO",3,16,2,"BSS-26060841020108",122,6,0,27,0,1,26],["8Z6SMAR9USCH",3,13,4,"BSS-254641001331",69,6,0,15,-1,0,26],["8Z6RMYZWNMYP",3,16,2,"BSS-255341000280",122,6,0,27,0,1,26],["8Z6RMU2TCSG1",3,8,3,"BSS-26063041024575",121,6,0,22,0,1,26],["8Z6RMMLJAUIP",3,16,0,"BSS-26020241000047",21,9,0,51,2,2,26],["8Z6RMJHPUHA8",3,11,3,"BSS-26060541000282",90,6,0,22,0,1,26],["8Z6RMIQ3QGAP",3,1,0,"BSS-255041001459",71,0,0,54,0,1,26],["8Z6RMFR7TB0H",3,0,0,"BSS-254841001041",4,6,0,18,-1,2,26],["8Z6Q9DZOSOOX",3,7,4,"253001001774",125,7,1,25,0,1,26],["8Z6PPRGSPKHT",3,9,4,"252301000735",0,4,1,39,0,1,26],["8Z6O3O78SF7L",3,7,4,"243902000686",103,4,1,25,0,1,26],["8Z6N7K38CPHD",3,0,2,"241901000278",103,4,1,33,0,1,26],["8Z6MPARVIQ69",3,7,4,"251400000700",0,4,1,25,-1,2,26],["8Z6MLBGA95VL",3,3,1,"BSS-255241021688",78,6,0,16,0,1,26],["8Z6MLA7JT2BL",3,16,2,"BSS-26031241000340",122,6,0,27,0,1,26],["8Z6ML49TRDVL",3,16,0,"BSS-255241000590",13,3,0,51,-1,2,26],["8Z6ML2WARV29",3,3,3,"BSS-260241000182",122,6,0,22,-1,2,26],["8Z6I4EFVUXHD",3,1,4,"243902000563",112,4,1,34,-1,2,26],["8Z6EUC56F4SH",3,3,3,"BSS-254841001108",122,6,0,22,0,1,26],["8Z6EDOF1S3Y9",3,10,3,"251400007416",0,7,1,22,0,1,26],["8Z69DSK6OGLD",3,9,0,"252101000200",112,4,1,6,-1,2,26],["8Z68WFJ7KCN5",3,10,3,"BSS-26031241000523",122,6,0,22,0,1,26],["8Z68WCCJQ58G",3,13,4,"BSS-260141001182",122,6,0,15,-1,2,26],["8Z68UISCXK3L",3,13,4,"BSS-26020141022206",13,6,0,15,-1,2,26],["8Z68UFQ2EYGX",3,16,2,"BSS-26071741001564",13,6,0,27,0,1,26],["8Z68UC3XPDZ5",3,16,2,"BSS-26072341022393",84,6,0,27,0,1,26],["8Z68U7Y8SG01",3,10,3,"BSS-260141000852",77,6,0,22,0,1,26],["8Z68NS3RSXKX",3,13,4,"BSS-26031941000464",76,6,0,15,-1,2,26],["8Z6559NEYMF5",3,12,3,"BSS-255141001908",69,6,0,22,0,1,26],["8Z5XF00JK35T",3,15,1,"251900002056",0,4,1,16,-1,2,26],["8Z5UYCDVMDC1",3,7,4,"244500005986",0,4,1,25,0,1,26],["8Z5TOLFT87B5",3,16,2,"BSS-255141001863",89,6,0,27,0,1,26],["8Z5TOIF6N5Z5",3,16,2,"BSS-26070941000400",77,6,0,27,0,1,26],["8Z5TOGNPYH34",3,10,3,"BSS-254641023462",122,3,0,22,0,1,26],["8Z5TOBW8XEKH",3,3,1,"BSS-26030741000257",72,6,0,16,0,1,26],["8Z5SOMEPKZ5S",3,7,4,"251900001612",125,4,1,25,0,1,26],["8Z5H8TMBMPZ5",3,0,1,"BSS-254841000709",132,3,0,56,0,1,26],["8Z5H8HK10P35",3,0,1,"BSS-26032441000758",79,6,0,1,0,1,26],["8Z5H7VMPLRLT",3,3,3,"BSS-260141001147",72,6,0,3,0,1,26],["8Z5H7DZGFDVL",3,3,1,"BSS-26020341000072",72,6,0,16,-1,0,26],["8Z5H7BM7E51D",3,1,0,"BSS-26011941000064",13,6,0,54,0,1,26],["8Z5H6VSD21A9",3,0,0,"BSS-26032641000170",76,6,0,18,0,1,26],["8Z5H6V6D7SAP",3,8,3,"BSS-26020241000113",79,6,0,22,0,1,26],["8Z5H6OTO8W01",3,3,1,"BSS-26020141020027",79,6,0,16,0,1,26],["8Z563U4JGNWH",3,12,3,"BSS-26071741001169",94,6,0,22,0,1,26],["8Z563SDA18N5",3,3,3,"BSS-254641024994",122,6,0,22,0,1,26],["8Z52AHSSDW5D",3,3,3,"BSS-255141020306",30,6,0,22,0,1,26],["8Z4UGMEQD2IP",3,1,0,"BSS-26030741000365",79,6,0,54,0,1,26],["8Z4UGFAZ9C01",3,0,1,"BSS-26020141020225",13,6,0,12,0,1,26],["8Z4UFW8XWTTT",3,3,1,"BSS-26030541000251",13,6,0,16,0,1,26],["8Z4UF9JJDFR5",3,3,3,"BSS-255141001661",0,0,0,22,-1,0,26],["8Z4LU3DCSPHD",3,2,0,"BSS-255041002503",122,6,0,52,-1,2,26],["8Z4LTXXVQRCX",3,13,4,"BSS-254741001200",122,6,0,15,0,1,26],["8Z4LTJF7Q22P",3,15,1,"BSS-255141020477",84,6,0,7,0,1,26],["8Z4LSX0R9RSW",3,8,3,"BSS-26071741000782",77,6,0,22,0,1,26],["8Z4LSVSNARCX",3,11,3,"BSS-26033041020091",71,6,0,22,0,1,26],["8Z4A4NM7TLA9",3,16,2,"BSS-26062241000177",13,6,0,27,0,1,26],["8Z48JHSXX05D",3,1,0,"BSS-26060841020006",69,6,0,54,0,1,26],["8Z48BL5W7VNL",3,3,3,"BSS-26031641024482",71,6,0,58,0,1,25],["8Z442PVSU5MO",3,1,0,"BSS-26031641023720",4,6,0,54,0,1,25],["8Z442PA37XFL",3,3,1,"BSS-26070841000654",13,6,0,36,0,1,25],["8Z3ZM956NTOH",3,10,3,"BSS-260241000363",71,6,0,22,-1,0,25],["8Z3Z5BXZ5HQ9",3,7,4,"243902000699",0,4,1,25,0,1,25],["8Z3WWGC5O45D",3,7,4,"243200003926",15,6,1,25,-1,0,25],["8Z3VERT1YK8X",3,16,0,"BSS-26071741000313",13,6,0,38,0,1,25],["8Z3VEPUZT341",3,3,3,"BSS-254641024955",122,6,0,22,0,1,25],["8Z3VEONNAYGX",3,3,3,"BSS-26072341025010",13,6,0,22,0,1,25],["8Z3VELPSLUYP",3,3,1,"BSS-26063041021736",86,6,0,16,0,1,25],["8Z3VA1ZVYFWH",3,8,3,"BSS-26072141000748",69,6,0,22,0,1,25],["8Z3TM3RXR20X",3,14,4,"BSS-26030741000510",71,6,0,19,0,1,25],["8Z3TLW0O3QBL",3,3,3,"BSS-26072341024265",13,6,0,22,0,1,25],["8Z3TL6OZWAGX",3,3,3,"BSS-254841000991",122,6,0,22,0,1,25],["8Z3TJ9O8EFWH",3,3,1,"BSS-26061641020107",122,3,0,16,-1,0,25],["8Z3QJK3KIYO1",3,2,0,"BSS-26020141022102",122,6,0,26,-1,2,25],["8Z3PP3Q95YPT",3,3,1,"BSS-26061641020311",79,6,0,16,0,1,25],["8Z3PP194AEIP",3,3,1,"BSS-26032441000676",122,6,0,36,0,1,25],["8Z3P46QSU03L",3,9,0,"243902001448",61,4,1,49,-1,2,25],["8Z3OLBLVO1DT",3,0,2,"251301000216",61,6,1,33,0,1,25],["8Z3MNXBPLNNL",3,9,0,"241701000053",125,9,1,6,2,2,25],["8Z3KVXSDJRPD",3,7,4,"252201000292",0,7,1,25,0,1,25],["8Z3KJUBAJPXD",3,15,1,"BSS-254641023276",71,6,0,8,0,1,25],["8Z3DESZ6ONPD",3,7,4,"243902000688",131,4,1,25,0,1,25],["8Z3CNH4MOZK1",3,15,1,"253701000822",0,4,1,16,0,1,25],["8Z3BGECRKB29",3,13,2,"BSS-26032641000153",4,6,0,47,0,1,25],["8Z3BGBTM9OU9",3,16,2,"BSS-26060541000243",84,6,0,27,-1,0,25],["8Z3BFRZD1CSH",3,8,3,"BSS-26020341000173",122,6,0,22,-1,2,25],["8Z3991FZ1HXD",3,7,4,"253801000216",0,7,1,25,0,1,25],["8Z395K26IVWH",3,9,0,"244500006543",0,4,1,4,0,1,25],["8Z390VEP3BWH",3,15,1,"243902000960",61,7,1,16,-1,2,25],["8Z38T1H1WJK1",3,16,2,"243402000022",22,7,1,27,0,1,25],["8Z38KSDMFKLD",3,0,1,"BSS-255141000318",122,6,0,28,0,1,25],["8Z3653KM9PMP",3,9,0,"BSS-254741000161",69,4,0,6,0,1,25],["8Z34UU0ODDZ5",3,14,1,"BSS-26063041020796",69,6,0,14,0,1,25],["8Z33FHOLX5OH",3,12,3,"BSS-255141000243",0,6,0,22,0,1,25],["8Z3367OTOIDD",3,2,0,"BSS-254841000707",13,6,0,26,-1,2,25],["8Z32OF1TXYWX",3,7,4,"BSS-26030941000309",0,6,0,25,0,1,25],["8Z32JWVRZOXT",3,16,2,"BSS-255241003488",0,6,0,27,0,1,25],["8Z32FQ9CWQV5",3,9,0,"BSS-254941002002",0,4,0,6,0,1,25],["8Z32BZ8GI329",3,7,4,"BSS-26011441000222",127,6,0,25,0,1,25],["8Z315L1RNMDD",3,3,3,"BSS-254841001135",69,6,0,22,-1,2,25],["8Z2YJQLICFLT",3,0,1,"252301000657",108,9,1,1,2,2,25],["8Z2XLENARVUP",3,12,3,"BSS-26033041020387",71,6,0,22,0,1,25],["8Z2XBORLA6F5",3,1,0,"BSS-26060841020424",122,6,0,54,0,1,25],["8Z2XBI92JT35",3,3,3,"BSS-254841001334",122,6,0,22,0,1,25],["8Z2R1FO3N8XT",3,0,2,"252731000438",1,6,1,53,0,1,25],["8Z2Q7I88CLJ5",3,3,1,"BSS-254641000732",122,3,0,16,-1,0,25],["8Z2Q7FOLKOW1",3,10,3,"BSS-26020141022254",71,6,0,22,0,1,25],["8Z2Q736RLEKH",3,10,3,"BSS-26031641022094",71,6,0,22,0,1,25],["8Z2Q72J1BOXT",3,10,3,"BSS-26031641000396",76,6,0,22,0,1,25],["8Z2Q6TRA5REP",3,2,0,"BSS-254741001070",122,6,0,26,-1,2,25],["8Z2LM1NEKXDT",3,9,0,"252301000762",108,4,1,29,0,1,25],["8Z2LK1DOU801",3,12,3,"BSS-255141000243",0,6,0,22,0,1,25],["8Z2FG8Z4OO3L",3,10,3,"BSS-26020141020064",122,6,0,22,0,1,25],["8Z2FG3C16BCX",3,10,3,"BSS-260141000872",122,6,0,22,0,1,25],["8Z2FG01TZABL",3,10,3,"BSS-26020141022890",13,6,0,22,0,1,25],["8Z2FFYHAS0LD",3,10,3,"BSS-26031641001123",79,6,0,22,0,1,25],["8Z2F9SJHTOU9",3,7,4,"BSS-255141000135",122,6,0,25,0,1,25],["8Z2F9PUNRE9T",3,3,1,"BSS-255141022200",122,6,0,16,0,1,25],["8Z2F6RCGCQ9T",3,3,3,"BSS-26031441000620",76,6,0,22,0,1,25],["8Z2F3BBMUGAP",3,1,0,"BSS-26031041000200",76,6,0,54,0,1,25],["8Z2F36566VPD",3,3,1,"BSS-26020141023365",13,6,0,16,-1,2,25],["8Z2BGWR99W5D",3,7,4,"243200001757",39,4,1,25,0,1,25],["8Z2B5C2HB9XD",3,16,2,"BSS-254941001637",122,6,0,27,0,1,25],["8Z2B36WIGXKX",3,7,4,"BSS-26020141021300",79,6,0,25,0,1,25],["8Z2B2YRX4O3L",3,9,0,"BSS-26033041021120",76,9,0,29,2,2,25],["8Z2B2WFAKIDD",3,2,2,"BSS-26031941000635",13,6,0,37,-1,0,25],["8Z2AOT2PIIO1",3,3,1,"BSS-26031641000939",79,3,0,16,0,1,25],["8Z2AOQOWI329",3,2,2,"BSS-26031941000435",0,3,0,37,0,1,25],["8Z245CDSUZNL",3,0,1,"BSS-255141021805",30,6,0,30,0,1,25],["8Z1ZIDABMZGH",3,7,4,"250301000108",44,4,1,25,0,1,25],["8Z1XRUSHYRCX",3,11,3,"BSS-26031641021163",69,6,0,22,0,1,25],["8Z1KXU8TX0XT",3,3,3,"BSS-26063041021414",121,4,0,22,0,1,25],["8Z1KX46B2FWH",3,0,1,"BSS-254641001078",79,6,0,30,0,1,25],["8Z1KX3L7OVEP",3,3,3,"BSS-254641001069",79,6,0,58,0,1,25],["8Z1CJR6SQUBL",3,10,3,"243502000202",0,7,1,22,-1,2,25],["8Z19JYWQTVR5",3,3,1,"BSS-254441000078",79,6,0,16,0,1,25],["8Z19JYBQ6N0H",3,12,3,"BSS-254641024001",122,6,0,22,0,1,25],["8Z19H4XYJMRL",3,3,3,"BSS-255141020486",79,6,0,22,0,1,25],["8Z10KQM154OX",3,0,1,"BSS-254641022992",88,6,0,56,0,1,25],["8Z10KEMXEFPD",3,0,2,"BSS-26022841000330",4,6,0,53,0,1,25],["8Z10K81YSRGH",3,3,3,"BSS-254641001409",89,6,0,22,0,1,25],["8Z0QF322ES5D",3,16,2,"BSS-26060841020377",76,6,0,27,-1,0,25],["8Z0PY3FXXN29",3,3,3,"BSS-260141000351",122,6,0,22,0,1,25],["8Z0OSGLN1IPT",3,8,3,"252731002288",125,3,1,22,0,1,25],["8Z0ONN7V162P",3,0,1,"BSS-26020141020192",4,6,0,1,-1,0,25],["8Z0ONAA07BWH",3,0,1,"BSS-26020141020342",4,6,0,1,0,1,25],["8Z0ON9HA4XDT",3,0,1,"BSS-26013041000628",4,6,0,1,-1,0,25],["8Z0ON8OFJKZL",3,0,1,"BSS-26020141020048",4,6,0,1,-1,0,25],["8Z0OLZC3WAGW",3,8,3,"BSS-26071341000309",0,6,0,22,0,1,25],["8Z0N64Q3GG01",3,0,0,"BSS-255241001696",30,6,0,18,0,1,24],["8Z0GZ149I7LT",3,7,4,"251700000002",0,4,1,25,0,1,24],["8Z0GA4WA92PT",3,13,2,"BSS-26061941000302",119,6,0,55,0,1,24],["8Z0G8LRZWU81",3,0,0,"BSS-26063041022905",116,6,0,18,0,1,24],["8Z0ERG6YZ5DT",3,9,0,"BSS-26071441000300",69,4,0,6,0,1,24],["8Z0BWHWOWSG1",3,7,4,"BSS-255041001031",79,6,0,25,-1,0,24],["8Z0B44HPMO01",3,13,4,"BSS-26031641020603",71,6,0,15,-1,2,24],["8Z08R9J3YLFL",3,7,4,"BSS-26031041000152",69,6,0,25,0,1,24],["8Z05792AE7LT",3,0,1,"BSS-26031641001058",69,6,0,1,0,1,24],["8Z0573UIRF9D",3,2,0,"BSS-254741000102",69,6,0,26,-1,2,24],["8Z056SBPE0OX",3,3,1,"BSS-254741000485",69,7,0,16,0,1,24],["8Z02P7LJDX4X",3,13,2,"BSS-26012341000374",69,6,0,55,-1,0,24],["8Z02GILUN94X",3,3,1,"BSS-26020141021504",69,6,0,16,-1,0,24],["8Z01WHWRKB29",3,11,3,"BSS-255141021936",122,6,0,22,0,1,24],["8Z01W4PTDC75",3,3,1,"BSS-26063041024497",18,6,0,16,0,1,24],["8Z01JFV6F01T",3,3,3,"BSS-26063041021635",69,6,0,22,0,1,24],["8Z01BQDP7TVL",3,13,4,"252501000475",37,7,1,15,-1,2,24],["8Z00ZZ41DV5T",3,7,4,"253701000920",125,6,1,25,0,1,24],["8Z005OLNY6F5",3,10,3,"243902000234",125,6,1,22,0,1,24],["8YZYHPWAY9S1",3,3,3,"BSS-26063041025041",116,6,0,22,0,1,24],["8YZYHF2YA1HD",3,2,2,"BSS-26071741000571",79,6,0,37,0,1,24],["8YZXQ1PQICXT",3,2,0,"245301000137",58,3,1,52,-1,2,24],["8YZV9OKCYYO1",3,3,3,"253001000523",14,4,1,22,0,1,24],["8YZV91NBIB5T",3,3,3,"253001000528",14,4,1,22,0,1,24],["8YZPRCDB1REP",3,7,4,"251400006151",125,4,1,25,0,1,24],["8YZPPN8GQV41",3,12,3,"BSS-255141000243",0,4,0,22,0,1,24],["8YZPPI1VBX8H",3,7,4,"251400007154",125,4,1,25,0,1,24],["8YZPCU28DS75",3,7,4,"BSS-26031641020690",0,9,0,25,2,0,24],["8YZOU8TZPUYP",3,12,3,"BSS-26062341000760",69,6,0,22,0,1,24],["8YZM60D0SC1T",3,7,4,"251700000931",125,4,1,25,0,1,24],["8YZM0785TWQP",3,15,1,"252331000961",125,4,1,36,-1,2,24],["8YZJNOMC2YO1",3,7,4,"243302000003",61,4,1,25,0,1,24],["8YZJ6ZULQJ29",3,3,1,"BSS-26020141022674",79,6,0,16,0,1,24],["8YZJ1PJBGZR5",3,9,0,"BSS-254741000161",13,4,0,6,-1,2,24],["8YZIZVL4HC75",3,3,3,"BSS-26062241000845",117,6,0,22,0,1,24],["8YZIZTG1VOQP",3,11,3,"BSS-26062541000378",71,6,0,22,0,1,24],["8YZFJVL8I0OX",3,7,4,"251400002740",125,6,1,25,0,1,24],["8YZC7ZFO64G1",3,12,3,"BSS-26081041024419",0,6,0,22,0,1,24],["8YZBMQTIUVB5",3,0,1,"BSS-255241003249",91,0,0,1,0,1,24],["8YZ3URTYYWOX",3,3,1,"BSS-26063041025796",13,6,0,16,-1,0,24],["8YZ3A8QB203L",3,2,2,"BSS-26020141021055",13,6,0,37,0,1,24],["8YZ0A7AP1B7L",3,9,0,"251201000481",0,4,1,6,0,1,24],["8YYZDEB8HZ41",3,13,2,"252301000190",0,7,1,47,0,1,24],["8YYZ9L6L65TT",3,0,1,"244500001048",0,0,1,11,-1,0,24],["8YYXL6ORS4CH",3,9,0,"252731000990",1,4,1,6,-1,2,24],["8YYX3UBPQ4U9",3,16,0,"252501001781",14,7,1,38,0,1,24],["8YYUQT75JQWX",3,11,3,"BSS-254641022216",79,6,0,22,0,1,24],["8YYUK2ZTQZNL",3,7,4,"251400008727",125,4,1,25,0,1,24],["8YYO86IH8ZR4",3,7,4,"251400007132",125,4,1,25,0,1,24],["8YYLZP7HLSE9",3,7,4,"252901000402",108,7,1,25,0,1,24],["8YYKZR1SY5FL",3,12,3,"BSS-254841000780",30,6,0,22,0,1,24],["8YYCIXLDJE9T",3,3,1,"BSS-254441000130",86,6,0,16,0,1,24],["8YYCIRGDISXT",3,11,3,"BSS-255241000304",79,6,0,22,0,1,24],["8YY9KW0ZL1XD",3,11,3,"BSS-26063041024655",69,6,0,22,0,1,24],["8YY0PQ4FO269",3,11,3,"BSS-26060541000250",79,6,0,22,0,1,24],["8YXS8SVPRMKH",3,3,1,"BSS-254641025270",79,6,0,16,-1,0,24],["8YXS80J9IHVL",3,13,4,"BSS-26071741001600",95,6,0,15,0,1,24],["8YXS7P7LTHQ9",3,7,4,"BSS-255141020150",79,6,0,25,0,1,24],["8YXNUWX7TFR5",3,14,1,"252101000468",44,4,1,31,0,1,24],["8YXJHZF7ETJ5",3,7,4,"253501000464",68,4,1,25,0,1,24],["8YXEQSN85LHD",3,0,1,"BSS-26062241001414",116,6,0,28,0,1,24],["8YXEQIIZP1Q9",3,3,3,"BSS-26091141002304",13,6,0,22,0,1,24],["8YXC1U4RTYPT",3,9,0,"253001004495",51,4,1,29,0,1,24],["8YX5O44WGXZ5",3,0,1,"BSS-255041000062",13,6,0,1,0,1,24],["8YX5O08WXCZL",3,9,0,"BSS-26032241000784",88,4,0,6,0,1,24],["8YX2W4QA14OX",3,0,1,"BSS-254741000153",69,6,0,56,0,1,23],["8YX073T986IP",3,7,4,"253001000158",0,4,1,25,0,4,23],["8YWTVTOR1IPT",3,11,3,"BSS-255241020386",9,6,0,22,0,1,23],["8YWTUSPJW075",3,12,3,"BSS-255041000101",72,6,0,22,0,1,23],["8YWT6AVIM1OH",3,3,1,"BSS-26012341000272",69,6,0,16,0,1,23],["8YWRIKM6R85D",3,7,4,"253701000769",60,4,1,25,0,1,23],["8YWP6G4TKNB5",3,13,4,"251931000094",125,7,1,44,-1,2,23],["8YWNSZQDZ37L",3,11,3,"BSS-26051641020583",79,6,0,22,0,1,23],["8YWNSFF27APT",3,2,0,"BSS-26071341000379",76,6,0,26,0,1,23],["8YWN7HXUTR0H",3,0,1,"252631001828",125,6,1,56,-1,2,23],["8YWN74UDQ4U9",3,0,1,"262131000361",125,4,1,12,0,1,23],["8YWKG0SEWO3L",3,11,3,"BSS-26051641020197",0,6,0,22,0,1,23],["8YWK9UA0IX35",3,11,3,"BSS-26090941000214",0,6,0,22,0,1,23],["8YWHSX2VLAM9",3,2,0,"BSS-26072341000976",116,6,0,52,-1,2,23],["8YWH5PHMVJSX",3,7,4,"250301000078",44,4,1,25,0,1,23],["8YWDDKHIEGAP",3,11,3,"BSS-254641000598",79,6,0,22,0,1,23],["8YW8DJ5IJPXD",3,7,4,"253001000152",14,4,1,25,0,1,23],["8YW8DHS9S7WH",3,7,4,"253001000053",14,4,1,25,0,1,23],["8YW8DH656LMP",3,7,4,"252501001599",14,4,1,25,0,1,23],["8YW8DGKKBQPT",3,7,4,"253001000101",14,4,1,25,0,1,23],["8YW8DFXJHVCX",3,7,4,"253001000107",14,4,1,25,0,1,23],["8YW8DDWA8MWX",3,7,4,"253001000116",14,4,1,25,0,1,23],["8YW8DB7VE5TT",3,7,4,"253001000076",14,4,1,25,0,1,23],["8YW862VEDN29",3,14,4,"BSS-26062541000573",13,6,0,19,0,1,23],["8YW7Q3VPKOW0",3,3,1,"BSS-26063041020726",77,6,0,36,0,1,23],["8YW1G6G63NK1",3,3,1,"BSS-255141020410",72,6,0,16,0,1,23],["8YW1G5UL8SN5",3,3,3,"BSS-26061641020171",79,6,0,22,0,1,23],["8YW1G3D1DUDD",3,11,3,"BSS-26091141001442",11,6,0,22,0,1,23],["8YW0U0DJR01T",3,16,0,"BSS-255341000308",72,0,0,38,-1,0,23],["8YW0TON6NIM9",3,3,3,"BSS-26031641000649",122,6,0,22,0,1,23],["8YW0TK98C83L",3,3,3,"BSS-26022841000241",4,6,0,22,0,1,23],["8YW0TIZIP4AP",3,3,3,"BSS-26030541000289",76,6,0,22,0,1,23],["8YW0RSIQLXQ9",3,9,0,"243902000131",112,4,1,4,-1,2,23],["8YVZPT1J8WZL",3,7,4,"BSS-255041002062",0,6,0,25,0,1,23],["8YVZOEKZBNR5",3,7,4,"BSS-255041002070",0,6,0,25,0,1,23],["8YVZ2VTWCG01",3,7,4,"251900001612",125,6,1,25,-1,0,23],["8YVXJX1T1U69",3,3,3,"BSS-26030741000665",132,6,0,22,0,1,23],["8YVX441X7ITD",3,1,0,"BSS-26030941000121",69,6,0,54,0,1,23],["8YVVQFD08R9D",3,3,1,"BSS-26063041023390",4,6,0,36,0,1,23],["8YVVQAU2LMO1",3,1,0,"BSS-26031641000503",79,6,0,54,0,1,23],["8YVVMIDP1UYP",3,0,1,"BSS-26020141022277",0,6,0,1,0,1,23],["8YVVHIOTI9Z4",3,9,0,"251900001581",0,7,1,29,-1,2,23],["8YVS7UVOU39D",3,11,3,"BSS-254441000496",69,6,0,22,0,1,23],["8YVNVW5BBF29",3,1,0,"243200003021",0,4,1,48,-1,2,23],["8YVMCAYUAUPT",3,11,3,"BSS-26051641020725",69,6,0,22,0,1,23],["8YVJWNCP5TZ5",3,0,2,"244500007591",0,4,1,0,0,1,23],["8YVHINGA4Y69",3,11,3,"BSS-26071741000319",69,6,0,22,0,1,23],["8YVD2O5X5OG1",3,7,4,"243200001132",0,4,1,25,-1,2,23],["8YUZH3ZQ9JB5",3,13,2,"BSS-26063041020253",69,6,0,47,-1,0,23],["8YUT72NG0GLD",3,11,3,"BSS-254341000142",72,6,0,22,0,1,23],["8YUT2AF0K1DT",3,0,2,"251301000242",53,6,1,33,-1,2,23],["8YUQTWOJYB5T",3,7,4,"253801000245",33,4,1,25,-1,2,23],["8YUL9PD088AP",3,7,4,"BSS-254441000552",76,6,0,25,0,1,23],["8YUL9LO5W6WX",3,16,2,"BSS-254741001103",76,6,0,27,-1,0,23],["8YUL9KFCPRLT",3,3,1,"BSS-254641000733",79,6,0,16,0,1,23],["8YUL9IL6ELTT",3,0,1,"BSS-254941001117",79,6,0,11,0,1,23],["8YUL83YL86IP",3,3,1,"BSS-254741000031",79,6,0,16,0,1,23],["8YUL82RDHF5T",3,3,1,"BSS-254941001680",79,6,0,16,0,1,23],["8YUHGQBJ7K01",3,7,4,"243200000808",41,4,1,25,0,1,23],["8YUEZQ98YVI9",3,3,3,"BSS-254941001373",72,6,0,22,-1,2,23],["8YUEZOIGSB9D",3,3,3,"BSS-254841000333",72,6,0,22,0,1,23],["8YUEZKFYQP6P",3,0,1,"BSS-260141000004",4,6,0,1,0,1,23],["8YUEPAX4ZRWH",3,11,3,"BSS-254941000785",72,6,0,22,0,1,23],["8YUEPABADR0H",3,11,3,"BSS-254841001249",72,4,0,22,0,1,23],["8YUC1THDI2V5",3,11,3,"BSS-255141001758",72,6,0,22,0,1,23],["8YUC1QHSDIPT",3,3,3,"BSS-254841001403",79,6,0,58,0,1,23],["8YUC1FYHK54X",3,7,4,"BSS-254941001044",86,4,0,25,0,1,23],["8YUC1DBQN8CH",3,3,3,"BSS-255141020817",9,6,0,22,0,1,23],["8YU2ASR03G1T",3,10,3,"253001005090",51,6,1,22,-1,2,23],["8YTYA9EI2BCX",3,7,4,"PCVN0823090002",41,4,1,25,0,1,23],["8YTXAEF9ZM69",3,7,4,"245301000005",109,1,1,25,0,4,23],["8YTWPV6M1LA9",3,11,3,"243902001366",0,7,1,22,0,1,23],["8YTWBYA4JY81",3,2,0,"BSS-254841000452",89,6,0,52,-1,2,23],["8YTRU7CJ7MDD",3,11,3,"BSS-26071741000642",69,6,0,22,0,1,23],["8YTPB74K2CJL",3,7,4,"BSS-26031641001034",69,6,0,25,0,1,23],["8YTM86F9ZM69",3,11,3,"BSS-26060541000603",69,6,0,22,0,1,23],["8YTLM5UMTON5",3,7,4,"BSS-26061741000111",81,6,0,25,0,1,23],["8YTK0FU909A9",3,7,4,"243902000606",112,7,1,25,0,1,23],["8YTJI2ENXMO1",3,7,4,"251400008078",125,7,1,25,0,1,23],["8YTFBXTWVKZL",3,7,4,"243200003868",0,7,1,25,0,1,22],["8YTF94W8L0XT",3,7,4,"252101000529",0,7,1,25,0,1,22],["8YTBZFI0HYBL",3,7,4,"PCVN0823090014",41,4,1,25,0,1,22],["8YTB0XBU016P",3,0,1,"BSS-26020141021149",72,6,0,1,-1,0,22],["8YTB0BEKUKN5",3,3,3,"BSS-255241000242",13,6,0,58,-1,2,22],["8YTB0ASSYVI9",3,3,1,"BSS-26062241000823",79,6,0,16,-1,0,22],["8YT9EOGHS6BL",3,3,1,"BSS-254941000438",79,6,0,16,0,1,22],["8YT7OFF4I681",3,11,3,"BSS-26062541000367",69,6,0,22,0,1,22],["8YT72V4F0SN5",3,0,1,"242401000021",103,4,1,30,0,1,22],["8YT6TXBI7H1D",3,3,3,"BSS-26063041022728",69,6,0,22,0,1,22],["8YT37MJN356P",3,7,4,"243200003699",15,4,1,25,0,1,22],["8YT2R19O4OAP",3,7,4,"245301000005",109,4,1,25,0,1,22],["8YT2GWLZZV9D",3,11,3,"BSS-26072141000646",52,6,0,22,0,1,22],["8YT2GW0K4T1D",3,7,4,"BSS-26070641000267",52,6,0,25,0,1,22],["8YT2GTEI6VPD",3,11,3,"BSS-26072141000645",52,6,0,22,0,1,22],["8YT1TZLUSFLT",3,11,3,"BSS-26060541000466",0,6,0,22,0,1,22],["8YT1GKS0M7LT",3,7,4,"BSS-26081041022243",69,6,0,25,0,1,22],["8YT1BL05XF5T",3,7,4,"251201000068",14,4,1,25,0,4,22],["8YT128DCBEV5",3,3,3,"BSS-26011441000102",69,6,0,22,0,1,22],["8YT0HYTO5JWH",3,0,1,"BSS-26063041023254",77,6,0,30,0,1,22],["8YT0HB4446WX",3,3,1,"BSS-26031641024338",13,6,0,16,0,1,22],["8YT04P1ZT729",3,3,3,"BSS-255341000164",30,6,0,22,0,1,22],["8YSZLAL4FO5D",3,7,4,"252101000222",0,4,1,25,7,4,22],["8YSY5NY53COX",3,7,4,"252501000628",22,4,1,25,0,1,22],["8YSXO9NVBJ0H",3,4,2,"253501000035",125,4,1,0,0,1,22],["8YSWOAU6EL1D",3,3,3,"BSS-26062341000485",120,6,0,22,0,1,22],["8YSWEZ23IGOX",3,9,0,"252601000242",109,4,1,6,0,1,22],["8YSWBBZO2VI9",3,0,1,"244500002352",0,6,1,30,0,1,22],["8YSU46C3XS75",3,11,3,"BSS-26061641020297",76,6,0,22,0,1,22],["8YSTSIQNYRR5",3,7,4,"253001000078",14,4,1,25,0,1,22],["8YSSY3588JCX",3,9,4,"BSS-26032141000068",79,4,0,39,0,1,22],["8YSSXXNJ9U69",3,0,2,"BSS-255141002622",13,7,0,53,0,1,22],["8YSSVLPSVCAP",3,3,3,"BSS-254741000138",122,6,0,22,0,1,22],["8YSSVL1SUGOX",3,9,0,"BSS-254641000606",88,4,0,6,0,1,22],["8YSSHTVOGU0X",3,11,3,"BSS-26071741001427",69,6,0,22,0,1,22],["8YSS11074M4H",3,7,4,"BSS-26032241000267",69,6,0,25,0,1,22],["8YSMMZ3ZVFNL",3,7,4,"252631001398",0,4,1,25,0,4,22],["8YSM9TWDD0CH",3,7,4,"251400008250",0,4,1,25,-1,2,22],["8YSM9F8A3DA9",3,7,4,"BSS-26033041020426",0,6,0,25,0,1,22],["8YSIPHXS44JL",3,7,4,"243200000659",125,7,1,25,0,1,22],["8YSIPHCC92BL",3,7,4,"243200001440",125,4,1,25,0,1,22],["8YSGC872T5OH",3,7,4,"252501000251",14,6,1,25,-1,0,22],["8YSG0M0H1B7L",3,11,3,"BSS-26031641000100",9,6,0,22,0,1,22],["8YSFI57KE801",3,7,4,"243200000717",125,7,1,25,0,1,22],["8YSCQXBS5B7L",3,9,4,"252001000152",44,4,1,40,0,1,22],["8YS460WXSFSX",3,7,4,"BSS-26030541000340",0,6,0,25,0,1,22],["8YS2XZGK58U9",3,7,4,"252231000058",125,7,1,25,0,1,22],["8YS2XUNP67EP",3,7,4,"252631000643",125,7,1,25,0,1,22],["8YS2XSWAIK1T",3,2,0,"251331000291",125,4,1,26,-1,2,22],["8YS2XOOVEKU9",3,7,4,"251231000061",125,7,1,25,0,1,22],["8YS2X90NC935",3,2,2,"252731002987",125,6,1,37,0,1,22],["8YRUMF2M2135",3,11,3,"BSS-26031641021211",0,6,0,22,0,1,22],["8YRTBE2CSV0G",3,11,3,"BSS-26071441000157",69,6,0,22,0,1,22],["8YRSSW04N5KX",3,7,4,"BSS-255041001910",0,6,0,25,0,1,22],["8YRS8VFWIPZ5",3,0,1,"BSS-254641000315",3,6,0,1,0,1,22],["8YRS6J6QE7LT",3,11,3,"BSS-255241000125",77,6,0,22,0,1,22],["8YRQ0Z0ZDRLT",3,7,4,"BSS-26062541000150",69,6,0,25,0,1,22],["8YRMWRBB0HKX",3,7,4,"244500007244",0,7,1,25,0,1,22],["8YRLJAQ0464H",3,7,4,"252901001654",44,7,1,25,0,1,22],["8YRIYBPNK4QP",3,3,3,"BSS-255241022476",30,6,0,22,0,1,22],["8YRHMFJBRCOX",3,7,4,"251700000495",125,7,1,25,0,1,22],["8YRDXUGHKZ5T",3,10,3,"BSS-255241022055",122,6,0,22,0,1,22],["8YRAU1BABDOH",3,0,2,"BSS-260141000119",79,6,0,53,0,1,22],["8YRATQ9TJU2P",3,3,3,"BSS-260141000256",79,6,0,22,0,1,22],["8YRATOZOUJ29",3,2,0,"BSS-255141021499",21,3,0,26,-1,2,22],["8YRATNQ970N5",3,7,4,"BSS-254441000370",122,6,0,25,-1,0,22],["8YRATN387J0H",3,1,2,"BSS-255241000090",79,6,0,41,-1,2,22],["8YRATL6REWOX",3,2,2,"BSS-255141000205",76,9,0,46,2,0,22],["8YR4UQYA3XTT",3,15,1,"BSS-254641000084",86,9,0,7,2,0,22],["8YR4TUX7EIGX",3,3,1,"BSS-255141022636",9,6,0,36,-1,2,22],["8YR4TLNRGGSH",3,7,4,"BSS-255041002538",79,6,0,25,0,1,22],["8YR4S8XRR7Y9",3,3,3,"BSS-255241020341",79,6,0,22,0,1,22],["8YQTQTZJBOJL",3,3,3,"BSS-255141021754",72,6,0,3,0,1,22],["8YQQ9V0NIQYP",3,0,1,"BSS-254641024322",13,6,0,12,0,1,22],["8YQQ86RZLIIP",3,10,3,"BSS-254641000938",77,4,0,22,-1,2,22],["8YQQ864EK0ZL",3,3,3,"BSS-26061641020043",79,6,0,22,0,1,22],["8YQQ848KBAWX",3,11,3,"BSS-26051641020113",72,6,0,22,0,1,22],["8YQOXYDGR0N5",3,2,2,"BSS-26031941000672",4,3,0,37,0,1,22],["8YQOXXR4NPC1",3,3,3,"BSS-26060541000902",79,6,0,22,0,1,22],["8YQOXUM9QUWX",3,11,3,"BSS-255141021936",71,6,0,22,0,1,22],["8YQLSHVZWEF5",3,13,2,"BSS-26060841020529",13,6,0,55,0,1,22],["8YQLSG19M1VL",3,0,1,"BSS-26060541000955",13,6,0,1,-1,2,22],["8YQF8TQI0AO1",3,3,1,"BSS-26020141021509",77,6,0,16,0,1,22],["8YQ7T22HEYO1",3,7,4,"243200001220",0,7,1,25,0,1,22],["8YQ1YYZNKCN5",3,10,3,"BSS-26031641020510",69,6,0,22,0,1,22],["8YQ1SBDZ9SLD",3,7,4,"243502000244",112,6,1,25,0,1,22],["8YQ1QY01YRCX",3,0,2,"BSS-255241021351",69,6,0,53,0,1,22],["8YQ096P51PFL",3,7,4,"BSS-254641022745",30,6,0,25,-1,0,22],["8YPY4YWEUARK",3,7,4,"252101000384",0,4,1,25,0,1,21],["8YPY3LX4INLT",3,3,3,"BSS-255241022503",30,6,0,22,0,1,21],["8YPXN07W6IO1",3,7,4,"253701000923",125,6,1,25,-1,0,21],["8YPW475H0XS1",3,16,2,"BSS-26061941001146",86,6,0,27,0,1,21],["8YPW3F49JSHT",3,2,2,"BSS-260141001110",4,6,0,37,0,1,21],["8YPW37SO9IWW",3,3,3,"BSS-26063041022728",4,6,0,22,-1,2,21],["8YPW1Y7JEBCX",3,3,3,"BSS-255141021275",13,6,0,22,0,1,21],["8YPW0WL0YHA9",3,12,3,"BSS-26033041020098",122,6,0,22,0,1,21],["8YPVH2QC3EGX",3,7,4,"BSS-26071441000128",69,6,0,25,0,1,21],["8YPV3H7T0NI9",3,7,4,"252301000191",112,4,1,25,0,1,21],["8YPUYWLFX62P",3,2,2,"BSS-26060841020589",76,6,0,46,-1,2,21],["8YPSCCSSVW1T",3,11,3,"BSS-260627001227",69,6,0,22,0,1,21],["8YPNOPFGHXJ5",3,7,4,"BSS-26011641000346",69,6,0,25,-1,0,21],["8YPNO9UCQ875",3,2,2,"BSS-26062241001022",120,6,0,46,0,1,21],["8YPM1PUZI77L",3,7,4,"252501000779",24,4,1,25,0,1,21],["8YPKYH6QA680",3,10,3,"BSS-260241000478",0,6,0,22,0,1,21],["8YPJ5R9UENEO",3,12,3,"BSS-26062341000726",69,6,0,22,0,1,21],["8YPIO2BCFUGX",3,7,4,"BSS-26011641000328",0,6,0,25,0,1,21],["8YPIFOHZ6T4X",3,7,4,"BSS-26063041025057",69,6,0,25,0,1,21],["8YPIDV37EQDC",3,7,4,"BSS-26032241000832",0,6,0,25,0,1,21],["8YPI194M5BLT",3,16,0,"BSS-254941001256",79,6,0,38,0,1,21],["8YPI0WJSMS5D",3,3,3,"BSS-255141020718",4,3,0,22,-1,2,21],["8YPHG4B20MIP",3,12,3,"BSS-260141003026",69,6,0,22,0,1,21],["8YPGZ0HPORUP",3,13,4,"BSS-254641023296",69,6,0,44,-1,2,21],["8YPGQUUSW0SH",3,7,4,"BSS-254441000252",69,6,0,25,-1,0,21],["8YPFRVADM3GH",3,2,2,"BSS-26012341000327",69,6,0,46,0,1,21],["8YPF18885R0H",3,0,2,"251301000176",14,4,1,33,0,1,21],["8YPED1P10269",3,14,4,"BSS-255341000193",77,6,0,19,-1,2,21],["8YPDC5HS5VR5",3,0,1,"252501000857",0,4,1,1,-1,2,21],["8YPCINM1LJPD",3,10,3,"BSS-26031241000636",69,6,0,22,-1,0,21],["8YPCAK337N5T",3,11,3,"BSS-254641022715",71,6,0,22,-1,2,21],["8YPBEDV6PCZL",3,10,3,"BSS-26012741000124",69,6,0,22,0,1,21],["8YPAFK6J8PVL",3,0,1,"BSS-26063041024930",116,0,0,12,-1,2,21],["8YPADHAOTREP",3,11,3,"BSS-26020141020141",0,6,0,22,0,1,21],["8YPA9PH530U9",3,12,3,"BSS-26030541000017",69,6,0,22,-1,2,21],["8YPA0SU7APS1",3,7,4,"251400008041",37,6,1,25,0,1,21],["8YP8SNYK0A9T",3,10,3,"252201000338",114,7,1,22,-1,2,21],["8YP8I6IHRYF5",3,9,0,"244500007289",0,4,1,6,0,1,21],["8YP8EA1PBYF5",3,1,2,"BSS-255241000037",117,6,0,41,0,1,21],["8YP8E5MDDXJ5",3,1,0,"BSS-254841000404",79,3,0,54,0,1,21],["8YP8E34GYOE9",3,1,2,"BSS-254841001113",122,6,0,41,-1,0,21],["8YP8E1062C5D",3,10,3,"BSS-26020141020118",9,6,0,22,-1,2,21],["8YP8DXCDI0HT",3,7,4,"BSS-255141020967",79,6,0,25,0,1,21],["8YP8CN4HMWOX",3,0,1,"BSS-254941001394",79,6,0,1,0,1,21],["8YP7SJDY8KJL",3,10,3,"BSS-26012541000479",69,6,0,22,-1,0,21],["8YP7SFO7OA2P",3,11,3,"BSS-254641024620",69,6,0,22,0,1,21],["8YP7B3FO64G1",3,2,2,"241901000014",46,4,1,46,0,1,21],["8YP5DBKQW5XD",3,11,3,"BSS-26063041024136",0,6,0,22,0,1,21],["8YP4MUWTKWSH",3,10,3,"BSS-26012341000657",69,6,0,22,0,1,21],["8YP4C8B4Z11D",3,3,3,"252501000768",114,4,1,22,-1,2,21],["8YP40DKMDEDD",3,11,3,"BSS-254841000784",71,6,0,22,0,1,21],["8YP3W1ZB28SH",3,10,3,"252231000190",1,6,1,22,-1,2,21],["8YP2SHJS1MGX",3,11,3,"BSS-26030241000209",69,6,0,22,-1,0,21],["8YP1NT1X8HKX",3,13,4,"251101000020",114,7,1,15,-1,2,21],["8YOZV42YEIO1",3,7,4,"252101000016",0,4,1,25,0,1,21],["8YOZF511X8U9",3,2,2,"BSS-26012341000037",69,6,0,46,0,1,21],["8YOZ4THLJSHT",3,7,4,"BSS-26081041022266",52,6,0,25,0,1,21],["8YOYBQMFIEBL",3,3,3,"BSS-26063041021871",0,6,0,22,0,1,21],["8YOYBP5I5UKH",3,11,3,"BSS-26062541000363",0,6,0,22,0,1,21],["8YOYBKD9QPDT",3,11,3,"BSS-26031641020160",0,6,0,22,0,1,21],["8YOYBIOKPIWX",3,11,3,"BSS-26051641020203",0,6,0,22,0,1,21],["8YOYAW8Y1E69",3,10,3,"BSS-26081741000184",0,6,0,22,0,1,21],["8YOY4DTB0YYP",3,11,3,"BSS-255241022029",0,6,0,22,0,1,21],["8YOY3T0UJ281",3,12,3,"BSS-255141002192",0,6,0,22,0,1,21],["8YOWMSKTT2PT",3,10,3,"BSS-26011541000010",69,6,0,22,0,1,21],["8YOVYW6CWGLD",3,13,4,"BSS-26063041023420",11,5,0,45,0,1,21],["8YOVYPZ9YWW1",3,16,2,"BSS-26063041023963",71,6,0,27,-1,0,21],["8YOVYO515URL",3,9,0,"BSS-254941002002",13,4,0,6,-1,2,21],["8YOVYNJJ1BLT",3,11,3,"BSS-26060541000458",84,6,0,22,-1,0,21],["8YOVW8V5VLKX",3,9,0,"252501001245",24,6,1,29,0,1,21],["8YOVUC3A0R9D",3,7,4,"253001000155",14,4,1,25,0,1,21],["8YOTNDOVJ20X",3,16,2,"BSS-26061241000244",71,6,0,27,-1,0,21],["8YOTNCUZ5ZWH",3,8,3,"BSS-26020141023172",79,6,0,22,0,1,21],["8YOTJ5W7L4AP",3,11,3,"BSS-26060541001218",70,6,0,22,-1,0,21],["8YOT846U5O8W",3,7,4,"BSS-254941000767",69,6,0,25,-1,0,21],["8YOSZ99PCX6O",3,2,2,"BSS-26060541001107",69,6,0,46,-1,2,21],["8YOSPMBZHATD",3,8,3,"BSS-255241000147",69,6,0,22,-1,2,21],["8YOR5FR9UP6P",3,7,4,"BSS-26011941000135",72,6,0,25,0,1,21],["8YOR5CKJILFL",3,11,3,"BSS-26051641020650",89,6,0,22,0,1,21],["8YOQ49RXBS3L",3,3,3,"BSS-26031641021282",0,6,0,22,0,1,21],["8YOQ436WGMWX",3,12,3,"BSS-254641025596",0,6,0,22,-1,2,21],["8YOQ1YCPTSSH",3,11,3,"BSS-26063041024136",0,6,0,22,0,1,21],["8YOQ1EAOR7R5",3,12,3,"BSS-255241000068",0,6,0,22,0,1,21],["8YOQ0KBP1DKX",3,9,0,"245301000018",0,4,1,29,0,1,21],["8YOPFXPICFLT",3,13,4,"BSS-26062341001046",76,6,0,45,0,1,21],["8YOPFQ4MCYKH",3,16,2,"BSS-26072341021447",71,6,0,27,-1,0,21],["8YOOVF8DXQ81",3,16,2,"BSS-26031941000895",69,6,0,27,-1,0,21],["8YOO05YFPY4H",3,11,3,"BSS-26020541000011",69,6,0,22,0,1,21],["8YONTY8R3JEP",3,1,2,"252231000012",1,4,1,57,-1,2,21],["8YOMONB21RLT",3,12,3,"BSS-255341000135",0,4,0,22,0,1,21],["8YOMN4URQEPT",3,0,1,"BSS-26032441000782",69,6,0,1,-1,2,21],["8YOM0S5TAYV5",3,0,1,"BSS-26012741000488",122,4,0,56,-1,2,21],["8YOLZP738VEP",3,3,3,"BSS-255141001283",89,6,0,3,0,1,21],["8YOIVHRYIZ28",3,12,3,"BSS-255241000137",69,6,0,22,0,1,21],["8YOIQYVBX5A9",3,7,4,"244500007738",0,4,1,25,0,4,21],["8YOI9LPHRPQ9",3,1,2,"244500009535",0,4,1,41,0,1,21],["8YOHL5HGDBLT",3,16,2,"243902001479",22,6,1,27,0,1,21],["8YOGCDBNHSZL",3,7,4,"243200004870",0,4,1,25,0,1,21],["8YOF9O8POG01",3,12,3,"BSS-255141000243",0,6,0,22,-1,2,21],["8YOE1GYWTA0X",3,11,3,"BSS-26020141020585",69,6,0,22,0,1,21],["8YOD2FYBNOQP",3,11,3,"BSS-26060541000195",69,6,0,22,0,1,21],["8YOCZQ19Y60X",3,1,4,"252601000293",0,4,1,34,-1,2,21],["8YOA9X6ZRUV5",3,11,3,"BSS-26031641024455",89,6,0,22,-1,2,21],["8YOA9U9K25FL",3,13,2,"BSS-26032641000184",76,6,0,47,0,1,21],["8YO934WET2IP",3,7,4,"BSS-26032241000222",122,6,0,25,-1,0,21],["8YO8REMJR5KX",3,10,3,"BSS-254641023975",122,6,0,22,-1,0,21],["8YO8NKHWE0W1",3,10,3,"BSS-254441000070",84,6,0,22,0,1,21],["8YO86W0UJ5DT",3,11,3,"BSS-26060541000377",69,6,0,22,0,1,21],["8YO8695TKD1C",3,7,4,"BSS-26062541000594",69,6,0,25,0,1,21],["8YO72UQUO0SH",3,3,3,"BSS-254941001854",30,6,0,22,-1,2,21],["8YO626BHY96P",3,13,2,"BSS-26063041021153",81,6,0,47,-1,0,21],["8YO620GCM22P",3,11,3,"BSS-254741000413",71,6,0,22,0,1,21],["8YO61IDCKPVL",3,8,3,"244500006086",0,4,1,22,0,1,21],["8YO5R4EU8NPD",3,11,3,"BSS-26020141021796",0,6,0,22,0,1,21],["8YO3O6E6GOW1",3,3,3,"BSS-26020141020128",71,6,0,22,0,1,21],["8YO2I53F2KN4",3,12,3,"BSS-254741000828",69,6,0,22,-1,0,21],["8YO2HVEUNUGX",3,9,0,"252301000198",28,4,1,4,0,1,21],["8YNZQUW8Z8XT",3,9,0,"252731001630",1,4,1,6,-1,2,21],["8YNSLYODJRPD",3,7,4,"252101000496",58,4,1,25,0,1,21],["8YNP9JV7IOLD",3,3,3,"BSS-255141002525",77,6,0,22,-1,2,21],["8YNP9FISGE81",3,10,3,"BSS-254641024384",84,4,0,22,-1,2,21],["8YNLR800UJUP",3,13,2,"253001005166",128,4,1,55,-1,2,21],["8YNG8PHXT7GH",3,2,0,"BSS-26033041020494",85,4,0,26,-1,2,21],["8YNG8NH19W5D",3,13,2,"BSS-26063041021775",76,6,0,47,-1,0,21],["8YN0AHKB6M0X",3,10,3,"BSS-26063041020498",0,6,0,22,-1,2,21],["8YMXJRGZ61HD",3,1,2,"BSS-26013041000550",69,6,0,41,-1,2,21],["8YMTL658O2RL",3,9,0,"252331000738",125,6,1,6,0,1,21],["8YMT518JC3K1",3,7,4,"BSS-26072341021972",71,6,0,25,0,1,21],["8YMRW1N1X43L",3,10,3,"BSS-260141000895",122,4,0,22,0,1,21],["8YMP2YH4TGCH",3,7,4,"252601000105",0,4,1,25,0,1,21],["8YMOYABRGN41",3,11,3,"BSS-26062541000320",69,6,0,22,0,1,21],["8YMO5HRWTVCX",3,8,3,"252901000029",110,4,1,22,-1,2,21],["8YMO5H19U1HD",3,3,3,"BSS-26063041021041",69,6,0,22,0,1,21],["8YMIXPMUH69T",3,3,3,"BSS-254641000610",69,6,0,22,0,1,21],["8YMIXIW29N9C",3,0,2,"BSS-26030241000221",4,6,0,53,-1,2,21],["8YMFLMLFN5S1",3,11,3,"BSS-255241021794",30,6,0,22,0,1,21],["8YMENL2853B5",3,9,0,"252301000298",112,4,1,6,0,1,21],["8YME0VLATY4H",2,3,1,"BSS-26011641000034",21,4,0,16,0,1,20],["8YMDRI39SUTD",2,7,4,"243902000606",112,4,1,25,0,1,20],["8YMDL1OEBY81",2,3,3,"BSS-26063041021363",0,6,0,22,-1,2,20],["8YMCQYGMZITD",2,7,4,"251201000298",125,4,1,25,0,1,20],["8YMC50S6NXMP",2,7,4,"251301000341",14,4,1,25,0,1,20],["8YMC3WB0EBY9",2,7,4,"250301000103",46,4,1,25,0,1,20],["8YMC3UF15T6P",2,9,0,"251301000015",56,4,1,29,-1,2,20],["8YMA1VJJGF7L",2,1,2,"BSS-26063041025465",69,6,0,41,0,1,20],["8YM8BZG8F56P",2,12,3,"BSS-26071741000775",69,6,0,22,0,1,20],["8YM4MFYNLIIP",2,3,1,"BSS-26020141022769",72,6,0,16,0,1,20],["8YM4MFBA4J5T",2,12,3,"BSS-26063041020683",86,6,0,22,-1,0,20],["8YM3Y1PIE6TD",2,9,4,"BSS-26011541000119",77,6,0,39,-1,2,20],["8YM3XSZWN401",2,3,3,"BSS-254641000665",122,6,0,22,-1,2,20],["8YM3XCE1D7GG",2,16,2,"BSS-254941000722",79,6,0,27,-1,0,20],["8YM3N702KG01",2,3,1,"BSS-26063041022191",69,6,0,16,0,1,20],["8YM3F57JN6KH",2,11,3,"BSS-26072241000727",69,6,0,22,0,1,20],["8YLYTO6MJ281",2,11,3,"BSS-26051641020682",69,6,0,22,0,1,20],["8YLXZO2ON01T",2,0,1,"BSS-26020141022841",122,4,0,12,-1,2,20],["8YLXZH9ELXQ9",2,16,0,"BSS-255141002482",122,7,0,38,0,1,20],["8YLXYRQFYQ69",2,3,3,"BSS-26013041000407",86,6,0,22,0,1,20],["8YLXYHFOJAIP",2,3,3,"BSS-260241000066",72,6,0,3,-1,2,20],["8YLXYBFQTAF5",2,10,3,"BSS-26020141020008",122,6,0,22,-1,2,20],["8YLXXLVE83Y9",2,2,2,"BSS-26070941000115",13,6,0,46,-1,0,20],["8YLXSZTZA58H",2,2,2,"252301000335",54,6,1,46,-1,0,20],["8YLX6120LAF5",2,16,2,"BSS-26072341020959",69,6,0,27,0,1,20],["8YLVH5D1G4JK",2,7,4,"252901000035",108,4,1,25,-1,2,20],["8YLSKZT9YIO1",2,3,3,"BSS-26090941000987",79,6,0,22,0,1,20],["8YLRN0YHDQF5",2,7,4,"BSS-26031641021613",69,6,0,25,0,1,20],["8YLR5KU3N11D",2,16,0,"BSS-255041001451",69,6,0,38,-1,2,20],["8YLQY6WLSOHT",2,7,4,"251231000077",125,4,1,25,0,1,20],["8YLQN4TK9M2P",2,7,4,"251201000069",0,4,1,25,0,1,20],["8YLQ9HJRRFUP",2,12,3,"BSS-254641025272",0,6,0,22,-1,2,20],["8YLODHNNYEBL",2,11,3,"BSS-254341000001",69,6,0,22,0,1,20],["8YLN8ZCTFAIP",2,7,4,"244500007046",0,4,1,25,0,1,20],["8YLM661W7J0H",2,3,3,"BSS-254841001135",69,6,0,22,0,1,20],["8YLM0A3MDIBL",2,7,4,"251201000106",62,4,1,25,0,1,20],["8YLLZJK67OXT",2,9,4,"BSS-26031641000591",79,4,0,39,0,1,20],["8YLLZH3SVTOH",2,2,2,"BSS-26031441000273",72,6,0,46,-1,0,20],["8YLLZDDAUNEP",2,11,3,"BSS-255141020380",38,6,0,22,0,1,20],["8YLJYODWHMGX",2,11,3,"BSS-26051641020476",79,6,0,22,0,1,20],["8YLJUEEZQ6TD",2,7,4,"251201000290",55,4,1,25,0,1,20],["8YLJCZHOQG3L",2,7,4,"251301000103",61,4,1,25,0,1,20],["8YLJCYWLLB0G",2,1,4,"244002000042",131,4,1,59,-1,2,20],["8YLJ0QGM4MBL",2,13,4,"243902001464",103,6,1,44,0,1,20],["8YLHUT8Z3KZL",2,7,4,"245301000005",109,4,1,25,0,1,20],["8YLHURDOWUTD",2,7,4,"251301000148",55,4,1,25,0,1,20],["8YLHAY1GARY9",2,14,4,"251201000349",22,6,1,19,0,1,20],["8YLH22ON25MP",2,3,3,"BSS-26081041024116",69,6,0,22,0,1,20],["8YLFPGUHT9TT",2,9,0,"243602000113",25,4,1,49,0,1,20],["8YLEZIRVPR0H",2,0,1,"243902000949",112,4,1,9,-1,2,20],["8YLCALRBE0AP",2,8,3,"BSS-255241020952",0,6,0,22,-1,2,20],["8YLC9G0RYSJL",2,12,3,"BSS-260241000092",0,6,0,22,0,1,20],["8YLC97L8DSZK",2,2,2,"BSS-26070641000260",71,6,0,46,0,1,20],["8YLBH18TR56P",2,9,0,"BSS-254941002002",127,6,0,6,-1,2,20],["8YLAC2A8LON5",2,12,3,"BSS-26033041020004",122,6,0,22,-1,2,20],["8YLABXLQY8ZL",2,10,3,"BSS-26012541000491",71,6,0,22,-1,0,20],["8YLABJRK7ABL",2,11,3,"BSS-255241020153",84,6,0,22,0,1,20],["8YLABHUYKHKX",2,16,2,"BSS-26062241000140",120,6,0,27,0,1,20],["8YLA582MWHS1",2,3,1,"BSS-26031441000320",13,6,0,36,-1,2,20],["8YLA50HC0FSX",2,2,2,"BSS-255141022117",118,6,0,46,0,1,20],["8YLA4YLP9ERL",2,0,2,"BSS-26062241000458",11,6,0,53,0,1,20],["8YLA4XZKQLMP",2,8,3,"BSS-254641000445",76,6,0,22,0,1,20],["8YLA4UWSQPKX",2,2,2,"BSS-26020141022755",79,6,0,46,0,1,20],["8YLA4RUI83Y9",2,12,3,"BSS-26031641001084",71,6,0,22,0,1,20],["8YL9BU4M2RY9",2,7,4,"252901002036",125,4,1,25,0,1,20],["8YL8C0BWM8E9",2,3,1,"BSS-26063041021584",85,4,0,36,0,1,20],["8YL8BZ3XBS3L",2,7,4,"BSS-254941001279",79,6,0,25,-1,0,20],["8YL8B1LZXBLT",2,3,3,"BSS-26091141001674",71,6,0,22,0,1,20],["8YL8B0ZB9PFL",2,16,2,"BSS-26072341022941",84,6,0,27,-1,0,20],["8YL8A86CZZ0H",2,1,2,"BSS-254841000909",79,4,0,41,0,1,20],["8YL662741XJ5",2,7,4,"BSS-26011641000067",117,6,0,25,0,1,20],["8YL5KCLD9ATD",2,16,2,"26061101000197",50,4,1,27,0,1,20],["8YL4R7P86OZL",2,12,3,"252901000371",110,4,1,22,-1,2,20],["8YL0U7SVNCW1",2,7,4,"26072001000069",128,4,1,25,0,1,20],["8YKZQF1JTGJL",2,2,2,"BSS-26020141020341",30,4,0,46,0,1,20],["8YKZODIQZJLT",2,12,3,"BSS-255341000330",72,6,0,22,-1,0,20],["8YKX1YNTQ77L",2,7,4,"BSS-254641001338",69,4,0,25,-1,2,20],["8YKWTLIQETQ9",2,1,2,"BSS-254641023451",30,6,0,41,0,1,20],["8YKVWPOLW3R5",2,11,3,"BSS-26031641020186",77,6,0,22,-1,2,20],["8YKVW37BAEPT",2,8,3,"BSS-26072241000777",121,6,0,22,0,1,20],["8YKVW2LGLKOX",2,7,4,"BSS-254641023721",76,6,0,25,0,1,20],["8YKUJENUCBNL",2,7,4,"BSS-26031641024244",30,6,0,25,0,1,20],["8YKOZ71OE5MP",2,9,0,"BSS-26032241000765",79,6,0,6,-1,2,20],["8YKLJ53IRNY9",2,1,2,"252201000289",108,4,1,57,0,1,20],["8YKLBFO98TFL",2,3,1,"BSS-26060541000468",69,6,0,16,0,1,20],["8YKKQO0VRE9T",2,11,3,"26052101000169",57,6,1,22,-1,2,20],["8YKK0CUPTXJ5",2,9,4,"BSS-26031641000665",79,4,0,39,0,1,20],["8YKIASQVC2RL",2,11,3,"252901000016",0,4,1,22,-1,2,20],["8YKEUMKIZ3SX",2,0,2,"BSS-254741001069",69,6,0,53,0,1,20],["8YK858FZX6V5",2,15,1,"243902000066",61,4,1,8,-1,2,20],["8YK10JLSOXKX",2,11,3,"242301000088",0,6,1,22,-1,2,20],["8YJX97S0ISCH",2,7,4,"BSS-26031641024244",30,6,0,25,0,1,20],["8YJTGEQ9QF41",2,1,2,"BSS-255141002269",21,4,0,41,0,1,20],["8YJSH7HP9ERL",2,0,1,"BSS-255241001288",30,6,0,11,0,1,20],["8YJMRNUFQWW1",2,7,4,"BSS-26020141022029",71,6,0,25,-1,0,20],["8YJK9BWYH3WH",2,9,0,"BSS-254941001606",122,6,0,6,0,1,20],["8YJK6GC91M9T",2,10,3,"BSS-255141020822",127,6,0,22,0,1,20],["8YJJRGCQQZGH",2,2,2,"BSS-26072241001176",89,6,0,46,-1,2,20],["8YJG2P6RZ9XD",2,3,1,"BSS-26020141020182",91,6,0,16,0,1,20],["8YJD2LLHFIF5",2,7,4,"253701000920",125,4,1,25,0,1,20],["8YJCX0JH2NEP",2,7,4,"253701000923",125,4,1,25,0,1,20],["8YJBQYVBNBB5",2,3,3,"BSS-255141021485",30,6,0,22,0,1,20],["8YJ8GDGSEI9T",2,2,2,"BSS-26061241000213",13,6,0,46,0,1,20],["8YIZK0DT91C1",2,14,4,"253501001072",51,4,1,19,0,1,20],["8YIVR69I13WH",2,16,0,"BSS-26020141022295",0,6,0,51,-1,2,20],["8YIV9DQ9APDT",2,16,2,"BSS-26072341022339",84,7,0,27,-1,0,20],["8YIV9BP5CI69",2,9,0,"BSS-254641001053",84,4,0,29,-1,2,20],["8YIV3XPFQBK1",2,1,4,"253001005289",44,6,1,34,-1,2,20],["8YIUF6PALVCX",2,11,3,"BSS-254741000416",69,6,0,22,0,1,20],["8YIUAOV3CZY9",2,12,3,"252601000279",109,4,1,22,7,4,20],["8YIU0YRTR5Z5",2,0,1,"BSS-254641002063",30,6,0,1,0,1,20],["8YITX47KG2DD",2,13,2,"252631001016",125,6,1,47,-1,0,20],["8YISOQQOQ5TT",2,0,2,"BSS-26063041022458",13,6,0,53,0,1,19],["8YIONOHMUXOH",2,0,2,"BSS-26070941000995",13,6,0,53,0,1,19],["8YINSI5J6MTD",2,0,2,"BSS-26071341000419",116,6,0,53,0,1,19],["8YINSF2YR8XT",2,0,2,"BSS-26063041023280",13,6,0,53,0,1,19],["8YINSDURZ3LT",2,7,4,"BSS-26081041021102",13,6,0,25,0,1,19],["8YIN1AV19BLT",2,3,1,"BSS-260141000826",69,6,0,16,0,1,19],["8YIL1ZLF55VL",2,2,0,"251301000358",61,4,1,23,-1,2,19],["8YIIMJ24Q0AP",2,2,2,"BSS-26061941000228",120,6,0,46,-1,0,19],["8YIILK41A9KX",2,14,4,"BSS-26011941000235",9,6,0,19,-1,2,19],["8YIF86HCPJPD",2,0,1,"BSS-26060841020521",79,6,0,1,0,1,19],["8YIEGO47KF0H",2,15,1,"243902000967",61,4,1,17,0,1,19],["8YIC9PLUNOXT",2,13,2,"BSS-26020141021949",0,6,0,47,0,1,19],["8YIC7GCTK4CH",2,3,3,"BSS-254941000290",122,6,0,22,-1,2,19],["8YIA9PFJKJR5",2,11,3,"BSS-255241003434",72,6,0,22,-1,2,19],["8YIA9LORGYYP",2,0,2,"BSS-26062341000978",13,6,0,53,0,1,19],["8YI88YLCF9XD",2,16,0,"251400002929",0,7,1,3,0,1,19],["8YI7TMTVA96P",2,7,4,"253001001642",14,4,1,25,0,1,19],["8YI64F3Z5SSH",2,7,4,"250301000103",46,4,1,25,0,1,19],["8YI5ZLA6JBPD",2,2,0,"BSS-26011641000629",69,6,0,26,-1,2,19],["8YI52UM3GCU9",2,12,3,"BSS-255141022576",69,6,0,22,0,1,19],["8YI4RXLMI48X",2,15,1,"252201000333",114,4,1,7,-1,2,19],["8YI3OX2AVF29",2,2,0,"BSS-255241001787",76,6,0,52,0,1,19],["8YI3FYANA6TD",2,10,3,"BSS-255041002388",71,6,0,22,-1,2,19],["8YI39DXZKRNL",2,7,0,"251400004421",0,3,1,25,0,1,19],["8YI35L61B6RL",2,1,2,"BSS-26063041024691",13,6,0,41,0,1,19],["8YI1W2W488AP",2,11,3,"BSS-26060541001175",69,6,0,22,-1,0,19],["8YI07DF4BOCH",2,0,2,"BSS-254641000285",4,6,0,53,-1,2,19],["8YI07C68NCOX",2,3,1,"BSS-255041001247",72,6,0,16,-1,2,19],["8YI00T9JEPKX",2,3,1,"BSS-26071741001565",69,4,0,36,0,1,19],["8YHY3L1GH6O1",2,7,4,"253001002407",0,6,1,25,-1,0,19],["8YHXTWY4G35T",2,3,1,"BSS-255241001891",9,4,0,16,0,1,19],["8YHWTHEW7UV5",2,9,0,"BSS-254941001955",0,6,0,6,-1,2,19],["8YHWRS4CWUTD",2,9,0,"BSS-260141001593",0,6,0,6,-1,2,19],["8YHVUSEVH98H",2,0,1,"243902001426",103,4,1,9,0,1,19],["8YHVDI28MWW1",2,7,0,"251400001370",0,4,1,25,0,4,19],["8YHU4GXM1FR5",2,7,4,"251201000068",62,4,1,25,0,1,19],["8YHU2KZ2EUIP",2,16,2,"252501001367",22,6,1,27,0,1,19],["8YHR1WLV9JWH",2,11,3,"BSS-26063041024937",117,6,0,22,0,1,19],["8YHR1VCX0IRK",2,16,2,"BSS-26031641024577",79,7,0,27,-1,0,19],["8YHR1TGDVMDD",2,16,2,"BSS-26031041000650",79,7,0,27,-1,0,19],["8YHR1SU6S3R5",2,11,3,"BSS-255141001488",71,6,0,22,0,1,19],["8YHPX3T6O6BL",2,0,2,"BSS-26031641024464",69,6,0,33,0,1,19],["8YHNGPX5ZBWH",2,7,4,"251400001121",37,4,1,25,0,1,19],["8YHMG9LKBT35",2,0,2,"BSS-26062341000898",116,6,0,53,0,1,19],["8YHMG7431KAP",2,3,3,"BSS-26072241000060",71,7,0,22,0,1,19],["8YHMCSEAMGOX",2,16,2,"BSS-26061241000449",84,4,0,27,0,1,19],["8YHMCR4XE1HD",2,16,2,"BSS-26072941000085",84,6,0,27,0,1,19],["8YHLU87SCIDD",2,11,3,"BSS-255141001268",0,6,0,22,0,1,19],["8YHLMPMPBEO1",2,0,1,"BSS-254741000393",21,6,0,12,0,1,19],["8YHFXRMA562P",2,9,4,"BSS-255041001523",122,6,0,39,-1,2,19],["8YHC8USG5SLD",2,3,1,"BSS-255141021032",76,6,0,36,0,1,19],["8YHARE8O311D",2,1,0,"BSS-26022841000047",4,6,0,54,-1,2,19],["8YHAR4ME5REP",2,3,3,"BSS-255141021570",117,6,0,22,0,1,19],["8YH8CATYVHFL",2,7,4,"243200003939",0,4,1,25,0,1,19],["8YH6YFTO5GQP",2,2,0,"BSS-26031641021765",122,6,0,26,0,1,19],["8YH6H79W67LT",2,9,4,"253601000705",0,4,1,39,0,1,19],["8YH4P02MC4JL",2,11,3,"252501000868",0,0,1,22,-1,0,19],["8YH0RJJZP43L",2,1,2,"243902000668",0,4,1,57,0,1,19],["8YH0P8X5MFB5",2,11,3,"BSS-26071741000196",69,6,0,22,0,1,19],["8YGYAGQSH6O1",2,0,2,"BSS-26062341000579",120,6,0,53,0,1,19],["8YGYACCAF4SH",2,0,2,"BSS-254641000754",122,6,0,33,0,1,19],["8YGXQ0BM52WX",2,3,3,"BSS-26071441000256",69,6,0,22,0,1,19],["8YGX28TOHBEP",2,3,3,"BSS-254741000367",30,6,0,3,-1,0,19],["8YGVSULUJE2P",2,3,3,"BSS-260241000033",69,6,0,22,0,1,19],["8YGTMSN82SCH",2,0,1,"BSS-26020141022281",79,6,0,12,0,1,19],["8YGS9ELMJ30H",2,9,4,"252101000269",0,4,1,40,0,1,19],["8YGQLQLBAW3L",2,11,3,"BSS-254341000159",69,6,0,22,0,1,19],["8YG4IPBNN2M9",2,2,2,"243302000018",58,4,1,37,0,1,19],["8YG3HJY5NDA8",2,0,1,"252301000098",38,4,1,30,0,1,19],["8YG1PRRVEFB5",2,0,2,"BSS-26012341000193",9,6,0,53,0,1,19],["8YFXC0SJWGSH",2,3,3,"BSS-26030741000156",77,6,0,22,0,1,19],["8YFXBZIZ6CJK",2,15,1,"BSS-255141002317",79,6,0,7,0,1,19],["8YFU5I0ZHPTT",2,16,2,"BSS-26063041026260",116,6,0,27,-1,0,19],["8YFR4ZR6XCLD",2,0,2,"241901000255",103,4,1,33,0,1,19],["8YFQ593TPBLT",2,0,1,"BSS-26062241002339",81,6,0,1,0,1,19],["8YFP5GRA4G01",2,7,4,"253701000824",129,4,1,25,0,1,19],["8YFEFT8VGLJ5",2,2,0,"BSS-26032241000243",76,6,0,26,-1,2,19],["8YFEFOT6Y9S1",2,0,2,"BSS-254641022471",79,6,0,53,0,1,19],["8YFEF5OBGCU9",2,0,2,"BSS-255241021669",38,6,0,53,0,1,19],["8YFDB7ZOR3SX",2,9,4,"242602000065",108,6,1,39,-1,2,19],["8YFBPB7A37R5",2,3,3,"252301000421",60,4,1,3,0,1,19],["8YF8UG0QTPFL",2,7,4,"BSS-254441000734",79,6,0,25,0,1,18],["8YF8OCAX9YIP",2,1,2,"BSS-26082141000437",116,6,0,41,0,1,18],["8YF4D9E4ROCH",2,3,3,"BSS-254841001286",0,6,0,22,0,1,18],["8YF492B2D3B5",2,11,3,"BSS-26031941000050",0,6,0,22,0,1,18],["8YF47QGMVNR5",2,8,3,"BSS-255141021277",71,4,0,22,-1,2,18],["8YF0DKM6X729",2,1,0,"253001004734",26,4,1,35,-1,2,18],["8YEYB30LP2WX",2,0,2,"BSS-260141000208",30,6,0,53,0,1,18],["8YEWSSQWYDC1",2,3,3,"BSS-255241020746",30,6,0,22,0,1,18],["8YEVSZYU08AP",2,3,1,"BSS-255241021300",9,6,0,16,0,1,18],["8YETUPLDBO5D",2,11,3,"BSS-26060541000864",69,6,0,22,0,1,18],["8YETNBPYH341",2,3,1,"BSS-254941001938",30,6,0,16,0,1,18],["8YESPXV4622P",2,1,2,"BSS-26013041000466",85,6,0,41,0,1,18],["8YESMDKFZQIP",2,7,4,"251201000129",24,4,1,25,0,1,18],["8YEMDBFTH5OH",2,3,1,"BSS-254741000556",71,6,0,16,0,1,18],["8YELZCY8Q8ZL",2,3,3,"BSS-26022741000015",69,6,0,22,0,1,18],["8YELH9PTB56P",2,11,3,"BSS-26031641021236",71,6,0,22,0,1,18],["8YEIP6QQBR41",2,2,0,"BSS-260141001376",0,6,0,52,0,1,18],["8YEI3K2RT4OX",2,7,4,"251400006794",125,4,1,25,0,1,18],["8YEHYQTZTWCH",2,7,4,"BSS-26031641023725",69,4,0,25,0,1,18],["8YEHN77ZY5MP",2,1,2,"243902000392",112,4,1,57,-1,2,18],["8YEHN489WLXD",2,7,4,"251700000154",125,4,1,25,0,1,18],["8YEHFTRZH1C1",2,11,3,"BSS-254641023964",0,6,0,22,0,1,18],["8YEH7OG3NC3L",2,7,4,"BSS-26030241000318",0,6,0,25,0,1,18],["8YEH6PY14YDD",2,7,4,"BSS-26031041000289",0,6,0,25,0,1,18],["8YEGJW972XA9",2,13,2,"BSS-254841000792",76,6,0,55,0,1,18],["8YEG4J76ETQ9",2,15,1,"250700000401",0,6,1,36,0,1,18],["8YEFEVIXLGJK",2,15,1,"243902000499",129,4,1,16,0,1,18],["8YEBKOG3IRR5",2,16,2,"BSS-254941000107",30,6,0,27,0,1,18],["8YE8QW7G9RLT",2,7,4,"245301000015",112,4,1,25,0,1,18],["8YE7MQDW1ZWH",2,1,2,"BSS-26011641000056",122,7,0,41,-1,2,18],["8YE7MH86VNR5",2,0,1,"BSS-254641001178",84,6,0,1,0,1,18],["8YE75Y9O3VUO",2,9,0,"BSS-26063041021111",0,4,0,6,0,1,18],["8YE57DVZKGLD",2,2,0,"BSS-254741000102",69,6,0,26,-1,2,18],["8YE4NT8XQ2GW",2,3,1,"BSS-26063041022506",0,6,0,16,0,1,18],["8YE4A78NAHVL",2,9,0,"243902001059",103,4,1,49,0,1,18],["8YE3J8SVZK75",2,7,4,"251201000013",55,4,1,25,0,1,18],["8YE38Q255JPD",2,2,0,"BSS-254841000707",78,6,0,26,0,1,18],["8YE38MVYVFUP",2,3,1,"BSS-26031641021178",71,6,0,16,0,1,18],["8YE37VOSLJ41",2,13,2,"BSS-26061741000032",93,6,0,55,0,1,18],["8YE36JZCZLKX",2,8,3,"BSS-26032441000213",9,6,0,22,0,1,18],["8YE354QZDT6P",2,16,2,"BSS-26072341020141",86,6,0,27,0,1,18],["8YE2SPJNT7UP",2,11,3,"BSS-26062341001141",0,6,0,22,0,1,18],["8YE279OCUKN5",2,0,2,"BSS-26060541001370",69,4,0,53,0,1,18],["8YE08YOP5B0H",2,0,1,"241901000215",129,4,1,30,0,1,18],["8YE044FX4R9D",2,12,3,"BSS-254841001389",69,6,0,22,0,1,18],["8YE02UT4HLOH",2,3,1,"BSS-254841000247",0,6,0,16,0,1,18],["8YDZGP3JRHFL",2,11,3,"BSS-26090941000083",116,6,0,22,0,1,18],["8YDZGLORR5KX",2,3,3,"BSS-26090541000755",0,6,0,22,0,1,18],["8YDVCCXZFL6P",2,15,1,"252331001269",1,4,1,16,-1,2,18],["8YDTX9VHRKZL",2,7,4,"BSS-26031641024244",30,6,0,25,0,1,18],["8YDNQR51I8E9",2,9,0,"BSS-254641022770",0,6,0,6,0,1,18],["8YDJVQ3A7LS1",2,9,0,"252601000244",0,4,1,6,0,1,18],["8YDJQTVW2E4H",2,11,3,"253001002066",114,6,1,22,0,1,18],["8YDHE639Q1OH",2,0,2,"BSS-254641025114",16,6,0,53,-1,2,18],["8YDHDXY7241T",2,11,3,"BSS-254341000148",122,4,0,22,0,1,18],["8YDHDUYQXCLC",2,3,1,"BSS-255141020075",86,4,0,16,0,1,18],["8YDGFPQMQYO1",2,3,3,"BSS-254441000075",69,6,0,22,-1,0,18],["8YDFQOO9CLC1",2,12,3,"252601000279",0,4,1,22,-1,2,18],["8YDCTQFHUNLT",2,13,4,"BSS-254641001331",69,4,0,15,-1,2,18],["8YDAORAO2JNL",2,3,1,"BSS-254641022702",0,6,0,16,0,1,18],["8YDACEFRN85D",2,7,4,"251400000152",0,4,1,25,0,1,18],["8YD93TKB3SW1",2,0,1,"BSS-254641022888",76,6,0,1,-1,2,18],["8YD8T77X4BGH",2,9,0,"243200004233",5,6,1,49,-1,0,18],["8YD50YZ4DYIP",2,7,4,"243200000808",41,4,1,25,0,1,18],["8YD4O0JY0MIP",2,13,4,"251601000087",55,4,1,15,-1,2,18],["8YD2BVU96875",2,11,3,"BSS-26060541000423",69,6,0,22,0,1,18],["8YCYZO4RO64H",2,12,3,"BSS-26060541000930",69,6,0,22,0,1,18],["8YCWJ4C2PCZL",2,1,4,"BSS-26051641020252",30,6,0,34,0,1,18],["8YCUL0W9DGXT",2,11,3,"BSS-26060541000307",69,6,0,22,0,1,18],["8YCLUI170GSH",2,13,4,"253001000459",114,4,1,0,-1,2,18],["8YCLTWPNSGZL",2,7,4,"BSS-26072341022596",71,6,0,25,0,1,18],["8YCLTW3GOYDD",2,10,3,"BSS-26031641000400",79,6,0,22,0,1,18],["8YCLTVHM04CH",2,10,3,"BSS-26031641000494",79,6,0,22,0,1,18],["8YCLSSHUN5Z5",2,10,3,"BSS-26031441000017",76,6,0,22,0,1,18],["8YCLSQDTNLZ5",2,7,4,"BSS-26020141021374",79,6,0,25,0,1,18],["8YCLSPH2ZITD",2,10,3,"BSS-26032641000157",79,6,0,22,0,1,18],["8YCGHYBMQBR5",2,3,3,"BSS-255241021224",76,6,0,22,0,1,18],["8YC4PI3VJYF5",2,11,3,"BSS-26051641020725",84,4,0,22,0,1,18],["8YC2M0MM6F41",2,7,4,"243502000227",129,4,1,25,0,1,18],["8YBZV0NPM6M9",2,2,0,"243902000126",129,4,1,10,0,1,18],["8YBYENIEAUPT",2,2,2,"253001000591",24,4,1,46,-1,2,18],["8YBXJFLML3PD",2,7,4,"245301000101",131,4,1,25,0,1,18],["8YBW1534S3CX",2,3,1,"BSS-26033041020664",122,4,0,16,0,1,18],["8YBSI9LL8TFL",2,10,3,"BSS-26011441000138",122,6,0,22,0,1,18],["8YBSI8AP2MM9",2,9,0,"BSS-26062541000322",76,6,0,29,0,1,18],["8YBPR4OREY9T",2,15,1,"251400006048",0,4,1,16,0,1,18],["8YBNLZJDCXZ5",2,0,2,"BSS-26033041020074",122,6,0,53,0,1,17],["8YBNLRJ0NQ4G",2,11,3,"BSS-254641023964",0,6,0,22,0,1,17],["8YBMMZI0RSAP",2,7,4,"251400008041",37,4,1,25,0,1,17],["8YBGA0EUM03L",2,7,4,"251301000103",61,4,1,25,0,1,17],["8YBFZKBOYX35",2,9,0,"244500009516",0,4,1,49,0,1,17],["8YBFSZLUVLDT",2,7,4,"BSS-254741000106",69,6,0,25,0,1,17],["8YBF7GCTD3I9",2,11,3,"BSS-255141002077",69,6,0,22,0,1,17],["8YBDOWWBKHDS",2,1,2,"241701000073",103,7,1,41,-1,2,17],["8YBAK9YFZFGH",2,3,3,"BSS-254841001077",69,6,0,22,-1,2,17],["8YB9ZGETCPA9",2,9,4,"251700001256",0,4,1,39,0,1,17],["8YB9H2LMTYWX",2,16,2,"BSS-26071441000470",4,7,0,27,-1,0,17],["8YB8L2ULA41T",2,7,4,"253001005247",21,4,1,25,0,1,17],["8YB6WD8BQW3L",2,13,2,"BSS-255041000202",69,6,0,47,0,1,17],["8YB6DVQIJFNL",2,1,2,"BSS-26031041000239",4,6,0,41,-1,2,17],["8YB6DUC361HD",2,1,2,"BSS-26020741000169",4,6,0,41,-1,2,17],["8YB6DOOADGQP",2,1,2,"BSS-26020241000080",4,6,0,41,-1,2,17],["8YB6DJLPSMWX",2,1,2,"BSS-26020741000200",4,6,0,41,-1,2,17],["8YB68TFUVWG1",2,1,2,"BSS-26020141021999",4,6,0,41,-1,2,17],["8YB68MNHBIM9",2,0,2,"BSS-254941000890",71,4,0,53,0,1,17],["8YB68JWCRRI9",2,1,2,"BSS-26022441000394",4,6,0,41,-1,2,17],["8YB68IWABCW1",2,0,1,"BSS-255141001670",9,6,0,1,0,1,17],["8YB68B9DZMYP",2,1,2,"BSS-26022441000152",4,6,0,41,-1,2,17],["8YB687442329",2,7,4,"BSS-26031641020214",79,4,0,25,0,1,17],["8YB2SVXXQXA9",2,9,0,"BSS-260141001593",0,4,0,6,0,1,17],["8YB2L8LB6UPT",2,16,2,"BSS-26071441000056",13,6,0,27,-1,0,17],["8YB0TNQ9L2BL",2,7,4,"251201000129",24,4,1,25,0,1,17],["8YB0TKCT3M68",2,2,2,"26061101000336",56,4,1,46,0,1,17],["8YB0PF4JEGW1",2,12,3,"BSS-254641025272",0,6,0,22,-1,2,17],["8YAXRD249BSX",2,7,4,"241901000151",58,4,1,25,0,1,17],["8YAXD6AOMARL",2,12,3,"252901000226",110,4,1,22,-1,2,17],["8YAWHELXUFPD",2,16,2,"BSS-26063041022883",13,6,0,27,-1,0,17],["8YAWA6DP5Q0X",2,7,4,"243200001767",15,4,1,25,0,1,17],["8YAW69T3AHVL",2,3,1,"BSS-26070641000997",0,6,0,16,0,1,17],["8YAVZH2EXURL",2,0,1,"BSS-255341000733",0,6,0,12,0,1,17],["8YAVYK8WJNY9",2,13,2,"BSS-26031641021654",84,4,0,55,0,1,17],["8YAVX3AB1QM9",2,0,1,"BSS-26031641000780",117,6,0,12,0,1,17],["8YAVPUXRGIDD",2,11,3,"BSS-254941001353",13,6,0,22,0,1,17],["8YAVPTO9DWQP",2,7,4,"BSS-254641023677",71,4,0,25,0,1,17],["8YATPCWD0GE9",2,1,4,"244500003748",0,4,1,34,-1,2,17],["8YAPPSWV5MGX",2,7,4,"241901000142",0,4,1,25,0,1,17],["8YAOPPBRXXQ9",2,3,3,"252901001987",51,6,1,22,-1,0,17],["8YAMP4WUE8E9",2,8,3,"BSS-26063041025134",69,6,0,22,0,1,17],["8YALYPV47TA9",2,7,4,"251400009000",0,4,1,25,0,1,17],["8YALWXU5C1KX",2,11,3,"BSS-26072141000737",13,6,0,22,0,1,17],["8YALWS3AQQRK",2,1,0,"BSS-26061241000109",116,6,0,48,0,1,17],["8YALAC0E9R7L",2,0,1,"BSS-26020141022715",122,6,0,11,-1,2,17],["8YAKDMAXA4U9",2,7,4,"BSS-254841000091",0,6,0,25,0,1,17],["8YAFSSSR6329",2,3,3,"BSS-255241022453",122,6,0,22,0,1,17],["8YAFSO78WA9T",2,2,2,"BSS-26020141020345",4,4,0,46,-1,2,17],["8YAEKE52OT8H",2,7,4,"BSS-26033041020426",69,6,0,25,0,1,17],["8YAEH06EO0SH",2,16,2,"BSS-26031441000130",69,7,0,27,-1,0,17],["8YADEU0UKQ9T",2,2,0,"BSS-254841000456",79,6,0,26,0,1,17],["8YAD46SOSXDT",2,3,3,"243402000085",129,6,1,3,-1,0,17],["8YABXZ8HKPOH",2,12,3,"BSS-26060541000904",76,6,0,22,0,1,17],["8YAAWZ5EF6DD",2,3,1,"BSS-26063041023073",69,4,0,16,0,1,17],["8YA9GGVKLUYP",2,12,3,"BSS-26072341020028",116,6,0,22,0,1,17],["8YA9EID1SOHT",2,2,2,"BSS-26033041020454",76,6,0,46,-1,2,17],["8YA6LX5OZNY9",2,2,2,"BSS-26031641020830",4,6,0,37,0,1,17],["8YA58RYEXBSX",2,7,4,"BSS-26032241000635",79,4,0,25,0,1,17],["8YA57E3ZD9FL",2,3,3,"BSS-254941000259",13,6,0,22,0,1,17],["8YA3R0KV44QP",2,8,3,"252101000369",129,4,1,22,-1,2,17],["8Y9X1YVVY39D",2,7,4,"BSS-26031641000946",69,6,0,25,0,1,17],["8Y9UDSQZD3WH",2,9,0,"251601000121",114,4,1,6,-1,2,17],["8Y9RPGE8AVWH",2,13,4,"242401000116",103,7,1,45,-1,2,17],["8Y9LR9EZYPDT",2,7,4,"BSS-26020141022029",88,4,0,25,0,1,17],["8Y9L60X37OQP",2,2,2,"BSS-26071341000431",116,9,0,46,2,1,17],["8Y9J4BAYVMYP",2,15,1,"BSS-254841000311",71,7,0,8,-1,2,17],["8Y9J4ADJBDHD",2,15,1,"BSS-254741000634",122,6,0,8,-1,2,17],["8Y9GCO6MP14X",2,3,1,"BSS-26011441000168",89,6,0,36,0,1,17],["8Y9GCMY603K1",2,11,3,"BSS-26031641021068",122,4,0,22,0,1,17],["8Y9GCL2VQK8X",2,7,4,"BSS-254641000062",9,6,0,25,0,1,17],["8Y9FSJGKQO01",2,3,3,"BSS-26072341023790",69,6,0,22,0,1,17],["8Y9F957JJO5D",2,1,4,"243902000137",125,4,1,13,-1,2,17],["8Y9AB8EWOSU9",2,9,0,"243902001216",108,4,1,6,-1,2,17],["8Y98L8MMMXA9",2,1,2,"BSS-255241000090",86,4,0,41,0,1,17],["8Y8XWRJXY96P",2,1,0,"BSS-26061241000401",86,4,0,48,-1,2,17],["8Y8TSGP258G1",2,3,3,"251400002467",39,4,1,3,0,1,17],["8Y8R4TZKPJPD",2,12,3,"244002000065",112,4,1,22,7,4,17],["8Y8OBBK7FXTT",2,7,4,"BSS-255241001729",30,6,0,25,0,1,17],["8Y8LUB5I7FGH",2,9,4,"BSS-26031641020798",13,6,0,39,0,1,17],["8Y8GSPEYE60X",2,2,0,"244500006515",125,4,1,26,-1,2,17],["8Y8F5XR5ZGN5",2,7,4,"244500007401",125,4,1,25,0,1,17],["8Y8DV1O27SW1",2,2,0,"BSS-254841000627",76,6,0,52,0,1,17],["8Y88WHBPEA69",2,13,4,"251601000013",55,4,1,15,-1,2,17],["8Y87K0736I2P",2,7,4,"252501000345",24,4,1,25,0,1,17],["8Y80H4MNXMO1",2,7,4,"BSS-254441000554",30,6,0,25,0,1,16],["8Y7Z2PKH4TMP",2,3,1,"BSS-26063041025616",69,6,0,36,0,1,16],["8Y7YNM698Y69",2,3,1,"BSS-26070641000369",69,6,0,16,0,1,16],["8Y7YD7QW6D4X",2,3,3,"251901000073",28,7,1,58,-1,2,16],["8Y7XWZRM9DS1",2,11,3,"BSS-26012741000181",0,4,0,22,0,1,16],["8Y7VTQF84W75",2,7,4,"BSS-26032241000229",0,6,0,25,0,1,16],["8Y7V7SGX23NL",2,14,4,"243902001066",0,4,1,2,-1,2,16],["8Y7UUPLX6N7L",2,3,1,"BSS-255141002072",0,4,0,16,0,1,16],["8Y7UIOUMW8AP",2,3,3,"BSS-254641001465",79,6,0,22,-1,0,16],["8Y7UICFN55VL",2,10,3,"BSS-254441000648",71,6,0,22,0,1,16],["8Y7UB46ZH24H",2,7,4,"BSS-254941000542",69,6,0,25,0,1,16],["8Y7S0V5PIGAP",2,16,2,"BSS-255041001559",79,0,0,27,-1,2,16],["8Y7S0UCI9ZWH",2,7,4,"BSS-255041001839",13,6,0,25,0,1,16],["8Y7S04PDQ2GX",2,7,4,"BSS-254641025244",122,4,0,25,0,1,16],["8Y7N75XYU2V5",2,11,3,"BSS-255141002149",0,6,0,22,0,1,16],["8Y7N6DF52PS1",2,3,3,"BSS-255241020916",122,6,0,22,0,1,16],["8Y7N67QIE60X",2,11,3,"BSS-255141002288",77,6,0,22,0,1,16],["8Y7N65WM2LMP",2,3,3,"BSS-255241022393",79,6,0,22,0,1,16],["8Y7N64N40001",2,7,4,"BSS-255141001975",76,6,0,25,0,1,16],["8Y7KRSRXEOE9",2,0,1,"BSS-26012741000401",69,6,0,56,0,1,16],["8Y7K8SD2YN7L",2,12,3,"BSS-254641025272",0,6,0,22,0,1,16],["8Y7IUV086D4X",2,8,3,"BSS-26071541000494",69,6,0,22,0,1,16],["8Y7ISJ9KSR29",2,11,3,"BSS-254341000129",0,6,0,22,0,1,16],["8Y7IJ8G8RCHU",2,11,3,"BSS-26032441000359",0,6,0,22,0,1,16],["8Y7IANURRWG1",2,12,3,"BSS-254641025272",0,6,0,22,0,1,16],["8Y7I3EPXEWAP",2,3,1,"BSS-26020141023300",0,4,0,16,0,1,16],["8Y7HHYNWAWOX",2,13,2,"BSS-255041000332",69,6,0,47,-1,0,16],["8Y7GV3OXMDQ9",2,11,3,"BSS-26063041024136",0,6,0,22,0,1,16],["8Y7GUYQNV9C0",2,0,2,"BSS-26063041020849",13,6,0,53,0,1,16],["8Y7DPQWDAGOX",2,2,0,"243602000116",22,4,1,23,-1,2,16],["8Y7BMISURHMP",2,13,4,"253601000713",35,4,1,15,0,1,16],["8Y7BDMQG54W1",2,3,3,"BSS-26070941000934",13,6,0,22,-1,2,16],["8Y7BDG7PRG8X",2,7,4,"BSS-26032241000829",71,6,0,25,0,1,16],["8Y7BD6RR2Y2O",2,3,3,"BSS-26070941000411",3,6,0,22,-1,2,16],["8Y77SO9VEDQ9",2,7,4,"BSS-254841001104",0,6,0,25,0,1,16],["8Y77AL29V8XT",2,11,3,"BSS-26060541000077",0,6,0,22,0,1,16],["8Y75NOIPG5C1",2,11,3,"BSS-26060541001218",69,6,0,22,0,1,16],["8Y736IQH2UIP",2,11,3,"BSS-255241020088",69,6,0,22,-1,0,16],["8Y72YYX2FF29",2,11,3,"BSS-26051641020263",0,6,0,22,0,1,16],["8Y72YWWFSW01",2,7,4,"BSS-26031641020690",71,6,0,25,0,1,16],["8Y718VBKYBR5",2,1,2,"251400008764",0,7,1,41,0,1,16],["8Y70LJASN8QP",2,9,4,"243302000029",0,4,1,24,0,1,16],["8Y7057S5WMPT",2,7,4,"253001005079",13,4,1,25,0,1,16],["8Y6YDYYVBQ4H",2,7,4,"BSS-260141000049",69,6,0,25,0,1,16],["8Y6VKAJCX88X",2,7,4,"BSS-26031441000450",122,6,0,25,0,1,16],["8Y6UY97GD6V5",2,7,4,"253001001781",0,6,1,25,0,1,16],["8Y6UWEPCOO3L",2,7,4,"BSS-26031641000461",69,6,0,25,0,1,16],["8Y6UW958BITD",2,7,4,"252101000496",58,4,1,25,0,1,16],["8Y6U3I32FDHD",2,7,4,"BSS-26031241000606",69,4,0,25,0,1,16],["8Y6TT94KCPHD",2,8,3,"BSS-255341000540",0,6,0,22,-1,2,16],["8Y6TMLOFU135",2,10,3,"BSS-255241003129",77,6,0,22,0,1,16],["8Y6T3PH883K1",2,16,0,"251601000111",0,4,1,38,0,1,16],["8Y6SHXEF4M4H",2,0,1,"BSS-26063041024903",11,6,0,11,0,1,16],["8Y6RIRKTXDKX",2,3,3,"BSS-254641001409",122,6,0,22,0,1,16],["8Y6RBBDCF0G1",2,7,4,"BSS-26072341023726",69,6,0,25,0,1,16],["8Y6QBGKFCNB5",2,11,3,"BSS-26062341001110",0,6,0,22,0,1,16],["8Y6PAQQARZSX",2,7,4,"BSS-26030541000044",0,6,0,25,0,1,16],["8Y6O7VPD2Z9D",2,3,3,"BSS-26071641000170",69,6,0,22,0,1,16],["8Y6N6DWLCM4H",2,7,4,"BSS-26070941000807",69,6,0,25,0,1,16],["8Y6MYSYEA29T",2,11,3,"BSS-26060541001397",69,6,0,22,0,1,16],["8Y6MEJU6OBUP",2,3,3,"BSS-254741000138",71,6,0,22,0,1,16],["8Y6L91AMRBB5",2,2,2,"BSS-26022841000091",79,4,0,37,0,1,16],["8Y6L8TOAHLA9",2,0,1,"BSS-255041001071",77,4,0,11,0,1,16],["8Y6JX35JU2O1",2,7,4,"BSS-26032241000841",0,6,0,25,0,1,16],["8Y6JPWSDX79D",2,7,4,"BSS-26031641020782",79,6,0,25,0,1,16],["8Y6JPUVN7SOX",2,1,0,"BSS-26010741000060",122,6,0,48,0,1,16],["8Y6JPNQD6AKI",2,0,2,"243302000135",0,6,1,33,-1,2,16],["8Y6IOOQ1V7CX",2,10,3,"BSS-254641023440",0,6,0,22,-1,2,16],["8Y6I7Q2BZPQ9",2,2,0,"BSS-254641001159",13,6,0,26,-1,2,16],["8Y6FG12UM6F5",2,1,2,"BSS-26020741000299",13,6,0,57,0,1,16],["8Y6EKRWPO075",2,15,1,"252101000257",0,4,1,17,0,1,16],["8Y6DBYHOMO75",2,9,0,"BSS-26070841000121",0,6,0,29,-1,2,16],["8Y6D2FIDM9S1",2,11,3,"BSS-254641023318",69,6,0,22,0,1,16],["8Y691I12RPJ5",2,2,0,"253001000230",114,4,1,52,-1,2,16],["8Y68ZCK2K9OH",2,0,0,"242602000044",0,1,1,50,7,4,16],["8Y679RDG7YTD",2,0,2,"BSS-26060541001165",0,6,0,53,0,1,16],["8Y656WMI5QM9",2,11,3,"BSS-26060541000299",0,6,0,22,0,1,16],["8Y64XGRMX69T",2,11,3,"BSS-26060541001248",69,6,0,22,0,1,16],["8Y62YBRT7EV4",2,9,0,"252901002099",0,4,1,6,-1,2,16],["8Y60K7LBXZB5",2,7,4,"252901000265",108,4,1,25,0,1,16],["8Y602V8020OX",2,2,2,"251400000103",0,7,1,46,0,1,16],["8Y5R7VJ5MGW1",2,1,4,"252901000169",13,2,1,13,-1,2,16],["8Y5MCQUAP3I9",2,13,2,"253001005021",44,4,1,55,0,1,16],["8Y597X1RJ20X",2,10,3,"252301000288",44,4,1,22,-1,2,16],["8Y4Y9RS2B1TT",2,16,0,"26072001000187",54,4,1,38,0,1,16],["8Y4WXXE3T9FL",2,11,3,"BSS-254341000188",21,6,0,22,0,1,16],["8Y4WWCL9FN5T",2,11,3,"BSS-26051641020259",79,6,0,22,0,1,16],["8Y4WWANWBYM8",2,10,3,"BSS-26031641021385",118,6,0,22,0,1,16],["8Y4WW9EO658H",2,1,2,"BSS-260141001600",122,6,0,41,7,4,16],["8Y4RHWLAL2WX",2,11,3,"252501001365",24,4,1,22,0,1,16],["8Y4ODMNS1G5D",2,11,3,"BSS-26071641000281",69,6,0,22,0,1,16],["8Y4NK0YZ1P1D",2,0,2,"BSS-26031441000206",4,4,0,53,0,1,16],["8Y4MIAR520HS",2,7,4,"250301000103",46,4,1,25,0,1,16],["8Y4M07C9BJEP",2,1,2,"253001001343",125,7,1,41,0,1,16],["8Y4KPYSQOCN5",2,7,4,"251301000368",24,4,1,25,0,1,16],["8Y4IQ1FMZ3SW",2,11,3,"BSS-255141001268",122,6,0,22,0,1,15],["8Y4IPYVSPI4H",2,11,3,"BSS-26071541000208",0,6,0,22,0,1,15],["8Y4H3WF19UKH",2,12,3,"BSS-26020141021432",69,6,0,22,0,1,15],["8Y4E6V3HUTXD",2,7,4,"BSS-26031641020202",122,4,0,25,0,1,15],["8Y4E6OTZG0ZL",2,3,3,"BSS-26031441000564",122,6,0,22,0,1,15],["8Y4DBMVJXSZL",2,11,3,"BSS-254641025352",69,6,0,22,-1,0,15],["8Y4CSF8B2U4H",2,1,2,"244500007297",0,7,1,41,0,1,15],["8Y4BPHIBTTZ5",2,3,3,"BSS-26063041023605",69,6,0,22,0,1,15],["8Y4BGOLR2WHT",2,3,3,"BSS-254641025073",0,6,0,22,-1,2,15],["8Y4A6BMMI3GH",2,11,3,"BSS-26013041000109",72,4,0,22,0,1,15],["8Y4A4YVGCKQP",2,7,4,"BSS-26033041020209",122,6,0,25,0,1,15],["8Y4A4TO5VU9T",2,7,4,"BSS-26032241000251",71,6,0,25,0,1,15],["8Y4A4QEIO001",2,13,2,"BSS-26062341000356",116,6,0,55,0,1,15],["8Y4A4NKOVTOH",2,7,4,"BSS-26020141020096",122,6,0,25,0,1,15],["8Y4A4B66GFEP",2,2,2,"BSS-26070641000777",119,6,0,46,-1,0,15],["8Y4941YC29DT",2,3,3,"BSS-26022441000122",69,6,0,3,0,1,15],["8Y48HSKR7BB5",2,11,3,"BSS-26071441000157",69,6,0,22,0,1,15],["8Y445MWNU2O1",2,1,2,"BSS-26032441000303",122,7,0,41,0,1,15],["8Y445E15TMGX",2,7,4,"BSS-26020141021220",79,6,0,25,0,1,15],["8Y42HXV17AWX",2,7,4,"BSS-26032141000008",79,6,0,25,0,1,15],["8Y40R1B1OLJ5",2,2,2,"241901000014",22,6,1,46,0,1,15],["8Y3ZEZ2P38QP",2,3,1,"BSS-254641025228",118,6,0,16,0,1,15],["8Y3ZAC9O9OG1",2,6,0,"253000004868",0,4,1,0,0,1,15],["8Y3YYSHI7S3L",2,7,4,"252101000384",129,4,1,25,0,1,15],["8Y3X70N7TNNL",2,11,3,"BSS-254641025151",0,6,0,22,0,1,15],["8Y3SP5ENUWOX",2,2,2,"BSS-26060841020300",78,6,0,46,0,1,15],["8Y3QHW24B669",2,9,0,"253001001539",114,4,1,6,-1,2,15],["8Y3NCBU8035T",2,12,3,"BSS-255041001721",77,6,0,22,-1,2,15],["8Y3ISVP7NDOH",2,0,2,"BSS-254641024470",79,6,0,53,0,1,15],["8Y3ISMHX46PT",2,11,3,"BSS-255241000304",13,6,0,22,0,1,15],["8Y3GP1LQTC01",2,11,3,"251900001619",0,4,1,22,0,1,15],["8Y3GJQVLX3B5",2,0,2,"BSS-26062241002396",69,6,0,53,0,1,15],["8Y3GFY3SNB41",2,7,4,"BSS-26022441000243",71,6,0,25,0,1,15],["8Y3E0R8DI9Z5",2,11,3,"BSS-26020141020588",69,6,0,22,0,1,15],["8Y3DMKKHAVPD",2,7,4,"243302000006",112,6,1,25,0,4,15],["8Y3DF9FFAQKH",2,11,3,"BSS-26011941000174",0,6,0,22,0,1,15],["8Y3BMRVNLR7L",2,1,4,"BSS-254941001821",76,6,0,13,0,1,15],["8Y3BBVK8AHOH",2,13,4,"244702000240",103,4,1,44,0,1,15],["8Y39TXEKWI69",2,13,2,"BSS-255141020784",30,6,0,47,-1,2,15],["8Y3603V8XLOH",2,3,1,"BSS-254441000688",0,6,0,16,0,1,15],["8Y35QHJXQ03L",2,2,2,"BSS-26072241001097",79,6,0,46,0,1,15],["8Y35QFOL1DKX",2,2,0,"BSS-26011941000062",86,4,0,26,-1,2,15],["8Y33YH5XWZCX",2,10,3,"243200001724",0,7,1,22,0,4,15],["8Y2XGXQE93I9",2,3,3,"BSS-26063041020365",69,6,0,22,-1,0,15],["8Y2WLYHMRY81",2,7,0,"244500008988",41,7,1,25,-1,2,15],["8Y2W1CU9IFI9",2,3,3,"BSS-26081741000174",13,6,0,22,0,1,15],["8Y2W1C82HQ0X",2,7,4,"BSS-26062541000001",116,6,0,25,-1,0,15],["8Y2V4WQIGW01",2,7,4,"BSS-254641000902",69,6,0,25,0,1,15],["8Y2PJDQFABK1",2,3,1,"BSS-26071641000504",79,6,0,36,0,1,15],["8Y2P3YIASIRL",2,3,3,"BSS-254741000788",122,6,0,22,-1,2,15],["8Y2OCQBYNSW1",2,0,1,"253801000108",35,7,1,11,0,1,15],["8Y2JFTX6251D",2,3,3,"BSS-254641023713",38,6,0,22,0,1,15],["8Y2JFS6VIHHD",2,3,3,"BSS-26063041020054",116,6,0,22,0,1,15],["8Y2IKX023RI9",2,2,0,"252101000409",0,4,1,52,0,1,15],["8Y2GM3VSXHQ9",2,13,2,"BSS-254641023764",30,6,0,47,0,1,15],["8Y2DFFV0DA0X",2,9,0,"252501000094",22,4,1,6,-1,2,15],["8Y2AJUCIHDDT",2,1,2,"252101000147",28,7,1,57,-1,2,15],["8Y294JLE26M9",2,7,4,"253701000920",125,4,1,25,0,1,15],["8Y282ZOXTR7L",2,7,4,"253701000923",126,4,1,25,0,1,15],["8Y234Z2C5LHD",2,2,0,"BSS-254641025734",30,6,0,23,-1,2,15],["8Y1RKNYTYH35",2,7,4,"243902001098",53,4,1,25,0,1,15],["8Y1PCD4ZC3K1",2,1,2,"251601000064",114,4,1,21,-1,2,15],["8Y1OV6MQG1Z5",2,7,4,"26072001000069",128,4,1,25,0,1,15],["8Y1OV5BU9V5T",2,9,0,"243200003116",37,4,1,4,-1,2,15],["8Y1HS6ZBR37L",2,8,3,"BSS-255241001942",9,6,0,22,0,1,15],["8Y1FBCMI2XHD",2,9,4,"252901001690",13,6,1,39,0,1,15],["8Y16PCZZX3PD",2,11,3,"BSS-255341000019",77,6,0,22,0,1,15],["8Y15GVWZETJ5",2,3,3,"BSS-254941001854",30,6,0,22,0,1,15],["8Y112OPBL5VL",2,3,3,"241701000075",14,6,1,22,0,1,15],["8Y10M2QV7C3L",2,2,2,"253001002238",0,4,1,37,0,1,15],["8Y10D6EQZ6YP",2,1,2,"252231000012",1,4,1,57,0,1,15],["8Y0ZMCWZCZ5T",2,9,0,"245301000044",61,4,1,29,-1,2,15],["8Y0VSJB0HXJ5",2,11,3,"BSS-26051641020206",79,6,0,22,0,1,14],["8Y0VS4F3CZY8",2,8,3,"BSS-260141001181",71,6,0,22,0,1,14],["8Y0VS3479M9T",2,12,3,"BSS-255241000245",72,6,0,22,0,1,14],["8Y0PB22M1EYP",2,2,2,"244500004322",0,4,1,46,0,1,14],["8Y0MRJLVL88X",2,12,3,"BSS-255141021047",69,6,0,22,0,1,14],["8Y0MKHX2BZSX",2,0,1,"BSS-254641001342",69,4,0,11,0,1,14],["8Y0LDOEPQ2GX",2,7,4,"BSS-26020141020331",69,4,0,25,0,1,14],["8Y0HIHD3A58H",2,2,0,"BSS-254941001201",122,6,0,26,-1,2,14],["8Y0GY5TMAX35",2,12,3,"BSS-255241003520",69,6,0,22,0,1,14],["8Y0GX8QT4POH",2,7,4,"BSS-26063041026987",0,6,0,25,0,1,14],["8Y0EKYVCU5MP",2,11,3,"BSS-26031641000207",0,4,0,22,0,1,14],["8Y0EKW3EEFI9",2,7,4,"BSS-26012741000163",71,7,0,25,0,1,14],["8Y0D7AUZVGG1",2,2,0,"BSS-254741000102",69,6,0,26,-1,2,14],["8Y0BPZFGB30H",2,8,3,"BSS-260141000737",72,6,0,22,0,1,14],["8Y0BPY5J3H1D",2,10,3,"BSS-255241020316",72,6,0,22,0,1,14],["8Y0BPUJBW075",2,10,3,"BSS-26031941000572",117,6,0,22,0,1,14],["8Y0BHQCXGETD",2,1,2,"252901002140",0,4,1,41,0,1,14],["8Y09EFFIND35",2,12,3,"BSS-254641025272",0,6,0,22,-1,2,14],["8Y08PR60IKG1",2,9,4,"BSS-26013041000230",86,6,0,40,-1,2,14],["8Y08PAYANYF5",2,1,2,"BSS-254741001018",71,6,0,57,0,1,14],["8Y089DM9O4XT",2,8,3,"BSS-26031941000190",69,6,0,22,0,1,14],["8Y07OTHACNI9",2,3,3,"252201000199",54,6,1,3,-1,2,14],["8Y04FKY0IKG1",2,2,0,"251331000401",5,4,1,26,-1,2,14],["8Y03RYZZT2BL",2,7,4,"BSS-26031641021203",69,4,0,25,0,1,14],["8Y03AIWDJ8QP",2,7,4,"243200002101",37,4,1,25,0,1,14],["8Y02PEQ1VQBL",2,7,2,"244500002150",125,4,1,25,0,1,14],["8Y02NA1HLHC1",2,1,2,"252731001423",125,6,1,41,-1,2,14],["8Y02MBOYUZ9D",2,2,2,"252731006018",125,6,1,46,-1,0,14],["8Y02JZ3DQN0H",2,1,2,"252131000825",125,2,1,41,-1,2,14],["8Y02A7LOIZGH",2,1,2,"243302000001",0,7,1,57,0,1,14],["8XZXVWDT7ZEP",2,7,4,"250301000045",61,4,1,25,0,1,14],["8XZVWIK7UFB5",2,7,4,"BSS-26031641021434",9,6,0,25,0,1,14],["8XZVW3UYCXS1",2,1,4,"BSS-26063041026066",116,6,0,34,0,1,14],["8XZVVY3ESNI9",2,1,4,"BSS-254641022792",122,6,0,34,0,1,14],["8XZVVQVWUEBL",2,3,3,"BSS-26063041021939",116,6,0,22,0,1,14],["8XZVVQ8VS3K1",2,10,3,"BSS-26031641022085",122,6,0,22,0,1,14],["8XZV7VR5KW01",2,8,3,"BSS-26071341000270",69,6,0,22,0,1,14],["8XZUSNPRKGLD",2,12,3,"BSS-26071641000300",121,6,0,22,0,1,14],["8XZUSGC5V4ZL",2,8,3,"BSS-26063041027064",77,6,0,22,0,1,14],["8XZTV9LMN18H",2,0,0,"244002000066",0,4,1,50,-1,2,14],["8XZSYW0YBEGX",2,13,2,"BSS-26012341000625",76,6,0,47,-1,0,14],["8XZRBVHDWNI9",2,2,0,"252601000354",108,4,1,26,-1,2,14],["8XZR7H6EKF7L",2,9,4,"251800001306",0,4,1,39,0,1,14],["8XZQFB2412PT",2,3,3,"252501000106",114,4,1,3,-1,2,14],["8XZP35LN8GE9",2,2,0,"244901000050",22,4,1,26,0,1,14],["8XZOOXUCPIWX",2,2,0,"BSS-254841000880",79,6,0,26,-1,2,14],["8XZOM848PURL",2,8,3,"BSS-26063041025854",69,6,0,22,0,1,14],["8XZHRHBB1PTT",2,2,2,"BSS-26072341023735",30,6,0,46,0,1,14],["8XZHK5HP74LD",2,12,3,"BSS-254641024592",0,6,0,22,0,1,14],["8XZFKF6W2XVL",2,0,1,"244500001102",0,9,1,30,2,2,14],["8XZEDSNULMO1",2,1,4,"252501001718",114,4,1,34,-1,2,14],["8XZDA3Q06JGH",2,0,2,"BSS-255141001332",9,6,0,53,0,1,14],["8XZDA1UKX7GH",2,3,1,"BSS-26032441000392",79,6,0,16,0,1,14],["8XZCLRA7BLDT",2,10,3,"243200000873",0,4,1,22,0,1,14],["8XZBWISHPMO1",2,3,1,"BSS-26072341023725",69,6,0,16,0,1,14],["8XZADAKS80E9",2,9,4,"252901001685",51,4,1,39,0,1,14],["8XZ9XY67OETD",2,0,1,"BSS-254641023597",69,4,0,12,0,1,14],["8XZ9TY5DCZK1",2,15,1,"251401000036",0,6,1,16,-1,2,14],["8XZ6PE61ITQ9",2,3,3,"BSS-26071341000284",11,6,0,22,0,1,14],["8XZ6E4TA7K75",2,1,2,"243502000074",125,7,1,57,0,1,14],["8XZ3YI0TV3EP",2,16,2,"26061101000111",12,4,1,27,0,1,14],["8XZ2MWIKVG8W",2,7,4,"243200001658",0,4,1,25,0,1,14],["8XYZCDGJ4741",2,8,3,"253001001886",0,4,1,22,0,1,14],["8XYW10JG4XS1",2,3,1,"BSS-26063041021587",77,6,0,16,0,1,14],["8XYQZH135534",2,7,4,"BSS-254941001836",77,7,0,25,0,1,14],["8XYOX5BH5729",2,3,3,"BSS-26061641020280",30,6,0,22,-1,2,14],["8XYK202ZLCZL",2,0,2,"253001004501",44,4,1,53,-1,2,14],["8XXZFHRKOBGH",2,12,3,"BSS-255141021094",122,6,0,22,0,1,14],["8XXZFH51648X",2,11,3,"BSS-254341000115",77,6,0,22,0,1,14],["8XXZE6PDJKLD",2,11,3,"BSS-26060541000077",0,6,0,22,0,1,14],["8XXRUGFPPIPT",2,3,3,"BSS-26063041020137",86,6,0,22,-1,0,14],["8XXNA1OR5QF5",2,7,4,"BSS-26062541000125",69,4,0,25,0,1,14],["8XXMLN31VZ0H",2,13,4,"252201000203",108,6,1,15,0,1,14],["8XXJH82C4T1D",2,7,4,"252101000384",129,2,1,25,0,1,14],["8XXJG9A2M5MP",2,3,3,"BSS-254841001098",122,6,0,22,0,1,14],["8XXJG0YESOAP",2,3,1,"BSS-26012341000675",122,4,0,16,-1,2,14],["8XXJD6R5UT4X",2,7,4,"252901000064",9,4,1,25,0,1,14],["8XXJD63FQPS1",2,3,3,"BSS-26071341000037",121,6,0,22,0,1,14],["8XXJD2IP1XC1",2,11,3,"BSS-26033041020974",71,6,0,22,0,1,14],["8XXJCZAS6QKG",2,14,1,"BSS-26070641000375",86,6,0,14,0,1,14],["8XXHI58EO8OX",2,1,4,"253701000851",23,6,1,34,0,1,14],["8XXF0EGI3L6P",2,13,4,"253801000037",125,4,1,45,-1,2,14],["8XXDMXH4COOW",1,0,2,"BSS-254641001105",0,4,0,53,0,1,13],["8XXDJD43708X",1,16,0,"26072001000148",35,4,1,38,0,1,13],["8XXA5ON7Z9XD",1,3,1,"BSS-254641000788",79,6,0,16,0,1,13],["8XXA5D29FG1T",1,13,2,"BSS-255041000317",18,4,0,47,0,1,13],["8XXA5C7T60AP",1,3,3,"BSS-26031441000221",79,6,0,22,0,1,13],["8XX5VI6MBV29",1,11,3,"BSS-255041000036",69,6,0,22,0,1,13],["8XX4O1MND69T",1,11,3,"BSS-26060541001405",69,6,0,22,0,1,13],["8XX2VB5ZSKXT",1,11,3,"BSS-26030241000394",0,6,0,22,0,1,13],["8XX2J25W2IV5",1,1,2,"252301000027",114,7,1,57,-1,2,13],["8XX11NSCT98H",1,3,3,"BSS-255041000499",30,6,0,22,-1,2,13],["8XX0MTXAK0ZL",1,1,4,"243902000132",0,4,1,34,0,1,13],["8XWYCQDS4TTT",1,0,2,"BSS-254641000429",79,4,0,53,0,1,13],["8XWYCK76LREP",1,7,4,"BSS-26032241000287",79,6,0,25,-1,0,13],["8XWYBYSO04QP",1,0,2,"BSS-26012341000193",9,4,0,53,0,1,13],["8XWY7Y1GRA4H",1,11,3,"BSS-255241021457",91,6,0,22,0,1,13],["8XWY7G51YARL",1,3,1,"BSS-255041002171",91,6,0,16,0,1,13],["8XWY7E4PE681",1,3,3,"BSS-255141020239",79,6,0,22,-1,0,13],["8XWY35NMLL35",1,15,1,"252101000258",114,4,1,17,0,1,13],["8XWY2PFRR6DD",1,3,3,"BSS-26070841000424",72,6,0,22,0,1,13],["8XWXHM6OENSX",1,11,3,"BSS-255141020745",69,6,0,22,0,1,13],["8XWXBUPOIMTD",1,11,3,"252101000018",47,4,1,22,0,1,13],["8XWX2IR2KTFL",1,1,4,"251601000119",14,4,1,34,0,1,13],["8XWWQC1DKZ5T",1,7,4,"252901000212",108,4,1,25,0,1,13],["8XWW5KY6XMV5",1,3,1,"BSS-255141021738",0,6,0,36,-1,2,13],["8XWVONNXJRPD",1,12,3,"BSS-26020141021828",69,6,0,22,0,1,13],["8XWUY3PGH6O1",1,2,0,"252301000068",114,4,1,26,-1,2,13],["8XWTCJNA6Q69",1,11,3,"BSS-26030241000394",0,6,0,22,0,1,13],["8XWT7D0C89VL",1,3,3,"BSS-26061941000437",69,6,0,22,0,1,13],["8XWRTPIZHREP",1,9,0,"243902001059",103,4,1,49,0,1,13],["8XWQXLBPGE0X",1,7,4,"252501001424",114,4,1,25,0,1,13],["8XWQAXG5GWZL",1,0,2,"BSS-254641001424",30,6,0,53,0,1,13],["8XWP1TW1RTOH",1,2,2,"BSS-26031641022323",76,6,0,46,0,1,13],["8XWOY1XI8E81",1,7,4,"BSS-254641001066",122,4,0,25,0,1,13],["8XWOXWTYOZK1",1,8,3,"BSS-254841000945",122,6,0,22,0,1,13],["8XWOUCIQJH8H",1,0,0,"252731003865",125,1,1,18,7,4,13],["8XWOO0AQFSHT",1,15,1,"262131000218",125,9,1,16,2,2,13],["8XWNSZKWP3WH",1,9,0,"251301000483",125,6,1,29,-1,2,13],["8XWKS7GAWC8X",1,12,3,"BSS-255141001277",69,6,0,22,0,1,13],["8XWKCD3DMLMP",1,7,4,"BSS-255141020150",69,6,0,25,0,1,13],["8XWK3WLL51J5",1,3,3,"BSS-26010741000080",69,6,0,22,0,1,13],["8XWJF74DS741",1,11,3,"243902000910",0,4,1,22,0,1,13],["8XWJBZO68B29",1,8,3,"BSS-254641001442",0,4,0,22,0,1,13],["8XWJ523Y0G74",1,7,4,"253001001642",0,4,1,25,0,1,13],["8XWJ1EVHK4CH",1,7,4,"253001001704",0,4,1,25,0,1,13],["8XWI34JOUJ29",1,9,0,"252631000227",1,2,1,29,-1,2,13],["8XWHK23NSS1T",1,7,4,"251201000016",37,4,1,25,0,1,13],["8XWHJZWNIEBL",1,7,4,"253001001716",0,4,1,25,0,1,13],["8XWDKDW479J5",1,2,2,"BSS-26020141020884",79,4,0,37,0,1,13],["8XWDJTAIUHVL",1,10,3,"BSS-254641001257",13,6,0,22,0,1,13],["8XWAQPI4QJ9D",1,2,0,"241701000064",0,4,1,23,0,1,13],["8XWA1HFJL91D",1,16,2,"BSS-26022441000060",79,7,0,27,0,1,13],["8XW9IRVPTTKX",1,9,0,"BSS-255041001963",0,6,0,29,-1,2,13],["8XW7ODLSMNEP",1,3,3,"BSS-26061941000093",119,6,0,22,0,1,13],["8XW7OCXXLKHT",1,0,0,"BSS-26060541001387",13,4,0,18,0,1,13],["8XW4HKC98N41",1,10,3,"BSS-254441000114",13,6,0,22,-1,2,13],["8XW4HCSOP8N5",1,3,3,"BSS-26081041024101",13,6,0,22,0,1,13],["8XW43OZBZOXT",1,8,3,"BSS-26071741001484",69,6,0,22,0,1,13],["8XW3ULGCADQ9",1,3,1,"BSS-255241000468",127,6,0,16,0,1,13],["8XW21S5ZOZCX",1,14,4,"BSS-255341000193",79,6,0,19,0,1,13],["8XVWSSJ4HN9D",1,3,3,"BSS-26091541000173",121,6,0,22,0,1,13],["8XVTR2C749HD",1,3,1,"BSS-254441000274",69,6,0,16,0,1,13],["8XVQVNN1WXS1",1,13,2,"242301000040",61,7,1,55,0,4,13],["8XVQ5E8PE329",1,7,4,"BSS-254441000681",89,4,0,25,0,1,13],["8XVPGSF86H35",1,9,0,"243902001139",112,4,1,6,-1,2,13],["8XVMCY385IBL",1,14,1,"BSS-255141022379",30,4,0,14,0,1,13],["8XVLICLLJSHT",1,3,3,"BSS-26031641020922",9,6,0,22,0,1,13],["8XVL5LHVE48X",1,0,2,"BSS-26022441000319",69,6,0,53,0,1,13],["8XVHF7CYHWCH",1,12,3,"BSS-26071741001169",75,6,0,22,0,1,13],["8XVHF560PEYP",1,14,4,"BSS-26063041023202",75,6,0,19,0,1,13],["8XVFOTNFQPS1",1,8,3,"BSS-26063041022195",69,6,0,22,-1,2,13],["8XVFMM8NG7B5",1,0,2,"BSS-260141001445",71,6,0,53,-1,2,13],["8XVDMC9R711D",1,13,4,"BSS-26071341000176",75,2,0,45,0,1,13],["8XVCH32P3LDT",1,14,1,"BSS-254841000849",76,6,0,14,0,1,13],["8XVB2PQB7J7L",1,13,4,"BSS-254741001191",0,6,0,15,0,1,13],["8XV87ICJN5S1",1,12,3,"BSS-26063041025622",69,6,0,22,0,1,13],["8XV6BJWVPDKX",1,14,1,"BSS-26071741000084",75,6,0,14,0,1,13],["8XV6BCE7S9VK",1,14,4,"BSS-26063041022250",75,6,0,19,0,1,13],["8XV6B8CR74ZL",1,13,4,"BSS-26063041024710",75,6,0,15,0,1,13],["8XV3I21Z9FY9",1,13,2,"243502000325",46,6,1,55,0,1,13],["8XUY12NF3G8X",1,7,4,"243502000070",34,4,1,25,0,1,13],["8XUXBHFEOYRL",1,3,3,"BSS-26070941000875",116,6,0,22,-1,2,13],["8XUW14Z5CJR5",1,0,0,"252501001075",114,4,1,18,-1,2,13],["8XUSSD6O35S1",1,3,1,"BSS-26063041024497",3,6,0,16,-1,2,13],["8XUSGLGX2D4X",1,7,4,"243200003595",41,4,1,25,0,1,13],["8XUQLVV4LON5",1,9,0,"BSS-255141022492",30,6,0,29,0,1,13],["8XUOSXDP41Z5",1,8,3,"BSS-255141001224",71,6,0,22,-1,0,13],["8XUORBL4OPOH",1,11,3,"BSS-26060541001367",122,6,0,22,0,1,13],["8XUFBVWKSF7L",1,7,4,"253501000039",24,4,1,25,0,1,13],["8XU8LK0235DS",1,7,4,"BSS-26063041024895",116,6,0,25,0,1,13],["8XU8LJECGX6P",1,14,4,"BSS-26070641000309",119,6,0,19,0,1,13],["8XU8LB8XH43L",1,8,3,"BSS-26031941000002",122,6,0,22,0,1,13],["8XU6OM8WWU0X",1,2,0,"26072001000191",0,4,1,26,0,1,13],["8XU6BB85EGHT",1,14,4,"BSS-26062341000388",120,6,0,19,-1,0,13],["8XU6BALQQFPD",1,8,3,"BSS-260141000626",77,6,0,22,0,1,13],["8XU57PBMJE2P",1,7,4,"253701000920",126,2,1,25,0,1,13],["8XU50RHW1TKX",1,7,4,"250901000005",61,4,1,25,0,1,13],["8XU50QVWIT4X",1,2,0,"253701000943",44,2,1,52,-1,2,13],["8XTYRFN1CKJL",1,3,1,"BSS-26060541000581",21,6,0,36,0,1,13],["8XTYHJEP2MM9",1,16,2,"26061701000042",47,6,1,27,0,1,13],["8XTYHIRLIFI9",1,1,0,"251700000589",5,4,1,35,-1,2,13],["8XTYH2W3BKLD",1,3,3,"BSS-255041000499",4,6,0,22,-1,2,13],["8XTWOOZZ7474",1,13,4,"243902000139",125,7,1,44,0,1,13],["8XTUYQH4SR29",1,1,0,"242401000084",61,2,1,54,0,1,13],["8XTSSXGIBR41",1,13,4,"BSS-254641023618",79,6,0,44,0,1,12],["8XTQP7WBRY0X",1,8,3,"BSS-255141001467",0,6,0,22,0,1,12],["8XTQHLB3LS01",1,14,1,"BSS-254641000263",30,4,0,14,0,1,12],["8XTQD7ADUIV5",1,3,3,"BSS-255041000402",4,6,0,22,-1,2,12],["8XTQCR71H4W1",1,0,2,"BSS-254941000461",13,6,0,53,-1,2,12],["8XTQCKF5E1HD",1,10,3,"BSS-254841000368",71,6,0,22,-1,2,12],["8XTQA7TROL4X",1,7,4,"251301000340",24,2,1,25,0,1,12],["8XTQ70B785C1",1,1,4,"BSS-26031641000603",72,6,0,13,0,1,12],["8XTQ6R1JSEM9",1,3,1,"BSS-26020141022744",72,6,0,16,-1,0,12],["8XTQ0GV0A135",1,3,3,"BSS-26072341021760",11,6,0,22,0,1,12],["8XTQ0FKGLC01",1,11,3,"BSS-26012341000436",73,6,0,22,0,1,12],["8XTPZY4A4LJ5",1,2,2,"BSS-26012741000358",122,6,0,46,0,1,12],["8XTNPY9VVEV5",1,3,1,"BSS-260141001220",69,6,0,16,0,1,12],["8XTM99JM0935",1,11,3,"BSS-26060541000520",69,6,0,22,0,1,12],["8XTLTW1FEZUP",1,7,4,"253501000123",125,4,1,25,0,1,12],["8XTLTVFPVKSH",1,7,4,"253501000197",125,4,1,25,0,1,12],["8XTJHTLGBTVL",1,11,3,"252101000188",101,6,1,22,0,1,12],["8XTJGJNOZ3EP",1,10,3,"BSS-26020141022567",79,6,0,22,0,1,12],["8XTJGC1P41Z5",1,3,1,"BSS-26022441000410",72,6,0,16,0,1,12],["8XTJGA5PYCCH",1,3,3,"BSS-26031441000482",71,6,0,3,-1,2,12],["8XTJG6ZJIM80",1,10,3,"BSS-26020141021433",76,6,0,22,-1,2,12],["8XTJG18JXIPT",1,10,3,"BSS-26020141020960",79,6,0,22,-1,0,12],["8XTJFXE3K4QO",1,11,3,"BSS-254341000055",89,6,0,22,0,1,12],["8XTI757VUUBL",1,0,2,"BSS-26060541001386",69,4,0,53,0,1,12],["8XTI2O3F2B5T",1,14,4,"253001000283",114,2,1,19,0,1,12],["8XTHB5SMQX35",1,11,3,"BSS-26060541000195",69,6,0,22,0,1,12],["8XTEJAF9PS75",1,0,0,"243602000159",0,4,1,18,0,1,12],["8XTE22KE835T",1,7,4,"253701000923",126,2,1,25,0,1,12],["8XTCBKQPNCHT",1,9,0,"252901000271",0,4,1,6,-1,2,12],["8XTB1K29ZWG1",1,15,1,"252901000025",0,4,1,17,0,1,12],["8XT90E0ULFK1",1,1,0,"26080601000195",101,9,1,54,2,0,12],["8XT8KSIDSUTD",1,11,3,"BSS-26060541001167",69,6,0,22,0,1,12],["8XT8BRFMIFB5",1,0,0,"244500005104",37,1,1,18,7,4,12],["8XT7MRFEK83L",1,3,1,"BSS-26062241001600",13,6,0,16,0,1,12],["8XT7DA5OYVI9",1,7,4,"241901000142",129,2,1,25,0,1,12],["8XSXJFW0DS75",1,7,4,"244500009709",0,4,1,25,0,1,12],["8XSX5I4B30G1",1,3,1,"BSS-26062341000370",13,6,0,16,0,1,12],["8XSX5GVCZLKW",1,13,2,"BSS-26063041020230",116,6,0,47,0,1,12],["8XSX5FI6HKHT",1,3,3,"BSS-255141022328",87,6,0,3,0,1,12],["8XSX5B2HWFLT",1,3,1,"BSS-26062241002233",13,6,0,16,0,1,12],["8XSX5279YDXD",1,14,4,"BSS-26032441000615",71,6,0,19,0,1,12],["8XSTUZIA94AP",1,3,1,"BSS-26062341000878",52,6,0,16,0,1,12],["8XSTURM5VPJ5",1,14,1,"BSS-26070841000568",75,6,0,14,0,1,12],["8XSS2P6UH69T",1,15,1,"244500003351",0,6,1,16,-1,2,12],["8XSRGHPSZK01",1,14,1,"BSS-26070841000386",75,6,0,14,0,1,12],["8XSQ0WF6EWW1",1,3,3,"BSS-254741000788",4,6,0,22,-1,2,12],["8XSQ0VR8VXMP",1,14,4,"BSS-26063041023555",75,6,0,19,0,1,12],["8XSP8DMDXLHD",1,14,4,"BSS-26063041022269",75,6,0,19,0,1,12],["8XSP8AXOXWQP",1,3,1,"BSS-26072141000703",121,6,0,16,0,1,12],["8XSP76TK581T",1,14,4,"BSS-26070941000460",75,6,0,19,0,1,12],["8XSOMW0DIPS1",1,16,2,"253001001960",114,6,1,27,0,1,12],["8XSNFKAUYQDD",1,3,1,"BSS-26070841001170",75,6,0,36,-1,2,12],["8XSNF8FPBTOH",1,14,1,"BSS-26063041022963",75,6,0,14,0,1,12],["8XSNDRU2SWZL",1,8,3,"BSS-26033041020318",0,6,0,22,0,1,12],["8XSLXOY2JYM9",1,1,4,"BSS-255141020848",69,6,0,34,0,1,12],["8XSHDPV6ZW8X",1,2,2,"BSS-26031641022202",13,6,0,46,0,1,12],["8XSGIA6J2XA9",1,11,3,"BSS-26060541001295",117,6,0,22,0,1,12],["8XSG7MJVH5A9",1,3,1,"BSS-26020341000077",76,4,0,16,-1,2,12],["8XSDZS12HP8H",1,11,3,"BSS-26011541000258",69,6,0,22,0,1,12],["8XSAO2R03MDD",1,2,2,"BSS-26031241000183",122,7,0,46,0,1,12],["8XSA2LFGOLQ9",1,7,4,"BSS-26031641021571",69,6,0,25,0,1,12],["8XS9DRD61CLD",1,2,0,"BSS-26062241000029",121,4,0,26,0,1,12],["8XS7SQ0YCMPT",1,2,2,"BSS-254641023068",122,6,0,46,0,1,12],["8XS5PR3EWS1T",1,3,3,"BSS-255141002560",72,6,0,22,-1,2,12],["8XS5PNX61YPT",1,0,2,"BSS-26063041023826",116,6,0,53,0,1,12],["8XS219IJOVEP",1,7,4,"244500001734",0,4,1,25,0,1,12],["8XS14HRH454X",1,12,3,"BSS-255241003456",69,6,0,22,0,1,12],["8XS0QZHJN4ZL",1,2,0,"242102000030",109,4,1,52,-1,2,12],["8XRZNXSVRQWX",1,11,3,"BSS-260141001631",0,6,0,22,0,1,12],["8XRZE7919D6P",1,14,4,"BSS-26081041020686",13,4,0,19,0,1,12],["8XRZE6MF6GHT",1,14,4,"BSS-26070641001230",116,6,0,19,0,1,12],["8XRZE49Q1LA9",1,3,1,"BSS-254641024549",79,6,0,36,0,1,12],["8XRXKPO9AEBL",1,14,4,"BSS-26070941000251",116,4,0,19,0,1,12],["8XRXKOEON37L",1,7,4,"BSS-26062541000001",116,4,0,25,0,1,12],["8XRX6LO343Y9",1,14,4,"BSS-26062541000054",116,6,0,19,0,1,12],["8XRX6KG8Z2M9",1,3,1,"BSS-26020141022735",122,6,0,16,-1,2,12],["8XRW5ZNDGD8H",1,10,3,"BSS-26011641000639",71,6,0,22,-1,2,12],["8XRUCVFKXJB5",1,0,2,"BSS-26031641020071",79,4,0,53,0,1,12],["8XRNWVSO1G5C",1,8,3,"252501001477",14,2,1,22,0,1,12],["8XRN4QJIQIV5",1,11,3,"BSS-26060541000891",30,4,0,22,0,1,12],["8XRJ5M8E0MIP",1,16,0,"242201000099",103,6,1,38,-1,2,12],["8XR6DE1R4KJL",1,3,1,"BSS-26070841000396",75,6,0,36,0,1,12],["8XR6DBLV4DFL",1,3,1,"BSS-26062241001191",76,6,0,16,0,1,12],["8XR6DAZY39C1",1,14,4,"BSS-26063041022789",75,6,0,19,0,1,12],["8XR6D8LNIQ69",1,3,1,"BSS-26071641000498",75,6,0,36,0,1,12],["8XR6D805H05D",1,0,1,"BSS-254641001469",3,4,0,12,0,1,12],["8XR6D7EUU60X",1,11,3,"BSS-26020741000218",71,4,0,22,0,1,12],["8XR6D4ZNVRI9",1,3,1,"BSS-26070841000702",75,4,0,36,0,1,12],["8XR6D3S12SXT",1,3,1,"BSS-26062341000637",11,6,0,16,0,1,12],["8XR6CVQCUPDT",1,3,1,"BSS-26063041022740",75,6,0,36,0,1,12],["8XQZG6ECJTHD",1,11,3,"BSS-26020141021876",9,6,0,22,-1,0,12],["8XQZG55GSOOX",1,8,3,"BSS-255041001486",122,6,0,22,0,1,12],["8XQZG2KDKWSH",1,10,3,"BSS-255341000354",21,4,0,22,0,1,12],["8XQS875LO3CX",1,11,3,"BSS-26033041020341",69,4,0,22,0,1,12],["8XQQCCM219FL",1,13,4,"BSS-26072141000038",89,2,0,45,0,1,12],["8XQQCBYVWCU9",1,2,0,"BSS-255041002271",89,6,0,52,-1,2,12],["8XQQBB8WMWW1",1,3,3,"BSS-254641001413",122,4,0,22,0,1,12],["8XQQ2SQ59REP",1,7,4,"245301000005",109,4,1,25,0,1,12],["8XQLUH4OULFL",1,3,3,"BSS-255241022492",30,6,0,22,0,1,12],["8XQHOVF8OGZL",1,10,3,"241901000056",61,4,1,22,0,1,12],["8XQFMI066GOX",1,12,3,"BSS-255141022116",122,6,0,22,0,1,12],["8XQFMABVWRUP",1,12,3,"BSS-255241021106",122,6,0,22,0,1,12],["8XQFM5DC8V7L",1,12,3,"BSS-254641023725",122,6,0,22,0,1,12],["8XQFLPO2Q29T",1,12,3,"BSS-26020141021414",122,6,0,22,0,1,12],["8XQFHJIXFU9T",1,11,3,"BSS-26051641020668",0,6,0,22,0,1,12],["8XQDOF0LCFSX",1,10,3,"BSS-254441000232",122,6,0,22,-1,2,12],["8XQC9SOJJ7K1",1,0,1,"BSS-255241001778",0,6,0,11,0,1,12],["8XQBX2ATWA2P",1,11,3,"BSS-26011941000104",0,6,0,22,0,1,12],["8XQBWF7H6V41",1,0,2,"BSS-254641022206",69,6,0,53,0,1,12],["8XQBWDXJZ94X",1,11,3,"BSS-26072341021417",69,6,0,22,0,1,12],["8XQBUA134PA9",1,11,3,"BSS-26031641021293",0,6,0,22,0,1,12],["8XQAGRQT7LZ5",1,11,3,"BSS-26031641024426",79,6,0,22,0,1,12],["8XQA3Y5BS3K1",1,16,2,"243402000022",103,7,1,27,-1,0,12],["8XQ60NZL9QM9",1,0,1,"BSS-254441000287",69,4,0,12,-1,2,11],["8XQ2IV9A3ITD",1,16,2,"242501000054",103,7,1,27,0,1,11],["8XQ00L6QLREP",1,0,2,"BSS-26031441000049",76,6,0,53,0,1,11],["8XQ00KKTHU69",1,16,2,"BSS-254641000050",122,6,0,27,-1,2,11],["8XQ00HDJ9CSH",1,0,1,"BSS-260141003031",72,6,0,11,0,1,11],["8XQ00AFTBZ7L",1,3,3,"BSS-26091541000631",4,6,0,22,-1,2,11],["8XQ00972NG8X",1,0,1,"BSS-255241000397",72,6,0,11,0,1,11],["8XPYN0DQG935",1,8,3,"244500000462",0,4,1,22,0,1,11],["8XPWA35FC6PT",1,7,4,"242601000135",103,4,1,25,0,1,11],["8XPVQF5JEMF5",1,7,4,"253001000090",0,4,1,25,0,1,11],["8XPTP4E3EY9T",1,14,1,"BSS-26063041021488",116,6,0,14,0,1,11],["8XPTNTANC16P",1,0,1,"BSS-255141001451",72,4,0,11,0,1,11],["8XPTNMWZ64N5",1,12,3,"BSS-26013041000706",122,6,0,22,0,1,11],["8XPTNH6JN11D",1,0,2,"BSS-26020141021932",79,6,0,53,0,1,11],["8XPTNGJSKBNL",1,2,0,"BSS-26031241000097",76,6,0,52,-1,2,11],["8XPTI6QQQUPT",1,10,3,"BSS-26031441000613",72,6,0,22,-1,2,11],["8XPTI6564F7L",1,12,3,"BSS-254641022214",88,6,0,22,0,1,11],["8XPTI3LJCIKH",1,3,1,"BSS-26020541000015",13,6,0,16,0,1,11],["8XPTI2YKUXA9",1,11,3,"BSS-255341000053",13,6,0,22,0,1,11],["8XPRKGY1LWCH",1,7,4,"253701000736",0,4,1,25,0,1,11],["8XPRFUQ3UO01",1,7,4,"251301000115",0,4,1,25,0,1,11],["8XPR7K4SAZUP",1,8,3,"BSS-255241020275",69,6,0,22,0,1,11],["8XPP6S6KAAKH",1,13,1,"BSS-255141021647",30,6,0,42,0,1,11],["8XPNCY5GYKG1",1,1,2,"241701000029",103,2,1,41,-1,2,11],["8XPNCI5IVE9T",1,10,3,"BSS-26091541000340",30,6,0,22,0,1,11],["8XPMO456QDC1",1,7,4,"BSS-26031641024517",69,4,0,25,0,1,11],["8XPK89BC87I9",1,2,4,"244500002035",0,2,1,52,-1,2,11],["8XPK7J196OSH",1,0,1,"BSS-26031641000059",69,4,0,12,-1,2,11],["8XPJXNF92VB5",1,0,1,"BSS-255041001854",72,4,0,11,0,1,11],["8XPJXA5XZCOX",1,0,2,"BSS-26033041020285",13,6,0,33,0,1,11],["8XPJX6RNDI4H",1,11,3,"BSS-254441000685",72,6,0,22,0,1,11],["8XPI7FXXAF41",1,3,3,"BSS-255241021404",30,6,0,22,0,1,11],["8XPI26G6IEIP",1,11,3,"243902000979",129,6,1,22,-1,0,11],["8XPGCMJR7OQP",1,3,3,"BSS-255041000040",71,6,0,58,-1,2,11],["8XPGBMI21IWX",1,16,2,"BSS-254941000147",76,6,0,27,0,1,11],["8XPFUPTD7A4H",1,7,4,"BSS-26031641021208",0,6,0,25,0,1,11],["8XPDT1IU37R4",1,11,3,"BSS-26051641020668",0,6,0,22,0,1,11],["8XPDOIR779Q9",1,2,0,"BSS-254941001833",30,6,0,23,-1,2,11],["8XPDFFCFWKQP",1,3,3,"BSS-255241022337",69,6,0,22,0,1,11],["8XPC7ICFFGG1",1,1,2,"252501001494",114,2,1,41,-1,2,11],["8XPC46R80F0H",1,10,3,"BSS-26031641020216",69,6,0,22,0,1,11],["8XPBVY552HVL",1,3,3,"BSS-26070941000184",69,6,0,22,0,1,11],["8XPBO9HOWXZ4",1,12,3,"BSS-254441000036",69,6,0,22,0,1,11],["8XP9VF6KTCE9",1,8,3,"BSS-260141000990",13,6,0,22,0,1,11],["8XP9VARV9LHD",1,8,3,"BSS-26011541000231",13,6,0,22,0,1,11],["8XP9BO91R6RL",1,12,3,"252731000924",5,4,1,22,-1,2,11],["8XP7LL4RKX6P",1,8,3,"BSS-254641001391",69,6,0,22,0,1,11],["8XP72CA3HHXD",1,8,3,"BSS-26030741000419",79,6,0,22,0,1,11],["8XP5VGDNPXC1",1,9,0,"244500008411",0,4,1,4,0,1,11],["8XP4IH284E0X",1,7,4,"253001000512",14,4,1,25,0,1,11],["8XP4EI9D6875",1,3,3,"BSS-26061641020305",76,6,0,22,0,1,11],["8XP4EFF6TR0H",1,3,3,"BSS-26090541000930",13,6,0,22,0,1,11],["8XP4E8QU0O3L",1,3,3,"BSS-254641025047",79,6,0,22,0,1,11],["8XP4DYPPRXMP",1,2,0,"BSS-260141001605",89,6,0,26,0,1,11],["8XP4DS6PBUGX",1,8,3,"BSS-260141000805",79,6,0,22,0,1,11],["8XP1ZIF9NOCH",1,1,0,"BSS-26031641001162",0,4,0,54,0,1,11],["8XOZ3457ITC1",1,3,3,"BSS-26063041020355",77,6,0,22,0,1,11],["8XOZ33HCHQF5",1,3,3,"BSS-26090541000552",13,6,0,22,0,1,11],["8XOZ30UBCSU9",1,13,4,"BSS-254441000339",122,6,0,15,-1,2,11],["8XOYDSKPWYKH",1,0,1,"242401000021",103,4,1,30,-1,2,11],["8XOVNZWC00SH",1,1,4,"BSS-26031641000543",79,6,0,34,0,1,11],["8XOT7UOT6OSH",1,16,2,"BSS-255141001477",9,6,0,27,0,1,11],["8XORJID3MCJL",1,0,1,"BSS-255141001972",71,4,0,1,0,1,11],["8XORJH2MICXT",1,1,0,"BSS-26012341000258",72,6,0,54,0,1,11],["8XORJDY40741",1,2,0,"BSS-26030741000457",13,6,0,52,-1,2,11],["8XOR5M94GZK1",1,3,1,"BSS-26011641000481",69,6,0,36,0,1,11],["8XOR4K5M57NL",1,14,4,"BSS-26031641000547",76,4,0,19,0,1,11],["8XOR4EFT375T",1,0,2,"BSS-26032441000224",76,6,0,53,0,1,11],["8XOR48YGLZPD",1,11,3,"BSS-255141001609",76,6,0,22,0,1,11],["8XOR451UTR0H",1,16,2,"BSS-26020741000193",13,7,0,27,-1,0,11],["8XOR3XCE3SAP",1,3,1,"BSS-26070841000242",86,6,0,36,0,1,11],["8XOQLCCW32M9",1,16,2,"252001000163",0,4,1,27,0,1,11],["8XOO029OQPKX",1,16,2,"BSS-26020741000142",76,6,0,27,0,1,11],["8XONZZ6U8X6P",1,3,3,"BSS-26071441000286",121,6,0,22,0,1,11],["8XONTU17DT6P",1,2,0,"BSS-26031641022251",71,6,0,26,-1,2,11],["8XONTDRH6Y9T",1,14,4,"BSS-26032141000095",76,4,0,19,0,1,11],["8XONT4980ZK1",1,3,1,"BSS-254741001209",79,6,0,16,0,1,11],["8XOMSJ5NXWXT",1,3,3,"251231000119",1,2,1,3,-1,2,11],["8XOM6S20WYRL",1,7,4,"253001000185",0,6,1,25,0,1,11],["8XOKLSOKCPHD",1,3,3,"BSS-26091541000213",30,6,0,22,0,1,11],["8XOHRFVULW5D",1,11,3,"BSS-26031641024081",77,6,0,22,0,1,11],["8XOH5ZUIGW01",1,12,3,"BSS-254641024162",72,6,0,22,0,1,11],["8XOF4I9ZXUKH",1,0,1,"BSS-254741000153",69,4,0,56,0,1,11],["8XOCED5X81S1",1,0,2,"242601000262",125,4,1,53,-1,2,11],["8XOBG39DW4JK",1,9,0,"243902001288",61,4,1,29,-1,2,11],["8XO9JHVKJBB5",1,0,1,"BSS-254641001386",77,4,0,12,-1,2,11],["8XO99K4MZ9C1",1,0,1,"244500008943",0,4,1,11,0,1,11],["8XO6DMTYWW01",1,2,0,"BSS-26072341020554",9,4,0,26,-1,2,11],["8XO6DJHCE801",1,1,2,"BSS-254941000827",122,6,0,41,0,1,11],["8XO4VFIMFDHD",1,1,4,"BSS-255041001784",9,4,0,13,-1,2,11],["8XO4VEU7HWXT",1,3,3,"BSS-26030541000338",85,6,0,22,0,1,11],["8XO2R375RAPT",1,2,0,"251301000363",61,4,1,23,-1,2,11],["8XO1SV784ZCX",1,11,3,"BSS-254741000689",122,6,0,22,0,1,11],["8XO0HFGB7XFL",1,16,0,"243902000134",129,4,1,38,0,1,11],["8XNYZL4ABCW1",1,3,1,"BSS-255341000295",30,4,0,16,0,1,11],["8XNSWGNY18N5",1,13,4,"252001000009",129,7,1,15,-1,0,11],["8XNLGTIQEH35",1,11,3,"BSS-26031641021057",9,6,0,22,0,1,11],["8XNLGQN8OQGX",1,13,2,"BSS-255241020219",9,4,0,55,0,1,11],["8XNLEYDQNG8X",1,11,3,"BSS-26063041024902",121,6,0,22,0,1,11],["8XNLEWGIJKE9",1,11,3,"BSS-26063041024839",121,6,0,22,0,1,11],["8XNLBHVPX5OH",1,1,0,"251301000482",53,2,1,54,0,1,11],["8XNHAZH2FOJL",1,16,0,"252501001651",114,4,1,38,0,1,11],["8XNCZ7GPKUF5",1,3,3,"252101000348",56,4,1,3,0,1,11],["8XNBYAOQ30N5",1,7,4,"243200000615",41,4,1,25,0,1,11],["8XNB2PTLTPMP",1,10,3,"BSS-254641001309",13,6,0,22,0,1,11],["8XN5096RRJSX",1,2,0,"252601000492",109,2,1,26,-1,2,11],["8XN508KN34E9",1,7,4,"253501000278",27,4,1,25,0,1,11],["8XN4TEFGV6RL",1,7,4,"243200001301",41,4,1,25,0,1,11],["8XN4TD7A5UKH",1,3,3,"251901000093",112,4,1,3,0,1,11],["8XN3179SGRNK",1,1,4,"244500000611",41,2,1,34,0,1,11],["8XN29L29DC75",1,10,3,"BSS-255041002299",77,6,0,22,-1,2,11],["8XN1P763C1Z5",1,16,0,"252501001917",22,2,1,51,-1,2,11],["8XN0CFAC9ZI9",1,16,0,"252201000224",60,4,1,51,0,1,11],["8XN0CEPBPJWH",1,7,4,"251301000103",61,4,1,25,0,1,11],["8XN0CCX3BJSX",1,7,4,"252501001025",24,4,1,25,0,1,11],["8XN0CBRBXUKH",1,7,4,"243200001767",15,4,1,25,0,1,11],["8XN0CAIV8WZK",1,7,4,"243502000070",34,4,1,25,0,1,11],["8XN0C85OPKHT",1,7,4,"242601000244",131,4,1,25,0,1,11],["8XMZHRSPLMV5",1,10,3,"242401000140",29,1,1,22,7,4,11],["8XMYELESLXC1",1,14,1,"BSS-254641022755",30,4,0,14,0,1,11],["8XMXUUKXTKW1",1,8,3,"251601000026",0,2,1,22,0,1,11],["8XMWVVFWUB5T",1,14,4,"242602000058",125,4,1,2,-1,2,11],["8XMT20U80CN5",1,1,4,"BSS-254641000507",79,6,0,34,-1,2,11],["8XMT1YV9H05D",1,1,4,"BSS-254841000029",79,6,0,34,-1,2,11],["8XMS9MPKRSAP",1,7,4,"243200000808",41,4,1,25,0,1,11],["8XMS0PA25ATD",1,3,1,"BSS-255141020572",79,6,0,16,0,1,11],["8XMS0NE0EVPD",1,3,1,"BSS-254641025251",9,3,0,36,0,1,11],["8XMMUADD8Y68",1,13,4,"BSS-26063041023915",30,6,0,45,0,1,10],["8XMLSHSHSIYP",1,2,0,"BSS-26020141022911",84,6,0,26,0,1,10],["8XMKXBOFV9C1",1,1,4,"BSS-254841000568",79,6,0,34,0,1,10],["8XMKWUA4WLC1",1,1,4,"BSS-254841000018",122,4,0,34,0,1,10],["8XMKOOGUD6GX",1,16,0,"252501001367",22,2,1,27,-1,2,10],["8XMFEREM00E9",1,11,3,"BSS-26060541000458",69,6,0,22,0,1,10],["8XMERC4VIVPD",1,7,4,"252501001262",24,4,1,25,0,1,10],["8XMDGJC43NY9",1,7,4,"253001005164",21,4,1,25,0,1,10],["8XMD8QQJ83R5",1,0,1,"BSS-254641022510",13,6,0,56,0,1,10],["8XMD6TFN29KX",1,11,3,"BSS-254641024763",77,6,0,22,0,1,10],["8XMD6RCG4AV5",1,0,1,"BSS-26071741000355",11,6,0,1,0,1,10],["8XMD6L8K4W75",1,10,3,"BSS-255341000334",13,6,0,22,0,1,10],["8XMCEO0LNL6P",1,0,2,"BSS-26063041024150",69,6,0,53,0,1,10],["8XMC8WEBWGSH",1,7,4,"243302000015",58,4,1,25,0,1,10],["8XMBRJIMF0U8",1,7,4,"242601000135",103,4,1,25,0,1,10],["8XM8U42WI1HD",1,2,2,"BSS-26031041000726",4,6,0,46,-1,2,10],["8XM8THIK3MDD",1,3,3,"BSS-26020741000008",71,6,0,3,0,1,10],["8XM72IGO5NUP",1,0,1,"BSS-254641001448",122,4,0,1,0,1,10],["8XM71N40GI69",1,9,4,"BSS-26011941000212",9,6,0,39,0,1,10],["8XM71HERAVB5",1,1,0,"BSS-26031641000933",122,4,0,54,0,1,10],["8XM4BELZP5OH",1,12,3,"BSS-255241020036",0,6,0,22,0,1,10],["8XM3Z60XXVR4",1,9,4,"243902001258",131,2,1,39,0,1,10],["8XM1YAFOTQM9",1,16,0,"252101000460",103,6,1,38,0,1,10],["8XM1KWO593PD",1,0,2,"BSS-26031941000325",69,6,0,53,0,1,10],["8XM0NPW0QY9S",1,7,4,"251400008504",125,6,1,25,0,1,10],["8XM08DOQBVUP",1,8,3,"BSS-26031641000129",76,4,0,22,0,1,10],["8XM0859BL2PT",1,9,0,"BSS-254641000620",76,6,0,29,-1,2,10],["8XLY5P4SPB0H",1,11,3,"BSS-26031641021211",69,6,0,22,0,1,10],["8XLWY03TK54X",1,7,4,"253001001781",24,4,1,25,0,1,10],["8XLWXQ6Q5IPT",1,15,1,"243200003437",0,3,1,7,-1,2,10],["8XLW1IAR0C1T",1,16,2,"252901002429",0,7,1,27,0,1,10],["8XLW0O08U5MP",1,1,2,"251400002047",0,2,1,41,0,1,10],["8XLVTJE2AAYP",1,16,0,"BSS-255041001729",30,6,0,38,0,1,10],["8XLVLOYQ2Z29",1,1,0,"251900001514",0,2,1,48,0,1,10],["8XLU5TOUM1OH",1,7,4,"243200002273",0,4,1,25,0,1,10],["8XLU3OTK6GAO",1,7,4,"252331001615",0,4,1,25,0,1,10],["8XLTH8XNX7NL",1,0,2,"243502000133",22,4,1,33,-1,2,10],["8XLNUW1FEN7L",1,0,2,"BSS-26062341000731",69,6,0,53,0,1,10],["8XLN1DKQRRWH",1,9,4,"252601000377",44,2,1,39,0,1,10],["8XLN1BT4S1S1",1,13,4,"BSS-255141020606",0,6,0,15,0,1,10],["8XLMFT3AZFNL",1,11,3,"253001004489",45,4,1,22,0,1,10],["8XLMC61UQUPT",1,3,1,"BSS-255241020065",69,6,0,16,0,1,10],["8XLLXF9AHX4X",1,7,4,"BSS-26030941000309",0,6,0,25,0,1,10],["8XLL7R5PVSOX",1,11,3,"BSS-254641025070",0,6,0,22,0,1,10],["8XLKQJG49729",1,11,3,"242602000043",0,2,1,22,0,1,10],["8XLJ8BAGF8CH",1,7,4,"251201000021",55,4,1,25,0,1,10],["8XLJ87PKNU2P",1,1,2,"243902000668",61,7,1,57,-1,2,10],["8XLJ872H3MYP",1,1,0,"242201000042",61,4,1,54,0,1,10],["8XLFXW00QC5D",1,10,3,"BSS-26011641000552",71,4,0,22,-1,2,10],["8XLDXEJ0DMO1",1,12,3,"BSS-254641025272",0,6,0,22,0,1,10],["8XLDXCZIPN9D",1,12,3,"BSS-255241020451",0,6,0,22,0,1,10],["8XLCG7D3ZLS1",1,1,4,"BSS-26072641000704",52,6,0,34,0,1,10],["8XLBMI0SCB9D",1,0,2,"BSS-254641022861",69,6,0,53,0,1,10],["8XLAFQW68X6P",1,13,2,"BSS-26070641000315",116,6,0,47,0,1,10],["8XL6YR07AEPT",1,0,2,"BSS-26062341000220",120,6,0,53,0,1,10],["8XL6YKUIATXC",1,10,3,"BSS-255141022050",122,6,0,22,-1,2,10],["8XL6YDQYLZB5",1,7,4,"BSS-26030941000309",0,6,0,25,0,1,10],["8XL6YBK3E7EP",1,1,0,"BSS-26020141023570",76,6,0,54,0,1,10],["8XL48DOP2XOH",1,3,1,"BSS-254441000688",69,6,0,16,0,1,10],["8XL36YVUVTA9",1,13,4,"BSS-255041000146",88,6,0,44,0,1,10],["8XKXQTISETC1",1,11,3,"BSS-255241020984",77,6,0,22,0,1,10],["8XKS0EL33WU9",1,7,4,"243302000015",58,4,1,25,0,1,10],["8XKPZQFG45C1",1,16,2,"252301000310",9,7,1,27,-1,0,10],["8XKK2Y1A3FNL",1,0,2,"BSS-254941000512",77,6,0,53,0,1,10],["8XKJZDGW8IKH",1,7,4,"252901002450",115,4,1,25,0,1,10],["8XKJJBH7K1KX",1,16,0,"242601000028",103,2,1,51,-1,2,10],["8XKJ4RYS5IBL",1,16,2,"BSS-26060541000596",30,6,0,27,0,1,10],["8XKF7MGXDV5T",1,7,4,"252301000399",125,4,1,25,0,1,10],["8XKDDISDREO1",1,1,2,"BSS-26031641023782",122,7,0,41,0,1,10],["8XK914KNBJSX",1,3,3,"BSS-254941000938",86,4,0,22,0,1,10],["8XK23DXAMHHD",1,16,2,"BSS-26061641020351",122,7,0,27,-1,0,10],["8XK21ZOUK45D",1,11,3,"BSS-26020141020495",4,6,0,22,0,1,10],["8XK1VGMGMLTT",1,3,3,"243200002150",39,0,1,22,-1,0,10],["8XK17BL89XXD",1,12,3,"252101000043",44,4,1,22,-1,2,10],["8XK13MM7FZEP",1,9,0,"243902000046",46,2,1,29,0,1,10],["8XK13ITJX5A9",1,2,0,"243902001225",24,2,1,23,0,1,10],["8XJWFDNEI48X",1,3,1,"BSS-26011641000751",21,6,0,16,-1,0,10],["8XJUE5QHF85D",1,9,0,"251301000015",56,2,1,29,0,1,10],["8XJS66VT9VCX",1,0,2,"BSS-255141020100",30,6,0,53,0,1,10],["8XJQEWO0L8U9",1,3,3,"BSS-26020141022691",72,6,0,22,0,1,10],["8XJOBCLBO269",1,1,0,"243602000099",51,6,1,35,-1,2,10],["8XJL4BL9XZPD",1,8,3,"BSS-26020141020348",122,6,0,22,0,1,10],["8XJIYO0QX7UP",1,7,4,"243302000006",112,4,1,25,0,1,10],["8XJGG7MH9IPT",1,3,1,"BSS-254641000437",30,6,0,16,0,1,10],["8XJEY4T66VPD",1,15,1,"243902000760",112,4,1,16,-1,2,10],["8XJDA3XUD2IP",1,16,2,"BSS-26063041026260",116,7,0,27,-1,0,10],["8XJ7NNN8Z6KH",1,3,3,"BSS-26061941000701",121,6,0,22,0,1,10],["8XJ1VVNA1T6P",1,3,1,"BSS-26060541000563",122,6,0,36,-1,2,9],["8XJ0CZJTBSW1",1,7,4,"250301000165",61,4,1,25,0,1,9],["8XIZ0OSL7ITD",1,1,2,"BSS-260241000379",71,6,0,57,-1,2,9],["8XIY4YX1PFK1",1,9,0,"244500003053",0,4,1,6,-1,2,9],["8XIW62VZDCLD",1,1,2,"253801000033",9,2,1,41,0,1,9],["8XIV0TBLQLFL",1,15,1,"243502000208",62,4,1,17,0,1,9],["8XIUB1KXDIIP",1,3,3,"BSS-255141020076",71,6,0,22,0,1,9],["8XIUAZLRCGZL",1,16,0,"BSS-255041001271",4,4,0,38,0,1,9],["8XIUANRZKQ2P",1,0,0,"BSS-26060541001390",13,4,0,18,-1,2,9],["8XITJF199UKH",1,15,1,"243902001477",103,4,1,36,0,1,9],["8XIQXVK3O1DT",1,13,2,"BSS-26063041021407",116,6,0,47,0,1,9],["8XIQVMHNSTMP",1,12,3,"BSS-26063041026964",69,6,0,22,0,1,9],["8XIPU3GZCPOH",1,15,1,"BSS-254841000321",13,4,0,8,-1,2,9],["8XIPU1J2718H",1,16,2,"BSS-254841001306",122,7,0,27,-1,0,9],["8XIPU09HMJ9D",1,1,4,"BSS-254741000259",122,6,0,34,0,1,9],["8XIPQDR1JBWG",1,13,2,"BSS-255241000109",13,6,0,47,-1,2,9],["8XIP88UTJQ4H",1,7,4,"251301000046",0,4,1,25,0,1,9],["8XIOTWZMYEIP",1,7,4,"251301000123",0,4,1,25,0,1,9],["8XIOQ8RLG5C1",1,7,4,"251301000154",0,4,1,25,0,1,9],["8XIOCU5J46BL",1,3,1,"BSS-26020141020182",91,4,0,16,0,1,9],["8XIKK4NU4F7L",1,7,4,"243200002148",0,4,1,25,0,1,9],["8XIKJH78J7CX",1,15,1,"BSS-254741000062",122,6,0,8,0,1,9],["8XIK746I9LOH",1,7,4,"243200001628",0,4,1,25,0,1,9],["8XIIBF98ERR5",1,7,4,"252301000555",66,4,1,25,0,1,9],["8XII7JWT8VSW",1,7,4,"252301000554",66,4,1,25,0,1,9],["8XIFCOQCEGOX",1,8,3,"BSS-26022441000320",69,6,0,22,0,1,9],["8XIEFOQ8WE81",1,13,4,"BSS-254441000723",88,6,0,15,0,1,9],["8XIDYF0X9KAP",1,16,2,"BSS-254941000569",13,7,0,27,-1,0,9],["8XIDT2J8VHTT",1,12,3,"BSS-255041002447",0,6,0,22,0,1,9],["8XICR5XJB0U9",1,7,4,"253701000920",125,4,1,25,0,1,9],["8XICL8UM4HKX",1,0,1,"26080601000118",47,6,1,1,-1,2,9],["8XIAP5Q1JVNL",1,7,4,"243200001163",125,4,1,25,0,1,9],["8XI9MU66UWW1",1,7,4,"243200003595",125,4,1,25,0,1,9],["8XI9I47H5Q0X",1,9,0,"243302000013",109,2,1,6,-1,2,9],["8XI9F2T2R3EP",1,13,2,"BSS-255241000067",13,6,0,47,0,1,9],["8XI9D6SB7R41",1,1,2,"BSS-255041001100",91,6,0,41,-1,2,9],["8XI9D4YYVDHD",1,3,3,"BSS-254441000598",89,6,0,3,0,1,9],["8XI81ZY7U135",1,7,4,"251400005832",125,4,1,25,0,1,9],["8XI7VO8QH8N5",1,7,4,"244500007396",125,4,1,25,0,1,9],["8XI58N9MQMTD",1,7,4,"BSS-254641001002",0,6,0,25,0,1,9],["8XI1Y1EQ2Z29",1,7,4,"BSS-255041002062",0,6,0,25,0,1,9],["8XI1G22JYM81",1,15,1,"243902000821",103,4,1,36,-1,2,9],["8XHYGQ34XMGX",1,1,2,"252901001969",125,2,1,41,0,1,9],["8XHXLREZ4BUP",1,3,1,"BSS-26011441000162",84,6,0,16,-1,2,9],["8XHXLQSMY7EP",1,11,3,"BSS-255241000246",71,6,0,22,0,1,9],["8XHXJ8CVAMM9",1,9,4,"253001000598",0,4,1,39,0,1,9],["8XHWAZQSGX6P",1,0,2,"BSS-26020141022476",122,6,0,33,-1,2,9],["8XHW7KT8D6V5",1,13,2,"250301000073",0,4,1,55,0,1,9],["8XHUVUESGKJL",1,3,3,"BSS-26062541001196",13,6,0,22,0,1,9],["8XHSLGYE1MV5",1,3,3,"BSS-26020141020591",13,6,0,22,0,1,9],["8XHSAZFWKH6O",1,3,1,"BSS-26031941000867",21,4,0,36,-1,2,9],["8XHSAYTWVUGX",1,0,1,"BSS-254941001112",122,4,0,1,0,1,9],["8XHS9HE6KZR5",1,11,3,"BSS-26031641021293",69,6,0,22,0,1,9],["8XHR9ARWVW1T",1,11,3,"BSS-255041000302",69,6,0,22,0,1,9],["8XHR9A5I7V9D",1,8,3,"BSS-255241020092",69,6,0,22,0,1,9],["8XHPEAFYJI0X",1,1,2,"241901000106",129,2,1,41,-1,2,9],["8XHMT0R93X8H",1,3,3,"BSS-26063041020196",88,4,0,22,0,1,9],["8XHLAGKQVDHD",1,16,2,"BSS-26072341000939",84,6,0,27,0,1,9],["8XHKI1YJUHOH",1,2,0,"252301000550",0,4,1,10,0,1,9],["8XHKHOIG3QBK",1,9,0,"243902000476",103,6,1,6,-1,2,9],["8XHK2FXKB0N5",1,3,3,"BSS-254941000446",79,6,0,22,0,1,9],["8XHBIHNYSJK1",1,11,3,"BSS-26020141020514",69,6,0,22,-1,0,9],["8XHBAK73JHTT",1,7,4,"253001000035",0,4,1,25,0,1,9],["8XH8G4GQIGW1",1,2,0,"252731002451",41,2,1,26,-1,2,9],["8XH73YAGUF41",1,7,4,"253001005175",108,4,1,25,0,1,9],["8XH3Y5A48SU9",1,14,4,"BSS-26031641024411",79,6,0,19,0,1,9],["8XH27HGUCQO1",1,9,0,"243902001393",112,2,1,4,-1,2,9],["8XH11T3LJE9T",1,3,3,"BSS-26012341000469",79,6,0,22,0,1,9],["8XH11QO4LEDD",1,8,3,"BSS-254641022306",89,6,0,22,0,1,9],["8XH0YSPR59TS",1,16,2,"BSS-255141001850",30,6,0,27,0,1,9],["8XH0KK5E598H",1,1,4,"BSS-26020141021290",127,6,0,34,0,1,9],["8XGXR6S1K3K1",1,3,1,"BSS-26011641000481",69,6,0,36,0,1,9],["8XGX1WISLXC1",1,9,0,"BSS-255341000532",122,6,0,29,0,1,9],["8XGRMRDVMGHT",1,1,2,"BSS-26020241000179",79,6,0,21,0,1,9],["8XGQ9YUC40LD",1,12,3,"BSS-254841000138",69,6,0,22,0,1,9],["8XGQ5SCHUDC1",1,13,2,"26062701000005",103,4,1,55,-1,2,9],["8XGLFHB9DBEP",1,3,3,"BSS-26062341000946",69,6,0,22,0,1,9],["8XGLBBPQPK3L",1,12,3,"BSS-26031441000477",72,6,0,22,0,1,9],["8XGG3BTH7FNL",1,9,0,"243602000094",0,2,1,29,-1,2,9],["8XGDGQ81VRWH",1,7,4,"BSS-26032241000827",0,6,0,25,0,1,9],["8XGDEVZGBCHT",1,2,0,"BSS-26030941000087",4,6,0,26,-1,2,9],["8XGCKHQ37KSH",1,13,2,"BSS-254641024185",30,6,0,55,0,1,9],["8XGBJNPUNS3L",1,3,3,"251231000428",125,4,1,3,0,1,9],["8XG86M83QUIP",1,3,1,"BSS-26063041024543",3,6,0,16,0,1,9],["8XG86JPUWWSH",1,3,1,"BSS-26070841000850",75,6,0,36,-1,2,9],["8XG86FAVDKHT",1,3,1,"BSS-26063041022740",75,6,0,36,0,1,9],["8XG0SD241YBL",1,7,4,"243200001032",125,4,1,25,0,1,9],["8XG0AHERVL6P",1,1,4,"252601000287",108,2,1,34,-1,2,9],["8XFYS35D4TMP",1,1,0,"BSS-255041000084",30,6,0,48,-1,2,9],["8XFY7OT68ZK1",1,8,3,"BSS-260141000565",77,6,0,22,0,1,9],["8XFY7O7O4GE9",1,2,0,"BSS-26031641021378",4,6,0,26,-1,2,9],["8XFY7JICFFGH",1,8,3,"BSS-26020141020135",76,6,0,22,0,1,9],["8XFY7BA5GVEP",1,2,0,"BSS-255241003146",71,6,0,26,-1,2,9],["8XFW9VUALHXD",1,7,4,"245301000005",109,4,1,25,0,1,9],["8XFVFTK6GNB5",1,7,4,"253001005115",35,4,1,25,0,1,9],["8XFO8YA5IPS1",1,9,0,"243902000317",112,2,1,29,-1,2,9],["8XFNHFNUQZGH",1,0,2,"BSS-254641022624",69,6,0,53,0,1,9],["8XFKR73JKZK1",1,16,2,"251301000219",55,4,1,27,0,1,9],["8XFKR6IGD1C1",1,9,0,"252901000314",35,2,1,6,0,1,9],["8XFKR266AJNL",1,7,4,"251400008480",15,4,1,25,0,1,9],["8XFEQWYJKQV5",1,13,4,"BSS-254641023296",69,6,0,44,0,1,8],["8XFE7NFVJ94X",1,3,3,"BSS-254441000559",76,6,0,22,0,1,8],["8XFE4NG6HM2P",1,2,0,"BSS-254741000900",122,6,0,26,-1,2,8],["8XFE2Q1H260X",1,13,2,"BSS-26032641000306",122,6,0,55,0,1,8],["8XFDILHIUVB5",1,3,1,"BSS-26011641000642",69,6,0,16,-1,0,8],["8XFASX6QM41T",1,13,4,"BSS-26062341000548",121,6,0,15,0,1,8],["8XF8IZ6B0RUP",1,0,1,"BSS-254641022728",30,6,0,1,0,1,8],["8XF8CL7T45XD",1,11,3,"252331000663",125,6,1,22,0,1,8],["8XF5H1LFJDVL",1,0,2,"BSS-26062341000032",116,4,0,53,0,1,8],["8XF3PWDS1535",1,16,0,"BSS-26031641021106",69,6,0,38,0,1,8],["8XF1SIKYC6WX",1,11,3,"BSS-26032441000423",69,6,0,22,0,1,8],["8XF0SBZ0YYO1",1,16,2,"BSS-26013141000116",71,7,0,27,0,1,8],["8XEY89SQV401",1,8,3,"BSS-26020141023451",69,6,0,22,0,1,8],["8XEY6YFB9M9T",1,3,3,"243902000522",0,4,1,58,0,1,8],["8XEX70MVHS75",1,7,4,"251301000257",24,4,1,25,0,1,8],["8XEWVWRVPXC1",1,7,4,"251301000335",34,4,1,25,0,1,8],["8XEWLUVGTFK1",1,0,2,"BSS-26012341000399",122,6,0,53,0,1,8],["8XEWLBIYMOLD",1,12,3,"BSS-26063041023830",121,6,0,22,0,1,8],["8XEWGWUBCG75",1,1,0,"BSS-26031641020985",70,6,0,48,-1,2,8],["8XEVATXA5ZB5",1,11,3,"BSS-26062341001101",69,6,0,22,0,1,8],["8XETWQGBTSE9",1,2,2,"BSS-26032441000256",13,6,0,46,0,1,8],["8XESEXSXGHZ5",1,1,0,"243902000115",29,4,1,20,0,1,8],["8XESEX5EU3NL",1,1,0,"243902000300",61,2,1,48,0,1,8],["8XERGVLASJK1",1,1,4,"BSS-254841000148",122,4,0,34,0,1,8],["8XEQSO9IYAKH",1,0,0,"251301000383",49,1,1,50,7,4,8],["8XEOZEVHI0HT",1,13,4,"BSS-260141001501",122,4,0,15,0,1,8],["8XELELXFJ4E9",1,8,3,"BSS-26062541000441",69,6,0,22,0,1,8],["8XEHHXHY7LS1",1,7,4,"252501001317",0,4,1,25,0,1,8],["8XEGWJEQPZ41",1,1,4,"244002000042",131,4,1,59,0,1,8],["8XEGBG6JRBWH",1,13,4,"BSS-254641023868",79,6,0,15,0,1,8],["8XEGA5P3A8E9",1,7,4,"252501001428",0,4,1,25,0,1,8],["8XEBU39XT7GH",1,14,4,"BSS-26070941000479",13,6,0,19,-1,2,8],["8XEBU0O84CG1",1,3,3,"BSS-255241022597",122,6,0,22,0,1,8],["8XE7I7R23ITD",1,14,1,"BSS-26032641000388",77,4,0,14,0,1,8],["8XE7I74NL4AP",1,16,2,"BSS-26062241000928",79,6,0,27,0,1,8],["8XE602U06JGH",1,0,2,"BSS-254741001069",69,6,0,53,0,1,8],["8XE14UHMLMO1",1,13,2,"BSS-254641022407",30,6,0,55,0,1,8],["8XDWULZI3FNK",1,1,0,"BSS-26013041000742",76,6,0,54,0,1,8],["8XDV7JNRPRSX",1,1,4,"252731001627",125,4,1,13,-1,2,8],["8XDV7IETGQO1",1,2,0,"252731001215",125,2,1,26,0,1,8],["8XDV7GJY9EKH",1,1,4,"252331000513",125,2,1,13,-1,2,8],["8XDV7AYIDDKX",1,1,4,"244500007634",125,2,1,13,0,1,8],["8XDV2KUVDE69",1,2,2,"243200004860",0,4,1,46,0,1,8],["8XDV14S402DC",1,8,3,"BSS-26031441000484",79,6,0,22,0,1,8],["8XDUSQ90AOSH",1,11,3,"BSS-26062541000109",69,6,0,22,0,1,8],["8XDU8IWEOOHT",1,16,2,"26061101000197",107,7,1,27,-1,0,8],["8XDU2IQ5G9A9",1,13,4,"BSS-255141020542",69,6,0,44,0,1,8],["8XDSZ75KJPJ5",1,1,4,"BSS-26020141022269",79,6,0,34,0,1,8],["8XDSFP2KGM4H",1,9,0,"252631000227",125,2,1,29,0,1,8],["8XDR4JN8XS01",1,3,1,"BSS-254641023196",9,6,0,36,0,1,8],["8XDQJIBNOQO0",1,9,0,"243200001145",0,2,1,6,0,1,8],["8XDOTOUHEIV5",1,1,4,"BSS-26051641020214",79,6,0,34,0,1,8],["8XDOPPPOV0G1",1,2,2,"244500009842",125,6,1,46,0,1,8],["8XDKSQE5H81T",1,9,0,"BSS-26071441000186",116,2,0,6,-1,2,8],["8XDG3JGWQ8ZL",1,8,3,"BSS-254641000774",77,6,0,22,0,1,8],["8XDARWNCW9HD",1,11,3,"BSS-26020141023078",79,6,0,22,0,1,8],["8XDAKDRNSOW1",1,9,0,"BSS-254841000535",76,2,0,29,0,1,8],["8XDA78H4EJ29",1,7,4,"242201000102",61,2,1,25,0,1,8],["8XCYGEM6O8OX",1,7,4,"252631000643",0,4,1,25,0,1,8],["8XCN4MPUXCLD",1,9,0,"BSS-26030641000088",79,4,0,29,0,1,8],["8XCN4HB7WZR5",1,1,0,"BSS-26051641020037",79,6,0,54,-1,2,8],["8XCMXIAC6K8X",1,11,3,"BSS-26060541000077",0,6,0,22,0,1,8],["8XC8N074LF5T",1,3,3,"BSS-255241022575",122,6,0,22,0,1,8],["8XC2JGBAYZUP",1,14,4,"242601000009",14,4,1,2,0,1,8],["8XC29MZHY2V5",1,3,1,"BSS-26063041020726",85,6,0,36,-1,2,8],["8XBXIXCOEYV5",1,16,2,"BSS-26072341022299",13,6,0,27,0,1,7],["8XBWTA5HWMPT",1,15,1,"252631001320",125,9,1,16,2,2,7],["8XBUKFYQ445D",1,12,3,"BSS-26030741000701",122,6,0,22,0,1,7],["8XBUJDKGQ2O1",1,3,3,"BSS-254641000454",122,6,0,22,0,1,7],["8XBTWTNQFLDT",1,11,3,"253001000827",24,4,1,22,0,1,7],["8XBM1UOTR20X",1,3,1,"BSS-26032441000676",21,6,0,36,-1,2,7],["8XBM1NH1T7GH",1,13,2,"BSS-26062541000716",116,7,0,47,0,4,7],["8XBLI7YL1IBL",1,15,1,"243902001391",112,2,1,16,-1,2,7],["8XBK6M73XD6P",1,16,2,"BSS-26061941000208",116,7,0,27,-1,0,7],["8XBK6HRZBF29",1,2,2,"BSS-255041002472",13,4,0,46,-1,2,7],["8XBI0ZBRDQTC",1,7,4,"252501000513",0,4,1,25,0,1,7],["8XBGEC0QG0E9",1,1,0,"BSS-26031641000908",72,6,0,54,0,1,7],["8XBGE7G4MW3L",1,11,3,"BSS-26063041024244",121,6,0,22,0,1,7],["8XBDX7TQBRWH",1,0,2,"243502000116",129,2,1,53,0,1,7],["8XBDL4V39HJ5",1,16,2,"BSS-26061241000335",116,6,0,27,0,1,7],["8XBDCVLZC2RL",1,1,2,"BSS-26031641000101",18,6,0,41,-1,2,7],["8XBAHULW0F0H",1,12,3,"BSS-254741000020",0,6,0,22,0,1,7],["8XB9XQ1L8TFK",1,1,2,"244500002434",0,2,1,57,0,1,7],["8XB7WH4LMPKX",1,8,3,"BSS-255141001123",0,6,0,22,0,1,7],["8XB76LA3RY0X",1,10,3,"BSS-255141020739",0,6,0,22,-1,2,7],["8XB6Y9EILZB5",1,7,4,"252501001411",0,4,1,25,0,1,7],["8XB5HIMUQ7SX",1,3,3,"BSS-26063041021621",116,6,0,22,0,1,7],["8XB4FBTFLUDD",1,13,1,"BSS-255141021044",69,6,0,42,0,1,7],["8XB3KTFEYSQP",1,8,3,"BSS-26020141020420",69,6,0,22,0,1,7],["8XB25H6J5GXT",1,3,1,"BSS-26072141000100",81,6,0,36,0,1,7],["8XB25EQAQL8H",1,3,3,"BSS-26063041021309",13,6,0,22,0,1,7],["8XB03G7D0TTT",1,1,2,"252631000242",1,7,1,41,-1,0,7],["8XAZZ0GMPIIP",1,1,2,"244500005258",39,2,1,41,-1,2,7],["8XAXUMNW7E9T",1,11,3,"BSS-26062341001110",0,6,0,22,0,1,7],["8XAX0JRAZFNL",1,2,0,"BSS-254641000192",118,6,0,52,0,1,7],["8XAU42O8SR29",1,13,4,"243902000224",0,2,1,44,0,1,7],["8XAU27GM5L35",1,1,0,"BSS-26031641021678",76,4,0,54,0,1,7],["8XATPGK6794X",1,3,3,"BSS-255241021443",21,6,0,22,0,1,7],["8XASRLIQ4AGX",1,11,3,"BSS-26051641020359",69,6,0,22,0,1,7],["8XARMWGYMADD",1,2,2,"243602000068",14,6,1,46,-1,2,7],["8XAPYIYXRV9D",1,16,0,"BSS-26063041025368",116,6,0,51,-1,2,7],["8XAPY5IRDLA9",1,3,1,"BSS-26072141000190",116,6,0,36,0,1,7],["8XAPTEOOVH1D",1,11,3,"BSS-26011441000117",69,6,0,22,-1,0,7],["8XAKN3AXW64H",1,7,4,"BSS-254841000091",76,6,0,25,0,1,7],["8XAIECWOJVUP",1,3,1,"BSS-254641023222",79,6,0,36,0,1,7],["8XAIEB0MTGQP",1,11,3,"BSS-255341000019",77,6,0,22,0,1,7],["8XAGURO4MD4X",1,1,4,"252901002145",13,6,1,34,0,1,7],["8XAEAPLIV4SG",1,0,2,"BSS-254841001002",69,6,0,53,0,1,7],["8XABIBWMHIWW",1,3,1,"BSS-26070841000960",86,6,0,36,-1,2,7],["8XA8CA41EAYP",1,9,0,"242201000046",46,2,1,49,0,1,7],["8XA7TRAS737L",1,13,4,"244500008235",0,7,1,45,0,1,7],["8XA7CU1CP729",1,11,3,"BSS-26062341001136",121,6,0,22,0,1,7],["8XA5RKT0N2F5",1,0,1,"243902001021",112,4,1,12,-1,2,7],["8XA5QMPL19MP",1,0,2,"BSS-254441000269",69,6,0,53,0,1,7],["8XA3VYQ71HXC",1,1,0,"BSS-255241000100",79,6,0,54,0,1,7],["8XA32RPR2JUP",1,12,3,"BSS-255241000233",0,6,0,22,0,1,7],["8XA27LQWIHA9",1,13,4,"BSS-255241000133",122,6,0,15,-1,2,7],["8XA0VP5IQX35",1,14,4,"BSS-26063041024501",116,4,0,19,0,1,7],["8X9ZGC3S10CH",1,0,1,"BSS-254441000211",30,4,0,12,0,1,7],["8X9WUZZO5C01",1,8,3,"BSS-26010741000038",0,6,0,22,0,1,7],["8X9BKUZVO64H",1,1,4,"BSS-26051641020448",30,6,0,34,0,1,7],["8X97TQVWPHC1",1,7,4,"253701000920",125,4,1,25,0,1,7],["8X8ZML7Q0HS1",1,3,3,"BSS-26063041023354",116,6,0,22,0,1,7],["8X8MWL1G1DS1",1,7,4,"SN241901000152",36,4,1,25,0,1,7],["8X8KZ40MZCHT",1,3,3,"253001005075",109,6,1,3,-1,2,7],["8X8CXO2O8935",0,14,4,"BSS-254641001278",30,6,0,19,0,1,6],["8X8C7203R0U9",0,1,4,"BSS-254641025159",122,6,0,34,0,1,6],["8X8C6YTIEPS1",0,2,2,"BSS-254841000497",78,6,0,46,0,1,6],["8X8C6CCPD4AP",0,13,4,"BSS-26062541000201",116,6,0,15,0,1,6],["8X88MRI3D729",0,15,1,"242302000012",22,7,1,17,0,1,6],["8X88LPQSP69T",0,12,3,"BSS-26063041023018",77,6,0,22,0,1,6],["8X814ZKKOGZL",0,3,1,"BSS-26032241000678",69,6,0,36,-1,0,6],["8X7XYGLSKA2P",0,8,3,"BSS-260141001257",79,6,0,22,0,1,6],["8X7XYBL0WT8H",0,11,3,"BSS-260141000949",79,6,0,22,0,1,6],["8X7W51OVP0XT",0,13,2,"BSS-26031641021172",71,6,0,55,0,1,6],["8X7V77RGKAV5",0,13,4,"BSS-255141020592",30,6,0,44,0,1,6],["8X7UPLO8WCN4",0,12,3,"BSS-254641025272",0,6,0,22,0,1,6],["8X7UJ98OOJCX",0,12,3,"BSS-254441000227",0,6,0,22,0,1,6],["8X7UA8XVR75T",0,3,3,"244901000076",125,4,1,3,-1,2,6],["8X7R8JHXSBUP",0,15,1,"243902001485",103,4,1,36,-1,2,6],["8X7PGAMDZ9J5",0,9,0,"253001002239",114,4,1,6,-1,2,6],["8X7N26TN2XA9",0,8,3,"BSS-26011841000208",79,6,0,22,0,1,6],["8X7N266TL4OX",0,16,2,"BSS-26072341021447",86,6,0,27,0,1,6],["8X7N1Z7XAADD",0,3,3,"BSS-26020341000152",76,6,0,22,0,1,6],["8X7LZBFSZLKX",0,0,2,"BSS-26062341000383",69,6,0,53,0,1,6],["8X7LPPDUWAO1",0,3,3,"BSS-26081041024093",79,6,0,22,0,1,6],["8X7JUCFCJ3EP",0,13,4,"BSS-255241021997",117,6,0,15,0,1,6],["8X7JU9AF4CN5",0,16,2,"BSS-254741001270",79,6,0,27,-1,2,6],["8X7JNPOLWGE9",0,12,3,"252601000291",108,4,1,22,-1,2,6],["8X7CINV3629T",0,2,0,"243602000136",51,6,1,26,0,1,6],["8X7ARBPFZ9XD",0,12,3,"BSS-255041002437",0,6,0,22,0,1,6],["8X7A91WEISQP",0,14,1,"BSS-255241020005",122,6,0,14,0,1,6],["8X78BXTY34LD",0,0,1,"BSS-254741000213",30,4,0,12,0,1,6],["8X750ZEKEF41",0,3,3,"BSS-26020141021916",79,6,0,22,0,1,6],["8X750YSDAWHT",0,0,1,"BSS-26020141021109",79,6,0,1,0,1,6],["8X750Q5OFK75",0,3,3,"BSS-26020141023292",79,6,0,22,0,1,6],["8X71ZKKYT81T",0,3,3,"BSS-26063041022893",121,6,0,22,0,1,6],["8X71ZERWDZB5",0,0,2,"BSS-26063041023261",121,6,0,53,0,1,6],["8X71YRISC6IP",0,15,1,"BSS-26031041000440",77,6,0,7,0,1,6],["8X6YOVKNCC8X",0,15,1,"243902001006",129,2,1,16,-1,2,6],["8X6U1SLH179D",0,3,1,"BSS-26012341000757",69,6,0,16,-1,2,6],["8X6TNGDT0YKH",0,8,3,"BSS-26072141000748",69,6,0,22,0,1,6],["8X6QT11GFFGH",0,7,4,"BSS-26081041022243",69,6,0,25,0,1,6],["8X6QT0ERUMF5",0,7,4,"243902000699",125,4,1,25,0,1,6],["8X6NRI2L2ARL",0,3,3,"BSS-26063041023605",69,6,0,22,0,1,6],["8X6LXA46OZK1",0,0,1,"BSS-254641002054",9,6,0,1,0,1,6],["8X6LX4XXOQ9T",0,13,2,"BSS-255041000317",18,4,0,47,0,1,6],["8X6KPWDF1DZ5",0,0,2,"BSS-26063041021218",0,6,0,53,0,1,6],["8X6KMI2ELH4X",0,7,4,"BSS-254641000178",0,6,0,25,0,1,6],["8X6E8UBWFDVL",0,0,1,"BSS-254641001363",69,4,0,11,0,1,6],["8X6DUWQ8DS75",0,12,3,"BSS-255141002306",0,6,0,22,0,1,6],["8X6CUQWOFUGX",0,3,1,"BSS-254641024958",30,6,0,16,0,1,6],["8X63FU46WD1D",0,3,1,"BSS-254641025251",30,6,0,36,0,1,6],["8X629RN1NGG1",0,1,0,"BSS-26022441000154",69,6,0,54,0,1,6],["8X5Y7FMJO9A9",0,12,3,"BSS-26063041022969",69,6,0,22,0,1,6],["8X5XDGRWIPZ5",0,3,3,"BSS-26062541000008",116,6,0,22,-1,2,6],["8X5XBY30JY81",0,15,1,"BSS-254641000084",86,6,0,7,0,1,6],["8X5XBXG9EFPD",0,16,2,"BSS-26061241000324",77,6,0,27,0,1,6],["8X5XBWU2AX35",0,3,1,"BSS-26071741001478",116,6,0,36,0,1,6],["8X5XB55CEB5T",0,3,3,"BSS-254741001020",122,6,0,22,0,1,6],["8X5ICFJK38XT",0,1,4,"BSS-26051641020688",30,6,0,34,0,1,6],["8X5EAJL0M9Z5",0,9,0,"BSS-26070641000927",116,6,0,29,-1,2,6],["8X5CZDEZRBWH",0,1,0,"BSS-26031041000710",122,4,0,54,0,1,6],["8X5CZBJPHSLD",0,12,3,"BSS-26020141021169",0,6,0,22,0,1,6],["8X5CZ8TJWMBL",0,13,2,"BSS-255241003284",71,4,0,47,0,1,6],["8X5CZ4F6X69T",0,7,4,"BSS-26020741000147",13,6,0,25,0,1,6],["8X5CH4YXDZWH",0,15,1,"253001000328",14,4,1,36,0,1,6],["8X5BZH966J29",0,0,2,"BSS-254441000495",30,6,0,53,0,1,6],["8X597HCV711C",0,3,3,"251231000113",125,2,1,3,0,1,6],["8X53CHJX5MV5",0,11,3,"BSS-26090241000009",69,6,0,22,0,1,6],["8X50RWARYXA9",0,3,1,"BSS-255041000318",76,4,0,36,0,1,6],["8X4WVK1WEDJ5",0,11,3,"BSS-26060541000299",69,6,0,22,0,1,6],["8X4WURS86SXT",0,0,2,"BSS-26031641001063",77,6,0,53,0,1,6],["8X4WSVA6XJPD",0,12,3,"BSS-26031641000637",91,6,0,22,-1,2,6],["8X4VPI48UY2P",0,0,2,"BSS-254941000479",30,6,0,53,0,1,6],["8X4SF0454Z5T",0,0,1,"BSS-255341000062",71,6,0,11,0,1,5],["8X4SEYW0XJB5",0,3,1,"BSS-254641000522",88,6,0,16,0,1,5],["8X4SEY9R9B7L",0,3,1,"BSS-255041001247",122,4,0,16,0,1,5],["8X4RAOIMDJ41",0,2,0,"BSS-26062541000623",116,4,0,52,-1,2,5],["8X4RAMNC3ZSX",0,1,2,"BSS-255041001176",84,6,0,41,0,1,5],["8X4PKLZPC001",0,3,1,"BSS-26070841000475",89,6,0,36,0,1,5],["8X4ONFEPYL1D",0,16,0,"244500000765",37,2,1,38,0,1,5],["8X4H065CGOHT",0,16,2,"BSS-26061241000449",77,4,0,27,0,1,5],["8X4H01O4XS01",0,0,1,"BSS-26020141023256",79,4,0,11,0,1,5],["8X4GATMBC6PT",0,13,2,"BSS-255041000202",69,4,0,47,0,1,5],["8X4F9IPQIMF5",0,3,3,"BSS-26063041025555",69,6,0,22,0,1,5],["8X4F5FS2YKU9",0,14,1,"BSS-26063041023307",121,6,0,14,0,1,5],["8X4F1W0TZU2P",0,12,3,"BSS-254641001072",0,6,0,22,0,1,5],["8X4D2WFX77R5",0,16,2,"BSS-26062341000718",116,6,0,27,0,1,5],["8X4D2V4751XD",0,1,0,"BSS-254641024490",122,4,0,54,0,1,5],["8X4D1RWJ0V0H",0,16,2,"BSS-26060841020440",79,4,0,27,0,1,5],["8X4D1OVMG8AP",0,3,3,"BSS-26031641021289",122,6,0,22,0,1,5],["8X4D1MQMNPQ9",0,7,4,"BSS-26020141021865",79,6,0,25,0,1,5],["8X4C9OGNQ1A9",0,7,4,"BSS-255141000169",13,6,0,25,0,1,5],["8X4C9J9N8W75",0,16,2,"BSS-26063041026205",84,4,0,27,0,1,5],["8X4C7A31JRPD",0,13,4,"BSS-255141020471",30,6,0,15,0,1,5],["8X4B7NJMYUBL",0,16,0,"243200001343",0,2,1,38,0,1,5],["8X46S46B708X",0,7,4,"SN241901000152",36,4,1,25,0,1,5],["8X469HN6FPC1",0,1,0,"252501001425",14,2,1,54,0,1,5],["8X45KXIY5NGH",0,13,2,"BSS-26032441000008",69,4,0,55,0,1,5],["8X44PYWSU801",0,13,2,"BSS-26030541000304",79,6,0,55,0,1,5],["8X43YJNYH4OX",0,16,0,"243902000720",61,2,1,38,0,1,5],["8X43X10NY0W1",0,9,4,"250301000046",61,2,1,39,0,1,5],["8X43WPHAWO3L",0,7,4,"245301000012",131,4,1,25,0,1,5],["8X42275N7KSH",0,1,0,"BSS-255141022095",122,4,0,54,0,1,5],["8X4222IBXLVL",0,0,2,"BSS-26061641020121",122,6,0,53,0,1,5],["8X4221WHBKZL",0,3,1,"BSS-26071741000521",71,6,0,16,-1,2,5],["8X421MED0BNL",0,0,2,"BSS-26022841000330",4,6,0,53,0,1,5],["8X421DX2X2BL",0,3,1,"BSS-26071741000485",79,6,0,16,-1,2,5],["8X40RAETEMTD",0,7,4,"BSS-26031641021996",0,6,0,25,0,1,5],["8X3ZWCY0BW8X",0,14,4,"BSS-26012741000030",72,2,0,19,0,1,5],["8X3ZW9OPOCU9",0,14,4,"BSS-26012341000750",83,2,0,19,0,1,5],["8X3YNXSUK7B5",0,16,2,"243902001167",0,4,1,27,0,1,5],["8X3XOCAOT5A9",0,0,2,"BSS-255141020880",69,6,0,53,0,1,5],["8X3W142F5BEP",0,15,1,"252501001757",22,4,1,16,0,1,5],["8X3VK77P1WJL",0,11,3,"251331000464",125,4,1,22,0,1,5],["8X3VA64WG2DD",0,0,2,"BSS-254641024470",69,6,0,53,0,1,5],["8X3UFNUZ7U9T",0,11,3,"BSS-26031641024011",69,6,0,22,0,1,5],["8X3RMAQN6OE9",0,16,2,"BSS-26071441000065",116,6,0,27,0,1,5],["8X3RM31BGIDD",0,14,4,"BSS-26072341021484",13,2,0,19,0,1,5],["8X3QD0H7VJLT",0,14,4,"BSS-26072341021493",13,6,0,19,0,1,5],["8X3QCTCUDJ41",0,0,2,"BSS-26031641020525",77,4,0,53,0,1,5],["8X3QA0YV7C3L",0,13,2,"245301000035",112,2,1,47,-1,2,5],["8X3PSO58K1DT",0,7,4,"BSS-26031641024517",69,6,0,25,0,1,5],["8X3OKETRRHFL",0,16,2,"BSS-26071441000398",13,6,0,27,0,1,5],["8X3OCZJZSZ5T",0,11,3,"BSS-254741000674",0,6,0,22,0,1,5],["8X3OCVSDW8HT",0,3,3,"BSS-26020141020290",0,6,0,22,0,1,5],["8X3M3KGLON41",0,1,4,"BSS-254841001312",122,4,0,13,-1,2,5],["8X3M3FBQMCQP",0,13,4,"BSS-254641024643",122,6,0,15,0,1,5],["8X3M39K9JYTD",0,16,2,"BSS-26072341000969",116,6,0,27,0,1,5],["8X3LVNEX8JY9",0,7,4,"251201000044",0,4,1,25,0,1,5],["8X3KY8FUQ0OX",0,13,2,"BSS-254741000911",79,4,0,47,0,1,5],["8X3KY51U3RI9",0,0,1,"BSS-26020141022524",71,4,0,12,-1,2,5],["8X3KY2M5O2KH",0,8,3,"BSS-26020141020385",86,4,0,22,0,1,5],["8X3I0IUN8P35",0,7,4,"243502000070",34,4,1,25,0,1,5],["8X3HXHN420OX",0,3,1,"BSS-254641025969",79,6,0,36,-1,2,5],["8X3HWQN32GOX",0,16,2,"BSS-26071541000328",13,6,0,27,0,1,5],["8X3HWOSWRAWX",0,16,2,"BSS-26071741000048",13,6,0,27,0,1,5],["8X3G0EYXZY0X",0,12,3,"BSS-26020141021169",0,6,0,22,0,1,5],["8X3G0DDPQVPD",0,11,3,"BSS-254441000169",0,6,0,22,0,1,5],["8X3F9Q7TD7GH",0,1,0,"BSS-255141020861",79,6,0,54,0,1,5],["8X3F9MI0DTS1",0,13,2,"BSS-255041002427",87,6,0,47,0,1,5],["8X3F9LB51R0H",0,2,0,"BSS-26020241000089",77,6,0,26,0,1,5],["8X3E4KUV5O1T",0,9,0,"251400008619",0,6,1,29,0,1,5],["8X3D048FQYGX",0,1,0,"BSS-255141021401",122,4,0,54,0,1,5],["8X3CD8MDI8E9",0,3,3,"BSS-255141020679",71,6,0,22,-1,2,5],["8X3C2OW96SQP",0,0,2,"BSS-254641000811",0,6,0,33,0,1,5],["8X39RXIJNGU9",0,13,2,"253001004559",51,4,1,55,0,1,5],["8X39IWO6IR5T",0,12,3,"BSS-255341000343",72,6,0,22,-1,2,5],["8X36JVYA35DT",0,1,0,"BSS-26011441000184",71,6,0,48,0,1,5],["8X36JTIE5REP",0,3,3,"BSS-26020341000135",86,6,0,22,0,1,5],["8X35KK7952BL",0,12,3,"BSS-255141002306",0,6,0,22,0,1,5],["8X346FQARK01",0,16,2,"26061101000481",12,2,1,27,0,1,5],["8X343GN4WB29",0,13,4,"BSS-254641024919",9,6,0,44,0,1,5],["8X33X8IBYU4H",0,13,4,"BSS-255241022065",69,6,0,15,0,1,5],["8X3332Z4FPQ9",0,7,4,"253001000016",22,4,1,25,0,1,5],["8X32J3K8PLA9",0,11,3,"BSS-26051641020234",77,6,0,22,0,1,5],["8X32J2FDVDOH",0,3,1,"BSS-26071541000430",9,6,0,16,0,1,5],["8X32IXLHFV29",0,1,0,"BSS-26031641001149",13,6,0,54,0,1,5],["8X30V0JX39J5",0,15,1,"253001004680",112,4,1,16,0,1,5],["8X2YMH3DLJPD",0,15,1,"252301000417",114,4,1,36,-1,2,5],["8X2WX4WP0E0X",0,0,2,"BSS-254441000117",70,6,0,53,0,1,5],["8X2RT5GO4CG1",0,3,3,"BSS-26062341001143",69,6,0,22,0,1,5],["8X2R7MHYOQ2P",0,8,3,"BSS-255141022417",30,6,0,22,0,1,5],["8X2P8C1WAIGW",0,11,3,"BSS-260141000500",69,6,0,22,0,1,5],["8X2ML3UVJG8X",0,7,4,"253001005164",60,4,1,25,0,1,5],["8X2IR9WHU70H",0,15,1,"252301000414",45,2,1,16,0,1,5],["8X25POMJ5WQP",0,0,2,"BSS-255141020307",30,6,0,33,0,1,5],["8X21B1D6TM9T",0,0,1,"BSS-254441000655",30,6,0,30,0,1,5],["8X20WS7VR2F5",0,9,0,"BSS-26031641020827",122,6,0,29,-1,2,5],["8X20VDB0U1OH",0,3,1,"BSS-255341000536",88,6,0,16,0,1,5],["8X20VC1XL7UP",0,12,3,"BSS-26063041022659",121,6,0,22,0,1,5],["8X1VACMBRQ4H",0,3,1,"BSS-26032241000705",122,4,0,36,0,1,5],["8X1RCUWRAQKH",0,11,3,"243502000280",112,4,1,22,0,1,5],["8X1R5RWZJ18H",0,13,4,"BSS-26071541000530",9,6,0,15,0,1,5],["8X1R466PFJ7L",0,3,1,"BSS-26031641021004",122,4,0,36,0,1,5],["8X1R3ULQYIGX",0,16,2,"BSS-26032141000092",79,4,0,27,0,1,5],["8X1R0YJ7OAV5",0,16,2,"BSS-26031641000497",122,6,0,27,0,1,5],["8X1OYH38PYPT",0,7,4,"253701000920",126,4,1,25,0,1,5],["8X1MP3NFITC1",0,3,1,"BSS-26032441000747",89,6,0,36,0,1,5],["8X1MNLV5B56P",0,3,1,"BSS-260141001225",21,4,0,36,0,1,5],["8X1MNIOYVF29",0,3,1,"BSS-254641022702",79,6,0,16,0,1,5],["8X1MLD27H7NL",0,1,2,"BSS-26020741000182",21,6,0,41,-1,2,5],["8X1K4HZIFQ4H",0,0,1,"BSS-26032441000521",89,4,0,1,0,1,5],["8X1K4DM1U5FL",0,8,3,"BSS-26020541000002",122,6,0,22,0,1,5],["8X1K4BSPHRSX",0,13,4,"BSS-254641024824",79,6,0,15,0,1,5],["8X1K0X8JCG75",0,1,0,"252501000066",14,2,1,54,0,1,5],["8X1K0VZL91C1",0,2,0,"243902001225",14,2,1,23,-1,2,5],["8X1JXDRJVVGH",0,11,3,"BSS-26020141021796",72,6,0,22,0,1,5],["8X1HXZIP7GG1",0,11,3,"BSS-26063041022388",89,6,0,22,0,1,5],["8X1HL15E3RI9",0,11,3,"BSS-26071741000889",121,6,0,22,0,1,5],["8X1G92N4N01T",0,10,3,"BSS-26082151000285",0,6,0,22,0,1,5],["8X1G8Z539FY9",0,0,1,"BSS-254641000320",122,6,0,11,0,1,5],["8X1G8XAZG6IO",0,7,4,"BSS-26030941000025",0,6,0,25,0,1,5],["8X1G8PLV7PJ5",0,0,1,"BSS-255241000478",71,6,0,11,0,1,5],["8X1C7V92VB41",0,1,4,"BSS-255241020923",30,6,0,34,0,1,5],["8X17FKS8COOX",0,0,1,"BSS-255241000479",0,4,0,12,-1,2,4],["8X16AZ2JE5TT",0,3,1,"BSS-254441000193",69,6,0,16,0,1,4],["8X164J25WUM9",0,9,0,"252331000714",0,4,1,6,-1,2,4],["8X15RHJIKN41",0,7,4,"252731001083",126,7,1,25,0,1,4],["8X14E0XQ718H",0,7,4,"251331000323",125,4,1,25,0,1,4],["8X148ROG5FY9",0,16,2,"252731002701",125,4,1,27,7,4,4],["8X146R2VGWLD",0,1,0,"251231000175",125,2,1,54,0,1,4],["8X143ERUY0AP",0,16,2,"BSS-26061241000240",86,6,0,27,0,1,4],["8X14373ZQIO1",0,12,3,"BSS-26033041020011",71,6,0,22,0,1,4],["8X13W5L7NN5T",0,13,2,"BSS-255141021895",30,6,0,47,0,1,4],["8X13THMAOB29",0,16,2,"BSS-254641000894",122,4,0,27,0,1,4],["8X11HTGQLJI8",0,16,0,"243602000008",22,4,1,51,0,1,4],["8X10LFARN2M9",0,13,2,"243502000353",103,6,1,55,0,1,4],["8X0YQUJMZZEP",0,3,3,"BSS-255141001661",84,6,0,22,0,1,4],["8X0YQTXSDYIP",0,0,2,"BSS-26070641000244",116,4,0,53,0,1,4],["8X0YQ79CKPVL",0,0,2,"BSS-26060541001374",85,4,0,53,0,1,4],["8X0YQ4RNPYWX",0,11,3,"BSS-26072141000679",13,6,0,22,0,1,4],["8X0YQ45E4JY9",0,13,4,"BSS-254641025752",71,6,0,15,0,1,4],["8X0VXD0QHOG1",0,16,2,"BSS-254941001372",69,4,0,27,0,1,4],["8X0UU3AY7RB5",0,3,1,"BSS-26030241000304",69,4,0,16,0,1,4],["8X0TD71SUZNL",0,11,3,"BSS-255241021422",69,6,0,22,0,1,4],["8X0SKEHJBMYP",0,1,2,"253601000682",51,2,1,41,-1,2,4],["8X0SJC4GGOHT",0,11,3,"BSS-26033041020522",122,6,0,22,0,1,4],["8X0SJ9J39B7L",0,16,2,"BSS-26020141022175",13,6,0,27,0,1,4],["8X0SJ68YHDDT",0,16,2,"BSS-26072341000920",89,6,0,27,0,1,4],["8X0SIZ57GG01",0,12,3,"BSS-254841000993",122,6,0,22,0,1,4],["8X0SIXWT9ERL",0,0,1,"BSS-255141001276",72,6,0,11,0,1,4],["8X0SIVEFFOCH",0,10,3,"BSS-255341000535",21,6,0,22,0,1,4],["8X0SIC2R4WE9",0,0,1,"BSS-260141000165",72,6,0,11,0,1,4],["8X0SI9L9UNLT",0,3,1,"BSS-26062241000992",13,6,0,36,0,1,4],["8X0S87MAJX1D",0,0,1,"BSS-254641000993",30,6,0,11,0,1,4],["8X0S0AKOOJCX",0,0,2,"BSS-26012341000407",69,6,0,53,0,1,4],["8X0RB53GQMF5",0,0,1,"BSS-254641022525",30,6,0,1,0,1,4],["8X0PBEAYRIF5",0,13,2,"BSS-255141021902",30,6,0,55,0,1,4],["8X0O17B2UWW1",0,16,2,"BSS-26072341022282",116,6,0,27,0,1,4],["8X0O161NA7LT",0,13,2,"BSS-26031641020559",122,6,0,55,0,1,4],["8X0NYH5PHKOX",0,1,4,"BSS-255041001784",9,2,0,13,0,1,4],["8X0NXYJCQK1T",0,14,1,"BSS-254941000248",79,6,0,14,0,1,4],["8X0N7UA06Z9D",0,0,1,"252131000258",1,9,1,30,2,2,4],["8X0MSRJXHEDD",0,16,2,"243402000022",103,4,1,27,0,1,4],["8X0MSKDBX0JL",0,8,3,"BSS-254641001176",76,6,0,22,0,1,4],["8X0MDQZTIWW1",0,0,1,"BSS-26020341000033",30,6,0,1,-1,2,4],["8X0M411R1UKH",0,0,2,"BSS-254441000481",0,6,0,53,0,1,4],["8X0KI7RXTIIP",0,0,1,"BSS-26020341000033",30,4,0,1,-1,2,4],["8X0JZ76FKF0H",0,10,3,"BSS-26082151000290",4,4,0,22,0,1,4],["8X0JZ5XYYAKH",0,16,2,"BSS-26072341020608",121,6,0,27,0,1,4],["8X0JVFPZVAWX",0,0,2,"BSS-26071341000180",13,6,0,53,0,1,4],["8X0JUSESWJR5",0,3,1,"BSS-254641023274",122,4,0,16,0,1,4],["8X0GMUA2TFY9",0,8,3,"BSS-255241000635",30,6,0,22,0,1,4],["8X0GLBTPXDKX",0,16,2,"252501000563",125,2,1,27,0,1,4],["8X0FRGZWVW1T",0,0,2,"BSS-26031641024445",122,6,0,53,0,1,4],["8X0FQ07A58G1",0,3,1,"BSS-260141000011",79,6,0,16,0,1,4],["8X0FPYY6Z7R5",0,3,1,"BSS-254741000645",91,6,0,36,0,1,4],["8X0FPV8SWF0H",0,3,3,"BSS-255241001494",122,6,0,3,-1,2,4],["8X0FN2BTKUF5",0,1,0,"BSS-26060541000695",122,6,0,54,0,1,4],["8X0FN0DHFRWH",0,3,1,"BSS-26020341000077",85,4,0,16,0,1,4],["8X0FMZ4E9R7L",0,1,0,"BSS-26060541001349",122,4,0,54,0,1,4],["8X0FKTCFICQP",0,10,3,"BSS-26012341000192",0,6,0,22,0,1,4],["8X0FKCHH6K1T",0,12,3,"BSS-26030941000064",0,6,0,22,0,1,4],["8X0FK9HJKI69",0,12,3,"BSS-255241021525",0,6,0,22,0,1,4],["8X0FK4XP89OH",0,12,3,"BSS-255241022200",0,6,0,22,0,1,4],["8X0EEQA77475",0,12,3,"BSS-26031041000486",122,6,0,22,0,1,4],["8X0DJVQ7A6TD",0,13,4,"252901001522",0,4,1,44,0,1,4],["8X0CXZRCDNGH",0,3,3,"BSS-26063041020137",69,6,0,22,0,1,4],["8X08ISQV0U81",0,7,4,"253001000001",24,4,1,25,0,1,4],["8X07W1OD7KE9",0,7,4,"253001000026",0,4,1,25,0,1,4],["8X07UPNOWGLD",0,7,4,"253001000023",0,4,1,25,0,1,4],["8X07DGAPOR29",0,16,2,"BSS-26072341021933",84,4,0,27,0,1,4],["8X05GVHN2EBL",0,16,2,"BSS-26060541000243",9,4,0,27,0,1,4],["8X05GRSGHAM9",0,13,4,"BSS-26063041021851",77,4,0,15,0,1,4],["8X0464U5FAIP",0,2,0,"BSS-254841000063",122,6,0,26,-1,2,4],["8X046471SA9T",0,11,3,"BSS-26060541000520",71,6,0,22,0,1,4],["8X03LBAV78XT",0,9,0,"243902001139",112,2,1,6,0,1,4],["8X02NLYQUMM9",0,2,2,"BSS-255041002505",122,7,0,46,0,1,4],["8X027G00WNPD",0,0,2,"BSS-26060541000987",85,4,0,53,0,1,4],["8X01H729ACQP",0,16,2,"BSS-26061241000022",86,6,0,27,0,1,4],["8X01DKR8EADD",0,8,3,"BSS-26032441000361",72,6,0,22,0,1,4],["8X01DJJO61A8",0,2,0,"BSS-26031641020226",122,6,0,26,-1,2,4],["8WZZ0P88VAPT",0,3,3,"BSS-26063041020964",69,6,0,22,0,1,4],["8WZYQB767SW1",0,0,1,"BSS-254641023597",69,4,0,12,0,1,4],["8WZYBEW0JHMP",0,12,3,"BSS-26060541000177",69,6,0,22,0,1,4],["8WZXH84YSIRL",0,12,3,"BSS-26060541000350",69,6,0,22,0,1,4],["8WZXA2L59IPT",0,3,3,"BSS-26071441000276",69,6,0,22,0,1,4],["8WZWXAGNLN9D",0,13,4,"BSS-255141020138",122,4,0,44,0,1,4],["8WZWX2XS188X",0,0,1,"BSS-254441000760",122,6,0,30,0,1,4],["8WZWX1QFDHC1",0,12,3,"BSS-26063041025063",77,6,0,22,0,1,4],["8WZV7KHV3O5C",0,0,1,"BSS-254641001342",69,4,0,11,0,1,4],["8WZRC6GAWFEP",0,13,4,"BSS-26032241000884",72,6,0,15,0,1,4],["8WZRC3TC9E69",0,8,3,"BSS-255241003544",122,6,0,22,0,1,4],["8WZRC2KE5ZB5",0,0,1,"BSS-255241000520",122,6,0,1,0,1,4],["8WZRC14ZR75T",0,3,3,"BSS-260141001147",71,6,0,3,0,1,4],["8WZRBZ9PEUPT",0,13,4,"BSS-254741000861",13,6,0,15,0,1,4],["8WZRBYN0U1OH",0,8,3,"BSS-26020341000065",122,6,0,22,0,1,4],["8WZPP7SUN6RL",0,12,3,"BSS-255141021047",69,6,0,22,0,1,4],["8WZORSKJXCE9",0,1,0,"BSS-26031941000479",76,6,0,48,0,1,4],["8WZORPI6ZNK1",0,0,2,"BSS-26031441000146",89,6,0,53,0,1,4],["8WZOHKGAMF41",0,9,0,"252301000762",0,2,1,29,0,1,4],["8WZN7467DP8H",0,3,1,"BSS-254641001039",71,6,0,16,0,1,4],["8WZN7262B9Q9",0,3,1,"BSS-255141022665",72,2,0,16,-1,2,4],["8WZN70XQM4U9",0,7,4,"BSS-254641000170",124,4,0,25,0,1,4],["8WZN6D2324U9",0,3,1,"BSS-26063041020559",11,6,0,36,0,1,4],["8WZMMQHGJK01",0,0,2,"BSS-26032441000407",69,6,0,53,0,1,4],["8WZM1SEBZ9XD",0,1,4,"251400005691",0,4,1,34,0,1,4],["8WZJGM2GPOG1",0,11,3,"BSS-255141001375",69,6,0,22,0,1,4],["8WZJEJYFO0LD",0,12,3,"BSS-254741001077",122,6,0,22,0,1,4],["8WZJEDQ8PA81",0,16,0,"BSS-255341000113",13,6,0,38,0,1,4],["8WZJ7U09QADD",0,13,2,"253801000085",0,4,1,47,0,1,4],["8WZI9W6Q4ZR5",0,8,3,"BSS-26031441000268",122,6,0,22,0,1,4],["8WZI9SGX2SXT",0,12,3,"BSS-255141001945",122,6,0,22,0,1,4],["8WZI9QLHTGXT",0,0,2,"BSS-26031641000690",122,4,0,53,0,1,4],["8WZFPK0S89VL",0,0,1,"BSS-26032441000803",122,6,0,56,0,1,4],["8WZFPJBBOPVL",0,1,2,"BSS-255041002451",122,6,0,41,-1,2,4],["8WZEOLSZC9VL",0,13,4,"252631000047",125,4,1,44,-1,2,4],["8WZDOSXZFL6P",0,1,4,"253000005599",37,2,1,13,0,1,4],["8WZB6WY0XBEP",0,13,2,"BSS-26031041000376",69,6,0,55,0,1,4],["8WZ986EAWTMP",0,0,1,"BSS-255041002425",13,6,0,56,0,1,4],["8WZ82R28VLS1",0,3,1,"BSS-254641024580",122,4,0,16,0,1,4],["8WZ82J61XHJ5",0,3,1,"BSS-26030941000283",122,6,0,16,-1,2,4],["8WZ7VYHT70N5",0,1,2,"251400008379",0,2,1,41,0,1,4],["8WZ523GZXS75",0,0,2,"BSS-254641000721",69,4,0,53,0,1,4],["8WZ48Z7GY329",0,11,3,"BSS-255241022523",69,6,0,22,0,1,4],["8WYV6D1P39J5",0,3,1,"BSS-255241021189",79,6,0,36,0,1,4],["8WYUT70DSA9T",0,0,1,"BSS-254941001394",79,6,0,1,0,1,4],["8WYUSH84IOE9",0,1,2,"BSS-255341000374",79,6,0,57,0,1,4],["8WYUSEQ0OJCX",0,0,2,"BSS-26060541001097",79,6,0,53,0,1,4],["8WYUSE3ELMO1",0,3,3,"BSS-255041000038",122,6,0,22,0,1,4],["8WYMVD1UZ0N5",0,16,2,"BSS-255041002220",76,4,0,27,0,1,4],["8WYMVCFGAZUO",0,3,3,"BSS-26061641020114",122,6,0,22,0,1,4],["8WYMVBSHTEKH",0,3,3,"BSS-26061641020220",122,6,0,22,0,1,4],["8WYMVB60QAKH",0,16,2,"BSS-255141002038",76,6,0,27,0,1,4],["8WYMVAI84AV5",0,3,1,"BSS-255141001407",76,6,0,16,0,1,4],["8WYMV9VC1SSH",0,3,3,"BSS-26061641020228",122,6,0,22,0,1,4],["8WYMV6OQSAV5",0,16,2,"BSS-26060541001022",76,6,0,27,0,1,4],["8WYMV27BUIGX",0,12,3,"BSS-255141002007",76,6,0,22,0,1,4],["8WYMTM6UVU2P",0,3,3,"BSS-26061641020170",122,6,0,22,0,1,4],["8WYMTIZ5NYM9",0,1,0,"BSS-26060541001141",122,6,0,54,0,1,4],["8WYMTHPSFJEO",0,3,1,"BSS-26061641020023",76,6,0,36,0,1,4],["8WYMTF5Y5XQ9",0,0,2,"BSS-26060541001122",76,6,0,53,0,1,4],["8WYMTD7M3OCH",0,1,4,"BSS-255241000063",79,6,0,13,-1,2,4],["8WYMFT0J0OOX",0,16,0,"BSS-254741000941",77,6,0,38,0,1,4],["8WYMFQ3ASOAP",0,2,2,"BSS-255241020503",76,6,0,46,0,1,4],["8WYMFO96WLQ9",0,3,1,"BSS-26060541000886",76,6,0,36,0,1,4],["8WYH0MVQU2V5",0,2,0,"BSS-255241021103",76,6,0,52,-1,2,4],["8WYH0M99TS01",0,1,0,"BSS-26060541001020",76,4,0,54,0,1,4],["8WYH0JTQDVR5",0,9,0,"BSS-26051641020070",4,6,0,29,0,1,4],["8WYGDWURX2WX",0,1,4,"BSS-255241020867",76,6,0,34,0,1,4],["8WYGD6KOVK75",0,3,3,"BSS-255141021673",76,6,0,22,0,1,4],["8WYGAEYGQDQ9",0,11,3,"BSS-26060541000478",72,6,0,22,0,1,4],["8WYG96JANRB5",0,3,3,"BSS-26031641024454",79,6,0,22,0,1,4],["8WYG95ARJQIP",0,0,2,"BSS-255141020717",79,6,0,53,0,1,4],["8WYG90AYUUIP",0,0,2,"BSS-26020141022183",13,6,0,53,0,1,4],["8WYG7Z0IUJGG",0,3,3,"BSS-26020141022726",79,4,0,22,0,1,4],["8WYG7X1WSOOX",0,8,3,"BSS-26020141020329",79,6,0,22,0,1,4],["8WYG7WE99ATD",0,8,3,"BSS-26020141022423",79,6,0,22,0,1,4],["8WYG7VS4KVEP",0,0,1,"BSS-26031641021123",79,4,0,56,0,1,4],["8WYG7V4OJ6KH",0,1,0,"BSS-26031641021175",79,6,0,54,0,1,4],["8WYG7T94CV0H",0,0,1,"BSS-26032241000968",79,6,0,1,0,1,4],["8WYFZWS1NFNL",0,0,1,"BSS-255141001166",30,6,0,11,0,1,4],["8WYFSUB7J7K1",0,11,3,"BSS-26071741000547",69,6,0,22,0,1,4],["8WYCE5Z389A9",0,0,1,"BSS-254941000058",69,4,0,56,0,1,4],["8WYBO53M8BUP",0,16,2,"BSS-26031641021415",76,4,0,27,0,1,4],["8WYBO37RZLS1",0,3,1,"BSS-26013041000238",79,4,0,16,0,1,4],["8WYB2N3BECXT",0,3,3,"BSS-26030641000079",72,6,0,22,0,1,4],["8WYB2MGMWD1D",0,1,0,"BSS-26031441000279",79,6,0,54,0,1,4],["8WY6LZ5MKEF5",0,3,3,"BSS-26011541000090",79,6,0,22,0,1,4],["8WY2W1SEJXTT",0,1,4,"243902001152",112,4,1,13,0,1,4],["8WY1YB4Z1QM9",0,1,0,"BSS-26031641001187",16,6,0,54,0,1,4],["8WY1W8CQHI4H",0,1,4,"BSS-26020141020664",76,4,0,13,-1,2,4],["8WY1W2EY6CQP",0,8,3,"BSS-255041001499",122,4,0,22,-1,2,4],["8WXT9G65JBWH",0,3,3,"BSS-254641022151",69,6,0,22,0,1,4],["8WXSG5Q8L2IP",0,1,2,"BSS-255141002272",21,2,0,41,-1,2,4],["8WXSG4MCMMM9",0,11,3,"BSS-26031641020079",122,6,0,22,0,1,4],["8WXSFZ2NBOJL",0,8,3,"BSS-254641022309",122,6,0,22,0,1,4],["8WXSFTS3KIYP",0,11,3,"BSS-26063041024244",121,6,0,22,0,1,4],["8WXSFS75DV5T",0,2,0,"BSS-26072341021724",119,6,0,52,0,1,4],["8WXSFNVP4JCX",0,11,3,"BSS-255341000169",88,6,0,22,0,1,4],["8WXO8M267TOH",0,12,3,"BSS-255141022576",122,6,0,22,0,1,3],["8WXL5144J475",0,16,0,"BSS-254641022751",13,4,0,38,0,1,3],["8WXL50H3JMKH",0,16,0,"BSS-254641022669",13,4,0,38,0,1,3],["8WXL4XWMQ4N4",0,16,2,"BSS-26061241000243",121,6,0,27,0,1,3],["8WXL4T3F9LHD",0,16,2,"BSS-254641023262",86,6,0,27,-1,0,3],["8WXL4NZ6R7CX",0,1,4,"BSS-26020141023311",4,4,0,13,-1,2,3],["8WXL4LNGNQ4H",0,16,2,"BSS-26061241000369",121,6,0,27,0,1,3],["8WXL4IGXW4JL",0,11,3,"BSS-26031941000418",0,4,0,22,0,1,3],["8WXKNBEDBTOH",0,16,2,"BSS-26051641020717",79,4,0,27,0,1,3],["8WXKLW6H7BPC",0,16,2,"BSS-254941000755",122,4,0,27,0,1,3],["8WXKLQVPYH35",0,12,3,"BSS-26030541000022",0,6,0,22,0,1,3],["8WXKLAAR8269",0,16,2,"BSS-26072341000972",86,6,0,27,0,1,3],["8WXKL8BG77Y9",0,10,3,"BSS-255141021532",122,6,0,22,0,1,3],["8WXK4DD6TM9T",0,13,2,"BSS-26070641001134",69,6,0,55,0,1,3],["8WXHRCSY3281",0,15,1,"252301000330",44,4,1,17,0,1,3],["8WXH419ZMP6P",0,12,3,"BSS-26063041023178",69,6,0,22,0,1,3],["8WXBCQ1PNW8X",0,16,2,"BSS-26072341022339",84,6,0,27,0,1,3],["8WXBCPE24IDD",0,0,2,"BSS-26031641021525",122,6,0,53,-1,2,3],["8WXBCOSHI2V5",0,16,2,"BSS-26072341022941",13,6,0,27,0,1,3],["8WXBCNJ9C9HD",0,3,1,"BSS-254641023466",122,6,0,36,-1,2,3],["8WXBCK3IDCSH",0,0,2,"BSS-26031641021019",79,6,0,53,-1,2,3],["8WXBBKQ5PKAP",0,0,2,"BSS-26031641020032",79,6,0,53,-1,2,3],["8WX7MSOWPMV5",0,0,2,"BSS-255141021393",122,6,0,53,0,1,3],["8WX7MRCMLH4X",0,16,2,"BSS-26072341022286",79,6,0,27,0,1,3],["8WX7MA22HBSX",0,3,3,"BSS-255041000075",122,6,0,22,-1,2,3],["8WX7LOODOV0H",0,16,2,"BSS-26063041027092",84,4,0,27,0,1,3],["8WX7LMRHZNR5",0,13,2,"BSS-255141020784",122,6,0,47,0,1,3],["8WX6XJMO0IYP",0,16,2,"BSS-26072341022393",84,6,0,27,0,1,3],["8WX6XBBMLBLT",0,11,3,"BSS-26062341001133",0,6,0,22,0,1,3],["8WX64XFNI2GX",0,9,0,"253001005279",110,6,1,6,0,1,3],["8WX3CJSCMXOH",0,3,1,"BSS-26031941000798",122,6,0,36,-1,2,3],["8WX3CDQOHGXT",0,16,2,"BSS-26072341022793",79,6,0,27,0,1,3],["8WX3C8ZCG741",0,0,2,"BSS-254741000883",89,6,0,33,0,1,3],["8WX3C5515EYP",0,3,1,"BSS-26031641000845",122,6,0,36,-1,2,3],["8WX3C2NTP5A9",0,12,3,"BSS-254641022476",0,6,0,22,0,1,3],["8WX3BSR7RTA9",0,16,2,"BSS-26072341020972",86,6,0,27,0,1,3],["8WX3BPLVDOG1",0,2,2,"BSS-26070641000798",116,6,0,46,0,1,3],["8WX3BLG3W0ZL",0,12,3,"BSS-260141000889",0,6,0,22,0,1,3],["8WX3BGIQLL35",0,12,3,"BSS-255241020188",0,6,0,22,0,1,3],["8WX30KYAOU0X",0,0,2,"BSS-26063041025422",13,6,0,53,0,1,3],["8WWYK6LK99FL",0,11,3,"BSS-254441000020",69,4,0,22,0,1,3],["8WWWU5D4BPXD",0,0,1,"BSS-26063041022897",13,6,0,11,-1,2,3],["8WWWTZ1GKVEP",0,1,2,"BSS-254941001449",79,4,0,41,0,1,3],["8WWWTVC2I2O1",0,3,1,"BSS-26030741000257",122,6,0,16,-1,2,3],["8WWWTR9ZFUO1",0,16,0,"BSS-254641023857",21,6,0,38,0,1,3],["8WWSEDKNVH8H",0,3,3,"BSS-26020541000063",69,6,0,22,0,1,3],["8WWS6R8QBPJ5",0,12,3,"BSS-26062341000765",69,6,0,22,0,1,3],["8WWS2XT4FXMP",0,16,2,"BSS-260141000445",13,6,0,27,-1,2,3],["8WWRUTWAJITD",0,0,1,"BSS-255141002350",0,4,0,12,-1,2,3],["8WWRUG4J9TDT",0,16,2,"BSS-26080241001566",84,6,0,27,0,1,3],["8WWO3DU1NAWX",0,10,3,"BSS-254641023729",71,6,0,22,-1,2,3],["8WWO3BBL8V0H",0,3,1,"BSS-254641023368",13,6,0,16,-1,2,3],["8WWLHWN377CX",0,16,0,"244500001560",125,4,1,38,0,1,3],["8WWJR31I75Z5",0,12,3,"BSS-254841000663",69,6,0,22,0,1,3],["8WWII9MJQJGH",0,0,2,"BSS-26031641020046",122,6,0,53,0,1,3],["8WWIH385D1XD",0,3,1,"BSS-26022841000360",76,6,0,16,-1,2,3],["8WWIGW7IMQYP",0,3,1,"BSS-26063041022236",121,6,0,16,-1,2,3],["8WWIFL3FZXMP",0,3,1,"BSS-26020141020182",122,6,0,16,-1,2,3],["8WWIFJ8ZRZLT",0,0,1,"BSS-254841000796",117,6,0,28,-1,2,3],["8WWIFG7LQ2GX",0,12,3,"BSS-254441000227",79,6,0,22,0,1,3],["8WWEZ6JZDM2P",0,0,2,"BSS-26032441000402",76,4,0,53,0,1,3],["8WWESNVJAW3L",0,10,3,"BSS-26082151000285",79,4,0,22,0,1,3],["8WWE6DLA9R7L",0,0,2,"243302000113",0,4,1,33,-1,2,3],["8WWDYDIHWYKH",0,16,0,"BSS-254941001362",13,4,0,38,0,1,3],["8WWDYBO1M7EP",0,3,1,"BSS-255141021193",122,6,0,16,-1,2,3],["8WWAWPJH7TVL",0,3,1,"BSS-254741000814",69,6,0,16,0,1,3],["8WW9OPN7K35T",0,7,4,"243902000610",130,4,1,25,0,1,3],["8WW9E63JK0SH",0,13,4,"252301000192",0,2,1,15,0,1,3],["8WW91FG98AGX",0,0,2,"BSS-26062541000843",89,4,0,53,0,1,3],["8WW915TRTBSX",0,7,4,"BSS-254741000123",13,6,0,25,0,1,3],["8WW90RS5V85D",0,1,2,"BSS-255041000043",122,4,0,41,0,1,3],["8WW90IRQJZEP",0,3,3,"BSS-255141021312",13,6,0,3,-1,2,3],["8WW8HF686XOH",0,7,4,"252631000834",0,4,1,25,0,1,3],["8WW6NVEUZSAO",0,3,1,"BSS-26011841000072",122,6,0,16,-1,2,3],["8WW4H56D1ZPD",0,3,1,"BSS-26070841000212",86,6,0,36,-1,2,3],["8WW33LRFSDTT",0,7,4,"252501001147",0,6,1,25,0,1,3],["8WW251OPX4W1",0,3,3,"BSS-26013041000007",9,6,0,22,-1,2,3],["8WW24U32JL6O",0,3,1,"BSS-26012341000255",71,4,0,16,-1,2,3],["8WVYTPIWBZEP",0,13,2,"BSS-254841000423",122,6,0,55,0,1,3],["8WVYAC0KJWN5",0,8,3,"BSS-26020141022829",79,6,0,22,0,1,3],["8WVYAA4IQOE9",0,8,3,"BSS-255241000053",79,6,0,22,0,1,3],["8WVYA9IO7GN5",0,3,1,"BSS-26020141020628",122,6,0,16,-1,2,3],["8WVYA6YEYGW1",0,7,4,"BSS-26020141022447",79,6,0,25,0,1,3],["8WVVH1B5KD1D",0,0,1,"BSS-26032441000758",79,4,0,1,0,1,3],["8WVVH02OSMBL",0,1,0,"BSS-26031641021675",76,4,0,54,0,1,3],["8WVVGVR8M3NL",0,0,1,"BSS-26032241000919",76,6,0,1,-1,2,3],["8WVVGTBK97UP",0,3,1,"BSS-26011841000133",79,6,0,16,0,1,3],["8WVVG2DYO3Y9",0,1,0,"BSS-26032241000374",76,6,0,54,0,1,3],["8WVV9EXHIBK1",0,16,2,"BSS-26031641000602",79,6,0,27,0,1,3],["8WVV9E902YO1",0,1,2,"BSS-26032241000118",79,6,0,41,0,1,3],["8WVUMT3VIN0H",0,3,3,"BSS-254641000573",122,6,0,3,-1,2,3],["8WVUL3B0VMKH",0,0,2,"BSS-26062541001148",121,6,0,53,0,1,3],["8WVUKZKVER5T",0,7,4,"BSS-26032141000165",80,4,0,25,0,1,3],["8WVTNRDMBSOW",0,15,1,"244500008015",0,4,1,17,0,1,3],["8WVRDB72EHVL",0,7,4,"252631001606",125,4,1,25,0,1,3],["8WVR4LP75ZWH",0,1,2,"BSS-26032241000546",76,6,0,41,-1,2,3],["8WVQLDTRN08X",0,13,4,"BSS-26062241000668",69,6,0,15,0,1,3],["8WVMAKR5QF41",0,9,4,"BSS-26020141022341",21,6,0,39,0,1,3],["8WVLFRMZ7NY9",0,8,3,"BSS-26063041024002",69,6,0,22,0,1,3],["8WVJEJ2H0H6P",0,3,1,"BSS-26020141020961",21,6,0,16,-1,2,3],["8WVJEIFQ0KXT",0,10,3,"BSS-26012341000134",71,6,0,22,-1,2,3],["8WVENLIA2Z29",0,3,3,"BSS-255141001088",30,6,0,22,0,1,3],["8WVEKOOYVY0X",0,7,4,"251301000126",62,4,1,25,0,1,3],["8WVEB1TVZ9XD",0,9,4,"243502000032",125,4,1,39,0,1,3],["8WV6NZA6NPQ9",0,14,1,"BSS-26070641001032",75,4,0,31,0,1,3],["8WV6L71RF0N5",0,3,3,"BSS-26090541000931",13,6,0,22,-1,2,3],["8WV6L2KCEF41",0,0,1,"BSS-26063041023290",75,6,0,56,-1,2,3],["8WUZGS61M5TT",0,9,0,"BSS-260141001143",4,4,0,29,-1,2,3],["8WUVT45QJL6P",0,3,3,"BSS-255141000937",122,6,0,22,-1,2,3],["8WUS8U2AKG01",0,1,2,"BSS-255141002486",122,4,0,41,0,1,3],["8WUS7YSWBBPC",0,3,3,"BSS-26063041021871",121,6,0,22,-1,2,3],["8WUS7TPP9ERL",0,3,3,"BSS-254841000217",122,6,0,22,-1,2,3],["8WUNA4IX9S75",0,1,4,"244002000117",13,4,1,34,0,1,3],["8WUJKS1K9VK1",0,12,3,"BSS-255241000122",0,6,0,22,0,1,3],["8WUEZS9GX91D",0,3,1,"BSS-255141020903",30,6,0,36,0,1,3],["8WUEI5QIECCH",0,12,3,"BSS-254641025272",0,6,0,22,0,1,3],["8WUBREN1CNPD",0,11,3,"BSS-26051641020682",69,6,0,22,0,1,3],["8WU9QHH1GQO1",0,12,3,"BSS-255241021895",76,6,0,22,-1,2,3],["8WU9QBR3EXHD",0,2,0,"BSS-254841000723",71,6,0,52,-1,2,3],["8WU9QB33B8QP",0,3,1,"BSS-26071741000851",116,6,0,36,-1,2,3],["8WU9Q0JB905D",0,3,1,"BSS-255141021186",122,6,0,16,-1,2,3],["8WU8N2TEKPHD",0,1,0,"BSS-26063041025453",71,6,0,54,0,1,3],["8WU8MWALMBCX",0,16,2,"BSS-26063041026089",13,6,0,27,0,1,3],["8WU8MO1FP6GX",0,3,1,"BSS-255241000315",122,6,0,16,-1,2,3],["8WU8MJLTOR29",0,2,0,"BSS-26031441000290",122,6,0,10,0,1,3],["8WU87P6UQNLT",0,16,2,"243902000339",125,4,1,27,0,1,3],["8WU70PHA4KQP",0,1,4,"BSS-26051641020688",30,6,0,34,0,1,3],["8WU70K2WY70H",0,9,0,"242602000067",0,4,1,49,0,1,3],["8WU4U50E65MP",0,12,3,"BSS-26031641021683",0,6,0,22,0,1,2],["8WU4SYIDXY4H",0,11,3,"BSS-26060541000077",0,6,0,22,0,1,2],["8WU4N1SKNF29",0,8,3,"BSS-255241020092",69,6,0,22,0,1,2],["8WU07X5OW5J5",0,2,0,"244500007533",0,2,1,52,-1,2,2],["8WU01FDPF475",0,0,1,"BSS-26060541000212",84,8,0,56,7,4,2],["8WU01A0V9B7L",0,15,1,"BSS-254641022250",122,6,0,8,-1,2,2],["8WU0089I3E2P",0,12,3,"BSS-255241000122",0,6,0,22,0,1,2],["8WTZYEDIXOG1",0,9,0,"BSS-26062341001176",116,6,0,29,-1,2,2],["8WTVPD0PPL35",0,12,3,"BSS-254641025848",69,6,0,22,0,1,2],["8WTV4JCAUO75",0,3,3,"BSS-26020141021482",84,4,0,22,-1,2,2],["8WTSW7VRKOHT",0,3,1,"BSS-26070841000223",69,6,0,36,0,1,2],["8WTSN9GNZ2TD",0,13,2,"BSS-254441000661",76,4,0,55,0,1,2],["8WTR593XQ03L",0,7,4,"252501001105",55,4,1,25,0,1,2],["8WTQUGT513B5",0,1,2,"BSS-254941001481",122,6,0,41,0,1,2],["8WTQUATJSKXT",0,0,1,"BSS-254641022860",13,6,0,11,-1,2,2],["8WTQU0YO53B5",0,3,3,"BSS-255141020749",76,6,0,22,-1,2,2],["8WTQTZ9CPMV5",0,0,1,"BSS-254941000156",122,6,0,28,-1,2,2],["8WTPCL49YD4X",0,1,2,"252901001450",0,2,1,41,-1,2,2],["8WTO77WDQVPD",0,3,1,"BSS-26080241000581",0,6,0,16,0,1,2],["8WTO74G0DP1D",0,3,3,"BSS-26011441000115",72,6,0,3,-1,2,2],["8WTO59MT5EYP",0,8,3,"BSS-26020141023698",79,6,0,22,0,1,2],["8WTNOJSFVITD",0,7,4,"250301000070",61,4,1,25,0,1,2],["8WTMWSPEU3NL",0,0,1,"BSS-254641022888",76,6,0,1,-1,2,2],["8WTMWRWCLFY9",0,1,2,"BSS-255041001257",87,6,0,41,0,1,2],["8WTMWQFU5H4X",0,3,3,"BSS-254641000447",122,6,0,58,-1,2,2],["8WTMWNIGXO1T",0,3,1,"BSS-255241001730",13,6,0,16,-1,2,2],["8WTMR6O8HIIP",0,1,2,"BSS-26031241000370",79,6,0,41,0,1,2],["8WTMP498VW1T",0,3,3,"BSS-254641023032",122,6,0,22,-1,2,2],["8WTMNQWULFK1",0,1,0,"BSS-254841001263",13,4,0,48,0,1,2],["8WTMNPKUMHHD",0,3,3,"BSS-255141021559",122,6,0,22,-1,2,2],["8WTMGRKQE96P",0,11,3,"BSS-26060541000262",69,6,0,22,0,1,2],["8WTJYQRN05Q9",0,0,2,"BSS-26060541001401",69,4,0,53,0,1,2],["8WTJFLRRRM69",0,12,3,"BSS-255241000259",0,6,0,22,0,1,2],["8WTF80SQT3B5",0,11,3,"BSS-26031641021211",69,6,0,22,0,1,2],["8WTEYHM0IQRL",0,3,1,"BSS-26061641020284",76,6,0,16,-1,2,2],["8WTEWUOBCEM9",0,11,3,"BSS-26060541001308",0,6,0,22,0,1,2],["8WTEK8DIKV0H",0,11,3,"BSS-26013041000427",69,4,0,22,0,1,2],["8WTEBO6M2WOX",0,0,2,"BSS-26022441000319",69,6,0,53,0,1,2],["8WTC5CAC8HS1",0,12,3,"BSS-254841000732",0,6,0,22,0,1,2],["8WTBUABLJ4SG",0,11,3,"BSS-26060541000492",69,6,0,22,0,1,2],["8WTBRAIZCR9D",0,0,2,"BSS-26063041023396",0,4,0,53,0,1,2],["8WTB84PU88OX",0,12,3,"BSS-26060541000842",69,6,0,22,0,1,2],["8WTB6VLPBS3K",0,3,1,"BSS-26011441000103",9,6,0,16,-1,2,2],["8WTB6RUFTQ0X",0,3,1,"BSS-254841000865",76,6,0,16,-1,2,2],["8WTB6PD5VK01",0,3,3,"BSS-255141002525",72,6,0,22,-1,2,2],["8WT8Y02G07WH",0,11,3,"243902000014",103,4,1,22,0,1,2],["8WT86YI8M7LT",0,12,3,"BSS-26063041024170",69,6,0,22,0,1,2],["8WT721GE8YRL",0,3,1,"BSS-254741000877",76,6,0,36,-1,2,2],["8WT71SQB3EO1",0,1,2,"BSS-26011441000021",71,2,0,57,-1,2,2],["8WT711O76WAP",0,1,2,"BSS-255041002463",122,6,0,41,0,1,2],["8WT70YHQRKSH",0,1,4,"BSS-254641024766",0,6,0,34,0,1,2],["8WT70U83IF41",0,10,3,"BSS-255241022055",122,6,0,22,-1,2,2],["8WT70TKPYMM9",0,0,1,"BSS-255041001189",122,6,0,1,-1,2,2],["8WT6XQ9PUE4H",0,13,4,"BSS-254741000036",122,6,0,44,0,1,2],["8WT6XLSPYSXT",0,0,1,"BSS-255141001516",122,6,0,56,-1,2,2],["8WT6XHE7TXXD",0,3,3,"BSS-26072241000292",121,6,0,22,-1,2,2],["8WT6FHOG9HC1",0,1,0,"242102000028",125,0,1,54,0,1,2],["8WT3T1O96J9D",0,3,3,"BSS-255141020590",132,4,0,22,0,1,2],["8WT3JDS4UVPD",0,1,4,"252601000069",0,2,1,34,0,1,2],["8WT2PNCTSMWX",0,12,3,"BSS-254641022750",21,6,0,22,-1,2,2],["8WT1CU98IPZ5",0,7,4,"252901002450",114,4,1,25,0,1,2],["8WSZ9M8RY39D",0,12,3,"BSS-254641025272",0,6,0,22,0,1,2],["8WSZ7XGCELFL",0,12,3,"BSS-255241000122",0,6,0,22,0,1,2],["8WSY6ETEBKSG",0,11,3,"BSS-26060541000888",69,6,0,22,0,1,2],["8WSXVP8M58G1",0,7,4,"253501000275",14,4,1,25,0,1,2],["8WSXQA3HMUBL",0,9,4,"252901001690",44,2,1,39,0,1,2],["8WSXQ7R2KDMP",0,7,4,"251201000016",37,4,1,25,0,1,2],["8WSXQ4WJT7UP",0,7,4,"251201000094",55,4,1,25,0,1,2],["8WSW0DEEN20X",0,13,4,"BSS-254641025884",122,6,0,44,0,1,2],["8WSVZOAWSEF5",0,1,0,"BSS-255041001812",122,6,0,48,0,1,2],["8WSUVA9FOH6P",0,3,3,"BSS-26071341000368",69,6,0,22,0,1,2],["8WSUGION2UWX",0,3,1,"BSS-26063041023647",69,6,0,16,0,1,2],["8WSU2HH9DVY9",0,1,2,"BSS-254941001014",30,4,0,41,-1,2,2],["8WSU09BK6RCX",0,3,3,"BSS-26063041020526",121,6,0,22,-1,2,2],["8WSU0838ETC1",0,0,2,"BSS-26063041021241",91,6,0,53,0,1,2],["8WSSK5PECGE9",0,3,1,"251400004053",0,2,1,22,0,1,2],["8WSRG5RTIH35",0,3,3,"BSS-26070841001041",121,6,0,22,-1,2,2],["8WSRG4JMT4W1",0,0,2,"BSS-26062541001176",72,4,0,53,0,1,2],["8WSRG2LAO2DD",0,3,1,"BSS-26032441000210",79,6,0,16,0,1,2],["8WSRF3QY5NGH",0,3,3,"BSS-255141001564",122,6,0,22,-1,2,2],["8WSRF33ULGCH",0,11,3,"BSS-254441000290",13,6,0,22,-1,2,2],["8WSQ0HQOXZ41",0,11,3,"BSS-26051641020647",69,6,0,22,0,1,2],["8WSO1RVBLGXT",0,9,4,"252901001462",0,2,1,39,0,1,2],["8WSNV920PURL",0,13,4,"BSS-255041000314",76,6,0,15,0,1,2],["8WSNV47A8QV5",0,11,3,"BSS-26031941000538",79,6,0,22,0,1,2],["8WSNU7TXOWLD",0,10,3,"BSS-255041001016",13,6,0,22,-1,2,2],["8WSNU0SLWT1D",0,1,0,"BSS-255141022651",13,4,0,54,0,1,2],["8WSMD4M60W01",0,9,4,"242602000029",24,2,1,40,0,1,2],["8WSM1KHAZKE9",0,11,3,"BSS-26051641020631",69,6,0,22,0,1,2],["8WSL7U9F1NGH",0,15,1,"243200001115",0,4,1,16,0,1,2],["8WSL3IXLXEDD",0,1,0,"BSS-254641022628",30,6,0,48,0,1,2],["8WSJVKP7C1Z5",0,0,2,"BSS-26071341000422",116,6,0,53,0,1,2],["8WSJVK0D9L35",0,3,3,"BSS-26011641000329",79,6,0,22,0,1,2],["8WSJVIS6N20X",0,3,3,"BSS-260141000894",122,6,0,22,-1,2,2],["8WSJVEIEBAIP",0,1,0,"BSS-26060541000685",77,4,0,54,0,1,2],["8WSJVDX19D6P",0,15,1,"BSS-254741000468",122,6,0,8,-1,2,2],["8WSH7MOQV401",0,3,3,"BSS-255141020318",72,6,0,22,-1,2,2],["8WSDK9TDF08X",0,11,3,"BSS-254641000304",69,6,0,22,0,1,2],["8WSBNDEFS54X",0,0,2,"244500008545",41,4,1,33,0,1,2],["8WS8I29E14OW",0,1,0,"BSS-26030941000147",0,4,0,54,0,1,2],["8WS7H5B8AC5D",0,1,4,"252901001563",114,4,1,13,0,1,2],["8WS726HCDLVL",0,1,2,"244500003442",37,2,1,21,-1,2,2],["8WS5JY46XEYP",0,1,0,"BSS-255141002506",71,6,0,48,-1,2,2],["8WS5JWST9XQ9",0,8,3,"BSS-26031441000230",79,6,0,22,0,1,2],["8WS58Z8DAJUP",0,3,1,"BSS-26063041023822",69,4,0,16,0,1,2],["8WS519LYHCLD",0,3,3,"BSS-255241020156",30,6,0,22,-1,2,2],["8WS13FAGGMWX",0,3,3,"BSS-255241021755",30,6,0,22,-1,2,2],["8WS0WG5F1WXT",0,12,3,"BSS-26060541000137",69,6,0,22,0,1,2],["8WRZJKPYRJ7L",0,12,3,"BSS-255241000122",0,6,0,22,0,1,2],["8WRZ23JZH1C1",0,0,1,"BSS-254641001116",69,6,0,1,0,1,2],["8WRX2HJIKZR5",0,3,3,"BSS-255241021228",69,6,0,22,0,1,2],["8WRWGRBFRUV5",0,13,4,"BSS-254641023296",69,4,0,44,0,1,2],["8WROU143B7Y9",0,10,3,"BSS-255041000205",122,6,0,22,-1,2,2],["8WROTYPSWB29",0,13,4,"BSS-254641024635",122,6,0,15,0,1,2],["8WRH0482K6IP",0,7,4,"253701000920",126,4,1,25,0,1,2],["8WRCHU09FR41",0,1,0,"BSS-26030741000134",77,4,0,54,0,1,2],["8WRAHVN31O8X",0,3,3,"BSS-26020141021729",89,6,0,22,-1,2,2],["8WRAFZI5R8CH",0,16,0,"BSS-254641022634",76,6,0,38,0,1,2],["8WR4B6VSOG75",0,0,1,"BSS-254641001469",18,6,0,12,-1,2,2],["8WR4B535B20X",0,16,0,"BSS-255041001491",79,6,0,38,-1,2,2],["8WQXY0O1DC75",0,0,1,"BSS-255041001949",118,4,0,1,-1,2,2],["8WQTVMGT65TT",0,10,3,"BSS-254641000667",0,6,0,22,0,1,2],["8WQN5BMFZV9D",0,0,2,"BSS-254641000241",77,6,0,33,0,1,2],["8WQM6IQPXPFL",0,3,3,"BSS-26063041020787",91,6,0,22,-1,2,2],["8WQLM0S6ULTT",0,7,4,"250301000087",61,4,1,25,0,1,2],["8WQLM06OQ2O1",0,1,2,"251201000077",14,2,1,57,-1,2,2],["8WQF2IVPQEBL",0,3,3,"BSS-255241022052",30,6,0,22,-1,2,1],["8WQEXVU5LP8H",0,8,3,"BSS-255141021007",118,6,0,22,-1,2,1],["8WQEXV6I54HT",0,1,0,"BSS-26031641020977",122,6,0,48,-1,2,1],["8WQEIGEEF2F5",0,3,3,"BSS-255141021310",83,6,0,22,-1,2,1],["8WQEI3G6VB41",0,3,3,"BSS-26020141020186",13,6,0,22,-1,2,1],["8WQDXP8UV6DD",0,3,1,"BSS-26070641001347",121,6,0,36,-1,2,1],["8WQB5FL03BB5",0,0,2,"244500001854",15,4,1,33,0,1,1],["8WQA6R08T6V5",0,12,3,"BSS-255141001390",69,6,0,22,0,1,1],["8WQ8GGBRP8U9",0,3,3,"BSS-26022441000124",9,6,0,22,-1,2,1],["8WQ8G62486PT",0,0,1,"BSS-254941000019",122,6,0,1,-1,2,1],["8WQ833HDS35T",0,16,2,"BSS-255341000207",76,4,0,27,0,1,1],["8WQ82XWWXG5D",0,3,1,"BSS-26070641001095",121,6,0,36,-1,2,1],["8WQ82VF0L05D",0,3,1,"BSS-254841000216",13,6,0,16,-1,2,1],["8WQ824FOKFLT",0,7,4,"BSS-255041001709",79,7,0,25,0,1,1],["8WQ81K92OJR5",0,1,2,"BSS-254841000494",79,4,0,57,0,1,1],["8WQ711S9QTC1",0,13,4,"BSS-255041000144",30,6,0,44,0,1,1],["8WQ6C0C3BU2P",0,8,3,"BSS-26011641000043",69,6,0,22,0,1,1],["8WQ63X5YZYM9",0,3,1,"BSS-26031641000953",69,6,0,16,0,1,1],["8WQ3XNF3XGCH",0,3,3,"BSS-26063041020702",69,6,0,22,0,1,1],["8WQ37AY6WEM9",0,16,0,"252101000460",103,2,1,38,-1,2,1],["8WQ106VKMQKH",0,16,0,"BSS-255141022578",30,6,0,38,0,1,1],["8WPWHAU9FSOX",0,9,0,"244500007858",125,2,1,29,-1,2,1],["8WPW5G4AW5XD",0,3,1,"BSS-26072141000631",0,4,0,36,0,1,1],["8WPW5AMTHYWX",0,13,2,"BSS-26033041020328",79,4,0,55,0,1,1],["8WPW58JTYW3L",0,12,3,"BSS-26011541000341",0,6,0,22,-1,2,1],["8WPVTQS5JQ4H",0,9,4,"253701000871",0,4,1,39,0,1,1],["8WPVTIGP54OX",0,11,3,"BSS-254941000183",0,2,0,22,0,1,1],["8WPVSOFF69DT",0,9,4,"253701000843",0,4,1,39,0,1,1],["8WPVJACZTE69",0,0,1,"BSS-26030241000341",9,6,0,11,-1,2,1],["8WPVIJF9BAPT",0,1,4,"BSS-254941001123",13,6,0,34,0,1,1],["8WPS2708IAYP",0,7,4,"BSS-255241001729",31,4,0,25,0,1,1],["8WPO48IU2Y9T",0,1,0,"BSS-26011841000177",71,6,0,48,-1,2,1],["8WPO2J1X1AF5",0,0,0,"BSS-26020141021446",72,6,0,18,-1,2,1],["8WPNLNFQ7IM9",0,3,1,"BSS-26011841000149",71,6,0,16,-1,2,1],["8WPNFPQGXO1T",0,7,4,"253701000923",126,4,1,25,0,1,1],["8WPN9N1TVIF5",0,7,4,"252901001943",126,4,1,25,0,1,1],["8WPJ391Y3QPT",0,12,3,"BSS-254841000732",0,6,0,22,0,1,1],["8WPJ2ACVGF7L",0,7,4,"BSS-26031641021996",0,6,0,25,0,1,1],["8WPIPIM6QCJK",0,12,3,"BSS-254641025351",69,6,0,22,0,1,1],["8WPHPMMTBAPS",0,0,2,"BSS-26011541000349",122,6,0,53,0,1,1],["8WPHMIJSEVPD",0,3,3,"BSS-26090941000319",13,4,0,22,-1,2,1],["8WPHMF738P35",0,3,3,"BSS-26013041000322",13,6,0,22,-1,2,1],["8WPHMEB1MEIP",0,7,4,"BSS-26032141000133",122,6,0,25,0,1,1],["8WPHMBORYCQP",0,3,3,"BSS-26091141001363",13,4,0,22,-1,2,1],["8WPHMAVPK2RL",0,3,3,"BSS-26090741000426",13,4,0,22,-1,2,1],["8WPH8BHGSLJ5",0,13,2,"BSS-254641022733",30,6,0,47,0,1,1],["8WPG5Q0IM77L",0,8,3,"BSS-254641001442",0,6,0,22,0,1,1],["8WPFD0GO3DOH",0,3,3,"BSS-255141021485",79,6,0,22,0,1,1],["8WPFCZ7XC1KX",0,3,3,"BSS-255141021463",13,6,0,22,-1,2,1],["8WPFCTOFISJL",0,3,3,"BSS-255141022565",72,6,0,22,-1,2,1],["8WPFCQKLZM69",0,13,4,"BSS-255041000323",84,2,0,45,0,1,1],["8WPFCPAWFBI9",0,3,3,"BSS-255141022031",122,6,0,22,-1,2,1],["8WPFCNB8RDA9",0,3,3,"BSS-255241020963",122,6,0,22,-1,2,1],["8WPFCM233G8X",0,3,3,"BSS-254641024078",122,6,0,22,-1,2,1],["8WPFCJEZGMBL",0,13,2,"BSS-26063041020157",116,6,0,47,0,1,1],["8WPF94OPN1FL",0,3,3,"BSS-255141020516",122,6,0,22,-1,2,1],["8WPDJT40KW75",0,16,0,"251700000679",37,2,1,38,-1,2,1],["8WP95ATUJ7R5",0,3,3,"BSS-255241020913",71,6,0,22,-1,2,1],["8WP954DYJDA9",0,3,1,"BSS-26062241000665",13,6,0,36,-1,2,1],["8WP951B8YKG1",0,3,3,"BSS-255141021359",122,6,0,22,-1,2,1],["8WP9503ETJ41",0,1,0,"BSS-26020141021531",77,6,0,48,0,1,1],["8WP94SOK385D",0,16,2,"BSS-26063041023585",121,4,0,27,0,1,1],["8WP94QUNRNR5",0,0,2,"BSS-26062241000327",121,6,0,53,0,1,1],["8WP3MU5QE58H",0,9,0,"244500004780",125,2,1,29,-1,2,1],["8WP1AFHWLU68",0,7,4,"252501000499",0,4,1,25,0,1,1],["8WP1AD3H74LD",0,7,4,"252501000773",0,4,1,25,0,1,1],["8WP1AAPLLZI9",0,7,4,"252501000937",0,4,1,25,0,1,1],["8WOZV32FMYO1",0,16,0,"253001001731",14,4,1,38,0,1,1],["8WOYMUFDP24H",0,9,4,"252301000635",128,2,1,39,-1,2,1],["8WOX60KIU0HT",0,9,0,"244500003932",0,2,1,49,0,1,1],["8WOVH1NCWVLT",0,14,1,"BSS-26063041023569",75,4,0,31,0,1,1],["8WOS4JCMZITD",0,13,2,"243902001241",125,6,1,47,0,1,1],["8WOQL2SX6XHD",0,1,4,"251601000142",114,4,1,34,0,1,1],["8WOOD8CTIPS1",0,11,3,"BSS-26060541000925",69,6,0,22,0,1,1],["8WOL0HDTD5VL",0,3,3,"BSS-26060541000544",30,6,0,22,-1,2,1],["8WOJ55DFJ7K1",0,9,4,"BSS-26020141022341",21,6,0,39,0,1,1],["8WOJ54P80MWX",0,0,2,"BSS-26062241000368",121,6,0,53,0,1,1],["8WOH2ITKH5VL",0,15,1,"252131000763",125,9,1,16,2,2,1],["8WOFWH3YLYIP",0,0,2,"BSS-254641000563",30,6,0,53,0,1,1],["8WOCHPFZC16P",0,12,3,"BSS-26011441000104",69,6,0,22,0,1,1],["8WO1WRBM7MKH",0,2,2,"BSS-26070941000259",0,6,0,46,0,1,1],["8WNZXXMHDWQP",0,11,3,"253000004611",125,6,1,22,0,1,1],["8WNX9UD2OA9T",0,1,0,"BSS-26020141022324",79,6,0,54,-1,2,1],["8WNVD2ZO05J5",0,16,0,"252301000196",114,5,1,51,0,1,1],["8WNTJSUX7RI9",0,1,2,"BSS-254641000213",76,6,0,41,0,1,1],["8WNTJRUPOR29",0,3,3,"BSS-254941001347",71,6,0,22,-1,2,1],["8WNNC22OU77L",0,7,4,"250301000165",58,4,1,25,0,1,1],["8WNI7QHNSGZL",0,10,3,"BSS-254441000197",72,4,0,22,-1,2,1],["8WNI7M5B2GOX",0,3,3,"BSS-254841000945",79,6,0,22,0,1,1],["8WNI7K9GWJR5",0,9,4,"BSS-254641022695",79,6,0,39,-1,2,1],["8WNI7EJ67MKH",0,0,2,"BSS-254641000545",79,6,0,53,-1,0,1],["8WNHP0CTAZNL",0,7,4,"252601000460",128,4,1,25,0,1,1],["8WNEDA8PK1Z5",0,9,4,"251400008473",0,4,1,39,0,1,1],["8WND84A4AZUP",0,7,4,"253001005115",10,4,1,25,0,1,1],["8WND6Q6J4BUP",0,7,4,"252301000447",125,4,1,25,0,1,1],["8WNBV18Y2CXT",0,11,3,"BSS-26031641021067",79,6,0,22,0,1,1],["8WNBUVMEARK1",0,1,2,"BSS-26013041000466",86,2,0,41,-1,2,1],["8WN6713HX43L",0,16,2,"BSS-255041002135",4,6,0,27,0,1,1],["8WMZQWSZRGN5",0,16,2,"BSS-255341000186",4,6,0,27,0,1,0],["8WMV0JNSVK75",0,12,3,"BSS-26063041020360",69,6,0,22,0,1,0],["8WMUHN2XBMKH",0,10,3,"BSS-255241020223",13,2,0,22,-1,2,0],["8WMUHIIE0EM9",0,10,3,"BSS-255141021812",13,2,0,22,-1,2,0],["8WMU14QQN5Z5",0,3,3,"BSS-26031641024482",69,6,0,58,0,1,0],["8WMS948Q016P",0,12,3,"BSS-26072341020002",69,6,0,22,0,1,0],["8WMR23AH7BPD",0,11,3,"BSS-26063041024151",69,6,0,22,0,1,0],["8WMQ9M8T8G01",0,2,0,"BSS-255041001255",30,9,0,10,2,0,0],["8WMPVPOQNTOH",0,3,3,"BSS-26032641000103",9,6,0,22,-1,2,0],["8WMPV550T4HT",0,3,3,"BSS-255241001744",69,6,0,22,0,1,0],["8WMPUHTHCVLT",0,7,4,"252501000499",0,4,1,25,0,1,0],["8WMPUDX5K8AP",0,9,0,"BSS-255041001181",122,2,0,29,0,1,0],["8WMPU8F93U2P",0,10,3,"BSS-255241020566",88,6,0,22,-1,2,0],["8WMP4TZRCC8X",0,0,2,"BSS-254441000393",122,4,0,53,0,1,0],["8WMP4S3320W1",0,16,2,"BSS-26071641000209",3,6,0,27,0,1,0],["8WMP4QUEY7EP",0,16,2,"BSS-26070941000375",4,6,0,27,0,1,0],["8WMP4MS1WE0X",0,0,2,"BSS-26070641000397",121,6,0,53,0,1,0],["8WMP4M62AKG1",0,16,2,"BSS-26070941000549",3,6,0,27,0,1,0],["8WMP4IG95KHS",0,0,2,"BSS-26020141020423",79,6,0,53,0,1,0],["8WMP4DQQ1NNL",0,1,0,"BSS-26062341000533",121,6,0,54,0,1,0],["8WMLGY2ZC1Z5",0,12,3,"BSS-26071741001579",69,6,0,22,0,1,0],["8WMJSHDQO8OX",0,11,3,"BSS-260141001601",0,6,0,22,0,1,0],["8WMGIDT1RD35",0,0,1,"BSS-26063041022637",119,6,0,12,-1,2,0],["8WMGID6FR9J5",0,7,4,"BSS-26011441000054",4,4,0,25,0,1,0],["8WMGI1V98B9D",0,1,2,"BSS-254741001024",122,6,0,41,0,1,0],["8WMGAPE7C16P",0,8,3,"BSS-26033041020955",69,4,0,22,0,1,0],["8WMG232IDN29",0,13,2,"BSS-26061641020848",76,6,0,55,0,1,0],["8WMG1K0W8YDD",0,3,1,"BSS-26020141020911",4,6,0,16,-1,2,0],["8WMFDAGB45J5",0,11,3,"BSS-26020141020588",69,6,0,22,0,1,0],["8WMDDE7FS16P",0,0,1,"BSS-26030741000764",79,6,0,1,0,1,0],["8WMCQUOXBXMP",0,9,0,"253501000235",0,6,1,29,-1,2,0],["8WMCI3CGQ2O0",0,13,2,"243902001256",129,6,1,47,0,1,0],["8WMBV25V7MDD",0,0,2,"253001005206",9,4,1,53,0,1,0],["8WMA3KBDRS3L",0,1,0,"BSS-26061241000242",116,4,0,48,0,1,0],["8WMA30P3EJ9D",0,3,3,"244500003096",37,4,1,3,0,1,0],["8WM8KGORKKJL",0,2,0,"252901001826",60,4,1,10,0,1,0],["8WM8JPH8T62P",0,3,3,"BSS-254641024955",76,6,0,22,-1,2,0],["8WM5K7NXBCAP",0,3,1,"BSS-26062341000469",121,6,0,36,-1,2,0],["8WM5EY7KMWW1",0,3,1,"BSS-260141000008",30,6,0,36,-1,2,0],["8WM3QUF82SCH",0,3,3,"BSS-255041001399",69,6,0,58,0,1,0],["8WM0NDNFA7LT",0,10,3,"BSS-255141001995",0,6,0,22,0,1,0],["8WM0N8UU7YF5",0,0,2,"BSS-26060541001084",77,6,0,53,0,1,0],["8WLZ3TODI3NL",0,3,3,"BSS-255141002524",77,6,0,22,-1,2,0],["8WLY9WPFFVGH",0,2,2,"BSS-26031641020777",79,6,0,37,0,1,0],["8WLY9UR3ASXT",0,10,3,"BSS-26020141020485",79,6,0,22,0,1,0],["8WLY9TF0TYIP",0,3,3,"BSS-26031641020362",77,6,0,22,-1,2,0],["8WLY9S2VSEM9",0,13,2,"BSS-26012341000625",76,4,0,47,0,1,0],["8WLY9RFN8ETD",0,3,1,"BSS-254941000959",122,6,0,36,-1,2,0],["8WLY9P7XW8HT",0,13,2,"BSS-254641024482",79,6,0,47,0,1,0],["8WLY6XE5K4CH",0,3,1,"BSS-255241020975",79,4,0,16,0,1,0],["8WLY6UR9EZGH",0,12,3,"BSS-26033041020098",79,6,0,22,0,1,0],["8WLY6RJHJLDT",0,12,3,"BSS-255141000245",9,6,0,22,0,1,0],["8WLY6OBIC4JL",0,14,1,"BSS-26060541000932",76,6,0,14,0,1,0],["8WLSMC213ZLT",0,7,4,"253001005079",54,4,1,25,0,1,0],["8WLPNSKJDOG1",0,0,1,"BSS-254641022545",13,6,0,1,-1,2,0],["8WLPNOX0NBWH",0,0,2,"BSS-260141001438",122,4,0,53,0,1,0],["8WLPN801WH6P",0,8,3,"BSS-26012341000634",79,6,0,22,0,1,0],["8WLPN4TE29S1",0,0,1,"BSS-254641023101",76,6,0,12,-1,2,0],["8WLOF0LT7T35",0,7,4,"242601000135",103,7,1,25,0,1,0],["8WLKWYXKMOZL",0,1,4,"244500009817",37,4,1,59,0,1,0],["8WLKWYC2FCOX",0,7,4,"244500007488",6,4,1,25,0,1,0],["8WLKQSOYCMPT",0,0,2,"BSS-26033041020665",69,6,0,53,0,1,0],["8WLGDZAYM5MP",0,3,3,"BSS-255141020640",30,6,0,22,-1,2,0],["8WLEU88I7SW1",0,3,3,"BSS-26020141020835",0,6,0,22,0,1,0],["8WLELD3GQMF5",0,0,2,"BSS-26033041020618",122,4,0,53,0,1,0],["8WLEDI7ESKCH",0,0,2,"BSS-26031641020050",69,6,0,53,0,1,0],["8WLE2VSQBMDD",0,1,0,"BSS-26020141020764",4,6,0,54,0,1,0],["8WLATE7NB4SH",0,11,3,"BSS-26062341000200",69,6,0,22,0,1,0],["8WL6YT1JCS1T",0,7,4,"243302000025",43,4,1,25,0,1,0],["8WL6MZ9AFTA9",0,3,3,"BSS-26033041021019",76,6,0,22,-1,2,0],["8WL6MX4ZMA69",0,16,0,"BSS-26031941000364",79,6,0,38,0,1,0],["8WL61O8FYOLD",0,1,0,"BSS-26031941000402",79,6,0,48,0,1,0],["8WL60X0UPDS1",0,1,0,"BSS-254941000431",77,6,0,54,0,1,0],["8WL5LAFGZR41",0,12,3,"BSS-26063041021711",69,6,1,22,0,1,0],["8WL42WJ8PP8H",0,1,0,"253801000157",0,4,1,54,0,1,0],["8WL41CUK7B41",0,1,0,"251400008556",125,2,1,48,0,1,0],["8WL2U9YE641T",0,0,2,"BSS-26060541001386",69,6,0,53,0,1,0],["8WL2N85F2YV5",0,0,2,"BSS-254641022408",30,6,0,53,0,1,0],["8WL0MTVCK269",0,1,0,"BSS-26031041000065",4,4,0,48,0,1,0],["8WKZMW1XWGE9",0,11,3,"BSS-254741000414",69,6,0,22,0,1,0],["8WKW91WNKOHT",0,8,3,"BSS-260241000089",69,6,0,22,0,1,0],["8WKU3VJFDMV5",0,7,4,"262231000037",5,4,1,25,0,1,0],["8WKRKGGCWLC0",0,13,2,"BSS-255141021944",30,6,0,43,-1,2,0],["8WKP7OUQJX1D",0,3,3,"BSS-254641023462",122,6,0,22,-1,2,0],["8WKP6XU85VR5",0,7,4,"BSS-255241001664",77,4,0,25,0,1,0],["8WKNHI3MP3I9",0,0,1,"BSS-254741000176",30,6,0,1,-1,2,0],["8WKK43VPZFUP",0,1,4,"BSS-255041001012",79,6,0,34,0,1,0],["8WKI1LV5AFWH",0,9,4,"243902001352",129,6,1,39,0,1,0],["8WKHLJ0DVG1T",0,7,4,"250301000035",129,4,1,25,0,1,0],["8WKG45BC1JB5",0,2,2,"BSS-26061941000359",116,6,0,46,-1,2,0],["8WKEXDSZI8SH",0,7,4,"241901000151",59,4,1,25,0,1,0],["8WK9J7V6FPC1",0,1,0,"BSS-26061941000955",116,6,0,54,0,1,0],["8WK9J43PD534",0,3,3,"BSS-26031641021282",77,6,0,22,-1,2,0],["8WK7Z57TWLXD",0,3,1,"BSS-255141021490",30,6,0,16,-1,2,0],["8WK581AXOYYP",0,0,2,"BSS-255041000430",89,6,0,53,0,1,0],["8WK4W52NS0E9",0,2,0,"BSS-255141022656",30,6,0,23,0,1,0],["8WK3RRFR2RR5",0,9,4,"243902001352",129,6,1,39,0,1,0],["8WK3CWGXXPFL",0,3,3,"BSS-254641024967",30,6,0,22,-1,2,0],["8WK13BAA5FK1",0,8,3,"252101000404",108,4,1,22,0,1,0],["8WJWH3971YIP",0,7,4,"BSS-26012741000163",69,4,0,25,0,1,0],["8WJUEGJ391Q9",0,9,0,"243902000077",112,2,1,29,0,1,0],["8WJUDVAJBVNL",0,0,2,"BSS-254741001065",0,6,0,53,0,1,0],["8WJRSXJ2DCSH",0,3,1,"BSS-254641024378",122,6,0,16,-1,2,0],["8WJRSWX2RJ7L",0,1,0,"BSS-255241020464",77,4,0,54,0,1,0],["8WJRSWB0NTA9",0,3,3,"BSS-26071341000205",121,6,0,22,-1,2,0],["8WJOPOFEUO75",0,12,3,"BSS-26030541000017",69,6,0,22,0,1,0],["8WJM225LP8G1",0,3,1,"BSS-255141022665",79,6,0,16,0,1,0],["8WJJX5FJYY2P",0,3,1,"BSS-26063041025649",71,6,0,16,0,1,0],["8WJJX46LPWXT",0,3,3,"BSS-255141020827",122,6,0,22,-1,2,0],["8WJJX1OMYDQ9",0,3,1,"BSS-26063041025108",116,6,0,16,0,1,0],["8WJHWV8GW4QP",0,3,3,"BSS-26072141000781",69,6,0,22,0,1,0]],
   "cats": [
    "① Xử lý muộn (lỗi KTV)",
    "② KTV đến, trụ bình thường / không tồn lỗi",
@@ -15725,7 +15734,7 @@ const REPORT_DATA = {
    ]
   }
  },
- "overdueMonth": 2740,
+ "overdueMonth": 2823,
  "ovdByWeek": [
   {
    "week": "W47",
@@ -15740,10 +15749,10 @@ const REPORT_DATA = {
   {
    "week": "W48",
    "total": 6659,
-   "sys": 654,
+   "sys": 655,
    "breach": 552,
    "open": 25,
-   "rate": 0.098213,
+   "rate": 0.098363,
    "breachRate": 0.082895,
    "openRate": 0.003754
   },
@@ -15751,69 +15760,69 @@ const REPORT_DATA = {
    "week": "W49",
    "total": 5494,
    "sys": 613,
-   "breach": 489,
-   "open": 39,
+   "breach": 490,
+   "open": 38,
    "rate": 0.111576,
-   "breachRate": 0.089006,
-   "openRate": 0.007099
+   "breachRate": 0.089188,
+   "openRate": 0.006917
   },
   {
    "week": "W50",
    "total": 7009,
-   "sys": 579,
-   "breach": 450,
-   "open": 60,
-   "rate": 0.082608,
-   "breachRate": 0.064203,
-   "openRate": 0.00856
+   "sys": 633,
+   "breach": 502,
+   "open": 63,
+   "rate": 0.090312,
+   "breachRate": 0.071622,
+   "openRate": 0.008988
   },
   {
    "week": "W51",
    "total": 6779,
-   "sys": 578,
-   "breach": 464,
-   "open": 59,
-   "rate": 0.085263,
-   "breachRate": 0.068447,
-   "openRate": 0.008703
+   "sys": 599,
+   "breach": 489,
+   "open": 56,
+   "rate": 0.088361,
+   "breachRate": 0.072135,
+   "openRate": 0.008261
   },
   {
    "week": "W52",
    "total": 6329,
-   "sys": 597,
-   "breach": 416,
-   "open": 110,
-   "rate": 0.094328,
-   "breachRate": 0.065729,
-   "openRate": 0.01738
+   "sys": 611,
+   "breach": 434,
+   "open": 101,
+   "rate": 0.09654,
+   "breachRate": 0.068573,
+   "openRate": 0.015958
   },
   {
    "week": "W53",
    "total": 6478,
-   "sys": 586,
-   "breach": 242,
-   "open": 256,
-   "rate": 0.09046,
-   "breachRate": 0.037357,
-   "openRate": 0.039518
+   "sys": 628,
+   "breach": 332,
+   "open": 201,
+   "rate": 0.096944,
+   "breachRate": 0.05125,
+   "openRate": 0.031028
   }
  ],
  "scenario": [
   {
    "name": "Chưa resolve (còn Open)",
-   "qty": 256
+   "qty": 201
   },
   {
    "name": "Xử lý muộn",
-   "qty": 229
+   "qty": 317
   },
   {
    "name": "Resolve muộn",
-   "qty": 93
+   "qty": 100
   },
   {
    "name": "Lỗi hệ thống",
-   "qty": 8
+   "qty": 10
   }
  ],
  "lateTickets": [
@@ -15822,7 +15831,79 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "91D49U6ZQPS1",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91CR0PUW75KX",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91CHZK4U50JL",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91CDRPW0TREP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91CDMSVHV6KH",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91C99L2NRNR5",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91C5846UBAIP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91C1KEINPGQP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91C1K7MR943L",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91C1JX7CIHA9",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91B32PDHDXJ5",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91AVIT36UW3L",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91ATDADV8UM9",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91APPSPCWX6P",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91AN5ZEBAS5D",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91AN5WY5DSSH",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "91AGL223HHXD",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91AGG6Y18Q9T",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91AF8ILH6N7L",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -15830,7 +15911,23 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "91A5TECOXUDD",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91A2Y9Z2K0ZL",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91A2W6LQDSLD",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "91A1DIG21KHT",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "919WVSW26NSX",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -15846,6 +15943,10 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "919QAZ3PM0AP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "919PEXTVACCH",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
@@ -15858,11 +15959,39 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "919O5TCC0ZK1",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "919KZ85AA70H",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "919KZ6D7CUF5",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "919KYZJDCLC1",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "919KYRRJ981S",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "919HAA7PVU9T",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "919EMK99NMRL",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "919EA5KRADXD",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "9197QJAR2PDT",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -15874,6 +16003,18 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "9195IC8NFOCH",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "9191VZ3BSEM9",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "9191MKR4ENSX",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "918Y8382914X",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
@@ -15882,7 +16023,19 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "918S9LCP9VCX",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "918S9KQQ4WLD",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "918S9J1OM8E9",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "918P5T66OBUP",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -15898,11 +16051,19 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "917U34UHBD35",
+   "id": "917KAO6MMXA9",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "917KAO6MMXA9",
+   "id": "917IC8RRWMBL",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "917G1CVYGIKH",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "917G1CABC6PT",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -15926,6 +16087,18 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "913TZOOLO45D",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "9175DYKK0BUP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "9175DPK76ZGH",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "91702V7BMP6P",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
@@ -15938,11 +16111,35 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "916W2AW7Z2TD",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "916PRANML5A9",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "916PR1LRAW3L",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "916MGC07P2IP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "916LKQ6ERPJ5",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
    "id": "916KJQVEI7EP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "916KJEUP3F29",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "916GF2MUTQ81",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -15954,7 +16151,7 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "9169NYW7FRI9",
+   "id": "9165LD42V2F5",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -15974,6 +16171,10 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "9162PX4EFWG1",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "9162NVH87KLD",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
@@ -15982,7 +16183,23 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "9162FSDDQOLD",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "9162FPEZ2EBL",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "9162FGBUTYWX",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "9160KZ3V1YIP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "915XWM0ENMKH",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -15994,7 +16211,23 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "915WAXFUGSU9",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "915WAEU9NITD",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "915WA8HTYXOH",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "915W83SB6YO1",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "915W7WY6Q9DT",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16002,7 +16235,19 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "915W7D44R6YP",
+   "id": "915W7LCJ7G1T",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "915W7H8PPREP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "915W7EWZMA69",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "915W7BC3UVWH",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16010,11 +16255,15 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "915VV23MIRY9",
+   "id": "915T5V0TZX8H",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "915T5V0TZX8H",
+   "id": "915PMDGOSKQP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "915NV6XE9QF5",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16046,7 +16295,19 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "915CHLQ1LA81",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91592UQVRCOX",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "9156UZTPUX35",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "9154TOMTGQO0",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16055,10 +16316,6 @@ const REPORT_DATA = {
   },
   {
    "id": "914WZE5M1VK1",
-   "cat": "① Xử lý muộn (lỗi KTV)"
-  },
-  {
-   "id": "914I3L0VBUV5",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16075,6 +16332,10 @@ const REPORT_DATA = {
   },
   {
    "id": "910OJGCEOXZ5",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "913RLJ6HB9XD",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16110,7 +16371,23 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "9136WSDUNYF5",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "9136WPZ7OQO1",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "9134FRFIQ681",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "91332601HJWH",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "912ZMTZ9X5OH",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16119,6 +16396,14 @@ const REPORT_DATA = {
   },
   {
    "id": "912YM7NXNA4H",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "912QX0W1DIIP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "912QWYINCGZL",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16138,15 +16423,19 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "912H6WUOCWLD",
-   "cat": "① Xử lý muộn (lỗi KTV)"
-  },
-  {
    "id": "912H6D11U329",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
    "id": "912H6ASG41DT",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "912H693BMM0X",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "912DR919ISXT",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16166,11 +16455,11 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "911INLTO8SU9",
+   "id": "911INIO6UVB5",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "911INIO6UVB5",
+   "id": "911INEJIXJPD",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16186,10 +16475,6 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "911C9B5COBGH",
-   "cat": "① Xử lý muộn (lỗi KTV)"
-  },
-  {
    "id": "911C8ZS5T4AP",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
@@ -16199,6 +16484,10 @@ const REPORT_DATA = {
   },
   {
    "id": "911C8WWO0KJL",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "911C8WBIUDXD",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16234,10 +16523,6 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "9115N6MXZ5KX",
-   "cat": "① Xử lý muộn (lỗi KTV)"
-  },
-  {
    "id": "911385NA9CZK",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
@@ -16247,10 +16532,6 @@ const REPORT_DATA = {
   },
   {
    "id": "910ZH6A6BIF5",
-   "cat": "① Xử lý muộn (lỗi KTV)"
-  },
-  {
-   "id": "910OJZ0ZTKHT",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16282,6 +16563,10 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "9103ZQAT1DKX",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "9100ZDO94S1T",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
@@ -16302,6 +16587,10 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "90ZPAESUF75T",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "90ZIY6Y3BVNK",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
@@ -16310,7 +16599,11 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
-   "id": "90ZDDA9EHMV5",
+   "id": "90ZG0JLJLN9D",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90Z9397UIQDD",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16319,6 +16612,14 @@ const REPORT_DATA = {
   },
   {
    "id": "90VU8PM9VV29",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90YY0LA4CB9D",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90YVJ59TXM9T",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16342,7 +16643,15 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "90YH9VBXNW8X",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "90YH9UN664U9",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90YH9PD9CX6P",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16351,10 +16660,6 @@ const REPORT_DATA = {
   },
   {
    "id": "90YB05P41MGX",
-   "cat": "① Xử lý muộn (lỗi KTV)"
-  },
-  {
-   "id": "90YAK7AY2HOH",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16375,6 +16680,10 @@ const REPORT_DATA = {
   },
   {
    "id": "90Y2MYBBZOXT",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90Y2MOYRO7PD",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16406,11 +16715,23 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "90WCUVOUTY4H",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "90W4ZG4102YP",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "90W4Z9L2L1C1",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "90VZZOAJR8QP",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90VZZK5YSOAP",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16442,15 +16763,15 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "90VQUVNA96O1",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "90VOB5F7CJCX",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
    "id": "90VJKXGYA9DT",
-   "cat": "① Xử lý muộn (lỗi KTV)"
-  },
-  {
-   "id": "90VJBJ3PG1DT",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16466,7 +16787,15 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "90VBP1IHPXQ9",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "90VBL9O907PD",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90VBKO6TG1DT",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16483,10 +16812,6 @@ const REPORT_DATA = {
   },
   {
    "id": "90VB2EKSIJNL",
-   "cat": "① Xử lý muộn (lỗi KTV)"
-  },
-  {
-   "id": "90UYKI2VMM0X",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16522,11 +16847,19 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "90UNRR7QF2F5",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "90UBJWPMK83L",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
    "id": "90TW43BEMF41",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90TW3ZE8UZNL",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16606,7 +16939,15 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "90SK6B1RBI81",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "90SJLPP7GJ5T",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90SGP4MFFEV5",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16626,7 +16967,19 @@ const REPORT_DATA = {
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
+   "id": "90SF2GEL62O1",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90SCAG5V6QRL",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
    "id": "90S9A34M43CX",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90S8QDYHECJL",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16635,6 +16988,10 @@ const REPORT_DATA = {
   },
   {
    "id": "90S8BCKOEVPD",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90S0I3LP301T",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16711,6 +17068,10 @@ const REPORT_DATA = {
   },
   {
    "id": "90Q36IB5FPJ5",
+   "cat": "① Xử lý muộn (lỗi KTV)"
+  },
+  {
+   "id": "90PVXUL6LZB4",
    "cat": "① Xử lý muộn (lỗi KTV)"
   },
   {
@@ -16917,34 +17278,34 @@ const REPORT_DATA = {
    {
     "src": "API creation",
     "total": 6478,
-    "overdue": 586,
-    "rate": 0.09046
+    "overdue": 628,
+    "rate": 0.096944
    },
    {
     "src": "Template Import",
     "total": 651,
-    "overdue": 27,
-    "rate": 0.041475
+    "overdue": 23,
+    "rate": 0.03533
    },
    {
     "src": "Platform creation",
     "total": 129,
-    "overdue": 16,
-    "rate": 0.124031
+    "overdue": 7,
+    "rate": 0.054264
    }
   ],
   "month": [
    {
     "src": "API creation",
     "total": 27245,
-    "overdue": 2528,
-    "rate": 0.092788
+    "overdue": 2618,
+    "rate": 0.096091
    },
    {
     "src": "Template Import",
     "total": 2708,
-    "overdue": 154,
-    "rate": 0.056869
+    "overdue": 147,
+    "rate": 0.054284
    },
    {
     "src": "Platform creation",
@@ -16978,7 +17339,7 @@ const REPORT_DATA = {
  "monthRunning": "",
  "monthsCov": {
   "M1": {
-   "days": 29,
+   "days": 30,
    "weeks": [
     "W1",
     "W2",
@@ -16990,7 +17351,7 @@ const REPORT_DATA = {
    "partial": false,
    "sameAsWeek": false,
    "from": "2026-01-01",
-   "to": "2026-12-29"
+   "to": "2026-12-30"
   },
   "M2": {
    "days": 31,
@@ -17150,10 +17511,10 @@ const REPORT_DATA = {
  },
  "monthSrcCov": {
   "M1": {
-   "all": 17294,
-   "api": 5901,
-   "share": 0.341217,
-   "bss": 5536
+   "all": 18365,
+   "api": 6891,
+   "share": 0.375225,
+   "bss": 6466
   },
   "M2": {
    "all": 12163,
@@ -17337,7 +17698,7 @@ const REPORT_DATA = {
      1184,
      875,
      955,
-     1884,
+     1883,
      1554,
      1473
     ],
@@ -20036,16 +20397,16 @@ const REPORT_DATA = {
  "modelErrors": {
   "AC": {
    "seg": "EVCS",
-   "total": 13168,
+   "total": 13176,
    "win": 713,
    "week": 56,
-   "effN": 11454,
+   "effN": 11471,
    "recur": 0.3938,
    "codes": [
     {
      "code": "A0101",
      "qty": 210,
-     "hist": 3182,
+     "hist": 3183,
      "cur": 5,
      "series": [
       37,
@@ -20056,22 +20417,22 @@ const REPORT_DATA = {
       6,
       5
      ],
-     "effN": 2977,
-     "recur": 0.5536,
+     "effN": 2980,
+     "recur": 0.553,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 950,
-       "share": 0.298554,
+       "share": 0.298461,
        "parts": 0.003158,
        "med": 17.3,
-       "effN": 918,
-       "recur": 0.5893
+       "effN": 919,
+       "recur": 0.5887
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 949,
-       "share": 0.29824,
+       "share": 0.298146,
        "parts": 0.0,
        "med": 21.2,
        "effN": 947,
@@ -20080,16 +20441,16 @@ const REPORT_DATA = {
       {
        "name": "Khác / chưa rõ",
        "qty": 555,
-       "share": 0.174419,
+       "share": 0.174364,
        "parts": 0.018018,
        "med": 23.2,
-       "effN": 414,
-       "recur": 0.5362
+       "effN": 416,
+       "recur": 0.5337
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 365,
-       "share": 0.114708,
+       "share": 0.114672,
        "parts": 0.00274,
        "med": 21.1,
        "effN": 355,
@@ -20098,7 +20459,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 32,
-       "share": 0.010057,
+       "share": 0.010053,
        "parts": 0.0,
        "med": 15.5,
        "effN": 18,
@@ -20107,7 +20468,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 30,
-       "share": 0.009428,
+       "share": 0.009425,
        "parts": 0.0,
        "med": 28.6,
        "effN": 28,
@@ -20116,7 +20477,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 25,
-       "share": 0.007857,
+       "share": 0.007854,
        "parts": 0.76,
        "med": 35.9,
        "effN": 25,
@@ -20125,7 +20486,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 10,
-       "share": 0.003143,
+       "share": 0.003142,
        "parts": 0.0,
        "med": 45.3,
        "effN": 10,
@@ -20145,7 +20506,7 @@ const REPORT_DATA = {
     {
      "code": "B0207",
      "qty": 166,
-     "hist": 1468,
+     "hist": 1469,
      "cur": 7,
      "series": [
       32,
@@ -20156,22 +20517,22 @@ const REPORT_DATA = {
       4,
       7
      ],
-     "effN": 1369,
-     "recur": 0.3864,
+     "effN": 1377,
+     "recur": 0.3871,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 396,
-       "share": 0.269755,
+       "qty": 397,
+       "share": 0.270252,
        "parts": 0.0,
-       "med": 16.3,
+       "med": 16.2,
        "effN": 379,
        "recur": 0.3536
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 372,
-       "share": 0.253406,
+       "share": 0.253233,
        "parts": 0.0,
        "med": 29.8,
        "effN": 368,
@@ -20180,16 +20541,16 @@ const REPORT_DATA = {
       {
        "name": "Khác / chưa rõ",
        "qty": 309,
-       "share": 0.21049,
+       "share": 0.210347,
        "parts": 0.003236,
        "med": 28.7,
-       "effN": 245,
-       "recur": 0.3918
+       "effN": 252,
+       "recur": 0.3968
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 248,
-       "share": 0.168937,
+       "share": 0.168822,
        "parts": 0.0,
        "med": 23.5,
        "effN": 244,
@@ -20198,7 +20559,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 23,
-       "share": 0.015668,
+       "share": 0.015657,
        "parts": 0.0,
        "med": 40.3,
        "effN": 19,
@@ -20207,7 +20568,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 13,
-       "share": 0.008856,
+       "share": 0.00885,
        "parts": 0.0,
        "med": 27.4,
        "effN": 12,
@@ -20216,7 +20577,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 9,
-       "share": 0.006131,
+       "share": 0.006127,
        "parts": 0.555556,
        "med": 25.3,
        "effN": 7,
@@ -20225,7 +20586,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 7,
-       "share": 0.004768,
+       "share": 0.004765,
        "parts": 0.0,
        "med": 31.5,
        "effN": 7,
@@ -20234,7 +20595,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 2,
-       "share": 0.001362,
+       "share": 0.001361,
        "parts": 0.0,
        "med": 21.5,
        "effN": 1,
@@ -20245,7 +20606,7 @@ const REPORT_DATA = {
     {
      "code": "CONNECTION_LOST",
      "qty": 129,
-     "hist": 2209,
+     "hist": 2214,
      "cur": 27,
      "series": [
       10,
@@ -20256,40 +20617,40 @@ const REPORT_DATA = {
       27,
       27
      ],
-     "effN": 1910,
-     "recur": 0.2277,
+     "effN": 1912,
+     "recur": 0.2275,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 716,
-       "share": 0.324129,
-       "parts": 0.00838,
-       "med": 15.0,
+       "qty": 717,
+       "share": 0.323848,
+       "parts": 0.008368,
+       "med": 14.9,
        "effN": 692,
        "recur": 0.25
       },
       {
        "name": "Khác / chưa rõ",
        "qty": 678,
-       "share": 0.306926,
-       "parts": 0.051622,
+       "share": 0.306233,
+       "parts": 0.053097,
        "med": 31.1,
-       "effN": 487,
-       "recur": 0.1828
+       "effN": 488,
+       "recur": 0.1824
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 288,
-       "share": 0.130376,
+       "share": 0.130081,
        "parts": 0.013889,
        "med": 38.3,
-       "effN": 285,
-       "recur": 0.2737
+       "effN": 286,
+       "recur": 0.2727
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 238,
-       "share": 0.107741,
+       "share": 0.107498,
        "parts": 0.004202,
        "med": 20.9,
        "effN": 231,
@@ -20298,7 +20659,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 87,
-       "share": 0.039384,
+       "share": 0.039295,
        "parts": 0.011494,
        "med": 21.9,
        "effN": 54,
@@ -20307,7 +20668,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 73,
-       "share": 0.033047,
+       "share": 0.032972,
        "parts": 0.835616,
        "med": 27.9,
        "effN": 57,
@@ -20316,7 +20677,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 65,
-       "share": 0.029425,
+       "share": 0.029359,
        "parts": 0.0,
        "med": 40.3,
        "effN": 55,
@@ -20325,7 +20686,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 18,
-       "share": 0.008148,
+       "share": 0.00813,
        "parts": 0.0,
        "med": 27.0,
        "effN": 18,
@@ -20334,7 +20695,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 4,
-       "share": 0.001811,
+       "share": 0.001807,
        "parts": 0.0,
        "med": 27.0,
        "effN": 4,
@@ -20456,8 +20817,8 @@ const REPORT_DATA = {
       3,
       1
      ],
-     "effN": 514,
-     "recur": 0.6946,
+     "effN": 517,
+     "recur": 0.6944,
      "sols": [
       {
        "name": "Khác / chưa rõ",
@@ -20465,8 +20826,8 @@ const REPORT_DATA = {
        "share": 0.388724,
        "parts": 0.057252,
        "med": 20.3,
-       "effN": 152,
-       "recur": 0.7632
+       "effN": 154,
+       "recur": 0.7597
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
@@ -20474,8 +20835,8 @@ const REPORT_DATA = {
        "share": 0.244807,
        "parts": 0.036364,
        "med": 24.2,
-       "effN": 150,
-       "recur": 0.7933
+       "effN": 151,
+       "recur": 0.7947
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
@@ -20547,8 +20908,8 @@ const REPORT_DATA = {
       5,
       1
      ],
-     "effN": 337,
-     "recur": 0.178,
+     "effN": 338,
+     "recur": 0.1775,
      "sols": [
       {
        "name": "Khác / chưa rõ",
@@ -20556,8 +20917,8 @@ const REPORT_DATA = {
        "share": 0.337778,
        "parts": 0.019737,
        "med": 16.6,
-       "effN": 71,
-       "recur": 0.1831
+       "effN": 72,
+       "recur": 0.1806
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
@@ -20636,7 +20997,7 @@ const REPORT_DATA = {
     {
      "code": "A0106",
      "qty": 18,
-     "hist": 1234,
+     "hist": 1235,
      "cur": 2,
      "series": [
       3,
@@ -20653,7 +21014,7 @@ const REPORT_DATA = {
       {
        "name": "Khác / chưa rõ",
        "qty": 383,
-       "share": 0.310373,
+       "share": 0.310121,
        "parts": 0.015666,
        "med": 22.0,
        "effN": 212,
@@ -20662,7 +21023,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 340,
-       "share": 0.275527,
+       "share": 0.275304,
        "parts": 0.002941,
        "med": 33.3,
        "effN": 334,
@@ -20671,7 +21032,7 @@ const REPORT_DATA = {
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 283,
-       "share": 0.229335,
+       "share": 0.22915,
        "parts": 0.007067,
        "med": 25.8,
        "effN": 278,
@@ -20680,7 +21041,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 71,
-       "share": 0.057536,
+       "share": 0.05749,
        "parts": 0.0,
        "med": 22.1,
        "effN": 48,
@@ -20689,7 +21050,7 @@ const REPORT_DATA = {
       {
        "name": "Reset / clear lỗi",
        "qty": 60,
-       "share": 0.048622,
+       "share": 0.048583,
        "parts": 0.0,
        "med": 33.0,
        "effN": 60,
@@ -20698,7 +21059,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 36,
-       "share": 0.029173,
+       "share": 0.02915,
        "parts": 0.0,
        "med": 36.8,
        "effN": 27,
@@ -20707,7 +21068,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 19,
-       "share": 0.015397,
+       "share": 0.015385,
        "parts": 0.736842,
        "med": 59.8,
        "effN": 16,
@@ -20716,7 +21077,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 8,
-       "share": 0.006483,
+       "share": 0.006478,
        "parts": 0.0,
        "med": 64.7,
        "effN": 8,
@@ -20983,11 +21344,11 @@ const REPORT_DATA = {
   },
   "Core": {
    "seg": "EVCS",
-   "total": 26009,
+   "total": 26023,
    "win": 1677,
    "week": 162,
-   "effN": 19443,
-   "recur": 0.4989,
+   "effN": 19522,
+   "recur": 0.4982,
    "codes": [
     {
      "code": "C0410",
@@ -21003,26 +21364,26 @@ const REPORT_DATA = {
       24,
       20
      ],
-     "effN": 1590,
-     "recur": 0.4063,
+     "effN": 1596,
+     "recur": 0.4048,
      "sols": [
+      {
+       "name": "Thay thế linh kiện",
+       "qty": 431,
+       "share": 0.211378,
+       "parts": 0.941995,
+       "med": 31.6,
+       "effN": 365,
+       "recur": 0.0959
+      },
       {
        "name": "Khác / chưa rõ",
        "qty": 429,
        "share": 0.210397,
        "parts": 0.174825,
        "med": 20.0,
-       "effN": 133,
-       "recur": 0.2556
-      },
-      {
-       "name": "Thay thế linh kiện",
-       "qty": 427,
-       "share": 0.209416,
-       "parts": 0.941452,
-       "med": 31.6,
-       "effN": 361,
-       "recur": 0.097
+       "effN": 135,
+       "recur": 0.2519
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
@@ -21035,10 +21396,10 @@ const REPORT_DATA = {
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 338,
-       "share": 0.165768,
-       "parts": 0.06213,
-       "med": 17.6,
+       "qty": 337,
+       "share": 0.165277,
+       "parts": 0.062315,
+       "med": 17.5,
        "effN": 325,
        "recur": 0.5262
       },
@@ -21080,10 +21441,10 @@ const REPORT_DATA = {
       },
       {
        "name": "Cắm lại / đấu nối lại",
-       "qty": 7,
-       "share": 0.003433,
-       "parts": 0.0,
-       "med": 47.7,
+       "qty": 8,
+       "share": 0.003923,
+       "parts": 0.125,
+       "med": 46.7,
        "effN": 7,
        "recur": null
       }
@@ -21103,8 +21464,8 @@ const REPORT_DATA = {
       13,
       10
      ],
-     "effN": 3472,
-     "recur": 0.7756,
+     "effN": 3477,
+     "recur": 0.7754,
      "sols": [
       {
        "name": "Không tồn lỗi khi tới nơi",
@@ -21130,8 +21491,8 @@ const REPORT_DATA = {
        "share": 0.223127,
        "parts": 0.002086,
        "med": 21.4,
-       "effN": 336,
-       "recur": 0.7083
+       "effN": 339,
+       "recur": 0.705
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
@@ -21139,8 +21500,8 @@ const REPORT_DATA = {
        "share": 0.195207,
        "parts": 0.003576,
        "med": 20.0,
-       "effN": 790,
-       "recur": 0.7886
+       "effN": 791,
+       "recur": 0.7889
       },
       {
        "name": "Cắm lại / đấu nối lại",
@@ -21148,8 +21509,8 @@ const REPORT_DATA = {
        "share": 0.022801,
        "parts": 0.010204,
        "med": 22.3,
-       "effN": 89,
-       "recur": 0.7753
+       "effN": 90,
+       "recur": 0.7778
       },
       {
        "name": "Cập nhật firmware / phần mềm",
@@ -21203,8 +21564,8 @@ const REPORT_DATA = {
       14,
       16
      ],
-     "effN": 393,
-     "recur": 0.4148,
+     "effN": 398,
+     "recur": 0.4121,
      "sols": [
       {
        "name": "Khác / chưa rõ",
@@ -21212,8 +21573,8 @@ const REPORT_DATA = {
        "share": 0.293996,
        "parts": 0.169014,
        "med": 24.5,
-       "effN": 106,
-       "recur": 0.3774
+       "effN": 109,
+       "recur": 0.3761
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
@@ -21292,7 +21653,7 @@ const REPORT_DATA = {
     {
      "code": "B0414",
      "qty": 91,
-     "hist": 237,
+     "hist": 240,
      "cur": 9,
      "series": [
       11,
@@ -21303,40 +21664,40 @@ const REPORT_DATA = {
       12,
       9
      ],
-     "effN": 167,
-     "recur": 0.1317,
+     "effN": 170,
+     "recur": 0.1294,
      "sols": [
       {
        "name": "Thay thế linh kiện",
-       "qty": 79,
-       "share": 0.333333,
-       "parts": 0.949367,
-       "med": 30.2,
+       "qty": 82,
+       "share": 0.341667,
+       "parts": 0.95122,
+       "med": 29.1,
        "effN": 62,
        "recur": 0.0323
       },
       {
        "name": "Khác / chưa rõ",
        "qty": 54,
-       "share": 0.227848,
+       "share": 0.225,
        "parts": 0.555556,
        "med": 37.5,
-       "effN": 35,
-       "recur": 0.1429
+       "effN": 36,
+       "recur": 0.1389
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 32,
-       "share": 0.135021,
-       "parts": 0.21875,
-       "med": 25.3,
+       "qty": 31,
+       "share": 0.129167,
+       "parts": 0.225806,
+       "med": 25.2,
        "effN": 22,
        "recur": null
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 8,
-       "share": 0.033755,
+       "share": 0.033333,
        "parts": 0.0,
        "med": 13.3,
        "effN": 8,
@@ -21345,7 +21706,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 4,
-       "share": 0.016878,
+       "share": 0.016667,
        "parts": 0.0,
        "med": 34.8,
        "effN": 4,
@@ -21354,7 +21715,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 1,
-       "share": 0.004219,
+       "share": 0.004167,
        "parts": 1.0,
        "med": 47.3,
        "effN": 1,
@@ -21363,7 +21724,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 1,
-       "share": 0.004219,
+       "share": 0.004167,
        "parts": 0.0,
        "med": 9.8,
        "effN": 0,
@@ -21374,7 +21735,7 @@ const REPORT_DATA = {
     {
      "code": "CONNECTION_LOST",
      "qty": 89,
-     "hist": 611,
+     "hist": 613,
      "cur": 9,
      "series": [
       18,
@@ -21385,14 +21746,14 @@ const REPORT_DATA = {
       10,
       9
      ],
-     "effN": 524,
-     "recur": 0.1832,
+     "effN": 528,
+     "recur": 0.1837,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 164,
-       "share": 0.268412,
-       "parts": 0.018293,
+       "qty": 165,
+       "share": 0.269168,
+       "parts": 0.018182,
        "med": 15.2,
        "effN": 145,
        "recur": 0.2069
@@ -21400,16 +21761,16 @@ const REPORT_DATA = {
       {
        "name": "Khác / chưa rõ",
        "qty": 155,
-       "share": 0.253682,
+       "share": 0.252855,
        "parts": 0.058065,
        "med": 19.7,
-       "effN": 108,
-       "recur": 0.1389
+       "effN": 112,
+       "recur": 0.1429
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 94,
-       "share": 0.153846,
+       "share": 0.153344,
        "parts": 0.010638,
        "med": 32.4,
        "effN": 92,
@@ -21417,17 +21778,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 82,
-       "share": 0.134206,
+       "qty": 83,
+       "share": 0.1354,
        "parts": 0.0,
-       "med": 24.3,
+       "med": 24.8,
        "effN": 77,
        "recur": 0.2338
       },
       {
        "name": "Thay thế linh kiện",
        "qty": 30,
-       "share": 0.0491,
+       "share": 0.04894,
        "parts": 0.633333,
        "med": 40.9,
        "effN": 25,
@@ -21436,7 +21797,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 19,
-       "share": 0.031097,
+       "share": 0.030995,
        "parts": 0.0,
        "med": 43.2,
        "effN": 17,
@@ -21445,7 +21806,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 19,
-       "share": 0.031097,
+       "share": 0.030995,
        "parts": 0.0,
        "med": 16.1,
        "effN": 19,
@@ -21454,7 +21815,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 10,
-       "share": 0.016367,
+       "share": 0.016313,
        "parts": 0.0,
        "med": 24.9,
        "effN": 8,
@@ -21463,7 +21824,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 4,
-       "share": 0.006547,
+       "share": 0.006525,
        "parts": 0.25,
        "med": 21.1,
        "effN": 4,
@@ -21474,7 +21835,7 @@ const REPORT_DATA = {
     {
      "code": "A0112",
      "qty": 77,
-     "hist": 2285,
+     "hist": 2286,
      "cur": 5,
      "series": [
       12,
@@ -21485,14 +21846,14 @@ const REPORT_DATA = {
       8,
       5
      ],
-     "effN": 1973,
-     "recur": 0.2848,
+     "effN": 1976,
+     "recur": 0.2844,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 698,
-       "share": 0.30547,
-       "parts": 0.004298,
+       "qty": 699,
+       "share": 0.305774,
+       "parts": 0.004292,
        "med": 7.3,
        "effN": 663,
        "recur": 0.2986
@@ -21500,7 +21861,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 672,
-       "share": 0.294092,
+       "share": 0.293963,
        "parts": 0.0,
        "med": 22.0,
        "effN": 659,
@@ -21509,25 +21870,25 @@ const REPORT_DATA = {
       {
        "name": "Khác / chưa rõ",
        "qty": 390,
-       "share": 0.170678,
+       "share": 0.170604,
        "parts": 0.017949,
        "med": 11.9,
-       "effN": 170,
-       "recur": 0.2647
+       "effN": 172,
+       "recur": 0.2616
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 250,
-       "share": 0.109409,
+       "share": 0.109361,
        "parts": 0.0,
        "med": 13.6,
-       "effN": 241,
-       "recur": 0.2531
+       "effN": 242,
+       "recur": 0.2521
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 161,
-       "share": 0.07046,
+       "share": 0.070429,
        "parts": 0.006211,
        "med": 24.4,
        "effN": 137,
@@ -21536,7 +21897,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 45,
-       "share": 0.019694,
+       "share": 0.019685,
        "parts": 0.0,
        "med": 7.1,
        "effN": 43,
@@ -21545,7 +21906,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 20,
-       "share": 0.008753,
+       "share": 0.008749,
        "parts": 0.6,
        "med": 18.5,
        "effN": 16,
@@ -21554,7 +21915,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 10,
-       "share": 0.004376,
+       "share": 0.004374,
        "parts": 0.0,
        "med": 38.9,
        "effN": 6,
@@ -21563,7 +21924,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 8,
-       "share": 0.003501,
+       "share": 0.0035,
        "parts": 0.0,
        "med": 36.8,
        "effN": 8,
@@ -21585,8 +21946,8 @@ const REPORT_DATA = {
       12,
       7
      ],
-     "effN": 321,
-     "recur": 0.6231,
+     "effN": 322,
+     "recur": 0.6242,
      "sols": [
       {
        "name": "Khác / chưa rõ",
@@ -21594,8 +21955,8 @@ const REPORT_DATA = {
        "share": 0.268734,
        "parts": 0.086538,
        "med": 27.6,
-       "effN": 74,
-       "recur": 0.6081
+       "effN": 75,
+       "recur": 0.6133
       },
       {
        "name": "Reset / clear lỗi",
@@ -21685,42 +22046,42 @@ const REPORT_DATA = {
       9,
       10
      ],
-     "effN": 696,
-     "recur": 0.3362,
+     "effN": 699,
+     "recur": 0.3348,
      "sols": [
       {
        "name": "Thay thế linh kiện",
        "qty": 298,
        "share": 0.296223,
-       "parts": 0.922819,
+       "parts": 0.926174,
        "med": 25.0,
-       "effN": 277,
-       "recur": 0.0794
+       "effN": 279,
+       "recur": 0.0789
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 286,
-       "share": 0.284294,
-       "parts": 0.108392,
+       "qty": 285,
+       "share": 0.2833,
+       "parts": 0.105263,
        "med": 14.6,
        "effN": 48,
        "recur": 0.3542
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 152,
-       "share": 0.151093,
-       "parts": 0.217105,
+       "qty": 153,
+       "share": 0.152087,
+       "parts": 0.222222,
        "med": 19.9,
-       "effN": 137,
-       "recur": 0.5693
+       "effN": 138,
+       "recur": 0.5652
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 110,
-       "share": 0.109344,
-       "parts": 0.063636,
-       "med": 19.7,
+       "qty": 111,
+       "share": 0.110338,
+       "parts": 0.072072,
+       "med": 19.9,
        "effN": 102,
        "recur": 0.5196
       },
@@ -21774,7 +22135,7 @@ const REPORT_DATA = {
     {
      "code": "A0110",
      "qty": 66,
-     "hist": 445,
+     "hist": 446,
      "cur": 16,
      "series": [
       14,
@@ -21785,22 +22146,22 @@ const REPORT_DATA = {
       8,
       16
      ],
-     "effN": 362,
-     "recur": 0.279,
+     "effN": 364,
+     "recur": 0.2802,
      "sols": [
       {
        "name": "Vệ sinh / siết lại đấu nối",
-       "qty": 111,
-       "share": 0.249438,
-       "parts": 0.009009,
-       "med": 18.5,
+       "qty": 114,
+       "share": 0.255605,
+       "parts": 0.008772,
+       "med": 19.3,
        "effN": 100,
        "recur": 0.26
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 85,
-       "share": 0.191011,
+       "share": 0.190583,
        "parts": 0.011765,
        "med": 23.0,
        "effN": 80,
@@ -21809,7 +22170,7 @@ const REPORT_DATA = {
       {
        "name": "Reset / clear lỗi",
        "qty": 77,
-       "share": 0.173034,
+       "share": 0.172646,
        "parts": 0.0,
        "med": 22.1,
        "effN": 73,
@@ -21818,25 +22179,25 @@ const REPORT_DATA = {
       {
        "name": "Khác / chưa rõ",
        "qty": 77,
-       "share": 0.173034,
+       "share": 0.172646,
        "parts": 0.025974,
        "med": 18.6,
-       "effN": 28,
-       "recur": 0.3929
+       "effN": 29,
+       "recur": 0.4138
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 77,
-       "share": 0.173034,
+       "share": 0.172646,
        "parts": 0.012987,
        "med": 18.6,
-       "effN": 67,
-       "recur": 0.2537
+       "effN": 68,
+       "recur": 0.25
       },
       {
        "name": "Thay thế linh kiện",
        "qty": 9,
-       "share": 0.020225,
+       "share": 0.020179,
        "parts": 0.777778,
        "med": 7.3,
        "effN": 9,
@@ -21845,7 +22206,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 2,
-       "share": 0.004494,
+       "share": 0.004484,
        "parts": 0.0,
        "med": 7.2,
        "effN": 1,
@@ -21854,7 +22215,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 1,
-       "share": 0.002247,
+       "share": 0.002242,
        "parts": 0.0,
        "med": 20.0,
        "effN": 1,
@@ -21876,8 +22237,8 @@ const REPORT_DATA = {
       3,
       0
      ],
-     "effN": 1820,
-     "recur": 0.75,
+     "effN": 1824,
+     "recur": 0.7495,
      "sols": [
       {
        "name": "Khác / chưa rõ",
@@ -21885,8 +22246,8 @@ const REPORT_DATA = {
        "share": 0.452814,
        "parts": 0.01211,
        "med": 20.9,
-       "effN": 200,
-       "recur": 0.775
+       "effN": 201,
+       "recur": 0.7711
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
@@ -21894,8 +22255,8 @@ const REPORT_DATA = {
        "share": 0.128139,
        "parts": 0.038288,
        "med": 20.7,
-       "effN": 428,
-       "recur": 0.771
+       "effN": 429,
+       "recur": 0.7716
       },
       {
        "name": "Reset / clear lỗi",
@@ -21921,8 +22282,8 @@ const REPORT_DATA = {
        "share": 0.081097,
        "parts": 0.02847,
        "med": 25.1,
-       "effN": 273,
-       "recur": 0.8168
+       "effN": 275,
+       "recur": 0.8145
       },
       {
        "name": "Cập nhật firmware / phần mềm",
@@ -21966,16 +22327,16 @@ const REPORT_DATA = {
   },
   "Coremini": {
    "seg": "EVCS",
-   "total": 32787,
+   "total": 32818,
    "win": 2507,
    "week": 219,
-   "effN": 26104,
-   "recur": 0.4426,
+   "effN": 26165,
+   "recur": 0.4422,
    "codes": [
     {
      "code": "C2405",
      "qty": 228,
-     "hist": 4303,
+     "hist": 4306,
      "cur": 17,
      "series": [
       54,
@@ -21986,31 +22347,31 @@ const REPORT_DATA = {
       20,
       17
      ],
-     "effN": 3588,
-     "recur": 0.7475,
+     "effN": 3593,
+     "recur": 0.7473,
      "sols": [
       {
        "name": "Reset / clear lỗi",
-       "qty": 1222,
-       "share": 0.283988,
+       "qty": 1224,
+       "share": 0.284255,
        "parts": 0.0,
        "med": 22.6,
-       "effN": 1184,
-       "recur": 0.761
+       "effN": 1185,
+       "recur": 0.7612
       },
       {
        "name": "Khác / chưa rõ",
        "qty": 910,
-       "share": 0.21148,
+       "share": 0.211333,
        "parts": 0.004396,
        "med": 17.9,
-       "effN": 421,
-       "recur": 0.696
+       "effN": 425,
+       "recur": 0.6941
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 894,
-       "share": 0.207762,
+       "share": 0.207617,
        "parts": 0.0,
        "med": 20.5,
        "effN": 851,
@@ -22019,7 +22380,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 844,
-       "share": 0.196142,
+       "share": 0.196006,
        "parts": 0.001185,
        "med": 29.4,
        "effN": 791,
@@ -22028,7 +22389,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 151,
-       "share": 0.035092,
+       "share": 0.035067,
        "parts": 0.0,
        "med": 23.7,
        "effN": 139,
@@ -22037,7 +22398,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 70,
-       "share": 0.016268,
+       "share": 0.016256,
        "parts": 0.0,
        "med": 22.8,
        "effN": 19,
@@ -22046,7 +22407,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 50,
-       "share": 0.01162,
+       "share": 0.011612,
        "parts": 0.0,
        "med": 41.4,
        "effN": 32,
@@ -22055,7 +22416,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 30,
-       "share": 0.006972,
+       "share": 0.006967,
        "parts": 0.0,
        "med": 15.9,
        "effN": 28,
@@ -22064,7 +22425,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 24,
-       "share": 0.005578,
+       "share": 0.005574,
        "parts": 0.541667,
        "med": 31.7,
        "effN": 23,
@@ -22075,7 +22436,7 @@ const REPORT_DATA = {
     {
      "code": "B1403",
      "qty": 202,
-     "hist": 652,
+     "hist": 653,
      "cur": 9,
      "series": [
       33,
@@ -22086,22 +22447,22 @@ const REPORT_DATA = {
       14,
       9
      ],
-     "effN": 513,
-     "recur": 0.4191,
+     "effN": 517,
+     "recur": 0.4159,
      "sols": [
       {
        "name": "Khác / chưa rõ",
        "qty": 165,
-       "share": 0.253067,
+       "share": 0.25268,
        "parts": 0.224242,
        "med": 30.6,
-       "effN": 107,
-       "recur": 0.486
+       "effN": 110,
+       "recur": 0.4727
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 136,
-       "share": 0.208589,
+       "share": 0.20827,
        "parts": 0.073529,
        "med": 23.5,
        "effN": 118,
@@ -22109,17 +22470,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 116,
-       "share": 0.177914,
-       "parts": 0.758621,
-       "med": 39.5,
+       "qty": 117,
+       "share": 0.179173,
+       "parts": 0.760684,
+       "med": 39.9,
        "effN": 86,
        "recur": 0.1977
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 53,
-       "share": 0.081288,
+       "share": 0.081164,
        "parts": 0.037736,
        "med": 26.4,
        "effN": 51,
@@ -22128,7 +22489,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 38,
-       "share": 0.058282,
+       "share": 0.058193,
        "parts": 0.026316,
        "med": 36.8,
        "effN": 34,
@@ -22137,7 +22498,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 7,
-       "share": 0.010736,
+       "share": 0.01072,
        "parts": 0.0,
        "med": 41.4,
        "effN": 7,
@@ -22146,7 +22507,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 6,
-       "share": 0.009202,
+       "share": 0.009188,
        "parts": 0.0,
        "med": 21.4,
        "effN": 4,
@@ -22155,7 +22516,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 6,
-       "share": 0.009202,
+       "share": 0.009188,
        "parts": 0.333333,
        "med": 37.3,
        "effN": 5,
@@ -22166,7 +22527,7 @@ const REPORT_DATA = {
     {
      "code": "CONNECTION_LOST",
      "qty": 200,
-     "hist": 1503,
+     "hist": 1507,
      "cur": 23,
      "series": [
       38,
@@ -22177,22 +22538,22 @@ const REPORT_DATA = {
       25,
       23
      ],
-     "effN": 1281,
-     "recur": 0.1507,
+     "effN": 1283,
+     "recur": 0.1504,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 382,
-       "share": 0.254158,
-       "parts": 0.02356,
-       "med": 22.0,
-       "effN": 336,
-       "recur": 0.1786
+       "qty": 384,
+       "share": 0.254811,
+       "parts": 0.026042,
+       "med": 21.9,
+       "effN": 337,
+       "recur": 0.178
       },
       {
        "name": "Khác / chưa rõ",
        "qty": 344,
-       "share": 0.228876,
+       "share": 0.228268,
        "parts": 0.116279,
        "med": 25.3,
        "effN": 243,
@@ -22201,7 +22562,7 @@ const REPORT_DATA = {
       {
        "name": "Reset / clear lỗi",
        "qty": 230,
-       "share": 0.153027,
+       "share": 0.152621,
        "parts": 0.013043,
        "med": 24.6,
        "effN": 220,
@@ -22210,7 +22571,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 222,
-       "share": 0.147705,
+       "share": 0.147313,
        "parts": 0.009009,
        "med": 35.3,
        "effN": 213,
@@ -22218,44 +22579,44 @@ const REPORT_DATA = {
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 113,
-       "share": 0.075183,
-       "parts": 0.849558,
-       "med": 44.8,
+       "qty": 116,
+       "share": 0.076974,
+       "parts": 0.853448,
+       "med": 44.6,
        "effN": 98,
        "recur": 0.0204
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 64,
-       "share": 0.042582,
+       "share": 0.042468,
        "parts": 0.0,
        "med": 24.9,
        "effN": 54,
        "recur": 0.1111
       },
       {
+       "name": "Cắm lại / đấu nối lại",
+       "qty": 29,
+       "share": 0.019244,
+       "parts": 0.034483,
+       "med": 23.6,
+       "effN": 25,
+       "recur": 0.28
+      },
+      {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 28,
-       "share": 0.018629,
+       "share": 0.01858,
        "parts": 0.035714,
        "med": 19.3,
        "effN": 27,
        "recur": 0.037
       },
       {
-       "name": "Cắm lại / đấu nối lại",
-       "qty": 28,
-       "share": 0.018629,
-       "parts": 0.035714,
-       "med": 23.2,
-       "effN": 25,
-       "recur": 0.28
-      },
-      {
        "name": "Cập nhật firmware / phần mềm",
-       "qty": 16,
-       "share": 0.010645,
+       "qty": 17,
+       "share": 0.011281,
        "parts": 0.0,
        "med": 34.3,
        "effN": 11,
@@ -22266,7 +22627,7 @@ const REPORT_DATA = {
     {
      "code": "C2006",
      "qty": 195,
-     "hist": 2650,
+     "hist": 2653,
      "cur": 6,
      "series": [
       44,
@@ -22277,14 +22638,14 @@ const REPORT_DATA = {
       10,
       6
      ],
-     "effN": 2483,
-     "recur": 0.7857,
+     "effN": 2490,
+     "recur": 0.7847,
      "sols": [
       {
        "name": "Reset / clear lỗi",
-       "qty": 910,
-       "share": 0.343396,
-       "parts": 0.001099,
+       "qty": 911,
+       "share": 0.343385,
+       "parts": 0.001098,
        "med": 26.3,
        "effN": 890,
        "recur": 0.9135
@@ -22292,16 +22653,16 @@ const REPORT_DATA = {
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 406,
-       "share": 0.153208,
+       "share": 0.153034,
        "parts": 0.05665,
        "med": 27.6,
-       "effN": 372,
-       "recur": 0.871
+       "effN": 377,
+       "recur": 0.8647
       },
       {
        "name": "Thay thế linh kiện",
        "qty": 324,
-       "share": 0.122264,
+       "share": 0.122126,
        "parts": 0.787037,
        "med": 37.4,
        "effN": 295,
@@ -22310,16 +22671,16 @@ const REPORT_DATA = {
       {
        "name": "Khác / chưa rõ",
        "qty": 296,
-       "share": 0.111698,
+       "share": 0.111572,
        "parts": 0.067568,
        "med": 27.9,
-       "effN": 229,
-       "recur": 0.8166
+       "effN": 230,
+       "recur": 0.8174
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 135,
-       "share": 0.050943,
+       "share": 0.050886,
        "parts": 0.02963,
        "med": 29.9,
        "effN": 131,
@@ -22328,16 +22689,16 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 48,
-       "share": 0.018113,
+       "share": 0.018093,
        "parts": 0.0,
        "med": 22.3,
-       "effN": 44,
-       "recur": 0.8409
+       "effN": 45,
+       "recur": 0.8222
       },
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 48,
-       "share": 0.018113,
+       "share": 0.018093,
        "parts": 0.020833,
        "med": 36.6,
        "effN": 47,
@@ -22346,7 +22707,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 27,
-       "share": 0.010189,
+       "share": 0.010177,
        "parts": 0.0,
        "med": 40.3,
        "effN": 27,
@@ -22355,7 +22716,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 6,
-       "share": 0.002264,
+       "share": 0.002262,
        "parts": 0.0,
        "med": 16.5,
        "effN": 4,
@@ -22366,7 +22727,7 @@ const REPORT_DATA = {
     {
      "code": "B0419",
      "qty": 174,
-     "hist": 960,
+     "hist": 963,
      "cur": 27,
      "series": [
       26,
@@ -22377,40 +22738,40 @@ const REPORT_DATA = {
       23,
       27
      ],
-     "effN": 641,
-     "recur": 0.2371,
+     "effN": 647,
+     "recur": 0.238,
      "sols": [
       {
        "name": "Khác / chưa rõ",
        "qty": 327,
-       "share": 0.340625,
+       "share": 0.339564,
        "parts": 0.17737,
        "med": 22.1,
-       "effN": 135,
-       "recur": 0.2444
+       "effN": 138,
+       "recur": 0.2536
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 196,
-       "share": 0.204167,
-       "parts": 0.852041,
-       "med": 26.0,
-       "effN": 151,
-       "recur": 0.0464
+       "qty": 198,
+       "share": 0.205607,
+       "parts": 0.848485,
+       "med": 25.9,
+       "effN": 153,
+       "recur": 0.0458
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 152,
-       "share": 0.158333,
+       "share": 0.15784,
        "parts": 0.157895,
        "med": 23.6,
-       "effN": 127,
-       "recur": 0.3622
+       "effN": 128,
+       "recur": 0.3594
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 105,
-       "share": 0.109375,
+       "share": 0.109034,
        "parts": 0.12381,
        "med": 34.9,
        "effN": 99,
@@ -22418,17 +22779,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
-       "qty": 62,
-       "share": 0.064583,
-       "parts": 0.096774,
-       "med": 29.3,
+       "qty": 61,
+       "share": 0.063344,
+       "parts": 0.081967,
+       "med": 29.1,
        "effN": 57,
        "recur": 0.386
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 26,
-       "share": 0.027083,
+       "share": 0.026999,
        "parts": 0.076923,
        "med": 26.2,
        "effN": 11,
@@ -22437,7 +22798,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 15,
-       "share": 0.015625,
+       "share": 0.015576,
        "parts": 0.0,
        "med": 22.4,
        "effN": 13,
@@ -22446,7 +22807,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 8,
-       "share": 0.008333,
+       "share": 0.008307,
        "parts": 0.125,
        "med": 27.5,
        "effN": 4,
@@ -22455,7 +22816,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 3,
-       "share": 0.003125,
+       "share": 0.003115,
        "parts": 0.0,
        "med": 42.4,
        "effN": 2,
@@ -22466,7 +22827,7 @@ const REPORT_DATA = {
     {
      "code": "A0112",
      "qty": 143,
-     "hist": 4812,
+     "hist": 4814,
      "cur": 8,
      "series": [
       41,
@@ -22477,13 +22838,13 @@ const REPORT_DATA = {
       11,
       8
      ],
-     "effN": 4105,
-     "recur": 0.2431,
+     "effN": 4107,
+     "recur": 0.243,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 1308,
-       "share": 0.27182,
+       "share": 0.271708,
        "parts": 0.004587,
        "med": 14.2,
        "effN": 1250,
@@ -22492,7 +22853,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 1302,
-       "share": 0.270574,
+       "share": 0.270461,
        "parts": 0.002304,
        "med": 30.9,
        "effN": 1268,
@@ -22501,25 +22862,25 @@ const REPORT_DATA = {
       {
        "name": "Khác / chưa rõ",
        "qty": 766,
-       "share": 0.159185,
+       "share": 0.159119,
        "parts": 0.009138,
        "med": 13.5,
-       "effN": 293,
-       "recur": 0.2218
+       "effN": 295,
+       "recur": 0.2203
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
-       "qty": 623,
-       "share": 0.129468,
+       "qty": 624,
+       "share": 0.129622,
        "parts": 0.0,
        "med": 23.5,
-       "effN": 518,
-       "recur": 0.2432
+       "effN": 519,
+       "recur": 0.2428
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 535,
-       "share": 0.11118,
+       "share": 0.111134,
        "parts": 0.003738,
        "med": 18.3,
        "effN": 524,
@@ -22528,7 +22889,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 102,
-       "share": 0.021197,
+       "share": 0.021188,
        "parts": 0.0,
        "med": 13.4,
        "effN": 95,
@@ -22537,7 +22898,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 53,
-       "share": 0.011014,
+       "share": 0.01101,
        "parts": 0.603774,
        "med": 11.3,
        "effN": 48,
@@ -22546,7 +22907,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 23,
-       "share": 0.00478,
+       "share": 0.004778,
        "parts": 0.0,
        "med": 18.1,
        "effN": 21,
@@ -22555,7 +22916,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 22,
-       "share": 0.004572,
+       "share": 0.00457,
        "parts": 0.0,
        "med": 38.1,
        "effN": 12,
@@ -22577,8 +22938,8 @@ const REPORT_DATA = {
       8,
       3
      ],
-     "effN": 2183,
-     "recur": 0.6404,
+     "effN": 2186,
+     "recur": 0.64,
      "sols": [
       {
        "name": "Khác / chưa rõ",
@@ -22586,8 +22947,8 @@ const REPORT_DATA = {
        "share": 0.370247,
        "parts": 0.033733,
        "med": 18.5,
-       "effN": 242,
-       "recur": 0.6777
+       "effN": 243,
+       "recur": 0.6749
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
@@ -22595,8 +22956,8 @@ const REPORT_DATA = {
        "share": 0.163752,
        "parts": 0.055932,
        "med": 27.3,
-       "effN": 553,
-       "recur": 0.7776
+       "effN": 554,
+       "recur": 0.7762
       },
       {
        "name": "Thay thế linh kiện",
@@ -22640,8 +23001,8 @@ const REPORT_DATA = {
        "share": 0.029975,
        "parts": 0.009259,
        "med": 29.3,
-       "effN": 104,
-       "recur": 0.6058
+       "effN": 105,
+       "recur": 0.6095
       },
       {
        "name": "Cắm lại / đấu nối lại",
@@ -22666,7 +23027,7 @@ const REPORT_DATA = {
     {
      "code": "D0209",
      "qty": 139,
-     "hist": 1195,
+     "hist": 1197,
      "cur": 5,
      "series": [
       32,
@@ -22677,22 +23038,22 @@ const REPORT_DATA = {
       11,
       5
      ],
-     "effN": 1045,
-     "recur": 0.2947,
+     "effN": 1046,
+     "recur": 0.2945,
      "sols": [
       {
        "name": "Reset / clear lỗi",
-       "qty": 262,
-       "share": 0.219247,
-       "parts": 0.015267,
-       "med": 26.1,
+       "qty": 263,
+       "share": 0.219716,
+       "parts": 0.015209,
+       "med": 26.0,
        "effN": 252,
        "recur": 0.2817
       },
       {
        "name": "Khác / chưa rõ",
        "qty": 260,
-       "share": 0.217573,
+       "share": 0.21721,
        "parts": 0.219231,
        "med": 28.0,
        "effN": 172,
@@ -22701,16 +23062,16 @@ const REPORT_DATA = {
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 179,
-       "share": 0.149791,
+       "share": 0.149541,
        "parts": 0.195531,
        "med": 29.0,
-       "effN": 167,
-       "recur": 0.2575
+       "effN": 168,
+       "recur": 0.256
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 139,
-       "share": 0.116318,
+       "share": 0.116124,
        "parts": 0.064748,
        "med": 27.4,
        "effN": 134,
@@ -22719,7 +23080,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 96,
-       "share": 0.080335,
+       "share": 0.080201,
        "parts": 0.854167,
        "med": 44.5,
        "effN": 92,
@@ -22728,7 +23089,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 48,
-       "share": 0.040167,
+       "share": 0.0401,
        "parts": 0.0,
        "med": 22.0,
        "effN": 39,
@@ -22736,17 +23097,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Vệ sinh / siết lại đấu nối",
-       "qty": 24,
-       "share": 0.020084,
+       "qty": 25,
+       "share": 0.020886,
        "parts": 0.0,
-       "med": 24.4,
+       "med": 23.9,
        "effN": 21,
        "recur": null
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 19,
-       "share": 0.0159,
+       "share": 0.015873,
        "parts": 0.0,
        "med": 22.9,
        "effN": 4,
@@ -22755,7 +23116,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 6,
-       "share": 0.005021,
+       "share": 0.005013,
        "parts": 0.333333,
        "med": 32.0,
        "effN": 6,
@@ -22766,7 +23127,7 @@ const REPORT_DATA = {
     {
      "code": "B0415",
      "qty": 108,
-     "hist": 740,
+     "hist": 743,
      "cur": 16,
      "series": [
       16,
@@ -22777,13 +23138,13 @@ const REPORT_DATA = {
       15,
       16
      ],
-     "effN": 467,
-     "recur": 0.2762,
+     "effN": 468,
+     "recur": 0.2756,
      "sols": [
       {
        "name": "Khác / chưa rõ",
        "qty": 252,
-       "share": 0.340541,
+       "share": 0.339166,
        "parts": 0.079365,
        "med": 19.5,
        "effN": 65,
@@ -22791,17 +23152,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 154,
-       "share": 0.208108,
-       "parts": 0.863636,
-       "med": 28.8,
-       "effN": 126,
-       "recur": 0.0714
+       "qty": 155,
+       "share": 0.208614,
+       "parts": 0.864516,
+       "med": 28.5,
+       "effN": 127,
+       "recur": 0.0709
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 119,
-       "share": 0.160811,
+       "share": 0.160162,
        "parts": 0.134454,
        "med": 20.9,
        "effN": 110,
@@ -22810,7 +23171,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 85,
-       "share": 0.114865,
+       "share": 0.114401,
        "parts": 0.035294,
        "med": 27.7,
        "effN": 80,
@@ -22818,9 +23179,9 @@ const REPORT_DATA = {
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 62,
-       "share": 0.083784,
-       "parts": 0.048387,
+       "qty": 63,
+       "share": 0.084791,
+       "parts": 0.047619,
        "med": 24.3,
        "effN": 57,
        "recur": 0.2807
@@ -22828,7 +23189,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 19,
-       "share": 0.025676,
+       "share": 0.025572,
        "parts": 0.052632,
        "med": 20.3,
        "effN": 3,
@@ -22837,7 +23198,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 15,
-       "share": 0.02027,
+       "share": 0.020188,
        "parts": 0.066667,
        "med": 29.8,
        "effN": 3,
@@ -22846,7 +23207,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 11,
-       "share": 0.014865,
+       "share": 0.014805,
        "parts": 0.0,
        "med": 26.9,
        "effN": 8,
@@ -22855,7 +23216,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 5,
-       "share": 0.006757,
+       "share": 0.006729,
        "parts": 0.0,
        "med": 23.7,
        "effN": 3,
@@ -22967,11 +23328,11 @@ const REPORT_DATA = {
   },
   "Kern": {
    "seg": "EVCS",
-   "total": 26443,
+   "total": 26466,
    "win": 2267,
    "week": 152,
-   "effN": 22198,
-   "recur": 0.4106,
+   "effN": 22301,
+   "recur": 0.4098,
    "codes": [
     {
      "code": "C2405",
@@ -22987,8 +23348,8 @@ const REPORT_DATA = {
       24,
       1
      ],
-     "effN": 4465,
-     "recur": 0.7223,
+     "effN": 4477,
+     "recur": 0.7212,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
@@ -22996,8 +23357,8 @@ const REPORT_DATA = {
        "share": 0.270342,
        "parts": 0.001406,
        "med": 20.0,
-       "effN": 1339,
-       "recur": 0.7095
+       "effN": 1342,
+       "recur": 0.7086
       },
       {
        "name": "Reset / clear lỗi",
@@ -23005,8 +23366,8 @@ const REPORT_DATA = {
        "share": 0.223004,
        "parts": 0.001705,
        "med": 19.3,
-       "effN": 1120,
-       "recur": 0.7339
+       "effN": 1122,
+       "recur": 0.7335
       },
       {
        "name": "Khác / chưa rõ",
@@ -23014,8 +23375,8 @@ const REPORT_DATA = {
        "share": 0.222433,
        "parts": 0.007692,
        "med": 19.7,
-       "effN": 656,
-       "recur": 0.7149
+       "effN": 661,
+       "recur": 0.7126
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
@@ -23059,8 +23420,8 @@ const REPORT_DATA = {
        "share": 0.007985,
        "parts": 0.5,
        "med": 43.2,
-       "effN": 38,
-       "recur": 0.5263
+       "effN": 39,
+       "recur": 0.5128
       },
       {
        "name": "Vệ sinh / siết lại đấu nối",
@@ -23076,7 +23437,7 @@ const REPORT_DATA = {
     {
      "code": "A0302",
      "qty": 280,
-     "hist": 2204,
+     "hist": 2208,
      "cur": 22,
      "series": [
       41,
@@ -23087,22 +23448,22 @@ const REPORT_DATA = {
       49,
       22
      ],
-     "effN": 1631,
-     "recur": 0.355,
+     "effN": 1652,
+     "recur": 0.3541,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 660,
-       "share": 0.299456,
-       "parts": 0.018182,
+       "qty": 661,
+       "share": 0.299366,
+       "parts": 0.018154,
        "med": 18.7,
-       "effN": 246,
-       "recur": 0.3699
+       "effN": 260,
+       "recur": 0.3692
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 503,
-       "share": 0.228221,
+       "share": 0.227808,
        "parts": 0.003976,
        "med": 27.5,
        "effN": 478,
@@ -23110,17 +23471,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 476,
-       "share": 0.215971,
-       "parts": 0.018908,
+       "qty": 475,
+       "share": 0.215127,
+       "parts": 0.018947,
        "med": 18.1,
-       "effN": 418,
-       "recur": 0.3684
+       "effN": 422,
+       "recur": 0.3673
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 328,
-       "share": 0.14882,
+       "share": 0.148551,
        "parts": 0.0,
        "med": 28.4,
        "effN": 309,
@@ -23129,7 +23490,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 48,
-       "share": 0.021779,
+       "share": 0.021739,
        "parts": 0.854167,
        "med": 38.9,
        "effN": 45,
@@ -23138,7 +23499,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 37,
-       "share": 0.016788,
+       "share": 0.016757,
        "parts": 0.0,
        "med": 16.5,
        "effN": 8,
@@ -23147,7 +23508,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 34,
-       "share": 0.015426,
+       "share": 0.015399,
        "parts": 0.0,
        "med": 28.4,
        "effN": 30,
@@ -23156,7 +23517,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 30,
-       "share": 0.013612,
+       "share": 0.013587,
        "parts": 0.033333,
        "med": 33.1,
        "effN": 18,
@@ -23165,7 +23526,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 6,
-       "share": 0.002722,
+       "share": 0.002717,
        "parts": 0.0,
        "med": 10.8,
        "effN": 6,
@@ -23176,7 +23537,7 @@ const REPORT_DATA = {
     {
      "code": "A0112",
      "qty": 274,
-     "hist": 4843,
+     "hist": 4846,
      "cur": 23,
      "series": [
       50,
@@ -23187,40 +23548,40 @@ const REPORT_DATA = {
       24,
       23
      ],
-     "effN": 4213,
-     "recur": 0.2905,
+     "effN": 4221,
+     "recur": 0.2902,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 1565,
-       "share": 0.323147,
-       "parts": 0.003195,
+       "qty": 1568,
+       "share": 0.323566,
+       "parts": 0.003189,
        "med": 13.3,
-       "effN": 1465,
-       "recur": 0.2758
+       "effN": 1469,
+       "recur": 0.2757
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 1190,
-       "share": 0.245715,
+       "share": 0.245563,
        "parts": 0.00084,
        "med": 20.5,
-       "effN": 1177,
-       "recur": 0.3314
+       "effN": 1178,
+       "recur": 0.3311
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 756,
-       "share": 0.156102,
-       "parts": 0.009259,
-       "med": 9.8,
-       "effN": 356,
-       "recur": 0.3118
+       "qty": 757,
+       "share": 0.156211,
+       "parts": 0.010568,
+       "med": 9.7,
+       "effN": 359,
+       "recur": 0.3092
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 591,
-       "share": 0.122032,
+       "share": 0.121956,
        "parts": 0.0,
        "med": 19.7,
        "effN": 573,
@@ -23229,7 +23590,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 458,
-       "share": 0.094569,
+       "share": 0.094511,
        "parts": 0.0,
        "med": 26.7,
        "effN": 398,
@@ -23238,7 +23599,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 91,
-       "share": 0.01879,
+       "share": 0.018778,
        "parts": 0.0,
        "med": 15.0,
        "effN": 84,
@@ -23247,7 +23608,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 38,
-       "share": 0.007846,
+       "share": 0.007842,
        "parts": 0.0,
        "med": 39.1,
        "effN": 22,
@@ -23256,7 +23617,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 23,
-       "share": 0.004749,
+       "share": 0.004746,
        "parts": 0.695652,
        "med": 24.5,
        "effN": 19,
@@ -23265,7 +23626,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 22,
-       "share": 0.004543,
+       "share": 0.00454,
        "parts": 0.0,
        "med": 13.4,
        "effN": 16,
@@ -23287,8 +23648,8 @@ const REPORT_DATA = {
       13,
       6
      ],
-     "effN": 2265,
-     "recur": 0.2102,
+     "effN": 2271,
+     "recur": 0.2096,
      "sols": [
       {
        "name": "Reset / clear lỗi",
@@ -23296,8 +23657,8 @@ const REPORT_DATA = {
        "share": 0.350884,
        "parts": 0.001145,
        "med": 21.2,
-       "effN": 860,
-       "recur": 0.2128
+       "effN": 861,
+       "recur": 0.2125
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
@@ -23314,8 +23675,8 @@ const REPORT_DATA = {
        "share": 0.218248,
        "parts": 0.003683,
        "med": 20.2,
-       "effN": 512,
-       "recur": 0.1875
+       "effN": 515,
+       "recur": 0.1864
       },
       {
        "name": "Khác / chưa rõ",
@@ -23323,8 +23684,8 @@ const REPORT_DATA = {
        "share": 0.122186,
        "parts": 0.003289,
        "med": 21.1,
-       "effN": 151,
-       "recur": 0.2384
+       "effN": 153,
+       "recur": 0.2353
       },
       {
        "name": "Cắm lại / đấu nối lại",
@@ -23376,7 +23737,7 @@ const REPORT_DATA = {
     {
      "code": "CONNECTION_LOST",
      "qty": 155,
-     "hist": 1692,
+     "hist": 1696,
      "cur": 14,
      "series": [
       23,
@@ -23387,31 +23748,31 @@ const REPORT_DATA = {
       21,
       14
      ],
-     "effN": 1472,
-     "recur": 0.2031,
+     "effN": 1479,
+     "recur": 0.2035,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 483,
-       "share": 0.285461,
-       "parts": 0.004141,
+       "qty": 484,
+       "share": 0.285377,
+       "parts": 0.004132,
        "med": 19.6,
-       "effN": 454,
-       "recur": 0.2401
+       "effN": 455,
+       "recur": 0.2396
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 396,
-       "share": 0.234043,
-       "parts": 0.030303,
-       "med": 24.9,
-       "effN": 268,
-       "recur": 0.1194
+       "qty": 395,
+       "share": 0.232901,
+       "parts": 0.027848,
+       "med": 24.7,
+       "effN": 270,
+       "recur": 0.1222
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 289,
-       "share": 0.170804,
+       "share": 0.170401,
        "parts": 0.00692,
        "med": 34.4,
        "effN": 283,
@@ -23420,34 +23781,34 @@ const REPORT_DATA = {
       {
        "name": "Reset / clear lỗi",
        "qty": 275,
-       "share": 0.16253,
+       "share": 0.162146,
        "parts": 0.003636,
        "med": 25.5,
-       "effN": 267,
-       "recur": 0.2547
+       "effN": 268,
+       "recur": 0.2537
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 53,
-       "share": 0.031324,
+       "share": 0.03125,
        "parts": 0.0,
        "med": 26.3,
-       "effN": 46,
-       "recur": 0.2174
+       "effN": 47,
+       "recur": 0.2128
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 48,
-       "share": 0.028369,
-       "parts": 0.8125,
-       "med": 27.4,
+       "qty": 49,
+       "share": 0.028892,
+       "parts": 0.816327,
+       "med": 27.6,
        "effN": 42,
        "recur": 0.0476
       },
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 47,
-       "share": 0.027778,
+       "share": 0.027712,
        "parts": 0.0,
        "med": 29.7,
        "effN": 41,
@@ -23456,7 +23817,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 42,
-       "share": 0.024823,
+       "share": 0.024764,
        "parts": 0.0,
        "med": 20.9,
        "effN": 37,
@@ -23465,7 +23826,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 6,
-       "share": 0.003546,
+       "share": 0.003538,
        "parts": 0.166667,
        "med": 28.1,
        "effN": 5,
@@ -23476,7 +23837,7 @@ const REPORT_DATA = {
     {
      "code": "A2403",
      "qty": 112,
-     "hist": 234,
+     "hist": 238,
      "cur": 39,
      "series": [
       6,
@@ -23487,31 +23848,31 @@ const REPORT_DATA = {
       43,
       39
      ],
-     "effN": 114,
-     "recur": 0.2281,
+     "effN": 117,
+     "recur": 0.2308,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 67,
-       "share": 0.286325,
-       "parts": 0.014925,
-       "med": 27.0,
-       "effN": 15,
+       "qty": 70,
+       "share": 0.294118,
+       "parts": 0.014286,
+       "med": 26.8,
+       "effN": 17,
        "recur": null
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 61,
-       "share": 0.260684,
-       "parts": 0.016393,
-       "med": 21.8,
-       "effN": 32,
-       "recur": 0.375
+       "qty": 64,
+       "share": 0.268908,
+       "parts": 0.015625,
+       "med": 19.2,
+       "effN": 33,
+       "recur": 0.3636
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 30,
-       "share": 0.128205,
+       "share": 0.12605,
        "parts": 0.0,
        "med": 34.1,
        "effN": 30,
@@ -23519,17 +23880,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 29,
-       "share": 0.123932,
+       "qty": 30,
+       "share": 0.12605,
        "parts": 0.0,
-       "med": 25.1,
+       "med": 24.9,
        "effN": 23,
        "recur": null
       },
       {
        "name": "Thay thế linh kiện",
        "qty": 12,
-       "share": 0.051282,
+       "share": 0.05042,
        "parts": 0.916667,
        "med": 28.6,
        "effN": 7,
@@ -23537,17 +23898,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Cắm lại / đấu nối lại",
-       "qty": 9,
-       "share": 0.038462,
+       "qty": 11,
+       "share": 0.046218,
        "parts": 0.0,
-       "med": 20.7,
+       "med": 18.1,
        "effN": 5,
        "recur": null
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 5,
-       "share": 0.021368,
+       "share": 0.021008,
        "parts": 0.0,
        "med": 12.6,
        "effN": 1,
@@ -23556,7 +23917,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 1,
-       "share": 0.004274,
+       "share": 0.004202,
        "parts": 0.0,
        "med": 18.1,
        "effN": 0,
@@ -23565,7 +23926,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 1,
-       "share": 0.004274,
+       "share": 0.004202,
        "parts": 0.0,
        "med": 15.2,
        "effN": 0,
@@ -23587,8 +23948,8 @@ const REPORT_DATA = {
       2,
       3
      ],
-     "effN": 939,
-     "recur": 0.1289,
+     "effN": 951,
+     "recur": 0.1283,
      "sols": [
       {
        "name": "Không tồn lỗi khi tới nơi",
@@ -23596,17 +23957,17 @@ const REPORT_DATA = {
        "share": 0.248852,
        "parts": 0.0,
        "med": 31.3,
-       "effN": 260,
-       "recur": 0.1385
+       "effN": 261,
+       "recur": 0.1379
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 266,
-       "share": 0.244261,
-       "parts": 0.003759,
-       "med": 19.2,
-       "effN": 258,
-       "recur": 0.1473
+       "qty": 267,
+       "share": 0.245179,
+       "parts": 0.003745,
+       "med": 19.1,
+       "effN": 260,
+       "recur": 0.1462
       },
       {
        "name": "Khác / chưa rõ",
@@ -23614,8 +23975,8 @@ const REPORT_DATA = {
        "share": 0.191919,
        "parts": 0.004785,
        "med": 24.5,
-       "effN": 108,
-       "recur": 0.1481
+       "effN": 115,
+       "recur": 0.1478
       },
       {
        "name": "Reset / clear lỗi",
@@ -23623,8 +23984,8 @@ const REPORT_DATA = {
        "share": 0.181818,
        "parts": 0.005051,
        "med": 26.4,
-       "effN": 191,
-       "recur": 0.0942
+       "effN": 192,
+       "recur": 0.0938
       },
       {
        "name": "Vệ sinh / siết lại đấu nối",
@@ -23632,8 +23993,8 @@ const REPORT_DATA = {
        "share": 0.030303,
        "parts": 0.0,
        "med": 26.9,
-       "effN": 30,
-       "recur": 0.0333
+       "effN": 31,
+       "recur": 0.0323
       },
       {
        "name": "Cập nhật firmware / phần mềm",
@@ -23787,8 +24148,8 @@ const REPORT_DATA = {
       5,
       6
      ],
-     "effN": 711,
-     "recur": 0.2349,
+     "effN": 721,
+     "recur": 0.2316,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
@@ -23796,13 +24157,13 @@ const REPORT_DATA = {
        "share": 0.256188,
        "parts": 0.024155,
        "med": 19.5,
-       "effN": 195,
-       "recur": 0.241
+       "effN": 196,
+       "recur": 0.2398
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 205,
-       "share": 0.253713,
+       "qty": 206,
+       "share": 0.25495,
        "parts": 0.0,
        "med": 27.8,
        "effN": 202,
@@ -23814,8 +24175,8 @@ const REPORT_DATA = {
        "share": 0.232673,
        "parts": 0.015957,
        "med": 30.3,
-       "effN": 179,
-       "recur": 0.2905
+       "effN": 181,
+       "recur": 0.2873
       },
       {
        "name": "Khác / chưa rõ",
@@ -23823,8 +24184,8 @@ const REPORT_DATA = {
        "share": 0.147277,
        "parts": 0.02521,
        "med": 19.7,
-       "effN": 63,
-       "recur": 0.2698
+       "effN": 70,
+       "recur": 0.2429
       },
       {
        "name": "Cập nhật firmware / phần mềm",
@@ -23887,8 +24248,8 @@ const REPORT_DATA = {
       2,
       3
      ],
-     "effN": 382,
-     "recur": 0.5393,
+     "effN": 387,
+     "recur": 0.5401,
      "sols": [
       {
        "name": "Khác / chưa rõ",
@@ -23896,8 +24257,8 @@ const REPORT_DATA = {
        "share": 0.231084,
        "parts": 0.141593,
        "med": 28.2,
-       "effN": 58,
-       "recur": 0.5345
+       "effN": 62,
+       "recur": 0.5484
       },
       {
        "name": "Reset / clear lỗi",
@@ -23910,12 +24271,12 @@ const REPORT_DATA = {
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 101,
-       "share": 0.206544,
-       "parts": 0.09901,
-       "med": 21.1,
-       "effN": 86,
-       "recur": 0.5465
+       "qty": 100,
+       "share": 0.204499,
+       "parts": 0.1,
+       "med": 21.4,
+       "effN": 87,
+       "recur": 0.5402
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
@@ -23928,10 +24289,10 @@ const REPORT_DATA = {
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 31,
-       "share": 0.063395,
-       "parts": 0.83871,
-       "med": 25.3,
+       "qty": 32,
+       "share": 0.06544,
+       "parts": 0.84375,
+       "med": 24.3,
        "effN": 29,
        "recur": 0.2759
       },
@@ -23977,16 +24338,16 @@ const REPORT_DATA = {
   },
   "Socket": {
    "seg": "EVCS",
-   "total": 10389,
+   "total": 10403,
    "win": 1300,
    "week": 111,
-   "effN": 9006,
-   "recur": 0.491,
+   "effN": 9023,
+   "recur": 0.4913,
    "codes": [
     {
      "code": "A0101",
      "qty": 616,
-     "hist": 5465,
+     "hist": 5467,
      "cur": 29,
      "series": [
       61,
@@ -23997,13 +24358,13 @@ const REPORT_DATA = {
       53,
       29
      ],
-     "effN": 4670,
-     "recur": 0.7156,
+     "effN": 4678,
+     "recur": 0.7161,
      "sols": [
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 1292,
-       "share": 0.236414,
+       "share": 0.236327,
        "parts": 0.001548,
        "med": 19.3,
        "effN": 1267,
@@ -24011,35 +24372,35 @@ const REPORT_DATA = {
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 1287,
-       "share": 0.235499,
-       "parts": 0.001554,
+       "qty": 1290,
+       "share": 0.235961,
+       "parts": 0.00155,
        "med": 16.0,
-       "effN": 1180,
-       "recur": 0.7322
+       "effN": 1182,
+       "recur": 0.7327
       },
       {
        "name": "Khác / chưa rõ",
        "qty": 1152,
-       "share": 0.210796,
+       "share": 0.210719,
        "parts": 0.002604,
        "med": 20.0,
-       "effN": 589,
-       "recur": 0.7742
+       "effN": 595,
+       "recur": 0.7765
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 834,
-       "share": 0.152608,
-       "parts": 0.001199,
+       "qty": 835,
+       "share": 0.152735,
+       "parts": 0.001198,
        "med": 20.2,
        "effN": 807,
        "recur": 0.7596
       },
       {
        "name": "Cập nhật firmware / phần mềm",
-       "qty": 318,
-       "share": 0.058188,
+       "qty": 319,
+       "share": 0.05835,
        "parts": 0.0,
        "med": 27.5,
        "effN": 293,
@@ -24048,7 +24409,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 67,
-       "share": 0.01226,
+       "share": 0.012255,
        "parts": 0.029851,
        "med": 18.8,
        "effN": 36,
@@ -24057,7 +24418,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 43,
-       "share": 0.007868,
+       "share": 0.007865,
        "parts": 0.0,
        "med": 18.6,
        "effN": 40,
@@ -24066,7 +24427,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 17,
-       "share": 0.003111,
+       "share": 0.00311,
        "parts": 0.470588,
        "med": 24.4,
        "effN": 16,
@@ -24075,7 +24436,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 6,
-       "share": 0.001098,
+       "share": 0.001097,
        "parts": 0.0,
        "med": 38.9,
        "effN": 5,
@@ -24086,7 +24447,7 @@ const REPORT_DATA = {
     {
      "code": "CONNECTION_LOST",
      "qty": 568,
-     "hist": 3803,
+     "hist": 3812,
      "cur": 58,
      "series": [
       62,
@@ -24097,31 +24458,31 @@ const REPORT_DATA = {
       92,
       58
      ],
-     "effN": 3354,
-     "recur": 0.2185,
+     "effN": 3359,
+     "recur": 0.2182,
      "sols": [
       {
        "name": "Reset / clear lỗi",
-       "qty": 955,
-       "share": 0.251118,
-       "parts": 0.002094,
+       "qty": 956,
+       "share": 0.250787,
+       "parts": 0.002092,
        "med": 29.3,
        "effN": 893,
        "recur": 0.2363
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 938,
-       "share": 0.246647,
-       "parts": 0.011727,
-       "med": 22.9,
-       "effN": 822,
-       "recur": 0.2263
+       "qty": 941,
+       "share": 0.246852,
+       "parts": 0.01169,
+       "med": 23.0,
+       "effN": 824,
+       "recur": 0.2257
       },
       {
        "name": "Khác / chưa rõ",
        "qty": 618,
-       "share": 0.162503,
+       "share": 0.16212,
        "parts": 0.033981,
        "med": 30.9,
        "effN": 490,
@@ -24130,7 +24491,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 445,
-       "share": 0.117013,
+       "share": 0.116737,
        "parts": 0.0,
        "med": 41.4,
        "effN": 438,
@@ -24139,45 +24500,45 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 243,
-       "share": 0.063897,
+       "share": 0.063746,
        "parts": 0.004115,
        "med": 30.2,
-       "effN": 226,
-       "recur": 0.2168
+       "effN": 227,
+       "recur": 0.2159
       },
       {
        "name": "Cắm lại / đấu nối lại",
-       "qty": 158,
-       "share": 0.041546,
+       "qty": 157,
+       "share": 0.041186,
        "parts": 0.0,
-       "med": 19.2,
+       "med": 19.3,
        "effN": 140,
        "recur": 0.2214
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 111,
-       "share": 0.029187,
-       "parts": 0.81982,
-       "med": 35.7,
+       "qty": 112,
+       "share": 0.029381,
+       "parts": 0.821429,
+       "med": 35.5,
        "effN": 99,
        "recur": 0.0808
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
-       "qty": 99,
-       "share": 0.026032,
+       "qty": 100,
+       "share": 0.026233,
        "parts": 0.0,
-       "med": 26.4,
+       "med": 24.9,
        "effN": 84,
        "recur": 0.2024
       },
       {
        "name": "Vệ sinh / siết lại đấu nối",
-       "qty": 11,
-       "share": 0.002892,
+       "qty": 12,
+       "share": 0.003148,
        "parts": 0.0,
-       "med": 31.0,
+       "med": 25.1,
        "effN": 8,
        "recur": null
       }
@@ -24186,7 +24547,7 @@ const REPORT_DATA = {
     {
      "code": "B0207",
      "qty": 98,
-     "hist": 412,
+     "hist": 415,
      "cur": 23,
      "series": [
       17,
@@ -24197,40 +24558,40 @@ const REPORT_DATA = {
       13,
       23
      ],
-     "effN": 344,
-     "recur": 0.625,
+     "effN": 348,
+     "recur": 0.6264,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 114,
-       "share": 0.276699,
+       "qty": 116,
+       "share": 0.279518,
        "parts": 0.0,
-       "med": 13.6,
+       "med": 13.4,
        "effN": 94,
        "recur": 0.6596
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 88,
-       "share": 0.213592,
+       "share": 0.212048,
        "parts": 0.0,
        "med": 21.4,
-       "effN": 75,
-       "recur": 0.5867
+       "effN": 76,
+       "recur": 0.5921
       },
       {
        "name": "Khác / chưa rõ",
        "qty": 81,
-       "share": 0.196602,
+       "share": 0.195181,
        "parts": 0.037037,
        "med": 24.5,
-       "effN": 64,
-       "recur": 0.5156
+       "effN": 66,
+       "recur": 0.5152
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 49,
-       "share": 0.118932,
+       "share": 0.118072,
        "parts": 0.0,
        "med": 31.8,
        "effN": 46,
@@ -24238,17 +24599,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Cập nhật firmware / phần mềm",
-       "qty": 18,
-       "share": 0.043689,
+       "qty": 19,
+       "share": 0.045783,
        "parts": 0.0,
-       "med": 24.7,
+       "med": 22.8,
        "effN": 10,
        "recur": null
       },
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 5,
-       "share": 0.012136,
+       "share": 0.012048,
        "parts": 0.0,
        "med": 17.3,
        "effN": 2,
@@ -24257,7 +24618,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 2,
-       "share": 0.004854,
+       "share": 0.004819,
        "parts": 0.5,
        "med": 125.8,
        "effN": 2,
@@ -24266,7 +24627,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 1,
-       "share": 0.002427,
+       "share": 0.00241,
        "parts": 0.0,
        "med": 12.2,
        "effN": 0,
@@ -24561,78 +24922,78 @@ const REPORT_DATA = {
   },
   "BSS-06": {
    "seg": "BSS",
-   "total": 164978,
+   "total": 165523,
    "win": 25484,
-   "week": 3928,
-   "effN": 146220,
-   "recur": 0.458,
+   "week": 3929,
+   "effN": 146655,
+   "recur": 0.4576,
    "codes": [
     {
      "code": "C6100",
-     "qty": 7160,
-     "hist": 18432,
+     "qty": 7159,
+     "hist": 18559,
      "cur": 1086,
      "series": [
       1126,
       1070,
       732,
       738,
-      1342,
+      1341,
       1066,
       1086
      ],
-     "effN": 13788,
-     "recur": 0.3824,
+     "effN": 13851,
+     "recur": 0.3822,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 4152,
-       "share": 0.22526,
-       "parts": 0.014933,
-       "med": 14.8,
-       "effN": 3955,
-       "recur": 0.4824
+       "qty": 4159,
+       "share": 0.224096,
+       "parts": 0.015869,
+       "med": 14.9,
+       "effN": 3962,
+       "recur": 0.4823
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 3261,
-       "share": 0.176921,
-       "parts": 0.008586,
+       "share": 0.17571,
+       "parts": 0.008893,
        "med": 20.2,
-       "effN": 3124,
-       "recur": 0.4248
+       "effN": 3134,
+       "recur": 0.4253
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 1912,
-       "share": 0.103733,
-       "parts": 0.007322,
-       "med": 26.1,
-       "effN": 1841,
-       "recur": 0.2455
+       "qty": 1917,
+       "share": 0.103292,
+       "parts": 0.006781,
+       "med": 26.0,
+       "effN": 1849,
+       "recur": 0.2466
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
-       "qty": 1215,
-       "share": 0.065918,
-       "parts": 0.001646,
-       "med": 24.5,
-       "effN": 1187,
-       "recur": 0.3724
+       "qty": 1216,
+       "share": 0.065521,
+       "parts": 0.001645,
+       "med": 24.6,
+       "effN": 1189,
+       "recur": 0.3734
       },
       {
        "name": "Vệ sinh / siết lại đấu nối",
-       "qty": 141,
-       "share": 0.00765,
-       "parts": 0.014184,
-       "med": 24.0,
+       "qty": 142,
+       "share": 0.007651,
+       "parts": 0.014085,
+       "med": 24.1,
        "effN": 108,
        "recur": 0.213
       },
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 127,
-       "share": 0.00689,
+       "share": 0.006843,
        "parts": 0.007874,
        "med": 27.6,
        "effN": 117,
@@ -24640,17 +25001,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 113,
-       "share": 0.006131,
-       "parts": 0.557522,
-       "med": 33.0,
+       "qty": 115,
+       "share": 0.006196,
+       "parts": 0.556522,
+       "med": 33.9,
        "effN": 102,
        "recur": 0.1667
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 101,
-       "share": 0.00548,
+       "share": 0.005442,
        "parts": 0.009901,
        "med": 27.6,
        "effN": 84,
@@ -24659,7 +25020,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 41,
-       "share": 0.002224,
+       "share": 0.002209,
        "parts": 0.02439,
        "med": 46.2,
        "effN": 37,
@@ -24670,7 +25031,7 @@ const REPORT_DATA = {
     {
      "code": "B6000",
      "qty": 2817,
-     "hist": 12719,
+     "hist": 12766,
      "cur": 348,
      "series": [
       416,
@@ -24681,76 +25042,76 @@ const REPORT_DATA = {
       317,
       348
      ],
-     "effN": 10945,
-     "recur": 0.5106,
+     "effN": 11021,
+     "recur": 0.5101,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 3129,
-       "share": 0.24601,
-       "parts": 0.05497,
+       "qty": 3130,
+       "share": 0.245183,
+       "parts": 0.054952,
        "med": 25.3,
-       "effN": 3051,
-       "recur": 0.5116
+       "effN": 3064,
+       "recur": 0.5108
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 2808,
-       "share": 0.220772,
-       "parts": 0.152778,
+       "qty": 2814,
+       "share": 0.220429,
+       "parts": 0.152807,
        "med": 29.6,
-       "effN": 2494,
-       "recur": 0.5052
+       "effN": 2505,
+       "recur": 0.505
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 1727,
-       "share": 0.135781,
-       "parts": 0.025478,
+       "qty": 1728,
+       "share": 0.13536,
+       "parts": 0.025463,
        "med": 27.6,
-       "effN": 1683,
-       "recur": 0.4955
+       "effN": 1689,
+       "recur": 0.4956
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 870,
-       "share": 0.068402,
-       "parts": 0.874713,
-       "med": 28.9,
-       "effN": 832,
-       "recur": 0.4964
+       "qty": 874,
+       "share": 0.068463,
+       "parts": 0.874142,
+       "med": 28.4,
+       "effN": 833,
+       "recur": 0.4958
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
-       "qty": 612,
-       "share": 0.048117,
-       "parts": 0.114379,
-       "med": 31.8,
-       "effN": 593,
-       "recur": 0.4452
+       "qty": 613,
+       "share": 0.048018,
+       "parts": 0.114192,
+       "med": 31.9,
+       "effN": 595,
+       "recur": 0.4437
       },
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 248,
-       "share": 0.019498,
+       "share": 0.019427,
        "parts": 0.024194,
        "med": 20.0,
-       "effN": 243,
-       "recur": 0.4691
+       "effN": 244,
+       "recur": 0.4713
       },
       {
        "name": "Cắm lại / đấu nối lại",
-       "qty": 148,
-       "share": 0.011636,
-       "parts": 0.013514,
-       "med": 22.0,
-       "effN": 142,
-       "recur": 0.4648
+       "qty": 151,
+       "share": 0.011828,
+       "parts": 0.019868,
+       "med": 21.6,
+       "effN": 145,
+       "recur": 0.469
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 68,
-       "share": 0.005346,
+       "share": 0.005327,
        "parts": 0.029412,
        "med": 37.4,
        "effN": 64,
@@ -24759,7 +25120,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 39,
-       "share": 0.003066,
+       "share": 0.003055,
        "parts": 0.025641,
        "med": 46.5,
        "effN": 37,
@@ -24770,7 +25131,7 @@ const REPORT_DATA = {
     {
      "code": "B6014",
      "qty": 1907,
-     "hist": 3757,
+     "hist": 3783,
      "cur": 328,
      "series": [
       453,
@@ -24781,40 +25142,40 @@ const REPORT_DATA = {
       245,
       328
      ],
-     "effN": 2322,
-     "recur": 0.422,
+     "effN": 2340,
+     "recur": 0.4244,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 1331,
-       "share": 0.354272,
-       "parts": 0.000751,
-       "med": 47.2,
+       "qty": 1334,
+       "share": 0.35263,
+       "parts": 0.00075,
+       "med": 47.1,
        "effN": 1034,
        "recur": 0.4062
       },
       {
        "name": "Cập nhật firmware / phần mềm",
-       "qty": 901,
-       "share": 0.239819,
+       "qty": 904,
+       "share": 0.238964,
        "parts": 0.0,
-       "med": 35.0,
+       "med": 34.8,
        "effN": 593,
        "recur": 0.4132
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 744,
-       "share": 0.19803,
-       "parts": 0.002688,
+       "qty": 748,
+       "share": 0.197727,
+       "parts": 0.002674,
        "med": 37.7,
-       "effN": 264,
-       "recur": 0.5038
+       "effN": 282,
+       "recur": 0.5177
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 284,
-       "share": 0.075592,
+       "qty": 287,
+       "share": 0.075866,
        "parts": 0.0,
        "med": 32.3,
        "effN": 185,
@@ -24823,7 +25184,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 96,
-       "share": 0.025552,
+       "share": 0.025377,
        "parts": 0.0,
        "med": 38.7,
        "effN": 78,
@@ -24832,7 +25193,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 70,
-       "share": 0.018632,
+       "share": 0.018504,
        "parts": 0.042857,
        "med": 133.5,
        "effN": 66,
@@ -24840,17 +25201,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
-       "qty": 23,
-       "share": 0.006122,
+       "qty": 24,
+       "share": 0.006344,
        "parts": 0.0,
-       "med": 455.1,
+       "med": 455.0,
        "effN": 10,
        "recur": null
       },
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 14,
-       "share": 0.003726,
+       "share": 0.003701,
        "parts": 0.0,
        "med": 28.5,
        "effN": 10,
@@ -24859,7 +25220,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 1,
-       "share": 0.000266,
+       "share": 0.000264,
        "parts": 0.0,
        "med": 33.1,
        "effN": 1,
@@ -24870,7 +25231,7 @@ const REPORT_DATA = {
     {
      "code": "A0112",
      "qty": 1869,
-     "hist": 12732,
+     "hist": 12796,
      "cur": 335,
      "series": [
       193,
@@ -24881,49 +25242,49 @@ const REPORT_DATA = {
       264,
       335
      ],
-     "effN": 11348,
+     "effN": 11380,
      "recur": 0.1344,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 3708,
-       "share": 0.291235,
-       "parts": 0.004045,
+       "qty": 3723,
+       "share": 0.29095,
+       "parts": 0.004029,
        "med": 12.4,
-       "effN": 3526,
-       "recur": 0.1622
+       "effN": 3536,
+       "recur": 0.1618
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 3177,
-       "share": 0.249529,
-       "parts": 0.005666,
-       "med": 12.0,
-       "effN": 2778,
-       "recur": 0.1202
+       "qty": 3192,
+       "share": 0.249453,
+       "parts": 0.005639,
+       "med": 11.8,
+       "effN": 2790,
+       "recur": 0.1201
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
-       "qty": 1780,
-       "share": 0.139805,
-       "parts": 0.003933,
+       "qty": 1782,
+       "share": 0.139262,
+       "parts": 0.003928,
        "med": 24.0,
-       "effN": 1775,
-       "recur": 0.1476
+       "effN": 1776,
+       "recur": 0.1475
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 1569,
-       "share": 0.123233,
-       "parts": 0.001912,
-       "med": 19.2,
+       "qty": 1573,
+       "share": 0.122929,
+       "parts": 0.001907,
+       "med": 19.1,
        "effN": 1552,
        "recur": 0.1147
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 453,
-       "share": 0.03558,
+       "share": 0.035402,
        "parts": 0.0,
        "med": 35.3,
        "effN": 448,
@@ -24932,7 +25293,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 102,
-       "share": 0.008011,
+       "share": 0.007971,
        "parts": 0.431373,
        "med": 12.2,
        "effN": 95,
@@ -24941,7 +25302,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 96,
-       "share": 0.00754,
+       "share": 0.007502,
        "parts": 0.0,
        "med": 21.9,
        "effN": 94,
@@ -24950,7 +25311,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 61,
-       "share": 0.004791,
+       "share": 0.004767,
        "parts": 0.032787,
        "med": 35.8,
        "effN": 60,
@@ -24959,7 +25320,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 44,
-       "share": 0.003456,
+       "share": 0.003439,
        "parts": 0.0,
        "med": 15.6,
        "effN": 44,
@@ -24970,7 +25331,7 @@ const REPORT_DATA = {
     {
      "code": "A0605",
      "qty": 1441,
-     "hist": 8046,
+     "hist": 8084,
      "cur": 181,
      "series": [
       249,
@@ -24981,31 +25342,31 @@ const REPORT_DATA = {
       186,
       181
      ],
-     "effN": 7111,
-     "recur": 0.2914,
+     "effN": 7141,
+     "recur": 0.2911,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 2404,
-       "share": 0.298782,
-       "parts": 0.004992,
-       "med": 24.1,
-       "effN": 2320,
-       "recur": 0.2862
+       "qty": 2411,
+       "share": 0.298243,
+       "parts": 0.004977,
+       "med": 23.9,
+       "effN": 2322,
+       "recur": 0.2864
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 1932,
-       "share": 0.240119,
-       "parts": 0.011387,
-       "med": 21.2,
-       "effN": 1693,
-       "recur": 0.2959
+       "qty": 1941,
+       "share": 0.240104,
+       "parts": 0.011334,
+       "med": 21.1,
+       "effN": 1709,
+       "recur": 0.2955
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 1445,
-       "share": 0.179592,
+       "share": 0.178748,
        "parts": 0.004844,
        "med": 30.1,
        "effN": 1422,
@@ -25013,9 +25374,9 @@ const REPORT_DATA = {
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
-       "qty": 620,
-       "share": 0.077057,
-       "parts": 0.001613,
+       "qty": 621,
+       "share": 0.076818,
+       "parts": 0.00161,
        "med": 38.2,
        "effN": 618,
        "recur": 0.3657
@@ -25023,7 +25384,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 96,
-       "share": 0.011931,
+       "share": 0.011875,
        "parts": 0.010417,
        "med": 24.9,
        "effN": 94,
@@ -25032,7 +25393,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 91,
-       "share": 0.01131,
+       "share": 0.011257,
        "parts": 0.0,
        "med": 26.4,
        "effN": 83,
@@ -25041,7 +25402,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 91,
-       "share": 0.01131,
+       "share": 0.011257,
        "parts": 0.021978,
        "med": 29.0,
        "effN": 87,
@@ -25050,7 +25411,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 74,
-       "share": 0.009197,
+       "share": 0.009154,
        "parts": 0.689189,
        "med": 39.0,
        "effN": 67,
@@ -25059,7 +25420,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 33,
-       "share": 0.004101,
+       "share": 0.004082,
        "parts": 0.030303,
        "med": 43.9,
        "effN": 33,
@@ -25070,7 +25431,7 @@ const REPORT_DATA = {
     {
      "code": "B6029",
      "qty": 1432,
-     "hist": 13885,
+     "hist": 13914,
      "cur": 184,
      "series": [
       181,
@@ -25081,13 +25442,13 @@ const REPORT_DATA = {
       203,
       184
      ],
-     "effN": 12594,
+     "effN": 12614,
      "recur": 0.2209,
      "sols": [
       {
        "name": "Reset / clear lỗi",
        "qty": 3115,
-       "share": 0.224343,
+       "share": 0.223875,
        "parts": 0.019583,
        "med": 37.1,
        "effN": 3090,
@@ -25096,53 +25457,53 @@ const REPORT_DATA = {
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 2850,
-       "share": 0.205257,
+       "share": 0.20483,
        "parts": 0.089825,
        "med": 34.8,
-       "effN": 2782,
-       "recur": 0.2301
+       "effN": 2783,
+       "recur": 0.2303
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 2706,
-       "share": 0.194887,
-       "parts": 0.162232,
+       "qty": 2710,
+       "share": 0.194768,
+       "parts": 0.162362,
        "med": 36.7,
-       "effN": 2475,
-       "recur": 0.2012
+       "effN": 2477,
+       "recur": 0.201
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 1207,
-       "share": 0.086928,
+       "share": 0.086747,
        "parts": 0.035626,
        "med": 41.3,
-       "effN": 1199,
-       "recur": 0.2494
+       "effN": 1200,
+       "recur": 0.25
       },
       {
        "name": "Thay thế linh kiện",
        "qty": 682,
-       "share": 0.049118,
+       "share": 0.049015,
        "parts": 0.828446,
        "med": 28.7,
-       "effN": 647,
-       "recur": 0.2287
+       "effN": 649,
+       "recur": 0.228
       },
       {
        "name": "Cắm lại / đấu nối lại",
-       "qty": 399,
-       "share": 0.028736,
-       "parts": 0.032581,
+       "qty": 401,
+       "share": 0.02882,
+       "parts": 0.032419,
        "med": 36.6,
-       "effN": 396,
-       "recur": 0.2172
+       "effN": 397,
+       "recur": 0.2166
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
-       "qty": 358,
-       "share": 0.025783,
-       "parts": 0.00838,
+       "qty": 359,
+       "share": 0.025801,
+       "parts": 0.008357,
        "med": 67.7,
        "effN": 326,
        "recur": 0.2914
@@ -25150,7 +25511,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 284,
-       "share": 0.020454,
+       "share": 0.020411,
        "parts": 0.045775,
        "med": 27.7,
        "effN": 284,
@@ -25159,7 +25520,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 131,
-       "share": 0.009435,
+       "share": 0.009415,
        "parts": 0.022901,
        "med": 41.3,
        "effN": 129,
@@ -25170,7 +25531,7 @@ const REPORT_DATA = {
     {
      "code": "B6022",
      "qty": 984,
-     "hist": 9578,
+     "hist": 9605,
      "cur": 158,
      "series": [
       150,
@@ -25181,40 +25542,40 @@ const REPORT_DATA = {
       153,
       158
      ],
-     "effN": 8879,
-     "recur": 0.3132,
+     "effN": 8895,
+     "recur": 0.3135,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 2200,
-       "share": 0.229693,
-       "parts": 0.008636,
-       "med": 16.2,
-       "effN": 2008,
-       "recur": 0.3436
+       "qty": 2201,
+       "share": 0.229151,
+       "parts": 0.008632,
+       "med": 16.1,
+       "effN": 2018,
+       "recur": 0.3454
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 2069,
-       "share": 0.216016,
-       "parts": 0.011116,
+       "qty": 2074,
+       "share": 0.215929,
+       "parts": 0.01109,
        "med": 19.3,
-       "effN": 2000,
-       "recur": 0.3065
+       "effN": 2001,
+       "recur": 0.3063
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 1654,
-       "share": 0.172687,
+       "share": 0.172202,
        "parts": 0.001814,
        "med": 29.8,
-       "effN": 1633,
-       "recur": 0.2982
+       "effN": 1634,
+       "recur": 0.298
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 1179,
-       "share": 0.123095,
+       "share": 0.122749,
        "parts": 0.001696,
        "med": 23.5,
        "effN": 1173,
@@ -25223,7 +25584,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 139,
-       "share": 0.014512,
+       "share": 0.014472,
        "parts": 0.0,
        "med": 22.7,
        "effN": 138,
@@ -25232,7 +25593,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 121,
-       "share": 0.012633,
+       "share": 0.012598,
        "parts": 0.0,
        "med": 23.4,
        "effN": 121,
@@ -25241,7 +25602,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 91,
-       "share": 0.009501,
+       "share": 0.009474,
        "parts": 0.010989,
        "med": 35.4,
        "effN": 85,
@@ -25250,7 +25611,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 54,
-       "share": 0.005638,
+       "share": 0.005622,
        "parts": 0.62963,
        "med": 29.5,
        "effN": 51,
@@ -25259,7 +25620,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 34,
-       "share": 0.00355,
+       "share": 0.00354,
        "parts": 0.0,
        "med": 40.7,
        "effN": 34,
@@ -25270,7 +25631,7 @@ const REPORT_DATA = {
     {
      "code": "B6003",
      "qty": 830,
-     "hist": 2750,
+     "hist": 2771,
      "cur": 137,
      "series": [
       109,
@@ -25281,49 +25642,49 @@ const REPORT_DATA = {
       140,
       137
      ],
-     "effN": 2140,
-     "recur": 0.2009,
+     "effN": 2157,
+     "recur": 0.2007,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 526,
-       "share": 0.191273,
-       "parts": 0.055133,
+       "qty": 529,
+       "share": 0.190906,
+       "parts": 0.05482,
        "med": 32.0,
-       "effN": 438,
-       "recur": 0.1849
+       "effN": 441,
+       "recur": 0.1837
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 445,
-       "share": 0.161818,
-       "parts": 0.060674,
-       "med": 25.7,
-       "effN": 423,
-       "recur": 0.2695
+       "qty": 444,
+       "share": 0.160231,
+       "parts": 0.060811,
+       "med": 25.8,
+       "effN": 424,
+       "recur": 0.2712
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 258,
-       "share": 0.093818,
+       "share": 0.093107,
        "parts": 0.03876,
        "med": 25.2,
-       "effN": 247,
-       "recur": 0.1377
+       "effN": 250,
+       "recur": 0.14
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 147,
-       "share": 0.053455,
+       "share": 0.053049,
        "parts": 0.020408,
        "med": 33.1,
-       "effN": 141,
-       "recur": 0.2553
+       "effN": 142,
+       "recur": 0.2535
       },
       {
        "name": "Thay thế linh kiện",
        "qty": 56,
-       "share": 0.020364,
+       "share": 0.020209,
        "parts": 0.696429,
        "med": 36.9,
        "effN": 49,
@@ -25331,17 +25692,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Cắm lại / đấu nối lại",
-       "qty": 36,
-       "share": 0.013091,
-       "parts": 0.027778,
+       "qty": 37,
+       "share": 0.013353,
+       "parts": 0.027027,
        "med": 25.6,
-       "effN": 35,
-       "recur": 0.0857
+       "effN": 36,
+       "recur": 0.1111
       },
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 30,
-       "share": 0.010909,
+       "share": 0.010826,
        "parts": 0.033333,
        "med": 40.1,
        "effN": 29,
@@ -25350,7 +25711,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 17,
-       "share": 0.006182,
+       "share": 0.006135,
        "parts": 0.0,
        "med": 46.0,
        "effN": 17,
@@ -25359,7 +25720,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 17,
-       "share": 0.006182,
+       "share": 0.006135,
        "parts": 0.0,
        "med": 31.4,
        "effN": 16,
@@ -25370,7 +25731,7 @@ const REPORT_DATA = {
     {
      "code": "A0106",
      "qty": 820,
-     "hist": 2134,
+     "hist": 2173,
      "cur": 141,
      "series": [
       78,
@@ -25381,31 +25742,31 @@ const REPORT_DATA = {
       110,
       141
      ],
-     "effN": 1533,
-     "recur": 0.5871,
+     "effN": 1557,
+     "recur": 0.589,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 651,
-       "share": 0.305061,
-       "parts": 0.006144,
-       "med": 7.7,
-       "effN": 437,
-       "recur": 0.7048
+       "qty": 664,
+       "share": 0.305568,
+       "parts": 0.006024,
+       "med": 7.4,
+       "effN": 455,
+       "recur": 0.7121
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 436,
-       "share": 0.204311,
+       "share": 0.200644,
        "parts": 0.002294,
        "med": 16.8,
-       "effN": 418,
-       "recur": 0.5646
+       "effN": 419,
+       "recur": 0.5632
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 292,
-       "share": 0.136832,
+       "share": 0.134376,
        "parts": 0.0,
        "med": 21.3,
        "effN": 289,
@@ -25413,8 +25774,8 @@ const REPORT_DATA = {
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 156,
-       "share": 0.073102,
+       "qty": 157,
+       "share": 0.07225,
        "parts": 0.0,
        "med": 19.0,
        "effN": 154,
@@ -25423,7 +25784,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 21,
-       "share": 0.009841,
+       "share": 0.009664,
        "parts": 0.0,
        "med": 23.8,
        "effN": 21,
@@ -25432,7 +25793,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 11,
-       "share": 0.005155,
+       "share": 0.005062,
        "parts": 0.0,
        "med": 19.1,
        "effN": 11,
@@ -25441,7 +25802,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 10,
-       "share": 0.004686,
+       "share": 0.004602,
        "parts": 0.3,
        "med": 40.4,
        "effN": 9,
@@ -25450,7 +25811,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 7,
-       "share": 0.00328,
+       "share": 0.003221,
        "parts": 0.0,
        "med": 23.9,
        "effN": 7,
@@ -25459,7 +25820,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 6,
-       "share": 0.002812,
+       "share": 0.002761,
        "parts": 0.0,
        "med": 37.1,
        "effN": 5,
@@ -25470,7 +25831,7 @@ const REPORT_DATA = {
     {
      "code": "B6059",
      "qty": 581,
-     "hist": 1032,
+     "hist": 1040,
      "cur": 55,
      "series": [
       70,
@@ -25481,49 +25842,49 @@ const REPORT_DATA = {
       43,
       55
      ],
-     "effN": 689,
-     "recur": 0.4165,
+     "effN": 711,
+     "recur": 0.4233,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 414,
-       "share": 0.401163,
-       "parts": 0.002415,
-       "med": 15.7,
-       "effN": 295,
-       "recur": 0.4237
+       "qty": 415,
+       "share": 0.399038,
+       "parts": 0.00241,
+       "med": 15.8,
+       "effN": 309,
+       "recur": 0.4337
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 271,
-       "share": 0.262597,
+       "share": 0.260577,
        "parts": 0.00369,
        "med": 16.6,
-       "effN": 246,
-       "recur": 0.4065
+       "effN": 248,
+       "recur": 0.4032
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 69,
-       "share": 0.06686,
+       "share": 0.066346,
        "parts": 0.0,
        "med": 22.8,
-       "effN": 64,
-       "recur": 0.4531
+       "effN": 65,
+       "recur": 0.4615
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 42,
-       "share": 0.040698,
+       "share": 0.040385,
        "parts": 0.0,
        "med": 15.2,
-       "effN": 38,
-       "recur": 0.3947
+       "effN": 40,
+       "recur": 0.425
       },
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 6,
-       "share": 0.005814,
+       "share": 0.005769,
        "parts": 0.0,
        "med": 10.7,
        "effN": 6,
@@ -25532,7 +25893,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 5,
-       "share": 0.004845,
+       "share": 0.004808,
        "parts": 0.0,
        "med": 24.8,
        "effN": 5,
@@ -25541,7 +25902,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 4,
-       "share": 0.003876,
+       "share": 0.003846,
        "parts": 0.0,
        "med": 40.3,
        "effN": 2,
@@ -25550,7 +25911,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 2,
-       "share": 0.001938,
+       "share": 0.001923,
        "parts": 0.0,
        "med": 19.0,
        "effN": 2,
@@ -25562,16 +25923,16 @@ const REPORT_DATA = {
   },
   "BSS-12": {
    "seg": "BSS",
-   "total": 49516,
+   "total": 49858,
    "win": 11520,
    "week": 2025,
-   "effN": 41307,
-   "recur": 0.3635,
+   "effN": 41508,
+   "recur": 0.3629,
    "codes": [
     {
      "code": "C6100",
      "qty": 2881,
-     "hist": 6005,
+     "hist": 6069,
      "cur": 433,
      "series": [
       319,
@@ -25582,85 +25943,85 @@ const REPORT_DATA = {
       494,
       433
      ],
-     "effN": 4036,
-     "recur": 0.2887,
+     "effN": 4058,
+     "recur": 0.2878,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 1082,
-       "share": 0.180183,
-       "parts": 0.010166,
-       "med": 14.5,
-       "effN": 997,
-       "recur": 0.3882
+       "qty": 1084,
+       "share": 0.178613,
+       "parts": 0.010148,
+       "med": 14.4,
+       "effN": 998,
+       "recur": 0.3878
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 931,
-       "share": 0.155037,
-       "parts": 0.012889,
+       "share": 0.153403,
+       "parts": 0.013963,
        "med": 17.7,
        "effN": 841,
        "recur": 0.2866
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 620,
-       "share": 0.103247,
+       "qty": 622,
+       "share": 0.102488,
        "parts": 0.0,
        "med": 22.3,
-       "effN": 585,
-       "recur": 0.1829
+       "effN": 586,
+       "recur": 0.1843
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
-       "qty": 351,
-       "share": 0.058451,
+       "qty": 352,
+       "share": 0.058,
        "parts": 0.0,
        "med": 20.4,
-       "effN": 329,
-       "recur": 0.3526
+       "effN": 331,
+       "recur": 0.3505
       },
       {
        "name": "Cắm lại / đấu nối lại",
-       "qty": 68,
-       "share": 0.011324,
-       "parts": 0.014706,
-       "med": 19.0,
-       "effN": 65,
-       "recur": 0.2
+       "qty": 71,
+       "share": 0.011699,
+       "parts": 0.014085,
+       "med": 20.5,
+       "effN": 66,
+       "recur": 0.197
       },
       {
        "name": "Vệ sinh / siết lại đấu nối",
-       "qty": 52,
-       "share": 0.008659,
+       "qty": 53,
+       "share": 0.008733,
        "parts": 0.0,
-       "med": 26.3,
+       "med": 26.1,
        "effN": 34,
        "recur": 0.0882
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 35,
-       "share": 0.005828,
-       "parts": 0.685714,
-       "med": 23.0,
+       "qty": 37,
+       "share": 0.006097,
+       "parts": 0.702703,
+       "med": 25.6,
        "effN": 34,
        "recur": 0.2059
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
-       "qty": 30,
-       "share": 0.004996,
+       "qty": 31,
+       "share": 0.005108,
        "parts": 0.0,
-       "med": 28.0,
+       "med": 29.5,
        "effN": 24,
        "recur": null
       },
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 19,
-       "share": 0.003164,
+       "share": 0.003131,
        "parts": 0.052632,
        "med": 28.9,
        "effN": 15,
@@ -25671,7 +26032,7 @@ const REPORT_DATA = {
     {
      "code": "B6000",
      "qty": 1216,
-     "hist": 3641,
+     "hist": 3660,
      "cur": 132,
      "series": [
       205,
@@ -25682,67 +26043,67 @@ const REPORT_DATA = {
       98,
       132
      ],
-     "effN": 2966,
-     "recur": 0.6392,
+     "effN": 2996,
+     "recur": 0.6365,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 790,
-       "share": 0.216973,
-       "parts": 0.162025,
-       "med": 31.8,
-       "effN": 673,
-       "recur": 0.636
+       "qty": 791,
+       "share": 0.21612,
+       "parts": 0.16182,
+       "med": 31.9,
+       "effN": 679,
+       "recur": 0.6333
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 727,
-       "share": 0.19967,
-       "parts": 0.074278,
+       "qty": 729,
+       "share": 0.19918,
+       "parts": 0.075446,
        "med": 23.5,
-       "effN": 687,
-       "recur": 0.6405
+       "effN": 696,
+       "recur": 0.6336
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 403,
-       "share": 0.110684,
+       "share": 0.110109,
        "parts": 0.024814,
        "med": 29.2,
-       "effN": 384,
-       "recur": 0.6042
+       "effN": 387,
+       "recur": 0.6047
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 318,
-       "share": 0.087339,
-       "parts": 0.918239,
-       "med": 26.5,
+       "qty": 317,
+       "share": 0.086612,
+       "parts": 0.921136,
+       "med": 26.4,
        "effN": 303,
        "recur": 0.6766
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 131,
-       "share": 0.035979,
+       "share": 0.035792,
        "parts": 0.183206,
        "med": 35.5,
-       "effN": 125,
-       "recur": 0.624
+       "effN": 126,
+       "recur": 0.627
       },
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 60,
-       "share": 0.016479,
+       "share": 0.016393,
        "parts": 0.0,
        "med": 18.7,
-       "effN": 59,
-       "recur": 0.5593
+       "effN": 60,
+       "recur": 0.55
       },
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 43,
-       "share": 0.01181,
+       "share": 0.011749,
        "parts": 0.023256,
        "med": 27.1,
        "effN": 41,
@@ -25751,7 +26112,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 14,
-       "share": 0.003845,
+       "share": 0.003825,
        "parts": 0.0,
        "med": 34.9,
        "effN": 12,
@@ -25760,7 +26121,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 11,
-       "share": 0.003021,
+       "share": 0.003005,
        "parts": 0.090909,
        "med": 45.9,
        "effN": 9,
@@ -25771,7 +26132,7 @@ const REPORT_DATA = {
     {
      "code": "A0112",
      "qty": 1073,
-     "hist": 7418,
+     "hist": 7479,
      "cur": 306,
      "series": [
       82,
@@ -25782,31 +26143,31 @@ const REPORT_DATA = {
       132,
       306
      ],
-     "effN": 6541,
-     "recur": 0.1235,
+     "effN": 6555,
+     "recur": 0.1234,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 1931,
-       "share": 0.260313,
-       "parts": 0.004143,
-       "med": 17.0,
-       "effN": 1773,
-       "recur": 0.1252
+       "qty": 1945,
+       "share": 0.260062,
+       "parts": 0.004113,
+       "med": 17.2,
+       "effN": 1780,
+       "recur": 0.1253
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 1726,
-       "share": 0.232677,
-       "parts": 0.002897,
-       "med": 12.9,
-       "effN": 1475,
-       "recur": 0.1369
+       "qty": 1742,
+       "share": 0.232919,
+       "parts": 0.00287,
+       "med": 12.7,
+       "effN": 1480,
+       "recur": 0.1365
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 1181,
-       "share": 0.159207,
+       "share": 0.157909,
        "parts": 0.000847,
        "med": 27.1,
        "effN": 1181,
@@ -25814,9 +26175,9 @@ const REPORT_DATA = {
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 890,
-       "share": 0.119978,
-       "parts": 0.001124,
+       "qty": 893,
+       "share": 0.119401,
+       "parts": 0.00112,
        "med": 21.3,
        "effN": 873,
        "recur": 0.126
@@ -25824,7 +26185,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 384,
-       "share": 0.051766,
+       "share": 0.051344,
        "parts": 0.0,
        "med": 21.4,
        "effN": 378,
@@ -25833,7 +26194,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 70,
-       "share": 0.009437,
+       "share": 0.00936,
        "parts": 0.0,
        "med": 27.5,
        "effN": 70,
@@ -25842,7 +26203,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 68,
-       "share": 0.009167,
+       "share": 0.009092,
        "parts": 0.0,
        "med": 41.6,
        "effN": 68,
@@ -25850,19 +26211,19 @@ const REPORT_DATA = {
       },
       {
        "name": "Thay thế linh kiện",
-       "qty": 41,
-       "share": 0.005527,
-       "parts": 0.243902,
+       "qty": 42,
+       "share": 0.005616,
+       "parts": 0.238095,
        "med": 19.3,
        "effN": 41,
        "recur": 0.0488
       },
       {
        "name": "Vệ sinh / siết lại đấu nối",
-       "qty": 28,
-       "share": 0.003775,
+       "qty": 29,
+       "share": 0.003878,
        "parts": 0.0,
-       "med": 26.1,
+       "med": 24.6,
        "effN": 27,
        "recur": 0.1852
       }
@@ -25871,7 +26232,7 @@ const REPORT_DATA = {
     {
      "code": "B6003",
      "qty": 1059,
-     "hist": 2425,
+     "hist": 2449,
      "cur": 223,
      "series": [
       110,
@@ -25882,40 +26243,40 @@ const REPORT_DATA = {
       176,
       223
      ],
-     "effN": 1617,
-     "recur": 0.2727,
+     "effN": 1631,
+     "recur": 0.2728,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 368,
-       "share": 0.151753,
-       "parts": 0.027174,
+       "qty": 372,
+       "share": 0.151899,
+       "parts": 0.026882,
        "med": 31.9,
-       "effN": 280,
-       "recur": 0.2893
+       "effN": 284,
+       "recur": 0.2887
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 306,
-       "share": 0.126186,
-       "parts": 0.042484,
-       "med": 22.6,
-       "effN": 264,
-       "recur": 0.3636
+       "qty": 310,
+       "share": 0.126582,
+       "parts": 0.041935,
+       "med": 22.4,
+       "effN": 268,
+       "recur": 0.3582
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 161,
-       "share": 0.066392,
+       "share": 0.065741,
        "parts": 0.012422,
        "med": 32.6,
-       "effN": 151,
-       "recur": 0.1656
+       "effN": 152,
+       "recur": 0.1645
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 130,
-       "share": 0.053608,
+       "share": 0.053083,
        "parts": 0.007692,
        "med": 33.1,
        "effN": 120,
@@ -25924,7 +26285,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 29,
-       "share": 0.011959,
+       "share": 0.011842,
        "parts": 0.655172,
        "med": 25.7,
        "effN": 22,
@@ -25933,37 +26294,37 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 27,
-       "share": 0.011134,
+       "share": 0.011025,
        "parts": 0.0,
        "med": 48.0,
-       "effN": 26,
-       "recur": 0.1154
+       "effN": 27,
+       "recur": 0.1111
       },
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 19,
-       "share": 0.007835,
+       "share": 0.007758,
        "parts": 0.0,
        "med": 47.9,
        "effN": 18,
        "recur": null
       },
       {
-       "name": "Vệ sinh / siết lại đấu nối",
-       "qty": 15,
-       "share": 0.006186,
+       "name": "Miễn trừ / nguyên nhân khách quan",
+       "qty": 17,
+       "share": 0.006942,
        "parts": 0.0,
-       "med": 26.7,
-       "effN": 15,
+       "med": 24.2,
+       "effN": 13,
        "recur": null
       },
       {
-       "name": "Miễn trừ / nguyên nhân khách quan",
-       "qty": 13,
-       "share": 0.005361,
+       "name": "Vệ sinh / siết lại đấu nối",
+       "qty": 15,
+       "share": 0.006125,
        "parts": 0.0,
-       "med": 34.6,
-       "effN": 13,
+       "med": 26.7,
+       "effN": 15,
        "recur": null
       }
      ]
@@ -25971,7 +26332,7 @@ const REPORT_DATA = {
     {
      "code": "B6029",
      "qty": 1001,
-     "hist": 3528,
+     "hist": 3544,
      "cur": 140,
      "series": [
       143,
@@ -25982,40 +26343,40 @@ const REPORT_DATA = {
       161,
       140
      ],
-     "effN": 2783,
-     "recur": 0.1416,
+     "effN": 2802,
+     "recur": 0.1406,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 659,
-       "share": 0.186791,
+       "share": 0.185948,
        "parts": 0.06525,
        "med": 35.7,
-       "effN": 629,
-       "recur": 0.1399
+       "effN": 632,
+       "recur": 0.1392
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 566,
-       "share": 0.160431,
-       "parts": 0.081272,
+       "qty": 570,
+       "share": 0.160835,
+       "parts": 0.080702,
        "med": 35.0,
-       "effN": 498,
-       "recur": 0.1586
+       "effN": 500,
+       "recur": 0.158
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 475,
-       "share": 0.134637,
+       "share": 0.134029,
        "parts": 0.014737,
        "med": 37.2,
-       "effN": 466,
-       "recur": 0.1395
+       "effN": 467,
+       "recur": 0.1392
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 281,
-       "share": 0.079649,
+       "share": 0.079289,
        "parts": 0.017794,
        "med": 39.4,
        "effN": 280,
@@ -26023,17 +26384,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Cắm lại / đấu nối lại",
-       "qty": 115,
-       "share": 0.032596,
+       "qty": 116,
+       "share": 0.032731,
        "parts": 0.0,
-       "med": 23.3,
-       "effN": 110,
-       "recur": 0.0545
+       "med": 22.9,
+       "effN": 113,
+       "recur": 0.0531
       },
       {
        "name": "Thay thế linh kiện",
        "qty": 110,
-       "share": 0.031179,
+       "share": 0.031038,
        "parts": 0.827273,
        "med": 39.0,
        "effN": 96,
@@ -26041,17 +26402,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
-       "qty": 40,
-       "share": 0.011338,
-       "parts": 0.05,
-       "med": 51.0,
+       "qty": 41,
+       "share": 0.011569,
+       "parts": 0.04878,
+       "med": 49.3,
        "effN": 37,
        "recur": 0.1892
       },
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 40,
-       "share": 0.011338,
+       "share": 0.011287,
        "parts": 0.0,
        "med": 39.1,
        "effN": 40,
@@ -26060,7 +26421,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 33,
-       "share": 0.009354,
+       "share": 0.009312,
        "parts": 0.0,
        "med": 37.2,
        "effN": 32,
@@ -26071,7 +26432,7 @@ const REPORT_DATA = {
     {
      "code": "A0106",
      "qty": 951,
-     "hist": 2567,
+     "hist": 2622,
      "cur": 208,
      "series": [
       77,
@@ -26082,31 +26443,31 @@ const REPORT_DATA = {
       120,
       208
      ],
-     "effN": 1928,
-     "recur": 0.5067,
+     "effN": 1939,
+     "recur": 0.5075,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 872,
-       "share": 0.339696,
+       "qty": 891,
+       "share": 0.339817,
        "parts": 0.0,
-       "med": 12.9,
-       "effN": 610,
-       "recur": 0.577
+       "med": 12.7,
+       "effN": 619,
+       "recur": 0.5784
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 562,
-       "share": 0.218933,
-       "parts": 0.001779,
-       "med": 19.7,
+       "qty": 563,
+       "share": 0.214722,
+       "parts": 0.001776,
+       "med": 19.6,
        "effN": 527,
        "recur": 0.4915
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 273,
-       "share": 0.10635,
+       "share": 0.104119,
        "parts": 0.0,
        "med": 24.5,
        "effN": 272,
@@ -26115,7 +26476,7 @@ const REPORT_DATA = {
       {
        "name": "Reset / clear lỗi",
        "qty": 136,
-       "share": 0.05298,
+       "share": 0.051869,
        "parts": 0.0,
        "med": 29.6,
        "effN": 135,
@@ -26124,7 +26485,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 58,
-       "share": 0.022594,
+       "share": 0.022121,
        "parts": 0.0,
        "med": 35.7,
        "effN": 58,
@@ -26133,7 +26494,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 16,
-       "share": 0.006233,
+       "share": 0.006102,
        "parts": 0.0,
        "med": 23.7,
        "effN": 16,
@@ -26142,7 +26503,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 14,
-       "share": 0.005454,
+       "share": 0.005339,
        "parts": 0.0,
        "med": 41.0,
        "effN": 13,
@@ -26151,7 +26512,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 10,
-       "share": 0.003896,
+       "share": 0.003814,
        "parts": 0.0,
        "med": 38.6,
        "effN": 10,
@@ -26160,7 +26521,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 3,
-       "share": 0.001169,
+       "share": 0.001144,
        "parts": 0.0,
        "med": 28.2,
        "effN": 3,
@@ -26171,7 +26532,7 @@ const REPORT_DATA = {
     {
      "code": "B6022",
      "qty": 382,
-     "hist": 6404,
+     "hist": 6420,
      "cur": 59,
      "series": [
       80,
@@ -26182,32 +26543,32 @@ const REPORT_DATA = {
       50,
       59
      ],
-     "effN": 6084,
-     "recur": 0.4338,
+     "effN": 6097,
+     "recur": 0.4332,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 1434,
-       "share": 0.223923,
-       "parts": 0.002789,
-       "med": 15.8,
-       "effN": 1336,
-       "recur": 0.4199
+       "qty": 1435,
+       "share": 0.22352,
+       "parts": 0.002787,
+       "med": 15.9,
+       "effN": 1341,
+       "recur": 0.4198
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 1162,
-       "share": 0.181449,
-       "parts": 0.001721,
-       "med": 23.8,
-       "effN": 1132,
-       "recur": 0.4249
+       "qty": 1165,
+       "share": 0.181464,
+       "parts": 0.001717,
+       "med": 23.9,
+       "effN": 1134,
+       "recur": 0.4242
       },
       {
        "name": "Reset / clear lỗi",
-       "qty": 976,
-       "share": 0.152405,
-       "parts": 0.005123,
+       "qty": 977,
+       "share": 0.152181,
+       "parts": 0.005118,
        "med": 23.1,
        "effN": 970,
        "recur": 0.399
@@ -26215,16 +26576,16 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 957,
-       "share": 0.149438,
+       "share": 0.149065,
        "parts": 0.0,
        "med": 21.3,
-       "effN": 951,
-       "recur": 0.5237
+       "effN": 952,
+       "recur": 0.5231
       },
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 102,
-       "share": 0.015928,
+       "share": 0.015888,
        "parts": 0.0,
        "med": 21.9,
        "effN": 102,
@@ -26233,7 +26594,7 @@ const REPORT_DATA = {
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 55,
-       "share": 0.008588,
+       "share": 0.008567,
        "parts": 0.0,
        "med": 26.4,
        "effN": 55,
@@ -26242,16 +26603,16 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 51,
-       "share": 0.007964,
+       "share": 0.007944,
        "parts": 0.0,
        "med": 41.4,
-       "effN": 50,
-       "recur": 0.48
+       "effN": 51,
+       "recur": 0.4706
       },
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 33,
-       "share": 0.005153,
+       "share": 0.00514,
        "parts": 0.0,
        "med": 42.7,
        "effN": 31,
@@ -26260,7 +26621,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 16,
-       "share": 0.002498,
+       "share": 0.002492,
        "parts": 0.4375,
        "med": 15.3,
        "effN": 15,
@@ -26271,7 +26632,7 @@ const REPORT_DATA = {
     {
      "code": "B6021",
      "qty": 357,
-     "hist": 1048,
+     "hist": 1057,
      "cur": 38,
      "series": [
       67,
@@ -26282,31 +26643,31 @@ const REPORT_DATA = {
       41,
       38
      ],
-     "effN": 815,
-     "recur": 0.2601,
+     "effN": 824,
+     "recur": 0.2585,
      "sols": [
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
-       "qty": 223,
-       "share": 0.212786,
-       "parts": 0.017937,
-       "med": 41.1,
+       "qty": 226,
+       "share": 0.213813,
+       "parts": 0.017699,
+       "med": 41.9,
        "effN": 215,
        "recur": 0.2419
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 160,
-       "share": 0.152672,
-       "parts": 0.01875,
+       "qty": 162,
+       "share": 0.153264,
+       "parts": 0.018519,
        "med": 33.5,
-       "effN": 132,
-       "recur": 0.2273
+       "effN": 133,
+       "recur": 0.2256
       },
       {
        "name": "Reset / clear lỗi",
        "qty": 85,
-       "share": 0.081107,
+       "share": 0.080416,
        "parts": 0.0,
        "med": 44.7,
        "effN": 84,
@@ -26315,7 +26676,7 @@ const REPORT_DATA = {
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 76,
-       "share": 0.072519,
+       "share": 0.071902,
        "parts": 0.0,
        "med": 40.3,
        "effN": 76,
@@ -26324,7 +26685,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 42,
-       "share": 0.040076,
+       "share": 0.039735,
        "parts": 0.0,
        "med": 34.7,
        "effN": 41,
@@ -26333,7 +26694,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 39,
-       "share": 0.037214,
+       "share": 0.036897,
        "parts": 0.487179,
        "med": 38.9,
        "effN": 33,
@@ -26342,7 +26703,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 19,
-       "share": 0.01813,
+       "share": 0.017975,
        "parts": 0.0,
        "med": 32.1,
        "effN": 19,
@@ -26350,17 +26711,17 @@ const REPORT_DATA = {
       },
       {
        "name": "Cập nhật firmware / phần mềm",
-       "qty": 11,
-       "share": 0.010496,
+       "qty": 12,
+       "share": 0.011353,
        "parts": 0.0,
-       "med": 44.9,
+       "med": 44.8,
        "effN": 10,
        "recur": null
       },
       {
        "name": "Vệ sinh / siết lại đấu nối",
        "qty": 3,
-       "share": 0.002863,
+       "share": 0.002838,
        "parts": 0.0,
        "med": 38.1,
        "effN": 3,
@@ -26371,7 +26732,7 @@ const REPORT_DATA = {
     {
      "code": "B6059",
      "qty": 329,
-     "hist": 537,
+     "hist": 543,
      "cur": 36,
      "series": [
       49,
@@ -26382,22 +26743,22 @@ const REPORT_DATA = {
       21,
       36
      ],
-     "effN": 356,
-     "recur": 0.5478,
+     "effN": 368,
+     "recur": 0.5489,
      "sols": [
       {
        "name": "Khác / chưa rõ",
-       "qty": 202,
-       "share": 0.376164,
-       "parts": 0.00495,
-       "med": 16.3,
-       "effN": 130,
-       "recur": 0.4923
+       "qty": 203,
+       "share": 0.373849,
+       "parts": 0.004926,
+       "med": 16.2,
+       "effN": 138,
+       "recur": 0.5
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 157,
-       "share": 0.292365,
+       "share": 0.289134,
        "parts": 0.006369,
        "med": 15.7,
        "effN": 141,
@@ -26406,16 +26767,16 @@ const REPORT_DATA = {
       {
        "name": "Reset / clear lỗi",
        "qty": 38,
-       "share": 0.070764,
+       "share": 0.069982,
        "parts": 0.0,
        "med": 15.9,
-       "effN": 34,
-       "recur": 0.7353
+       "effN": 35,
+       "recur": 0.7143
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 28,
-       "share": 0.052142,
+       "share": 0.051565,
        "parts": 0.0,
        "med": 19.6,
        "effN": 27,
@@ -26424,7 +26785,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 4,
-       "share": 0.007449,
+       "share": 0.007366,
        "parts": 0.0,
        "med": 23.6,
        "effN": 4,
@@ -26433,7 +26794,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 2,
-       "share": 0.003724,
+       "share": 0.003683,
        "parts": 0.0,
        "med": 18.6,
        "effN": 2,
@@ -26442,7 +26803,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 2,
-       "share": 0.003724,
+       "share": 0.003683,
        "parts": 0.0,
        "med": 32.0,
        "effN": 2,
@@ -26453,7 +26814,7 @@ const REPORT_DATA = {
     {
      "code": "A0110",
      "qty": 315,
-     "hist": 1710,
+     "hist": 1715,
      "cur": 40,
      "series": [
       48,
@@ -26464,22 +26825,22 @@ const REPORT_DATA = {
       30,
       40
      ],
-     "effN": 1510,
-     "recur": 0.2325,
+     "effN": 1519,
+     "recur": 0.2337,
      "sols": [
       {
        "name": "Vệ sinh / siết lại đấu nối",
-       "qty": 318,
-       "share": 0.185965,
-       "parts": 0.003145,
-       "med": 20.2,
-       "effN": 310,
-       "recur": 0.2355
+       "qty": 317,
+       "share": 0.18484,
+       "parts": 0.003155,
+       "med": 20.1,
+       "effN": 314,
+       "recur": 0.2357
       },
       {
        "name": "Kiểm tra tại chỗ, không nêu thao tác",
        "qty": 315,
-       "share": 0.184211,
+       "share": 0.183673,
        "parts": 0.0,
        "med": 22.1,
        "effN": 315,
@@ -26488,25 +26849,25 @@ const REPORT_DATA = {
       {
        "name": "Reset / clear lỗi",
        "qty": 281,
-       "share": 0.164327,
+       "share": 0.163848,
        "parts": 0.0,
        "med": 28.4,
-       "effN": 278,
-       "recur": 0.2302
+       "effN": 280,
+       "recur": 0.2321
       },
       {
        "name": "Khác / chưa rõ",
-       "qty": 223,
-       "share": 0.130409,
-       "parts": 0.004484,
+       "qty": 224,
+       "share": 0.130612,
+       "parts": 0.004464,
        "med": 27.1,
-       "effN": 207,
-       "recur": 0.2947
+       "effN": 209,
+       "recur": 0.3014
       },
       {
        "name": "Không tồn lỗi khi tới nơi",
        "qty": 182,
-       "share": 0.106433,
+       "share": 0.106122,
        "parts": 0.0,
        "med": 30.2,
        "effN": 181,
@@ -26515,7 +26876,7 @@ const REPORT_DATA = {
       {
        "name": "Miễn trừ / nguyên nhân khách quan",
        "qty": 23,
-       "share": 0.01345,
+       "share": 0.013411,
        "parts": 0.0,
        "med": 47.9,
        "effN": 23,
@@ -26524,7 +26885,7 @@ const REPORT_DATA = {
       {
        "name": "Cắm lại / đấu nối lại",
        "qty": 10,
-       "share": 0.005848,
+       "share": 0.005831,
        "parts": 0.0,
        "med": 53.4,
        "effN": 10,
@@ -26533,7 +26894,7 @@ const REPORT_DATA = {
       {
        "name": "Thay thế linh kiện",
        "qty": 9,
-       "share": 0.005263,
+       "share": 0.005248,
        "parts": 0.444444,
        "med": 61.3,
        "effN": 8,
@@ -26542,7 +26903,7 @@ const REPORT_DATA = {
       {
        "name": "Cập nhật firmware / phần mềm",
        "qty": 8,
-       "share": 0.004678,
+       "share": 0.004665,
        "parts": 0.0,
        "med": 47.2,
        "effN": 8,
@@ -26698,6 +27059,7 @@ const REPORT_DATA = {
   "B6086": "Charger Input Under Voltage",
   "B6088": "Charger Low Output Current",
   "B6090": "Charger Charger Fan Fault",
+  "B6091": "Charger Sampling Fault",
   "B6094": "Charger Input Over Voltage",
   "B6095": "Battery Over Voltage",
   "B6101": "LowBatteryVoltage",
@@ -26765,89 +27127,89 @@ const REPORT_DATA = {
   "rows": [
    {
     "name": "Kiểm tra tại chỗ, không nêu thao tác",
-    "qty": 84911,
-    "share": 0.268984,
-    "parts": 0.028901,
+    "qty": 85084,
+    "share": 0.269032,
+    "parts": 0.028936,
     "med": 19.7,
-    "effN": 71589,
-    "recur": 0.4589
+    "effN": 71719,
+    "recur": 0.4584
    },
    {
     "name": "Khác / chưa rõ",
-    "qty": 82043,
-    "share": 0.259899,
-    "parts": 0.052521,
+    "qty": 82225,
+    "share": 0.259992,
+    "parts": 0.052527,
     "med": 20.3,
-    "effN": 54691,
-    "recur": 0.4595
+    "effN": 55072,
+    "recur": 0.4589
    },
    {
     "name": "Reset / clear lỗi",
-    "qty": 63459,
-    "share": 0.201028,
-    "parts": 0.008383,
+    "qty": 63524,
+    "share": 0.20086,
+    "parts": 0.008391,
     "med": 21.7,
-    "effN": 54999,
-    "recur": 0.5024
+    "effN": 55048,
+    "recur": 0.5023
    },
    {
     "name": "Không tồn lỗi khi tới nơi",
-    "qty": 47130,
-    "share": 0.1493,
-    "parts": 0.013579,
+    "qty": 47142,
+    "share": 0.149061,
+    "parts": 0.013555,
     "med": 27.3,
-    "effN": 36424,
+    "effN": 36446,
     "recur": 0.4447
    },
    {
     "name": "Thay thế linh kiện",
-    "qty": 14911,
-    "share": 0.047236,
-    "parts": 0.831266,
-    "med": 34.0,
-    "effN": 9607,
-    "recur": 0.2598
+    "qty": 14976,
+    "share": 0.047353,
+    "parts": 0.831263,
+    "med": 33.9,
+    "effN": 9628,
+    "recur": 0.2593
    },
    {
     "name": "Miễn trừ / nguyên nhân khách quan",
-    "qty": 6577,
-    "share": 0.020835,
-    "parts": 0.008819,
+    "qty": 6609,
+    "share": 0.020897,
+    "parts": 0.008776,
     "med": 25.6,
-    "effN": 4426,
-    "recur": 0.3095
+    "effN": 4431,
+    "recur": 0.3094
    },
    {
     "name": "Cập nhật firmware / phần mềm",
-    "qty": 6389,
-    "share": 0.020239,
-    "parts": 0.010487,
+    "qty": 6403,
+    "share": 0.020246,
+    "parts": 0.010464,
     "med": 35.7,
-    "effN": 3584,
-    "recur": 0.2695
+    "effN": 3587,
+    "recur": 0.2696
    },
    {
     "name": "Vệ sinh / siết lại đấu nối",
-    "qty": 5441,
-    "share": 0.017236,
-    "parts": 0.011946,
+    "qty": 5457,
+    "share": 0.017255,
+    "parts": 0.011911,
     "med": 21.9,
-    "effN": 4654,
-    "recur": 0.3653
+    "effN": 4666,
+    "recur": 0.365
    },
    {
     "name": "Cắm lại / đấu nối lại",
-    "qty": 4812,
-    "share": 0.015244,
-    "parts": 0.011014,
+    "qty": 4840,
+    "share": 0.015304,
+    "parts": 0.01157,
     "med": 25.7,
-    "effN": 3722,
-    "recur": 0.3342
+    "effN": 3743,
+    "recur": 0.3334
    }
   ],
-  "total": 315673,
-  "covered": 315673,
-  "labelled": 0.86006,
+  "total": 316260,
+  "covered": 316260,
+  "labelled": 0.859152,
   "recurDays": 30,
   "minN": 25,
   "seg": {
@@ -26855,184 +27217,184 @@ const REPORT_DATA = {
     "rows": [
      {
       "name": "Khác / chưa rõ",
-      "qty": 31061,
-      "share": 0.226048,
-      "parts": 0.075207,
+      "qty": 31084,
+      "share": 0.225955,
+      "parts": 0.075216,
       "med": 22.4,
-      "effN": 11525,
-      "recur": 0.4125
+      "effN": 11687,
+      "recur": 0.4116
      },
      {
       "name": "Kiểm tra tại chỗ, không nêu thao tác",
-      "qty": 30948,
-      "share": 0.225225,
-      "parts": 0.03535,
+      "qty": 30991,
+      "share": 0.225279,
+      "parts": 0.03543,
       "med": 20.5,
-      "effN": 22960,
-      "recur": 0.4609
+      "effN": 23005,
+      "recur": 0.4605
      },
      {
       "name": "Không tồn lỗi khi tới nơi",
-      "qty": 29179,
-      "share": 0.212351,
-      "parts": 0.012886,
+      "qty": 29180,
+      "share": 0.212115,
+      "parts": 0.012851,
       "med": 27.2,
-      "effN": 19164,
-      "recur": 0.4946
+      "effN": 19172,
+      "recur": 0.4945
      },
      {
       "name": "Reset / clear lỗi",
-      "qty": 24546,
-      "share": 0.178635,
-      "parts": 0.007863,
+      "qty": 24568,
+      "share": 0.178589,
+      "parts": 0.007937,
       "med": 23.9,
-      "effN": 17784,
+      "effN": 17794,
       "recur": 0.5091
      },
      {
       "name": "Thay thế linh kiện",
-      "qty": 9901,
-      "share": 0.072055,
-      "parts": 0.870114,
+      "qty": 9939,
+      "share": 0.072248,
+      "parts": 0.870208,
       "med": 35.6,
-      "effN": 5620,
-      "recur": 0.1804
+      "effN": 5637,
+      "recur": 0.1801
      },
      {
       "name": "Cập nhật firmware / phần mềm",
-      "qty": 3900,
-      "share": 0.028382,
-      "parts": 0.011026,
+      "qty": 3910,
+      "share": 0.028423,
+      "parts": 0.010997,
       "med": 35.5,
-      "effN": 1747,
-      "recur": 0.2793
+      "effN": 1748,
+      "recur": 0.2792
      },
      {
       "name": "Miễn trừ / nguyên nhân khách quan",
-      "qty": 3862,
-      "share": 0.028106,
-      "parts": 0.009839,
+      "qty": 3869,
+      "share": 0.028124,
+      "parts": 0.009822,
       "med": 22.5,
-      "effN": 2029,
-      "recur": 0.3056
+      "effN": 2032,
+      "recur": 0.3051
      },
      {
       "name": "Vệ sinh / siết lại đấu nối",
-      "qty": 2180,
-      "share": 0.015865,
-      "parts": 0.011468,
+      "qty": 2189,
+      "share": 0.015912,
+      "parts": 0.011421,
       "med": 21.7,
-      "effN": 1689,
-      "recur": 0.4245
+      "effN": 1692,
+      "recur": 0.4243
      },
      {
       "name": "Cắm lại / đấu nối lại",
-      "qty": 1832,
-      "share": 0.013332,
-      "parts": 0.012009,
-      "med": 26.3,
-      "effN": 1251,
-      "recur": 0.4396
+      "qty": 1837,
+      "share": 0.013353,
+      "parts": 0.01252,
+      "med": 26.2,
+      "effN": 1252,
+      "recur": 0.4401
      }
     ],
-    "total": 137409,
-    "covered": 137409,
-    "labelled": 0.956627
+    "total": 137567,
+    "covered": 137567,
+    "labelled": 0.956788
    },
    "BSS": {
     "rows": [
      {
       "name": "Kiểm tra tại chỗ, không nêu thao tác",
-      "qty": 53963,
+      "qty": 54093,
       "share": 0.302716,
-      "parts": 0.025202,
+      "parts": 0.025216,
       "med": 19.1,
-      "effN": 48629,
-      "recur": 0.4579
+      "effN": 48714,
+      "recur": 0.4575
      },
      {
       "name": "Khác / chưa rõ",
-      "qty": 50982,
-      "share": 0.285993,
-      "parts": 0.0387,
+      "qty": 51141,
+      "share": 0.286196,
+      "parts": 0.038736,
       "med": 18.7,
-      "effN": 43166,
-      "recur": 0.472
+      "effN": 43385,
+      "recur": 0.4716
      },
      {
       "name": "Reset / clear lỗi",
-      "qty": 38913,
-      "share": 0.21829,
-      "parts": 0.008712,
+      "qty": 38956,
+      "share": 0.218006,
+      "parts": 0.008676,
       "med": 19.9,
-      "effN": 37215,
-      "recur": 0.4992
+      "effN": 37254,
+      "recur": 0.499
      },
      {
       "name": "Không tồn lỗi khi tới nơi",
-      "qty": 17951,
-      "share": 0.1007,
-      "parts": 0.014707,
+      "qty": 17962,
+      "share": 0.100519,
+      "parts": 0.014698,
       "med": 27.3,
-      "effN": 17260,
-      "recur": 0.3893
+      "effN": 17274,
+      "recur": 0.3894
      },
      {
       "name": "Thay thế linh kiện",
-      "qty": 5009,
-      "share": 0.028099,
-      "parts": 0.754442,
+      "qty": 5036,
+      "share": 0.028183,
+      "parts": 0.754369,
       "med": 29.7,
-      "effN": 3986,
-      "recur": 0.3718
+      "effN": 3990,
+      "recur": 0.3714
      },
      {
       "name": "Vệ sinh / siết lại đấu nối",
-      "qty": 3261,
-      "share": 0.018293,
-      "parts": 0.012266,
+      "qty": 3268,
+      "share": 0.018288,
+      "parts": 0.01224,
       "med": 21.9,
-      "effN": 2965,
-      "recur": 0.3315
+      "effN": 2974,
+      "recur": 0.3312
      },
      {
       "name": "Cắm lại / đấu nối lại",
-      "qty": 2980,
-      "share": 0.016717,
-      "parts": 0.010403,
+      "qty": 3003,
+      "share": 0.016805,
+      "parts": 0.010989,
       "med": 25.4,
-      "effN": 2471,
-      "recur": 0.2809
+      "effN": 2491,
+      "recur": 0.2798
      },
      {
       "name": "Miễn trừ / nguyên nhân khách quan",
-      "qty": 2715,
-      "share": 0.01523,
-      "parts": 0.007366,
+      "qty": 2740,
+      "share": 0.015334,
+      "parts": 0.007299,
       "med": 36.3,
-      "effN": 2397,
-      "recur": 0.3129
+      "effN": 2399,
+      "recur": 0.313
      },
      {
       "name": "Cập nhật firmware / phần mềm",
-      "qty": 2489,
-      "share": 0.013963,
-      "parts": 0.009642,
+      "qty": 2493,
+      "share": 0.013951,
+      "parts": 0.009627,
       "med": 36.5,
-      "effN": 1837,
-      "recur": 0.2602
+      "effN": 1839,
+      "recur": 0.2605
      }
     ],
-    "total": 178263,
-    "covered": 178263,
-    "labelled": 0.797969
+    "total": 178692,
+    "covered": 178692,
+    "labelled": 0.796573
    }
   }
  },
  "disclaimAudit": {
   "EVCSW": {
    "Hạ tầng điện/mạng internet": {
-    "total": 107,
+    "total": 110,
     "samples": [
      {
       "id": "91EAOFXK8WSH",
@@ -27044,18 +27406,18 @@ const REPORT_DATA = {
       "bc": "Error: Trụ sạc OTĐ/Lỗi dây kết nối trụ link - Descript: c2405 - Repair Descript: 252301000238\nC.HCM0915: C2405. Lúc ktra trụ đang bị lỗi mất link nhưng có xe đang sạc nên không mở cửa trụ kiểm tra đượ"
      },
      {
+      "id": "91D70EH6RC3L",
+      "cpid": "243200000885",
+      "station": "C.NDI0045",
+      "date": "2026-12-27",
+      "bdkw": "điện lực",
+      "bekw": "chất lượng điện",
+      "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: Trụ sạc báo lỗi chất lượng điện áp không ổn định hoặc mất pha. - Repair Descript: Kỹ thuật đã đo kiểm điện áp các"
+     },
+     {
       "id": "91D5EFWU5W5D",
       "cpid": "252301000307",
       "station": "C.TNG0199",
-      "date": "2026-12-27",
-      "bdkw": "trụ sạc otđ/lỗi treo mất kết nối",
-      "bekw": "mất kết nối",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi treo mất kết nối - Descript: CONNECTION_LOST Không kết nối — cảnh báo tự động từ trụ - Repair Descript: Cảnh báo kết thúc, KTV đóng từ xa. - PA:  - OS: Kiểm tra từ xa trên hệ th"
-     },
-     {
-      "id": "91CNHYIF3QIP",
-      "cpid": "243902000397",
-      "station": "C.BTR0043",
       "date": "2026-12-27",
       "bdkw": "trụ sạc otđ/lỗi treo mất kết nối",
       "bekw": "mất kết nối",
@@ -27267,8 +27629,17 @@ const REPORT_DATA = {
     ]
    },
    "Móp, vỡ, trày xước, đâm đụng": {
-    "total": 4,
+    "total": 5,
     "samples": [
+     {
+      "id": "91CDRPW0TREP",
+      "cpid": "252101000469",
+      "station": "C.HNO1598",
+      "date": "2026-12-27",
+      "bdkw": "lỗi do người dùng/lỗi do kh khác",
+      "bekw": "vỡ",
+      "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: lỗi vỡ giá đỡ súng - Repair Descript: kiểm tra thay thế giá súng mới - PA:  - OS: KTV đến trạm kiểm tra. tại thời điểm kiểm tra trụ bị lỗi giá đỡ sú"
+     },
      {
       "id": "91BBDK8DMR5T",
       "cpid": "253601000753",
@@ -27331,8 +27702,17 @@ const REPORT_DATA = {
     ]
    },
    "Trùng lặp/sai thông tin": {
-    "total": 8,
+    "total": 9,
     "samples": [
+     {
+      "id": "919H5V8BJCAP",
+      "cpid": "243502000163",
+      "station": "C.LDO0050",
+      "date": "2026-12-26",
+      "bdkw": "connection_lost",
+      "bekw": "chưa có",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: CONNECTION_LOST Không kết nối — cảnh báo tự động - Repair Descript: Phiếu VOMS RC-C.LDO0050.003-20261226063129502 do hệ thống tự đóng, chưa có KTV"
+     },
      {
       "id": "917EYKNLOB9D",
       "cpid": "244500007289",
@@ -27377,30 +27757,12 @@ const REPORT_DATA = {
       "bdkw": "connection_lost",
       "bekw": "chưa có",
       "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: CONNECTION_LOST Không kết nối — cảnh báo tự động - Repair Descript: Phiếu VOMS RC-C.LDO11516.004-20261220011718037 do hệ thống tự đóng, chưa có KT"
-     },
-     {
-      "id": "90QJ4XYL9REP",
-      "cpid": "252731002748",
-      "station": "C.LDO11516",
-      "date": "2026-12-21",
-      "bdkw": "connection_lost",
-      "bekw": "chưa có",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: CONNECTION_LOST Không kết nối — cảnh báo tự động - Repair Descript: Phiếu VOMS RC-C.LDO11516.003-20261220011718082 do hệ thống tự đóng, chưa có KT"
      }
     ]
    },
    "Lý do khác": {
-    "total": 3,
+    "total": 2,
     "samples": [
-     {
-      "id": "91DIF1MPEKG1",
-      "cpid": "251400002451",
-      "station": "C.CMA7001",
-      "date": "2026-12-27",
-      "bdkw": "trụ sạc otđ/lỗi mạch ocpp - ac",
-      "bekw": "",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi mạch OCPP - AC - Descript: - Hiện trạng: Trụ cứ đỏ rồi lại xanh tự reset lập lại không sạt đc\n- Nguyên nhân: Hỏng board OCPP\n- Xử lí: Thay board OCPP\n- Tồn động: Không\n- Kết quả"
-     },
      {
       "id": "91ADZWIOGBUP",
       "cpid": "251400002086",
@@ -27411,20 +27773,20 @@ const REPORT_DATA = {
       "bc": "Error: Trụ sạc OTĐ/Lỗi mạch OCPP - AC - Descript: lỗi trụ đỏ, không up fw được - Repair Descript: 251400002086\nC.HCM1409: lỗi trụ đỏ, k up fw được. Nguyên nhân: cắm printing log đọc log, xác định do h"
      },
      {
-      "id": "918RB8M9L2BK",
-      "cpid": "243200001773",
-      "station": "C.LAN0069",
-      "date": "2026-12-26",
+      "id": "915CHLQ1LA81",
+      "cpid": "251400000081",
+      "station": "C.HYE0336",
+      "date": "2026-12-25",
       "bdkw": "trụ sạc otđ/lỗi mạch ocpp - ac",
       "bekw": "",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi mạch OCPP - AC - Descript: nghi ngờ lỗi ocpp - Repair Descript: chờ vật tư kiểm tra - PA:  - OS: Trạm: C.LAN0069\n243200001773\nKết quả : đã xử lý\nHiện trạng : lỗi main ocpp\nNguyê"
+      "bc": "Error: Trụ sạc OTĐ/Lỗi mạch OCPP - AC - Descript: lỗi ocpp - Repair Descript: ktv đã đến kiểm tra và lấy log và kiểm tra lỗi. đợi vật tư về thay thế bo ocpp - PA:  - OS: ktv đã đến kiểm tra và lấy log"
      }
     ]
    }
   },
   "BSSW": {
    "Hạ tầng điện/mạng internet": {
-    "total": 302,
+    "total": 304,
     "samples": [
      {
       "id": "91EH7MB8854W",
@@ -27443,6 +27805,15 @@ const REPORT_DATA = {
       "bdkw": "tủ đổi pin/lỗi treo mất kết nối",
       "bekw": "mất kết nối",
       "bc": "Error: Tủ đổi pin/Lỗi treo mất kết nối - Descript: A0302 Supply Controller Communication Loss — cảnh báo tự động từ tủ - Repair Descript: Cảnh báo kết thúc, KTV đóng từ xa. - PA:  - OS: Kiểm tra từ xa"
+     },
+     {
+      "id": "91DZ3HM9IVB5",
+      "cpid": "BSS-26020141020570",
+      "station": "B.PTH13535",
+      "date": "2026-12-27",
+      "bdkw": "chất lượng điện",
+      "bekw": "chất lượng điện",
+      "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: A0106 Under Voltage Fault — cảnh báo tự động từ tủ - Repair Descript: Phiếu VOMS BS-B.PTH13535.020-20261227103305"
      },
      {
       "id": "91AO38NARPJ5",
@@ -27470,15 +27841,6 @@ const REPORT_DATA = {
       "bdkw": "chất lượng điện",
       "bekw": "chất lượng điện",
       "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: A0106 Under Voltage Fault — cảnh báo tự động từ tủ - Repair Descript: Phiếu VOMS BS-B.AGI11038.002-20261226112053"
-     },
-     {
-      "id": "91AGD3V0ROCH",
-      "cpid": "BSS-26020141020155",
-      "station": "B.AGI11047",
-      "date": "2026-12-27",
-      "bdkw": "chất lượng điện",
-      "bekw": "chất lượng điện",
-      "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: A0106 Under Voltage Fault — cảnh báo tự động từ tủ - Repair Descript: Phiếu VOMS BS-B.AGI11047.002-20261226112337"
      }
     ]
    },
@@ -27546,16 +27908,44 @@ const REPORT_DATA = {
     "samples": []
    },
    "Chưa lắp đặt/nghiệm thu": {
-    "total": 0,
-    "samples": []
+    "total": 1,
+    "samples": [
+     {
+      "id": "915KPYQBTKHS",
+      "cpid": "BSS-255141020234",
+      "station": "B.HPH11373",
+      "date": "2026-12-25",
+      "bdkw": "không tìm thấy",
+      "bekw": "chưa hoạt động",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: thay đổi mã bí mật - Repair Descript: Kĩ thuật đã đến trạm theo định vị được giao nhưng không tìm thấy trạm. Theo thông tin của người dân tại thời"
+     }
+    ]
    },
    "Tắt nguồn/ngắt CB": {
     "total": 0,
     "samples": []
    },
    "Lỗi thao tác người dùng": {
-    "total": 25,
+    "total": 31,
     "samples": [
+     {
+      "id": "91DZ3WL9301T",
+      "cpid": "BSS-255241022612",
+      "station": "B.PTH13597",
+      "date": "2026-12-27",
+      "bdkw": "mở tủ",
+      "bekw": "mở tủ",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: kiểm tra tủ lỗi ẩn tiến hành mở tủ rồi tắt tủ đóng lại hết pin , rồi bật lại tủ xong đóng tủ , tủ xanh và không có lỗi ẩn - Repair Descript: kiểm "
+     },
+     {
+      "id": "91DZ3ITORBPD",
+      "cpid": "BSS-26080241001797",
+      "station": "B.HNO21304",
+      "date": "2026-12-27",
+      "bdkw": "lắp đặt sai",
+      "bekw": "lắp đặt sai",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: ok - Repair Descript: ok - PA:  - OS: Miễn trừ, Lắp đặt sai tiêu chuẩn, KTV không thể tiếp cận sau tủ để thao tác sửa chữa, "
+     },
      {
       "id": "91DRK1MEMJ29",
       "cpid": "BSS-26031641021433",
@@ -27563,6 +27953,15 @@ const REPORT_DATA = {
       "date": "2026-12-27",
       "bdkw": "lỗi do người dùng/lỗi do kh khác",
       "bekw": "do kh khác",
+      "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: Tủ đổi pin báo lỗi B6029 – LockTimeoutError (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: sau khi bật nguồn, khóa của khoa"
+     },
+     {
+      "id": "91DGKRYPJE9T",
+      "cpid": "BSS-26020141021984",
+      "station": "B.BNI12556",
+      "date": "2026-12-27",
+      "bdkw": "lỗi do người dùng/lỗi do kh khác",
+      "bekw": "cắm chặt",
       "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: Tủ đổi pin báo lỗi B6029 – LockTimeoutError (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: sau khi bật nguồn, khóa của khoa"
      },
      {
@@ -27582,33 +27981,6 @@ const REPORT_DATA = {
       "bdkw": "do khách hàng",
       "bekw": "cắm lại",
       "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: b6000 - Repair Descript: (1) trụ báo lỗi b6000 do khách hàng cắm pin không chặt\n(2) cắm lại pin và test đẩy khóa 5 lần hoạt động tốt\n(3) theo dõi "
-     },
-     {
-      "id": "91AA717ZGF7L",
-      "cpid": "BSS-26011841000150",
-      "station": "B.DNI13495",
-      "date": "2026-12-26",
-      "bdkw": "lỗi do người dùng/lỗi do kh khác",
-      "bekw": "do kh khác",
-      "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: Tủ đổi pin báo lỗi B6029 – LockTimeoutError (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: sau khi bật nguồn, khóa của khoa"
-     },
-     {
-      "id": "919301PNPXC1",
-      "cpid": "BSS-26063041022210",
-      "station": "B.DNI14608",
-      "date": "2026-12-26",
-      "bdkw": "nhầm",
-      "bekw": "cắm lại",
-      "bc": "Error: Tủ đổi pin/Lỗi khoang pin - Descript: Tủ đổi pin báo lỗi B6014 – Charger Output Short Circuit Fault (Fault Level: High).\n- Bộ phận phát hiện: bộ sạc (charger module) của khoang.\n- Điều kiện kíc"
-     },
-     {
-      "id": "918QX2U81XJ5",
-      "cpid": "BSS-26033041020469",
-      "station": "B.HCM14644",
-      "date": "2026-12-26",
-      "bdkw": "lỗi do người dùng/lỗi do kh khác",
-      "bekw": "do kh khác",
-      "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: Tủ đổi pin báo lỗi B6022 – BatteryCommLost (Fault Level: High).\n- Bộ phận phát hiện: bo điều khiển khoang (BCC).\n- Điều kiện kích hoạt: mất giao tiế"
      }
     ]
    },
@@ -27704,17 +28076,8 @@ const REPORT_DATA = {
     ]
    },
    "Trùng lặp/sai thông tin": {
-    "total": 15,
+    "total": 17,
     "samples": [
-     {
-      "id": "91DZ3GDGCG01",
-      "cpid": "BSS-255141021659",
-      "station": "B.HCM12144",
-      "date": "2026-12-27",
-      "bdkw": "trùng ticket",
-      "bekw": "trùng",
-      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: pin lỗi, trùng ticket BS-B.HCM12144.002-20261226132322975 - Repair Descript: pin lỗi, trùng ticket BS-B.HCM12144.002-20261226132322975 - PA:  - OS: pin lỗi, trùng"
-     },
      {
       "id": "916OVWRM1KHT",
       "cpid": "BSS-255041001859",
@@ -27725,13 +28088,40 @@ const REPORT_DATA = {
       "bc": "Error: Tủ đổi pin/Lỗi khoang pin - Descript: Tủ đổi pin báo lỗi C6100 – Battery Lost (Fault Level: High).\n- Bộ phận phát hiện: bo QT, theo trạng thái khóa và cảm biến khoang.\n- Điều kiện kích hoạt: bo"
      },
      {
-      "id": "915W7NO2A329",
-      "cpid": "BSS-254641022940",
-      "station": "B.PTH11982",
+      "id": "9162FSDDQOLD",
+      "cpid": "BSS-26063041022864",
+      "station": "B.VLO11275",
       "date": "2026-12-25",
       "bdkw": "không tìm thấy",
       "bekw": "không tìm thấy",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: không tìm thấy tru đã đi theo long lat - Repair Descript: không tìm thấy tru đã đi theo long lat - PA:  - OS: không tìm thấy trụ "
+      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: ktv đến vị trí định vị, có trạm nhưng không tìm thấy tủ - Repair Descript: ktv đến vị trí định vị, có trạm nhưng không tìm thấy tủ - PA:  - OS: đến vị trí định vị"
+     },
+     {
+      "id": "9162FPEZ2EBL",
+      "cpid": "BSS-26063041022815",
+      "station": "B.VLO11275",
+      "date": "2026-12-25",
+      "bdkw": "không tìm thấy",
+      "bekw": "không tìm thấy",
+      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: ktv đến vị trí định vị, có trạm nhưng không tìm thấy tủ MT - Repair Descript: ktv đến vị trí định vị, có trạm nhưng không tìm thấy tủ MT - PA:  - OS: ktv đến vị t"
+     },
+     {
+      "id": "9162FGBUTYWX",
+      "cpid": "BSS-26063041022069",
+      "station": "B.VLO11275",
+      "date": "2026-12-25",
+      "bdkw": "không tìm thấy",
+      "bekw": "không tìm thấy",
+      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: ktv đến vị trí định vị, có trạm nhưng không tìm thấy tủ MT - Repair Descript: ktv đến vị trí định vị, có trạm nhưng không tìm thấy tủ MT - PA:  - OS: ktv đến vị t"
+     },
+     {
+      "id": "915KPYYFZOXS",
+      "cpid": "BSS-26031441000290",
+      "station": "B.CBA10563",
+      "date": "2026-12-25",
+      "bdkw": "trùng",
+      "bekw": "trùng",
+      "bc": "Error: Tủ đổi pin/Lỗi FW tủ đổi pin - Descript: A0207- lỗi trùng lặp hệ thống - Repair Descript: kỹ thuật tới trạm kiểm tra tủ báo lỗi trùng lặp hệ thống kỹ thuật tiến hành kiểm tra đưa tủ về bản FW 2"
      },
      {
       "id": "915AA3MKX7GG",
@@ -27741,24 +28131,6 @@ const REPORT_DATA = {
       "bdkw": "trùng case",
       "bekw": "trùng",
       "bc": " - PA:  - OS: trùng case 90NNPWMKPE68"
-     },
-     {
-      "id": "912H7T7YHNNL",
-      "cpid": "BSS-254841001220",
-      "station": "B.LDO10271",
-      "date": "2026-12-24",
-      "bdkw": "trùng",
-      "bekw": "không phải",
-      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: Tủ đổi pin báo lỗi B6053 – Cell Under Voltage (Fault Level: High).\n- Bộ phận phát hiện: BMS của pin (tủ chỉ nhận và chuyển tiếp bản tin lỗi do pin gửi lên).\n- Điề"
-     },
-     {
-      "id": "9125KS0OCV0H",
-      "cpid": "BSS-254441000606",
-      "station": "B.LDO00018",
-      "date": "2026-12-24",
-      "bdkw": "trùng case",
-      "bekw": "trùng",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: B6058 Under Temperature Discharge — cảnh báo tự động - Repair Descript: Phiếu VOMS BS-B.LDO00018.001-20261224030752008 do hệ thống tự đóng, nội du"
      }
     ]
    },
@@ -27815,7 +28187,7 @@ const REPORT_DATA = {
   },
   "EVCSM": {
    "Hạ tầng điện/mạng internet": {
-    "total": 706,
+    "total": 707,
     "samples": [
      {
       "id": "8ZPMYWA0L79D",
@@ -28687,7 +29059,7 @@ const REPORT_DATA = {
     ]
    },
    "Trùng lặp/sai thông tin": {
-    "total": 139,
+    "total": 140,
     "samples": [
      {
       "id": "8ZOL103OM3NL",
@@ -28807,13 +29179,13 @@ const REPORT_DATA = {
   }
  },
  "scopeStats": {
-  "total": 466875,
-  "kept": 367036,
-  "dropped": 99839,
+  "total": 470330,
+  "kept": 368107,
+  "dropped": 102223,
   "reasons": [
    {
     "name": "Không rõ luồng",
-    "qty": 40888
+    "qty": 43192
    },
    {
     "name": "BSS No.2",
@@ -28821,7 +29193,7 @@ const REPORT_DATA = {
    },
    {
     "name": "BSS REWORK",
-    "qty": 21410
+    "qty": 21485
    },
    {
     "name": "Bảo hành",
@@ -28829,7 +29201,7 @@ const REPORT_DATA = {
    },
    {
     "name": "TE/TSE/CSE-Request",
-    "qty": 2957
+    "qty": 2962
    },
    {
     "name": "Giao việc nội bộ",
@@ -28838,14 +29210,14 @@ const REPORT_DATA = {
   ]
  },
  "aiStats": {
-  "ai": 205238,
-  "luat": 161798,
-  "tyLeAI": 55.9
+  "ai": 205254,
+  "luat": 162853,
+  "tyLeAI": 55.8
  },
  "rcAudit": {
   "EVCSW": {
    "SECC/Bộ điều khiển sạc": {
-    "total": 47,
+    "total": 48,
     "samples": [
      {
       "id": "91DU8X2PNSAP",
@@ -28895,8 +29267,35 @@ const REPORT_DATA = {
     ]
    },
    "Module sạc/Rectifier": {
-    "total": 175,
+    "total": 180,
     "samples": [
+     {
+      "id": "91E5HG2QH0QP",
+      "cpid": "252101000419",
+      "station": "C.HPH0112",
+      "bd": "HW",
+      "kw": "trụ sạc otđ/lỗi modun nguồn",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Trụ sạc OTĐ/Lỗi Modun nguồn - Descript: Trụ sạc báo lỗi B0414, Input Under Voltage, mô đun nguồn không hoạt động ổn định. - Repair Descript: Kỹ thuật viên đã thay thế mô đun nguồn số 2 bị lỗi b"
+     },
+     {
+      "id": "91E27GPBIPDT",
+      "cpid": "253501001077",
+      "station": "C.QNI0356",
+      "bd": "HW",
+      "kw": "trụ sạc otđ/lỗi modun nguồn",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Trụ sạc OTĐ/Lỗi Modun nguồn - Descript: qni0356\n253501001077 trụ lỗi module pfc kiểm tra lỗi rec số 3 tiến hành thay rec số 3. Trụ xanh không tồn lỗi. Kết luận thay thế vật tư trụ không tồn lỗi"
+     },
+     {
+      "id": "91E0XNCTN0N5",
+      "cpid": "252901000115",
+      "station": "C.HPH0025",
+      "bd": "HW",
+      "kw": "trụ sạc otđ/lỗi modun nguồn",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Trụ sạc OTĐ/Lỗi Modun nguồn - Descript: 29/12, 28/12 kỹ thuật kiểm tra thấy trụ sạc thiếu công suất, báo lỗi, tiến hành mở trụ kiểm tra, thấy lỗi module số 2, tiến hành  thay thế module số 2, s"
+     },
      {
       "id": "91DXCPBD7BPD",
       "cpid": "252101000412",
@@ -28914,39 +29313,21 @@ const REPORT_DATA = {
       "kw": "trụ sạc otđ/lỗi modun nguồn",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Trụ sạc OTĐ/Lỗi Modun nguồn - Descript: Hỏng 1 Rec - Repair Descript: KT kiểm tra, hỏng 1 REC. Đợi hàng thay thế - PA:  - OS: KT kiểm tra hỏng 1 REC, đợi hàng thay thế "
-     },
-     {
-      "id": "91DODP6A2VWH",
-      "cpid": "252901000213",
-      "station": "C.DNA0223",
-      "bd": "HW",
-      "kw": "trụ sạc otđ/lỗi modun nguồn",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi Modun nguồn - Descript: Trụ sạc báo lỗi B0419, Power Module Check Group Error, khiến trụ không thể sạc. | The charger reported error B0419, Power Module Check Group Error, preve"
-     },
-     {
-      "id": "91DNLLI8188X",
-      "cpid": "252301000115",
-      "station": "C.NBI10205",
-      "bd": "HW",
-      "kw": "trụ sạc otđ/lỗi modun nguồn",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi Modun nguồn - Descript: Trụ sạc báo lỗi CC_60kW_L_SAS và súng sạc hiển thị đèn đỏ. | The charger reported a CC_60kW_L_SAS error and the charging gun showed a red light. - Repair"
-     },
-     {
-      "id": "91DIOFP55HC1",
-      "cpid": "252601000446",
-      "station": "C.HCM1272",
-      "bd": "HW",
-      "kw": "rec",
-      "src": "Solution",
-      "bc": " - PA:  - OS: Trụ hỏng rec 2, ccs chưa vệ sinh lưới lọc, đợi cs vệ sinh xong sẽ thay thế rec"
      }
     ]
    },
    "Bo mạch/PCBA": {
-    "total": 13,
+    "total": 15,
     "samples": [
+     {
+      "id": "91DNWYLMDGQP",
+      "cpid": "243200002304",
+      "station": "C.PTH0219",
+      "bd": "HW",
+      "kw": "main",
+      "src": "Solution",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Tại thời điểm kiểm tra, trụ không có điện vào\nNhân viên kỹ thuật đo kiểm điện áp, trụ bị lỗi main PCBA\nNhân viên kỹ thuật thay thế 01 main PCBA mớ"
+     },
      {
       "id": "9196H0MH2RCX",
       "cpid": "252301000258",
@@ -28982,20 +29363,11 @@ const REPORT_DATA = {
       "kw": "trụ sạc otđ/lỗi mạch pcba - ac",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Trụ sạc OTĐ/Lỗi mạch PCBA - AC - Descript: Trụ sạc báo lỗi đỏ và không thể thực hiện sạc cho khách hàng. | The charger displays a red error light and is unable to initiate charging for customer"
-     },
-     {
-      "id": "913M1Q6BEK1T",
-      "cpid": "243200000885",
-      "station": "C.NDI0045",
-      "bd": "HW",
-      "kw": "bo mạch",
-      "src": "Solution",
-      "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: CONNECTION_LOST(Không kết nối) - Repair Descript: Điện lưới các pha > 240V, gây cháy bo mạch PCBA, đã báo chủ nhà"
      }
     ]
    },
    "Súng/Cáp sạc": {
-    "total": 44,
+    "total": 46,
     "samples": [
      {
       "id": "91E2SR9O7NR4",
@@ -29016,6 +29388,15 @@ const REPORT_DATA = {
       "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Trụ sạc báo trạng thái xanh nhưng không nhận sạc xe. | The charger indicates a green status but fails to initiate vehicle charging. - Repair Descr"
      },
      {
+      "id": "91CDZRTR1ERL",
+      "cpid": "252731000356",
+      "station": "C.BNI0353",
+      "bd": "HW",
+      "kw": "trụ sạc otđ/lỗi socket",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Trụ sạc OTĐ/Lỗi Socket - Descript: Trụ sạc báo lỗi B0207 (Data Mismatch) tại socket 1. - Repair Descript: Kỹ thuật đã đến trạm, thực hiện reset trụ. Sau khi reset, trụ hoạt động bình thường. - "
+     },
+     {
       "id": "91AO9S64LYWX",
       "cpid": "244702000054",
       "station": "C.HCM0575",
@@ -29032,20 +29413,11 @@ const REPORT_DATA = {
       "kw": "trụ sạc otđ/lỗi socket",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Trụ sạc OTĐ/Lỗi Socket - Descript: Trụ sạc báo lỗi mất kết nối (CONNECTION_LOST). | The charger reports a connection lost error (CONNECTION_LOST). - Repair Descript: Kỹ thuật viên kiểm tra lại "
-     },
-     {
-      "id": "919NBSZKIYO1",
-      "cpid": "244500000370",
-      "station": "C.KHO0116",
-      "bd": "HW",
-      "kw": "súng",
-      "src": "Solution",
-      "bc": " - PA:  - OS: kiểm tra, cắm sạc, đo súng, lỗi súng"
      }
     ]
    },
    "Màn hình/HMI": {
-    "total": 17,
+    "total": 23,
     "samples": [
      {
       "id": "91CPVNNHEL8G",
@@ -29057,6 +29429,33 @@ const REPORT_DATA = {
       "bc": "Error: Trụ sạc OTĐ/Lỗi màn hình (cảm ứng, hiển thị) - Descript: Trụ sạc báo lỗi mất kết nối và màn hình cảm ứng không hoạt động. | The charger reported a connection loss error and the touch screen was"
      },
      {
+      "id": "91CNHYIF3QIP",
+      "cpid": "243902000397",
+      "station": "C.BTR0043",
+      "bd": "HW",
+      "kw": "trụ sạc otđ/lỗi màn hình (cảm ứng, hiển thị)",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Trụ sạc OTĐ/Lỗi màn hình (cảm ứng, hiển thị) - Descript: Màn hình cảm ứng của trụ sạc bị liệt, không thể thao tác. | The charger's touch screen is unresponsive and cannot be operated. - Repair "
+     },
+     {
+      "id": "91CHZK4U50JL",
+      "cpid": "253001004684",
+      "station": "C.TNG0166",
+      "bd": "HW",
+      "kw": "trụ sạc otđ/lỗi màn hình (cảm ứng, hiển thị)",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Trụ sạc OTĐ/Lỗi màn hình (cảm ứng, hiển thị) - Descript: kỹ thuật kiểm tra trụ lỗi liệt màn hình. tiến hành thay màn hình mới. sau khi thay trụ xanh hoạt động bình thường không tồn lỗi - Repair"
+     },
+     {
+      "id": "91ATDADV8UM9",
+      "cpid": "241901000236",
+      "station": "C.BTR0022",
+      "bd": "HW",
+      "kw": "trụ sạc otđ/lỗi màn hình (cảm ứng, hiển thị)",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Trụ sạc OTĐ/Lỗi màn hình (cảm ứng, hiển thị) - Descript: Màn hình cảm ứng của trụ sạc không hoạt động, gây gián đoạn quá trình sử dụng. | The charger's touch screen is unresponsive, causing an "
+     },
+     {
       "id": "919F0K9NKE81",
       "cpid": "243902000426",
       "station": "C.LDO0058",
@@ -29064,38 +29463,11 @@ const REPORT_DATA = {
       "kw": "màn hình",
       "src": "Solution",
       "bc": " - PA:  - OS: kiểm tra, xác định nguyên nhân do màn hình hỏng. Chờ màn hình thay thế"
-     },
-     {
-      "id": "919C6Z56BPJ5",
-      "cpid": "243902000690",
-      "station": "C.LDO0071",
-      "bd": "HW",
-      "kw": "trụ sạc otđ/lỗi màn hình (cảm ứng, hiển thị)",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi màn hình (cảm ứng, hiển thị) - Descript: Màn hình hiển thị của trụ sạc bị hỏng, không hoạt động. | The charger display screen is faulty and not operational. - Repair Descript: K"
-     },
-     {
-      "id": "9156VREYZEV5",
-      "cpid": "243902001445",
-      "station": "C.NAN0084",
-      "bd": "HW",
-      "kw": "trụ sạc otđ/lỗi màn hình (cảm ứng, hiển thị)",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi màn hình (cảm ứng, hiển thị) - Descript: Trụ sạc bị hỏng màn hình cảm ứng, không thể thao tác được. | The charger's touch screen is faulty and unresponsive to input. - Repair De"
-     },
-     {
-      "id": "9155CTSFI03L",
-      "cpid": "252001000144",
-      "station": "C.TTH0140",
-      "bd": "HW",
-      "kw": "trụ sạc otđ/lỗi màn hình (cảm ứng, hiển thị)",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi màn hình (cảm ứng, hiển thị) - Descript: Màn hình trụ sạc không sáng đèn, không hiển thị thông tin. | The charger screen is dark and does not display any information. - Repair D"
      }
     ]
    },
    "Contactor/CB/Đóng cắt": {
-    "total": 16,
+    "total": 15,
     "samples": [
      {
       "id": "91DSF2GDT2PT",
@@ -29195,8 +29567,17 @@ const REPORT_DATA = {
     ]
    },
    "Cảm biến/Đo lường/Camera": {
-    "total": 71,
+    "total": 74,
     "samples": [
+     {
+      "id": "91DSMVRCNHFL",
+      "cpid": "252201000229",
+      "station": "C.HNO1578",
+      "bd": "HW",
+      "kw": "trụ sạc otđ/lỗi cảm biến khói",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Trụ sạc OTĐ/Lỗi cảm biến khói - Descript: Trụ sạc báo lỗi cảm biến khói A0110. - Repair Descript: Kỹ thuật kiểm tra ngoại quan và vệ sinh bụi bẩn cho cảm biến khói. Sau khi khởi động lại, trụ đ"
+     },
      {
       "id": "91DBG1NIGOW1",
       "cpid": "252331000520",
@@ -29232,15 +29613,6 @@ const REPORT_DATA = {
       "kw": "trụ sạc otđ/lỗi cảm biến nhiệt",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Trụ sạc OTĐ/Lỗi cảm biến nhiệt - Descript: A0101 HighTemperature — cảnh báo tự động từ trụ - Repair Descript: Cảnh báo kết thúc, KTV đóng từ xa. - PA:  - OS: Kiểm tra từ xa trên hệ thống giám s"
-     },
-     {
-      "id": "91CSPNIW2BR5",
-      "cpid": "252331001269",
-      "station": "C.DNI0541",
-      "bd": "HW",
-      "kw": "trụ sạc otđ/lỗi cảm biến nhiệt",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi cảm biến nhiệt - Descript: A0101 HighTemperature — cảnh báo tự động từ trụ - Repair Descript: Cảnh báo kết thúc, KTV đóng từ xa. - PA:  - OS: Kiểm tra từ xa trên hệ thống giám s"
      }
     ]
    },
@@ -29263,7 +29635,7 @@ const REPORT_DATA = {
       "bd": "HW",
       "kw": "trụ sạc otđ/lỗi công tắc cửa",
       "src": "Mã lỗi CCTS",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi công tắc cửa - Descript: A0112 Charge Point DoorAccessDetected — cảnh báo tự động từ trụ - Repair Descript: Cảnh báo kết thúc, KTV đóng từ xa. - PA:  - OS: Kiểm tra từ xa trên h"
+      "bc": "Error: Trụ sạc OTĐ/Lỗi công tắc cửa - Descript: Trụ sạc phát cảnh báo A0112 do lỗi mở cửa trụ. - Repair Descript: Kỹ thuật viên đã kiểm tra và phát hiện chân cảm biến cửa bị lỏng. Đã thực hiện cắm chặ"
      },
      {
       "id": "91D5FLMY4V0H",
@@ -29295,8 +29667,26 @@ const REPORT_DATA = {
     ]
    },
    "Firmware/Phần mềm": {
-    "total": 27,
+    "total": 31,
     "samples": [
+     {
+      "id": "91DP3V4TLSE9",
+      "cpid": "252501000318",
+      "station": "C.TTH0094",
+      "bd": "FW",
+      "kw": "reset",
+      "src": "Solution",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Trụ sạc báo lỗi mất kết nối link giữa hai trụ, dẫn đến không thể sạc đồng bộ. - Repair Descript: Kỹ thuật viên đã đo thông mạch, vệ sinh các đầu d"
+     },
+     {
+      "id": "91D6Q79O4HZ5",
+      "cpid": "26061101000221",
+      "station": "C.HTI00231",
+      "bd": "FW",
+      "kw": "firmware",
+      "src": "Problem Analysis",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Trụ sạc bị mất kết nối (CONNECTION_LOST) và không thể kết nối lên hệ thống OCPP. - Repair Descript: Kỹ thuật viên đã thực hiện cập nhật firmware v"
+     },
      {
       "id": "91BYBRPS44JK",
       "cpid": "250301000160",
@@ -29313,7 +29703,7 @@ const REPORT_DATA = {
       "bd": "FW",
       "kw": "reset",
       "src": "Solution",
-      "bc": " - PA:  - OS: 253801000058 \nC.CMA00027\nKết quả: Đã xử lý\nHiện trạng: b0414\nNguyên nhân:  bảo vệ điện áp đầu vào (Xác nhận).\nXử lý: Reset cứng\nTồn động: Không."
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: A2403 HV board communication loss — cảnh báo tự động - Repair Descript: Phiếu VOMS RC-C.CMA0030.013-20261226214145744 do hệ thống tự đóng, nội dun"
      },
      {
       "id": "919NCZDCZ11D",
@@ -29323,29 +29713,11 @@ const REPORT_DATA = {
       "kw": "trụ sạc otđ/lỗi fw trụ sạc",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Trụ sạc OTĐ/Lỗi FW trụ sạc - Descript: Trụ sạc thường xuyên bị ngắt sạc giữa chừng trong quá trình sử dụng. | The charger frequently stops charging midway during operation. - Repair Descript: Đ"
-     },
-     {
-      "id": "919HAA7PVU9T",
-      "cpid": "244500005162",
-      "station": "C.CTH11217",
-      "bd": "FW",
-      "kw": "reset",
-      "src": "Solution",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Trụ sạc bị mất kết nối đột ngột và báo lỗi đỏ, dù kiểm tra mạng tín hiệu tại hiện trường vẫn bình thường. | The charger experienced a sudden loss "
-     },
-     {
-      "id": "918W8UJRB75T",
-      "cpid": "244500003477",
-      "station": "C.HNO10538",
-      "bd": "FW",
-      "kw": "reset",
-      "src": "Problem Analysis",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Trụ sạc không nhận sạc xe VF6. | The charger does not recognize the VF6 vehicle. - Repair Descript: Kỹ thuật kiểm tra tình trạng trụ sạc, xác nhận"
      }
     ]
    },
    "Mạng/Kết nối": {
-    "total": 103,
+    "total": 107,
     "samples": [
      {
       "id": "91EAOFXK8WSH",
@@ -29360,7 +29732,7 @@ const REPORT_DATA = {
       "id": "91DIF1MPEKG1",
       "cpid": "251400002451",
       "station": "C.CMA7001",
-      "bd": "Disclaim",
+      "bd": "HW",
       "kw": "trụ sạc otđ/lỗi mạch ocpp - ac",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Trụ sạc OTĐ/Lỗi mạch OCPP - AC - Descript: - Hiện trạng: Trụ cứ đỏ rồi lại xanh tự reset lập lại không sạt đc\n- Nguyên nhân: Hỏng board OCPP\n- Xử lí: Thay board OCPP\n- Tồn động: Không\n- Kết quả"
@@ -29375,15 +29747,6 @@ const REPORT_DATA = {
       "bc": "Error: Trụ sạc OTĐ/Lỗi treo mất kết nối - Descript: CONNECTION_LOST Không kết nối — cảnh báo tự động từ trụ - Repair Descript: Cảnh báo kết thúc, KTV đóng từ xa. - PA:  - OS: Kiểm tra từ xa trên hệ th"
      },
      {
-      "id": "91CNHYIF3QIP",
-      "cpid": "243902000397",
-      "station": "C.BTR0043",
-      "bd": "Disclaim",
-      "kw": "trụ sạc otđ/lỗi treo mất kết nối",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi treo mất kết nối - Descript: CONNECTION_LOST Không kết nối — cảnh báo tự động từ trụ - Repair Descript: Cảnh báo kết thúc, KTV đóng từ xa. - PA:  - OS: Kiểm tra từ xa trên hệ th"
-     },
-     {
       "id": "91CK4B37UVWH",
       "cpid": "26060501000066",
       "station": "C.BNI10399",
@@ -29391,6 +29754,15 @@ const REPORT_DATA = {
       "kw": "trụ sạc otđ/lỗi treo mất kết nối",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Trụ sạc OTĐ/Lỗi treo mất kết nối - Descript: CONNECTION_LOST Không kết nối — cảnh báo tự động từ trụ - Repair Descript: Cảnh báo kết thúc, KTV đóng từ xa. - PA:  - OS: Kiểm tra từ xa trên hệ th"
+     },
+     {
+      "id": "91CJFLTHQ801",
+      "cpid": "243902001233",
+      "station": "C.PTH0086",
+      "bd": "Disclaim",
+      "kw": "mkn",
+      "src": "Solution",
+      "bc": "Error: Lỗi khách quan/Lỗi mạng ( dây mạng/ mất mạng) - Descript: Trụ báo lỗi không sạc được do mất kết nối mạng. | Charger reports charging failure due to network connection loss. - Repair Descript: K"
      }
     ]
    },
@@ -29398,13 +29770,13 @@ const REPORT_DATA = {
     "total": 15,
     "samples": [
      {
-      "id": "919MXR3XADJ5",
-      "cpid": "252501000119",
-      "station": "C.KHO0018",
+      "id": "91D70EH6RC3L",
+      "cpid": "243200000885",
+      "station": "C.NDI0045",
       "bd": "Disclaim",
-      "kw": "không có điện",
+      "kw": "điện lực",
       "src": "Solution",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Trụ sạc báo lỗi B0703 do mất điện lưới tại trạm đang thi công nâng cấp. - Repair Descript: Kỹ thuật viên kiểm tra tại trạm, xác nhận trạm đang thi"
+      "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: Trụ sạc báo lỗi chất lượng điện áp không ổn định hoặc mất pha. - Repair Descript: Kỹ thuật đã đo kiểm điện áp các"
      },
      {
       "id": "918S7718L9MP",
@@ -29459,8 +29831,26 @@ const REPORT_DATA = {
     ]
    },
    "Thao tác người dùng/CCS": {
-    "total": 40,
+    "total": 42,
     "samples": [
+     {
+      "id": "91CDRPW0TREP",
+      "cpid": "252101000469",
+      "station": "C.HNO1598",
+      "bd": "Disclaim",
+      "kw": "lỗi do người dùng/lỗi do kh khác",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: lỗi vỡ giá đỡ súng - Repair Descript: kiểm tra thay thế giá súng mới - PA:  - OS: KTV đến trạm kiểm tra. tại thời điểm kiểm tra trụ bị lỗi giá đỡ sú"
+     },
+     {
+      "id": "91C5846UBAIP",
+      "cpid": "244500002476",
+      "station": "C.VLO10201",
+      "bd": "Disclaim",
+      "kw": "trụ sạc otđ/lỗi nút dừng khẩn cấp",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Trụ sạc OTĐ/Lỗi nút dừng khẩn cấp - Descript: Trụ sạc báo lỗi đỏ và không hoạt động sau khi kiểm tra điện nguồn và tiếp địa. - Repair Descript: Kỹ thuật đã thay thế nút dừng khẩn cấp mới, reset"
+     },
      {
       "id": "919NR2GUWBGG",
       "cpid": "253801000058",
@@ -29487,24 +29877,6 @@ const REPORT_DATA = {
       "kw": "lỗi do người dùng/lỗi do kh khác",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: Trụ sạc báo lỗi A0112 (Door Access Detected) do kỹ thuật bên thứ ba bảo dưỡng định kỳ gây ra. - Repair Descript: Kỹ thuật onsite kiểm tra, xác định "
-     },
-     {
-      "id": "917EYKNLOB9D",
-      "cpid": "244500007289",
-      "station": "C.BNI0149",
-      "bd": "Disclaim",
-      "kw": "do khách hàng",
-      "src": "Solution",
-      "bc": " - PA:  - OS: khách hàng hẹn kĩ thuật ngày 28/12 đến xử lí do khách hàng bận không có nhà"
-     },
-     {
-      "id": "916NUGCV8VEP",
-      "cpid": "253001001779",
-      "station": "C.NAN0069",
-      "bd": "Disclaim",
-      "kw": "lỗi do người dùng/lỗi do kh khác",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: Trụ sạc báo lỗi A0112 (Door Access Detected) do kỹ thuật bên thứ ba bảo dưỡng định kỳ gây ra. - Repair Descript: Kỹ thuật kiểm tra tại trạm, xác địn"
      }
     ]
    },
@@ -29559,7 +29931,7 @@ const REPORT_DATA = {
     ]
    },
    "Không tồn lỗi/Trụ bình thường": {
-    "total": 253,
+    "total": 266,
     "samples": [
      {
       "id": "91EA8EH3R6DD",
@@ -29580,6 +29952,24 @@ const REPORT_DATA = {
       "bc": "Error: Trụ sạc OTĐ/Lỗi DC contactor - Descript: Trụ sạc báo lỗi B0802 (DC Output Contactor Error) khiến không thể thực hiện sạc. | The charger reported error B0802 (DC Output Contactor Error) preventi"
      },
      {
+      "id": "91E76SA12EPT",
+      "cpid": "242401000121",
+      "station": "C.DTH0052",
+      "bd": "FW",
+      "kw": "trụ xanh",
+      "src": "Solution",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Lỗi A 0108 Dừng khẩn cấp. - Repair Descript: kĩ thuật đến kiểm tra trụ báo lỗi dừng khẩn cấp, thực hiện tắt nút dừng khẩn cấp, reset lại trụ, trụ "
+     },
+     {
+      "id": "91E50R4YVF29",
+      "cpid": "252301000043",
+      "station": "C.DNA10084",
+      "bd": "Không tồn lỗi",
+      "kw": "bình thường",
+      "src": "Solution",
+      "bc": "Error: Trụ sạc OTĐ/Lỗi thiết bị đóng cắt điện (MCB,RCBO,RCCB,MCCB,...) - Descript: Trụ sạc báo lỗi MCCB Error do CB tổng bị ngắt. - Repair Descript: Kỹ thuật đã loại bỏ côn trùng bên trong tủ, bật lại"
+     },
+     {
       "id": "91E4U47Z124H",
       "cpid": "252901002125",
       "station": "C.LDO00302",
@@ -29587,24 +29977,6 @@ const REPORT_DATA = {
       "kw": "bình thường",
       "src": "Solution",
       "bc": "Error: Trụ sạc OTĐ/Lỗi cảm biến khói - Descript: Trụ sạc báo lỗi cảm biến khói A0110 do ảnh hưởng từ khói đốt rác bên ngoài môi trường. | The charger reported a smoke sensor alarm A0110 due to smoke f"
-     },
-     {
-      "id": "91DZPDWMYK1T",
-      "cpid": "252101000384",
-      "station": "C.HNO0570",
-      "bd": "FW",
-      "kw": "bình thường",
-      "src": "Solution",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Trụ sạc báo lỗi do nút dừng khẩn cấp bị tác động kéo dài. | The charger reported an error due to the emergency stop button being pressed for an ex"
-     },
-     {
-      "id": "91DXU3UQCA2P",
-      "cpid": "26062701000075",
-      "station": "C.TTH10299",
-      "bd": "FW",
-      "kw": "bình thường",
-      "src": "Solution",
-      "bc": "Error: Trụ sạc OTĐ/Lỗi AC contactor - Descript: Trụ sạc báo lỗi A0902 (AC ContactorActionError) khiến không thể sạc. | The charger reported error A0902 (AC ContactorActionError) and could not charge. "
      }
     ]
    },
@@ -29632,8 +30004,17 @@ const REPORT_DATA = {
     ]
    },
    "Sai thông tin/Không liên hệ": {
-    "total": 2,
+    "total": 3,
     "samples": [
+     {
+      "id": "919IN85YIHOH",
+      "cpid": "253001005296",
+      "station": "C.SLA10232",
+      "bd": "Disclaim",
+      "kw": "nhầm",
+      "src": "Solution",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Trạm sạc mất kết nối mạng, không thể giao tiếp với hệ thống. - Repair Descript: Kỹ thuật kiểm tra các kết nối mạng và xác định bộ chia mạng bị lỗi"
+     },
      {
       "id": "911Q7LFMEQKH",
       "cpid": "251601000210",
@@ -29655,52 +30036,52 @@ const REPORT_DATA = {
     ]
    },
    "Chưa xác định": {
-    "total": 137,
+    "total": 95,
     "samples": [
      {
-      "id": "91E76SA12EPT",
-      "cpid": "242401000121",
-      "station": "C.DTH0052",
+      "id": "91DU363M1KHT",
+      "cpid": "243902000232",
+      "station": "C.AGI0035",
       "bd": "Chưa phân loại",
       "kw": "",
       "src": "",
       "bc": " - PA:  - OS: "
      },
      {
-      "id": "91E5HG2QH0QP",
-      "cpid": "252101000419",
-      "station": "C.HPH0112",
-      "bd": "Chưa phân loại",
-      "kw": "",
-      "src": "",
-      "bc": " - PA:  - OS: "
-     },
-     {
-      "id": "91E50R4YVF29",
-      "cpid": "252301000043",
-      "station": "C.DNA10084",
-      "bd": "Chưa phân loại",
-      "kw": "",
-      "src": "",
-      "bc": " - PA:  - OS: "
-     },
-     {
-      "id": "91E3NKNRA8E9",
-      "cpid": "251400004667",
-      "station": "C.VLO0090",
-      "bd": "Chưa phân loại",
-      "kw": "",
-      "src": "",
-      "bc": " - PA:  - OS: "
-     },
-     {
-      "id": "91E27GPBIPDT",
-      "cpid": "253501001077",
-      "station": "C.QNI0356",
+      "id": "91DLHO8GBBPD",
+      "cpid": "SN241701000024",
+      "station": "C.HNO0337",
       "bd": "HW",
       "kw": "",
       "src": "",
       "bc": " - PA:  - OS: "
+     },
+     {
+      "id": "91DDGT10ALMP",
+      "cpid": "251700000808",
+      "station": "C.QNI0300",
+      "bd": "Chưa phân loại",
+      "kw": "",
+      "src": "",
+      "bc": " - PA:  - OS: "
+     },
+     {
+      "id": "91DBZMY5TFCX",
+      "cpid": "252731001618",
+      "station": "C.HCM11713",
+      "bd": "Chưa phân loại",
+      "kw": "",
+      "src": "",
+      "bc": " - PA:  - OS: "
+     },
+     {
+      "id": "91D5UTFEH8N5",
+      "cpid": "243200004599",
+      "station": "C.DLA0108",
+      "bd": "HW",
+      "kw": "",
+      "src": "",
+      "bc": " - PA:  - OS: kiểm tra lỗi pcpa chờ link kiện về test kiểm tra. "
      }
     ]
    }
@@ -29748,7 +30129,7 @@ const REPORT_DATA = {
     ]
    },
    "Module sạc/Rectifier": {
-    "total": 115,
+    "total": 120,
     "samples": [
      {
       "id": "91DZ3VYZHL35",
@@ -29798,7 +30179,7 @@ const REPORT_DATA = {
     ]
    },
    "Bo mạch/PCBA": {
-    "total": 88,
+    "total": 90,
     "samples": [
      {
       "id": "91E26M36AFPD",
@@ -29837,13 +30218,13 @@ const REPORT_DATA = {
       "bc": " - PA:  - OS: ktv đến trạm kiểm tra lỗi b6003 khoang 1, b6111 khoang 5, b6038 khoang 9. fw đúng bản duyệt.\n- Config: SN trong Authen Key khớp QR màn hình.\n- SIM/LAN/Wifi ổn địn.\n[BCC]\n- Đúng địa chỉ b"
      },
      {
-      "id": "91C1KC8VJ56P",
-      "cpid": "BSS-26090941000860",
-      "station": "B.HCM40879",
+      "id": "91CTEW0GLON4",
+      "cpid": "BSS-255241003105",
+      "station": "B.HNO10620",
       "bd": "HW",
-      "kw": "tủ đổi pin/lỗi mạch bcc",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Tủ đổi pin/Lỗi mạch BCC - Descript: Tủ đổi pin báo lỗi B0221 và B0302 liên quan đến xung đột ID bo mạch BCC. | The battery swap cabinet reported B0221 and B0302 errors related to BCC board ID c"
+      "kw": "bcc",
+      "src": "Solution",
+      "bc": " - PA:  - OS: SE onsite điều tra lỗi C6029, sau đo kiểm phát hiện 1 dây cb khoá khoang 5 không thông mạch, liên tục báo lỗi , tiến hành thay thế khoá zz mới, tủ đổi pin hoạt động bình thường, mạng Lan"
      }
     ]
    },
@@ -29878,13 +30259,13 @@ const REPORT_DATA = {
       "bc": " - PA:  - OS: BSS-255241000478\nB.CMA10471\nKết quả: Chưa xử lý\nHiện trạng: b6022\nNguyên nhân:  mất kết nối pin do hư connector slot 3 (Xác nhận).\nXử lý: chờ phù tùng\nTồn động: còn."
      },
      {
-      "id": "912H6BHHLE69",
-      "cpid": "BSS-26031941000060",
-      "station": "B.DNI13372",
+      "id": "912Z813S8ZY8",
+      "cpid": "BSS-254441000252",
+      "station": "B.HNO02458",
       "bd": "HW",
-      "kw": "ccs",
+      "kw": "connector",
       "src": "Solution",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Tủ đổi pin báo lỗi C6100 – Battery Lost (Fault Level: High).\n- Bộ phận phát hiện: bo QT, theo trạng thái khóa và cảm biến khoang.\n- Điều kiện kích"
+      "bc": " - PA:  - OS: ktv đến trạm kiểm tra lỗi pin khoang số 2 và khoang số 5 lỗi b6051, đã xác định rõ từ các ticket trước ktv không kiểm tra lại 2 pin này. tiến hành kiểm tra theo yêu cầu ticket đóng nhả p"
      },
      {
       "id": "90ZBWU9CDS75",
@@ -29925,7 +30306,7 @@ const REPORT_DATA = {
       "bd": "HW",
       "kw": "màn hình",
       "src": "Solution",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Lỗi C6100 - Repair Descript: KTV kiểm tra số Pin trên tủ - PA:  - OS: Lỗi C6100. KTV tới trạm kiểm tra thấy màn hình không có lỗi. KTV quan sát Pi"
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Lỗi C6100 - Repair Descript: Lỗi C6100. KTV tới trạm kiểm tra thấy màn hình không có lỗi. KTV quan sát Pin trên tủ 5 giống như trạng thái chưa báo"
      },
      {
       "id": "91ARTFE6L62P",
@@ -29987,9 +30368,9 @@ const REPORT_DATA = {
       "bc": "Error: Tủ đổi pin/Lỗi SPD bộ bảo vệ chống sét - Descript: Tủ đổi pin báo lỗi A1501 – Lightening Protector Triggered (Fault Level: High).\n- Bộ phận phát hiện: bộ điều khiển chính (CCR), qua tín hiệu ph"
      },
      {
-      "id": "91APPVB2LS75",
-      "cpid": "BSS-26060541000047",
-      "station": "B.HPH11176",
+      "id": "91C1KEINPGQP",
+      "cpid": "BSS-255141002447",
+      "station": "B.HYE11189",
       "bd": "HW",
       "kw": "tủ đổi pin/lỗi spd bộ bảo vệ chống sét",
       "src": "Mã lỗi CCTS",
@@ -30048,7 +30429,7 @@ const REPORT_DATA = {
     ]
    },
    "Cảm biến/Đo lường/Camera": {
-    "total": 196,
+    "total": 204,
     "samples": [
      {
       "id": "91AETN4X8F7L",
@@ -30078,6 +30459,15 @@ const REPORT_DATA = {
       "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: A0605 AC Inlet Meter Communication Loss — cảnh báo tự động - Repair Descript: Phiếu VOMS BS-B.DLA10852.004-20261226122817724 do hệ thống tự đóng, "
      },
      {
+      "id": "91DRKF81R4E9",
+      "cpid": "BSS-254941001446",
+      "station": "B.PTH00065",
+      "bd": "HW",
+      "kw": "tủ đổi pin/lỗi cảm biến khói",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Tủ đổi pin/Lỗi cảm biến khói - Descript: Tủ đổi pin báo lỗi A0110 – Smoke Alarm (Fault Level: High).\n- Bộ phận phát hiện: bộ điều khiển chính (CCR), qua cảm biến khói.\n- Điều kiện kích hoạt: tí"
+     },
+     {
       "id": "91DRK9AHEIV5",
       "cpid": "BSS-255241000175",
       "station": "B.HCM12246",
@@ -30085,20 +30475,11 @@ const REPORT_DATA = {
       "kw": "công tơ",
       "src": "Solution",
       "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Tủ đổi pin báo lỗi C6100 – Battery Lost (Fault Level: High).\n- Bộ phận phát hiện: bo QT, theo trạng thái khóa và cảm biến khoang.\n- Điều kiện kích"
-     },
-     {
-      "id": "91DMF9Q1VGU9",
-      "cpid": "BSS-26081541000117",
-      "station": "B.HCM40418",
-      "bd": "HW",
-      "kw": "tủ đổi pin/lỗi dc meter",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Tủ đổi pin/Lỗi DC meter - Descript: Tủ đổi pin báo lỗi A0605 – AC Inlet Meter Communication Loss (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: bo QT mất giao tiếp với "
      }
     ]
    },
    "Cơ cấu/Khóa slot BSS": {
-    "total": 1926,
+    "total": 2004,
     "samples": [
      {
       "id": "91AYJMVZNVUP",
@@ -30148,7 +30529,7 @@ const REPORT_DATA = {
     ]
    },
    "Pin/BMS": {
-    "total": 382,
+    "total": 395,
     "samples": [
      {
       "id": "91E9HMN6QI2P",
@@ -30169,36 +30550,36 @@ const REPORT_DATA = {
       "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: Tủ đổi pin báo lỗi B6101 tại khoang số 4. | The battery swap cabinet reports B6101 error at slot 4. - Repair Descript: Đã kiểm tra và xác định pin tại khoang số 4"
      },
      {
-      "id": "91DWBQQDUM0X",
-      "cpid": "BSS-260141001605",
-      "station": "B.HPH11181",
+      "id": "91DZ3VCPFBB5",
+      "cpid": "BSS-26012741000097",
+      "station": "B.TNI11074",
       "bd": "HW",
       "kw": "tủ đổi pin/lỗi pin",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: Tủ đổi pin báo lỗi B6003 – Battery Information Obtain Failed (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: khóa khoang đã đóng bình thườ"
      },
      {
-      "id": "91DWBNUH2O75",
-      "cpid": "BSS-26033041020203",
-      "station": "B.HCM18374",
+      "id": "91DZ3R2ZO9A9",
+      "cpid": "BSS-26030741000527",
+      "station": "B.QTR11067",
       "bd": "HW",
       "kw": "tủ đổi pin/lỗi pin",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: Tủ đổi pin báo lỗi B6003 – Battery Information Obtain Failed (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: khóa khoang đã đóng bình thườ"
      },
      {
-      "id": "91ABQ7EKG6BL",
-      "cpid": "BSS-255241022426",
-      "station": "B.HCM12607",
+      "id": "91DZ3OTHHJ41",
+      "cpid": "BSS-26011541000262",
+      "station": "B.NAN00073",
       "bd": "HW",
       "kw": "tủ đổi pin/lỗi pin",
       "src": "Mã lỗi CCTS",
-      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: B6022 BatteryCommLost — cảnh báo tự động từ tủ - Repair Descript: Phiếu VOMS BS-B.HCM12607.005-20261226103753601 do hệ thống tự đóng, chưa có KTV xử lý tại hiện t"
+      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: lỗi pin B6101 - Repair Descript: chặn pin ở khoang số 2 - PA:  - OS: KTV đến trạm kiểm tra lỗi B6101 khoang số 9 ,tiến hành swap pin số 9 sang các khoang khác vẫn"
      }
     ]
    },
    "Firmware/Phần mềm": {
-    "total": 170,
+    "total": 172,
     "samples": [
      {
       "id": "91E9EKTTENLT",
@@ -30228,22 +30609,22 @@ const REPORT_DATA = {
       "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: lỗi B6014 - Repair Descript: update firmware - PA:  - OS: KTV đến trạm kiểm tra lỗi B6014 đưa tủ về pre sau đó fota update firmware 260829 sau khi"
      },
      {
+      "id": "91CTI9ZRKF0G",
+      "cpid": "BSS-26071741000793",
+      "station": "B.LDO14248",
+      "bd": "FW",
+      "kw": "tủ đổi pin/lỗi fw tủ đổi pin",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Tủ đổi pin/Lỗi FW tủ đổi pin - Descript: B6014 - Repair Descript: ĐÃ NÂNG HẠ FW MỚI - PA:  - OS: KTV ĐÃ PHỐI HỢP VỚI CSE NÂNG HẠ FW MỚI ĐỂ SỬA LỖI B6014"
+     },
+     {
       "id": "91CTI9VBQWW0",
       "cpid": "BSS-26070941000273",
       "station": "B.KHO10297",
       "bd": "FW",
       "kw": "tủ đổi pin/lỗi fw tủ đổi pin",
       "src": "Mã lỗi CCTS",
-      "bc": "Error: Tủ đổi pin/Lỗi FW tủ đổi pin - Descript: lỗi 6014 - Repair Descript: lỗi 6014 . Kiểm tra up fw theo yêu cầu - PA:  - OS: lỗi 6014 . Kiểm tra up fw theo yêu cầu"
-     },
-     {
-      "id": "91CTI9RUVZLS",
-      "cpid": "BSS-26063041022405",
-      "station": "B.HYE12776",
-      "bd": "FW",
-      "kw": "up fw",
-      "src": "Solution",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: kỹ thuật đã qua kiểm tra tủ pin, tiến hành up fw cho tủ theo sop và kiểm tra bật lại tủ pin hoạt động bình thường lấy log kiểm tra - Repair Descri"
+      "bc": "Error: Tủ đổi pin/Lỗi FW tủ đổi pin - Descript: lỗi 6014 - Repair Descript: lỗi 6014 . Kiểm tra up fw theo yêu cầu - PA: KTV onsite kiểm tra - OS: lỗi 6014 . Kiểm tra up fw theo yêu cầu"
      }
     ]
    },
@@ -30298,8 +30679,17 @@ const REPORT_DATA = {
     ]
    },
    "Nguồn/Điện lưới": {
-    "total": 200,
+    "total": 202,
     "samples": [
+     {
+      "id": "91DZ3HM9IVB5",
+      "cpid": "BSS-26020141020570",
+      "station": "B.PTH13535",
+      "bd": "Disclaim",
+      "kw": "chất lượng điện",
+      "src": "Additional info",
+      "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: A0106 Under Voltage Fault — cảnh báo tự động từ tủ - Repair Descript: Phiếu VOMS BS-B.PTH13535.020-20261227103305"
+     },
      {
       "id": "91AO38NARPJ5",
       "cpid": "BSS-26030241000221",
@@ -30335,15 +30725,6 @@ const REPORT_DATA = {
       "kw": "chất lượng điện",
       "src": "Additional info",
       "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: A0106 Under Voltage Fault — cảnh báo tự động từ tủ - Repair Descript: Phiếu VOMS BS-B.AGI11047.002-20261226112337"
-     },
-     {
-      "id": "91AN62CS03Y9",
-      "cpid": "BSS-26013141000216",
-      "station": "B.AGI11047",
-      "bd": "Disclaim",
-      "kw": "chất lượng điện",
-      "src": "Additional info",
-      "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: A0106 Under Voltage Fault — cảnh báo tự động từ tủ - Repair Descript: Phiếu VOMS BS-B.AGI11047.004-20261226112333"
      }
     ]
    },
@@ -30396,19 +30777,46 @@ const REPORT_DATA = {
       "cpid": "BSS-26031641020719",
       "station": "B.QNG11321",
       "bd": "Disclaim",
-      "kw": "nhà thầu",
+      "kw": "chưa lắp",
       "src": "Solution",
       "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: Tủ đổi pin báo lỗi A0122 – Abnormal Inlet Voltage (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: điện áp một pha đầu vào "
      }
     ]
    },
    "Thao tác người dùng/CCS": {
-    "total": 31,
+    "total": 34,
     "samples": [
+     {
+      "id": "91DZ3WL9301T",
+      "cpid": "BSS-255241022612",
+      "station": "B.PTH13597",
+      "bd": "Disclaim",
+      "kw": "mở tủ",
+      "src": "Solution",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: kiểm tra tủ lỗi ẩn tiến hành mở tủ rồi tắt tủ đóng lại hết pin , rồi bật lại tủ xong đóng tủ , tủ xanh và không có lỗi ẩn - Repair Descript: kiểm "
+     },
+     {
+      "id": "91DZ3ITORBPD",
+      "cpid": "BSS-26080241001797",
+      "station": "B.HNO21304",
+      "bd": "Disclaim",
+      "kw": "lắp đặt sai",
+      "src": "Solution",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: ok - Repair Descript: ok - PA:  - OS: Miễn trừ, Lắp đặt sai tiêu chuẩn, KTV không thể tiếp cận sau tủ để thao tác sửa chữa, "
+     },
      {
       "id": "91DRK1MEMJ29",
       "cpid": "BSS-26031641021433",
       "station": "B.DNI12923",
+      "bd": "Disclaim",
+      "kw": "lỗi do người dùng/lỗi do kh khác",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: Tủ đổi pin báo lỗi B6029 – LockTimeoutError (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: sau khi bật nguồn, khóa của khoa"
+     },
+     {
+      "id": "91DGKRYPJE9T",
+      "cpid": "BSS-26020141021984",
+      "station": "B.BNI12556",
       "bd": "Disclaim",
       "kw": "lỗi do người dùng/lỗi do kh khác",
       "src": "Mã lỗi CCTS",
@@ -30422,38 +30830,11 @@ const REPORT_DATA = {
       "kw": "chủ cơ sở",
       "src": "Solution",
       "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: tủ cảnh báo lỗi pin - Repair Descript: KtV không vào phía sau xử lý được - PA:  - OS: Tại thời điểm KTV đến kiểm tra, ghi nhận khu vực trạm sạc đã"
-     },
-     {
-      "id": "91AOGOLUJX1D",
-      "cpid": "BSS-255041001733",
-      "station": "B.PTH11187",
-      "bd": "Disclaim",
-      "kw": "do khách hàng",
-      "src": "Solution",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: b6000 - Repair Descript: (1) trụ báo lỗi b6000 do khách hàng cắm pin không chặt\n(2) cắm lại pin và test đẩy khóa 5 lần hoạt động tốt\n(3) theo dõi "
-     },
-     {
-      "id": "91AA717ZGF7L",
-      "cpid": "BSS-26011841000150",
-      "station": "B.DNI13495",
-      "bd": "Disclaim",
-      "kw": "lỗi do người dùng/lỗi do kh khác",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: Tủ đổi pin báo lỗi B6029 – LockTimeoutError (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: sau khi bật nguồn, khóa của khoa"
-     },
-     {
-      "id": "918QX2U81XJ5",
-      "cpid": "BSS-26033041020469",
-      "station": "B.HCM14644",
-      "bd": "Disclaim",
-      "kw": "lỗi do người dùng/lỗi do kh khác",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: Tủ đổi pin báo lỗi B6022 – BatteryCommLost (Fault Level: High).\n- Bộ phận phát hiện: bo điều khiển khoang (BCC).\n- Điều kiện kích hoạt: mất giao tiế"
      }
     ]
    },
    "Ngoại cảnh/Tác động vật lý": {
-    "total": 14,
+    "total": 16,
     "samples": [
      {
       "id": "91DH6SYWJG1T",
@@ -30492,19 +30873,28 @@ const REPORT_DATA = {
       "bc": " - PA:  - OS: do hiện tại trời đang mưa liên tục nên kỹ thuật không xử lý kịp sự cố, sẽ quay lại thực hiện sớm nhất có thể\n"
      },
      {
-      "id": "912Z81EBTKHS",
-      "cpid": "BSS-26020141021820",
-      "station": "B.HNO18475",
+      "id": "916BQOQM6BY9",
+      "cpid": "BSS-255241001325",
+      "station": "B.HYE11192",
       "bd": "Disclaim",
-      "kw": "tủ đổi pin/lỗi hao mòn cơ khí trụ (han rỉ, hỏng khóa cửa)",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Tủ đổi pin/Lỗi hao mòn cơ khí trụ (Han rỉ, hỏng khóa cửa) - Descript: kiểm tra thay thế theo sop UG - Repair Descript: kiểm tra thay thế theo sop UG - PA:  - OS: checklist "
+      "kw": "đập phá",
+      "src": "Solution",
+      "bc": "Error: Lỗi khách quan/Lỗi mất cắp thiết bị - Descript: Tủ đổi pin báo lỗi C6100 – Battery Lost (Fault Level: High).\n- Bộ phận phát hiện: bo QT, theo trạng thái khóa và cảm biến khoang.\n- Điều kiện kíc"
      }
     ]
    },
    "Không tồn lỗi/Trụ bình thường": {
-    "total": 2111,
+    "total": 2191,
     "samples": [
+     {
+      "id": "91EAUK6XX81T",
+      "cpid": "BSS-254641025555",
+      "station": "B.LCA10967",
+      "bd": "FW",
+      "kw": "bình thường",
+      "src": "Solution",
+      "bc": "Error: Tủ đổi pin/Lỗi khoang pin - Descript: Tủ đổi pin báo lỗi B6000 – Unlock Failed (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: lệnh mở khóa khoang pin không thành công t"
+     },
      {
       "id": "91E9HNY2TVR5",
       "cpid": "BSS-26071341000113",
@@ -30524,55 +30914,28 @@ const REPORT_DATA = {
       "bc": "Error: Tủ đổi pin/Lỗi khoang pin - Descript: Tủ đổi pin báo lỗi B6029 – LockTimeoutError (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: sau khi bật nguồn, khóa của khoang có p"
      },
      {
-      "id": "91E9ELIAFYTD",
-      "cpid": "BSS-254941000063",
-      "station": "B.CTH10587",
+      "id": "91E9EQB0F7K1",
+      "cpid": "BSS-254641022546",
+      "station": "B.DLA12341",
       "bd": "FW",
-      "kw": "ko tồn lỗi",
+      "kw": "trụ xanh",
       "src": "Solution",
-      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: Tủ đổi pin báo lỗi B6111 (BatteryCommUnstable) tại khoang pin. | The battery swap cabinet reported error B6111 (BatteryCommUnstable) at the battery slot. - Repair"
+      "bc": "Error: Lỗi do người dùng/Lỗi do KH khác - Descript: Tủ đổi pin báo lỗi C6100 – Battery Lost (Fault Level: High).\n- Bộ phận phát hiện: bo QT, theo trạng thái khóa và cảm biến khoang.\n- Điều kiện kích h"
      },
      {
-      "id": "91E9EJGFEXHD",
-      "cpid": "BSS-254941001981",
-      "station": "B.HCM00279",
+      "id": "91E9EPMLVSOX",
+      "cpid": "BSS-26060541001167",
+      "station": "B.HCM15998",
       "bd": "FW",
       "kw": "bình thường",
       "src": "Solution",
-      "bc": "Error: Tủ đổi pin/Lỗi khoang pin - Descript: Tủ đổi pin báo lỗi B6003 – Battery Information Obtain Failed (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: khóa khoang đã đóng bì"
-     },
-     {
-      "id": "91E2983O8R9D",
-      "cpid": "BSS-26030941000025",
-      "station": "B.HNO17781",
-      "bd": "Không tồn lỗi",
-      "kw": "bình thường",
-      "src": "Solution",
-      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: k tồn lỗi - Repair Descript: k sửa chữa - PA:  - OS: SE onsite tủ bị chặn khoang 11, sau khi mở pin đầy, tủ hiện mã QR bình thường, kiểm tra khoang 9 có nhận pin "
+      "bc": "Error: Tủ đổi pin/Lỗi khoang pin - Descript: Tủ đổi pin báo lỗi B6111 (BatteryCommUnstable) tại khoang 4. - Repair Descript: Kiểm tra chân pin và connector khoang 4 không thấy hư hỏng, thực hiện reset"
      }
     ]
    },
    "Trùng ticket/Trụ khác": {
-    "total": 15,
+    "total": 14,
     "samples": [
-     {
-      "id": "91DZ3GDGCG01",
-      "cpid": "BSS-255141021659",
-      "station": "B.HCM12144",
-      "bd": "Disclaim",
-      "kw": "trùng ticket",
-      "src": "Solution",
-      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: pin lỗi, trùng ticket BS-B.HCM12144.002-20261226132322975 - Repair Descript: pin lỗi, trùng ticket BS-B.HCM12144.002-20261226132322975 - PA:  - OS: pin lỗi, trùng"
-     },
-     {
-      "id": "91CVE7JLASJL",
-      "cpid": "BSS-260241000384",
-      "station": "B.DLA10460",
-      "bd": "Disclaim",
-      "kw": "trung",
-      "src": "Solution",
-      "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: Tủ đổi pin báo lỗi B6003 – Battery Information Obtain Failed (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Đ"
-     },
      {
       "id": "918JTG8SGVLT",
       "cpid": "BSS-254941000458",
@@ -30592,6 +30955,15 @@ const REPORT_DATA = {
       "bc": "Error: Lỗi khách quan/Lỗi chất lượng điện( điện áp không ổn định/ mất pha) - Descript: Tủ đổi pin báo lỗi A0106 – Under Voltage Fault (Fault Level: High).\n- Bộ phận phát hiện: bo QT, theo số đọc của đ"
      },
      {
+      "id": "915KPYYFZOXS",
+      "cpid": "BSS-26031441000290",
+      "station": "B.CBA10563",
+      "bd": "Disclaim",
+      "kw": "trùng",
+      "src": "Solution",
+      "bc": "Error: Tủ đổi pin/Lỗi FW tủ đổi pin - Descript: A0207- lỗi trùng lặp hệ thống - Repair Descript: kỹ thuật tới trạm kiểm tra tủ báo lỗi trùng lặp hệ thống kỹ thuật tiến hành kiểm tra đưa tủ về bản FW 2"
+     },
+     {
       "id": "915AA3MKX7GG",
       "cpid": "BSS-26063041022220",
       "station": "B.LDO14292",
@@ -30599,12 +30971,30 @@ const REPORT_DATA = {
       "kw": "trùng case",
       "src": "Solution",
       "bc": " - PA:  - OS: trùng case 90NNPWMKPE68"
+     },
+     {
+      "id": "914WZCFTJ6DD",
+      "cpid": "BSS-26063041023481",
+      "station": "B.THO13674",
+      "bd": "Disclaim",
+      "kw": "trùng",
+      "src": "Solution",
+      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: Tủ đổi pin báo lỗi B6053 – Cell Under Voltage (Fault Level: High).\n- Bộ phận phát hiện: BMS của pin (tủ chỉ nhận và chuyển tiếp bản tin lỗi do pin gửi lên).\n- Điề"
      }
     ]
    },
    "Sai thông tin/Không liên hệ": {
-    "total": 7,
+    "total": 12,
     "samples": [
+     {
+      "id": "91DGL312UFI9",
+      "cpid": "BSS-255241000239",
+      "station": "B.HNO11068",
+      "bd": "Disclaim",
+      "kw": "không phải",
+      "src": "Solution",
+      "bc": "Error: Tủ đổi pin/Lỗi pin - Descript: Tủ đổi pin báo lỗi B6101 (LowBatteryVoltage) tại khoang pin. - Repair Descript: Kỹ thuật viên kiểm tra tại hiện trường, thực hiện swap pin sang khoang khác và tủ "
+     },
      {
       "id": "91CZKB8N588X",
       "cpid": "BSS-255241001827",
@@ -30640,48 +31030,12 @@ const REPORT_DATA = {
       "kw": "không tìm thấy",
       "src": "Solution",
       "bc": "Error: Tủ đổi pin/Lỗi khoang pin - Descript: Tủ đổi pin báo lỗi C6100 – Battery Lost (Fault Level: High).\n- Bộ phận phát hiện: bo QT, theo trạng thái khóa và cảm biến khoang.\n- Điều kiện kích hoạt: bo"
-     },
-     {
-      "id": "915W7NO2A329",
-      "cpid": "BSS-254641022940",
-      "station": "B.PTH11982",
-      "bd": "Disclaim",
-      "kw": "không tìm thấy",
-      "src": "Solution",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: không tìm thấy tru đã đi theo long lat - Repair Descript: không tìm thấy tru đã đi theo long lat - PA:  - OS: không tìm thấy trụ "
      }
     ]
    },
    "Chưa xác định": {
-    "total": 809,
+    "total": 610,
     "samples": [
-     {
-      "id": "91EAUK6XX81T",
-      "cpid": "BSS-254641025555",
-      "station": "B.LCA10967",
-      "bd": "HW",
-      "kw": "",
-      "src": "",
-      "bc": " - PA:  - OS: "
-     },
-     {
-      "id": "91E9EQB0F7K1",
-      "cpid": "BSS-254641022546",
-      "station": "B.DLA12341",
-      "bd": "Chưa phân loại",
-      "kw": "",
-      "src": "",
-      "bc": " - PA:  - OS: "
-     },
-     {
-      "id": "91E9EPMLVSOX",
-      "cpid": "BSS-26060541001167",
-      "station": "B.HCM15998",
-      "bd": "Chưa phân loại",
-      "kw": "",
-      "src": "",
-      "bc": " - PA:  - OS: "
-     },
      {
       "id": "91E9EP01TXJ5",
       "cpid": "BSS-26062241000963",
@@ -30699,13 +31053,40 @@ const REPORT_DATA = {
       "kw": "",
       "src": "",
       "bc": " - PA:  - OS: "
+     },
+     {
+      "id": "91AVIYFBKUTD",
+      "cpid": "BSS-26020241000041",
+      "station": "B.HNO18229",
+      "bd": "Chưa phân loại",
+      "kw": "",
+      "src": "",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: B6058 Under Temperature Discharge — cảnh báo tự động - Repair Descript: Phiếu VOMS BS-B.HNO18229.005-20261226131113495 do hệ thống tự đóng, chưa c"
+     },
+     {
+      "id": "91APPULWLHJ5",
+      "cpid": "BSS-26063041023382",
+      "station": "B.HCM15620",
+      "bd": "Chưa phân loại",
+      "kw": "",
+      "src": "",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: C6040 CellFanAlarm — cảnh báo tự động - Repair Descript: Phiếu VOMS BS-B.HCM15620.003-20261226141451965 do hệ thống tự đóng, chưa có KTV xử lý tại"
+     },
+     {
+      "id": "91DZ3M3OXIIP",
+      "cpid": "BSS-255141020608",
+      "station": "B.HCM13792",
+      "bd": "Chưa phân loại",
+      "kw": "",
+      "src": "",
+      "bc": " - PA:  - OS: "
      }
     ]
    }
   },
   "EVCSM": {
    "SECC/Bộ điều khiển sạc": {
-    "total": 233,
+    "total": 234,
     "samples": [
      {
       "id": "8ZOFBPETWZCW",
@@ -30855,7 +31236,7 @@ const REPORT_DATA = {
     ]
    },
    "Súng/Cáp sạc": {
-    "total": 254,
+    "total": 255,
     "samples": [
      {
       "id": "8ZPD5OCK8EM9",
@@ -31055,7 +31436,7 @@ const REPORT_DATA = {
     ]
    },
    "Cảm biến/Đo lường/Camera": {
-    "total": 513,
+    "total": 512,
     "samples": [
      {
       "id": "8ZPMIU7A1729",
@@ -31169,7 +31550,7 @@ const REPORT_DATA = {
     ]
    },
    "Firmware/Phần mềm": {
-    "total": 195,
+    "total": 196,
     "samples": [
      {
       "id": "8ZP7YE7XISXT",
@@ -31314,7 +31695,7 @@ const REPORT_DATA = {
       "bd": "Disclaim",
       "kw": "mất điện",
       "src": "Solution",
-      "bc": " - PA: trời mưa - OS: KTV đến trạm kiểm tra lỗi mất điện , không có điện đầu vào tủ phân phối ."
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: C0116 Fan Failure — cảnh báo tự động - Repair Descript: Phiếu VOMS RC-C.NAN10053.004-20261210050710913 do hệ thống tự đóng, nội dung kiểm tra / xử"
      }
     ]
    },
@@ -31369,7 +31750,7 @@ const REPORT_DATA = {
     ]
    },
    "Thao tác người dùng/CCS": {
-    "total": 128,
+    "total": 129,
     "samples": [
      {
       "id": "8ZPO8WG9WFLS",
@@ -31469,7 +31850,7 @@ const REPORT_DATA = {
     ]
    },
    "Không tồn lỗi/Trụ bình thường": {
-    "total": 2119,
+    "total": 2125,
     "samples": [
      {
       "id": "8ZPMKW63PNUP",
@@ -31619,7 +32000,7 @@ const REPORT_DATA = {
     ]
    },
    "Chưa xác định": {
-    "total": 566,
+    "total": 557,
     "samples": [
      {
       "id": "8ZOYBY0J5V5S",
@@ -31721,7 +32102,7 @@ const REPORT_DATA = {
     ]
    },
    "Module sạc/Rectifier": {
-    "total": 444,
+    "total": 445,
     "samples": [
      {
       "id": "8ZPBUWZW45C1",
@@ -31821,7 +32202,7 @@ const REPORT_DATA = {
     ]
    },
    "Súng/Cáp sạc": {
-    "total": 73,
+    "total": 74,
     "samples": [
      {
       "id": "8ZP98TLHQQYP",
@@ -31921,7 +32302,7 @@ const REPORT_DATA = {
     ]
    },
    "Contactor/CB/Đóng cắt": {
-    "total": 245,
+    "total": 246,
     "samples": [
      {
       "id": "8ZP2B50UCQO1",
@@ -31942,6 +32323,15 @@ const REPORT_DATA = {
       "bc": "Error: Tủ đổi pin/Lỗi thiết bị bảo vệ điện (Aptomat dòng rò, cầu chì - Descript: Tủ đổi pin bị sập nguồn khi lắp pin do aptomat tổng của trạm không đủ công suất đáp ứng. | The battery swap cabinet los"
      },
      {
+      "id": "8ZOT1WJ6CD8H",
+      "cpid": "BSS-255041001672",
+      "station": "B.CMA00021",
+      "bd": "HW",
+      "kw": "tủ đổi pin/lỗi thiết bị đóng cắt điện (mcb,rcbo,rccb,mccb,...)",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Tủ đổi pin/Lỗi thiết bị đóng cắt điện (MCB,RCBO,RCCB,MCCB,...) - Descript: - Hiện trạng: A0605, AC Inlet Meter Communication Loss\n- Nguyên nhân: Hỏng CB AC\n- Xử lí: Thay CB AC mới\n- Tồn động: K"
+     },
+     {
       "id": "8ZOEHQ9N42DD",
       "cpid": "BSS-254441000229",
       "station": "B.KHO00227",
@@ -31958,20 +32348,11 @@ const REPORT_DATA = {
       "kw": "tủ đổi pin/lỗi thiết bị đóng cắt điện (mcb,rcbo,rccb,mccb,...)",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Tủ đổi pin/Lỗi thiết bị đóng cắt điện (MCB,RCBO,RCCB,MCCB,...) - Descript: Tủ đổi pin báo lỗi A0605 – AC Inlet Meter Communication Loss (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều k"
-     },
-     {
-      "id": "8ZNGF5NBK2DD",
-      "cpid": "BSS-255141020881",
-      "station": "B.TQU10798",
-      "bd": "HW",
-      "kw": "tủ đổi pin/lỗi thiết bị đóng cắt điện (mcb,rcbo,rccb,mccb,...)",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Tủ đổi pin/Lỗi thiết bị đóng cắt điện (MCB,RCBO,RCCB,MCCB,...) - Descript: Tủ đổi pin báo lỗi A0605 – AC Inlet Meter Communication Loss (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều k"
      }
     ]
    },
    "Quạt/Tản nhiệt": {
-    "total": 123,
+    "total": 125,
     "samples": [
      {
       "id": "8ZPG5C0R5N9D",
@@ -32021,17 +32402,8 @@ const REPORT_DATA = {
     ]
    },
    "Cảm biến/Đo lường/Camera": {
-    "total": 825,
+    "total": 824,
     "samples": [
-     {
-      "id": "8ZPELDWMNBI9",
-      "cpid": "BSS-26020141020483",
-      "station": "B.DNI13018",
-      "bd": "HW",
-      "kw": "cảm biến",
-      "src": "Additional info",
-      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: B.DNI13018\nBSS-26020141020483\n- Hiện trạng: c6012                                                     - Nguyên nhân: mạng yếu toàn trạm,giắc cắm b"
-     },
      {
       "id": "8ZPC8VY1OSN5",
       "cpid": "BSS-26031641021173",
@@ -32067,12 +32439,39 @@ const REPORT_DATA = {
       "kw": "tủ đổi pin/lỗi cảm biến khói",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Tủ đổi pin/Lỗi cảm biến khói - Descript: Tủ đổi pin báo lỗi A0110 – Smoke Alarm (Fault Level: High).\n- Bộ phận phát hiện: bộ điều khiển chính (CCR), qua cảm biến khói.\n- Điều kiện kích hoạt: tí"
+     },
+     {
+      "id": "8ZP2JEIHLA81",
+      "cpid": "BSS-26063041023915",
+      "station": "B.QNG10867",
+      "bd": "HW",
+      "kw": "tủ đổi pin/lỗi dc meter",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Tủ đổi pin/Lỗi DC meter - Descript: Tủ đổi pin báo lỗi A0605 – AC Inlet Meter Communication Loss (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: bo QT mất giao tiếp với "
      }
     ]
    },
    "Cơ cấu/Khóa slot BSS": {
-    "total": 7988,
+    "total": 7999,
     "samples": [
+     {
+      "id": "8YVZ05ZF9LHC",
+      "cpid": "BSS-254641024667",
+      "station": "B.GLA10568",
+      "bd": "HW",
+      "kw": "tủ đổi pin/lỗi khoang pin",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Tủ đổi pin/Lỗi khoang pin - Descript: Tủ ban đầu không có khóa - Repair Descript: KTV tiến hành lắp 6 khóa ZZ mới, tủ hoạt động bình thường - PA: Trụ chưa có khóa, kỹ thuật viên lắp 6 khóa ZZ m"
+     },
+     {
+      "id": "906H3VWFHDZ4",
+      "cpid": "BSS-254341000080",
+      "station": "B.DNA00007",
+      "bd": "HW",
+      "kw": "tủ đổi pin/lỗi cánh cửa tủ pin",
+      "src": "Mã lỗi CCTS",
+      "bc": "Error: Tủ đổi pin/Lỗi cánh cửa tủ pin - Descript: lỗi khóa EC0013 - Repair Descript: ktv kiểm tra thay 5 khóa SJ cũ bằng 5 khóa ZZ mới,tủ hết cảnh báo hoạt động bình thường - PA:  - OS: ktv kiểm tra t"
+     },
      {
       "id": "8ZPKSVNJ3CAP",
       "cpid": "BSS-254641025244",
@@ -32099,29 +32498,11 @@ const REPORT_DATA = {
       "kw": "tủ đổi pin/lỗi công tắc cửa",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Tủ đổi pin/Lỗi công tắc cửa - Descript: Tủ đổi pin báo lỗi A0112 – Door Access Detected (Fault Level: High).\n- Bộ phận phát hiện: bộ điều khiển chính (CCR), qua công tắc cửa (access control).\n-"
-     },
-     {
-      "id": "8ZPJJMNTFBB5",
-      "cpid": "BSS-255041002497",
-      "station": "B.HYE10064",
-      "bd": "HW",
-      "kw": "tủ đổi pin/lỗi khoang pin",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Tủ đổi pin/Lỗi khoang pin - Descript: Tủ đổi pin báo lỗi B6029 – LockTimeoutError (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: sau khi bật nguồn, khóa của khoang có p"
-     },
-     {
-      "id": "8ZPIMB13INSX",
-      "cpid": "BSS-254941000842",
-      "station": "B.QNI10016",
-      "bd": "HW",
-      "kw": "tủ đổi pin/lỗi cánh cửa tủ pin",
-      "src": "Mã lỗi CCTS",
-      "bc": "Error: Tủ đổi pin/Lỗi cánh cửa tủ pin - Descript: Tủ đổi pin báo lỗi B6000 – Unlock Failed (Fault Level: High).\n- Bộ phận phát hiện: bo QT.\n- Điều kiện kích hoạt: lệnh mở khóa khoang pin không thành c"
      }
     ]
    },
    "Pin/BMS": {
-    "total": 1883,
+    "total": 1885,
     "samples": [
      {
       "id": "8ZPJJP5PUKG1",
@@ -32171,8 +32552,17 @@ const REPORT_DATA = {
     ]
    },
    "Firmware/Phần mềm": {
-    "total": 793,
+    "total": 797,
     "samples": [
+     {
+      "id": "8ZPELDWMNBI9",
+      "cpid": "BSS-26020141020483",
+      "station": "B.DNI13018",
+      "bd": "FW",
+      "kw": "reset",
+      "src": "Solution",
+      "bc": "Error: Lỗi khách quan/Lỗi khách quan khác - Descript: - Hiện trạng:mất mạng wifi\n- xử lí : reset cứng. Kết nối lại wifi\n- tồn động: không\n- kết quả : đã xử lý - Repair Descript: - Hiện trạng:mất mạng "
+     },
      {
       "id": "8ZOUNQCCADQ9",
       "cpid": "BSS-26020141022715",
@@ -32208,20 +32598,11 @@ const REPORT_DATA = {
       "kw": "tủ đổi pin/lỗi thông tin tủ",
       "src": "Mã lỗi CCTS",
       "bc": "Error: Tủ đổi pin/Lỗi thông tin tủ - Descript: reset tủ đổi pin 3 lần tủ on - Repair Descript: reset tủ đổi pin 3 lần tủ on - PA: Kỹ thuật kiểm tra xử lý lỗi theo SOP - OS: reset tủ đổi pin 3 lần tủ o"
-     },
-     {
-      "id": "8ZORJ6MIKB9C",
-      "cpid": "BSS-26012341000160",
-      "station": "B.LCA00011",
-      "bd": "FW",
-      "kw": "key",
-      "src": "Problem Analysis",
-      "bc": "Error: Lỗi khách quan/Lỗi mạng ( dây mạng/ mất mạng) - Descript: EC0014 (Lỗi kết nối mạng) - Repair Descript: KTV đến trạm thực hiện theo yêu cầu của phiếu SOP - PA: The technician was onsite and foll"
      }
     ]
    },
    "Mạng/Kết nối": {
-    "total": 393,
+    "total": 392,
     "samples": [
      {
       "id": "8ZP39MTX49VL",
@@ -32471,7 +32852,7 @@ const REPORT_DATA = {
     ]
    },
    "Ngoại cảnh/Tác động vật lý": {
-    "total": 111,
+    "total": 112,
     "samples": [
      {
       "id": "8ZOBMHF0RUO1",
@@ -32521,7 +32902,7 @@ const REPORT_DATA = {
     ]
    },
    "Không tồn lỗi/Trụ bình thường": {
-    "total": 8251,
+    "total": 8263,
     "samples": [
      {
       "id": "8ZPMCRALDMGX",
@@ -32571,7 +32952,7 @@ const REPORT_DATA = {
     ]
    },
    "Trùng ticket/Trụ khác": {
-    "total": 124,
+    "total": 125,
     "samples": [
      {
       "id": "8ZOL103OM3NL",
@@ -32671,7 +33052,7 @@ const REPORT_DATA = {
     ]
    },
    "Chưa xác định": {
-    "total": 1351,
+    "total": 1317,
     "samples": [
      {
       "id": "8YVZ062W4IRK",
@@ -32736,11 +33117,11 @@ const REPORT_DATA = {
   "source": "260717 Report W29 V3.xlsx"
  },
  "weekNote": "",
- "generatedAt": "2026-12-29 09:15",
+ "generatedAt": "2026-12-30 08:56",
  "factsMeta": {
   "from": "2026-01-01",
-  "to": "2026-12-29",
-  "n": 367036
+  "to": "2026-12-30",
+  "n": 368107
  },
  "enums": {
   "classes": [
